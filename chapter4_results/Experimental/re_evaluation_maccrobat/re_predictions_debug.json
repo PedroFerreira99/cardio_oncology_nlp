@@ -1,0 +1,3120 @@
+{
+  "predictions": [
+    {
+      "head_text": "ursodeoxycholic acid",
+      "head_type": "medicamento",
+      "tail_text": "PBC",
+      "tail_type": "diagnóstico",
+      "relation": "TREATS",
+      "confidence": 0.43,
+      "source": "glirel"
+    },
+    {
+      "head_text": "magnetic resonance imaging",
+      "head_type": "exame",
+      "tail_text": "Ultrasonography",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.404,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ITP",
+      "head_type": "diagnóstico",
+      "tail_text": "PBC",
+      "tail_type": "diagnóstico",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.47,
+      "source": "glirel"
+    },
+    {
+      "head_text": "decompensated liver cirrhosis",
+      "head_type": "diagnóstico",
+      "tail_text": "PBC",
+      "tail_type": "diagnóstico",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.45,
+      "source": "glirel"
+    },
+    {
+      "head_text": "decompensated liver cirrhosis",
+      "head_type": "diagnóstico",
+      "tail_text": "ITP",
+      "tail_type": "diagnóstico",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.41,
+      "source": "glirel"
+    },
+    {
+      "head_text": "prednisolone",
+      "head_type": "medicamento",
+      "tail_text": "ITP",
+      "tail_type": "diagnóstico",
+      "relation": "TREATS",
+      "confidence": 0.436,
+      "source": "glirel"
+    },
+    {
+      "head_text": "dialysis",
+      "head_type": "procedimento",
+      "tail_text": "IABP",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.423,
+      "source": "glirel"
+    },
+    {
+      "head_text": "nitroprusside",
+      "head_type": "medicamento",
+      "tail_text": "IABP",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.402,
+      "source": "glirel"
+    },
+    {
+      "head_text": "rectal mass",
+      "head_type": "tipo_cancro",
+      "tail_text": "EUS",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.556,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ulcerofungating mass",
+      "head_type": "tipo_cancro",
+      "tail_text": "EGD",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.4,
+      "source": "glirel"
+    },
+    {
+      "head_text": "erlotinib",
+      "head_type": "medicamento",
+      "tail_text": "LM",
+      "tail_type": "diagnóstico",
+      "relation": "TREATS",
+      "confidence": 0.421,
+      "source": "glirel"
+    },
+    {
+      "head_text": "erlotinib",
+      "head_type": "medicamento",
+      "tail_text": "LM",
+      "tail_type": "diagnóstico",
+      "relation": "TREATS",
+      "confidence": 0.415,
+      "source": "glirel"
+    },
+    {
+      "head_text": "erlotinib",
+      "head_type": "medicamento",
+      "tail_text": "NSCLC",
+      "tail_type": "tipo_cancro",
+      "relation": "TREATS",
+      "confidence": 0.404,
+      "source": "glirel"
+    },
+    {
+      "head_text": "erlotinib",
+      "head_type": "medicamento",
+      "tail_text": "NSCLC",
+      "tail_type": "tipo_cancro",
+      "relation": "TREATS",
+      "confidence": 0.402,
+      "source": "glirel"
+    },
+    {
+      "head_text": "VP shunt",
+      "head_type": "procedimento",
+      "tail_text": "erlotinib",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.493,
+      "source": "glirel"
+    },
+    {
+      "head_text": "whole-brain radiation therapy",
+      "head_type": "procedimento",
+      "tail_text": "erlotinib",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.467,
+      "source": "glirel"
+    },
+    {
+      "head_text": "hydrocephalus",
+      "head_type": "diagnóstico",
+      "tail_text": "erlotinib",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.406,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Levetiracetam",
+      "head_type": "medicamento",
+      "tail_text": "Keppra",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.411,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Phenytoin",
+      "head_type": "medicamento",
+      "tail_text": "Keppra",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.406,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Cor triatriatum",
+      "head_type": "diagnóstico",
+      "tail_text": "pulmonary hypertension",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.572,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Cor triatriatum",
+      "head_type": "diagnóstico",
+      "tail_text": "obstructive behavior",
+      "tail_type": "achado_clinico",
+      "relation": "CAUSES",
+      "confidence": 0.424,
+      "source": "glirel"
+    },
+    {
+      "head_text": "TTE",
+      "head_type": "exame",
+      "tail_text": "MRI",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.425,
+      "source": "glirel"
+    },
+    {
+      "head_text": "mitral regurgitation",
+      "head_type": "diagnóstico",
+      "tail_text": "LV",
+      "tail_type": "exame",
+      "relation": "CAUSES",
+      "confidence": 0.499,
+      "source": "glirel"
+    },
+    {
+      "head_text": "LV",
+      "head_type": "exame",
+      "tail_text": "mitral annular dilation",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.487,
+      "source": "glirel"
+    },
+    {
+      "head_text": "CADASIL",
+      "head_type": "diagnóstico",
+      "tail_text": "Notch3",
+      "tail_type": "tipo_cancro",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.488,
+      "source": "glirel"
+    },
+    {
+      "head_text": "CADASIL",
+      "head_type": "diagnóstico",
+      "tail_text": "Notch3",
+      "tail_type": "tipo_cancro",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.448,
+      "source": "glirel"
+    },
+    {
+      "head_text": "CADASIL",
+      "head_type": "diagnóstico",
+      "tail_text": "CADASIL",
+      "tail_type": "diagnóstico",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.431,
+      "source": "glirel"
+    },
+    {
+      "head_text": "epileptic seizure",
+      "head_type": "achado_clinico",
+      "tail_text": "levetiracetam",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.436,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ECG",
+      "head_type": "exame",
+      "tail_text": "EF",
+      "tail_type": "exame",
+      "relation": "REDUCES",
+      "confidence": 0.506,
+      "source": "glirel"
+    },
+    {
+      "head_text": "diffused hypokinetic left ventricle",
+      "head_type": "diagnóstico",
+      "tail_text": "EF",
+      "tail_type": "exame",
+      "relation": "REDUCES",
+      "confidence": 0.433,
+      "source": "glirel"
+    },
+    {
+      "head_text": "malignancy",
+      "head_type": "tipo_cancro",
+      "tail_text": "SS",
+      "tail_type": "tipo_cancro",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.445,
+      "source": "glirel"
+    },
+    {
+      "head_text": "FRDA",
+      "head_type": "diagnóstico",
+      "tail_text": "autosomal recessive ataxias",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.517,
+      "source": "glirel"
+    },
+    {
+      "head_text": "FRDA",
+      "head_type": "diagnóstico",
+      "tail_text": "Marinesco-Sjögren syndrome",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.637,
+      "source": "glirel"
+    },
+    {
+      "head_text": "FRDA",
+      "head_type": "diagnóstico",
+      "tail_text": "ataxia",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.59,
+      "source": "glirel"
+    },
+    {
+      "head_text": "FRDA",
+      "head_type": "diagnóstico",
+      "tail_text": "autosomal recessive spastic ataxia",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.577,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ataxia",
+      "head_type": "diagnóstico",
+      "tail_text": "Marinesco-Sjögren syndrome",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.469,
+      "source": "glirel"
+    },
+    {
+      "head_text": "autosomal recessive spastic ataxia",
+      "head_type": "diagnóstico",
+      "tail_text": "Marinesco-Sjögren syndrome",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.429,
+      "source": "glirel"
+    },
+    {
+      "head_text": "cardiac amyloidosis",
+      "head_type": "diagnóstico",
+      "tail_text": "MM",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.421,
+      "source": "glirel"
+    },
+    {
+      "head_text": "systemic AL amyloidosis",
+      "head_type": "diagnóstico",
+      "tail_text": "MM",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.411,
+      "source": "glirel"
+    },
+    {
+      "head_text": "gemcitabine",
+      "head_type": "medicamento",
+      "tail_text": "CMP",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.48,
+      "source": "glirel"
+    },
+    {
+      "head_text": "gemcitabine",
+      "head_type": "medicamento",
+      "tail_text": "CMP",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.449,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Siemens",
+      "head_type": "exame",
+      "tail_text": "C512",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.537,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Siemens",
+      "head_type": "exame",
+      "tail_text": "Two-dimensional transthoracic echocardiography",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.508,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Acuson Sequoia",
+      "head_type": "exame",
+      "tail_text": "C512",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.483,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Acuson Sequoia",
+      "head_type": "exame",
+      "tail_text": "Two-dimensional transthoracic echocardiography",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.474,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Siemens",
+      "head_type": "exame",
+      "tail_text": "normal biventricular functions",
+      "tail_type": "achado_clinico",
+      "relation": "REVEALS",
+      "confidence": 0.472,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Siemens",
+      "head_type": "exame",
+      "tail_text": "TTE",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.452,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Siemens",
+      "head_type": "exame",
+      "tail_text": "LVEF",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.429,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Acuson Sequoia",
+      "head_type": "exame",
+      "tail_text": "TTE",
+      "tail_type": "exame",
+      "relation": "REVEALS",
+      "confidence": 0.422,
+      "source": "glirel"
+    },
+    {
+      "head_text": "TTE",
+      "head_type": "exame",
+      "tail_text": "pericardial effusion",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.409,
+      "source": "glirel"
+    },
+    {
+      "head_text": "aneurysm",
+      "head_type": "achado_clinico",
+      "tail_text": "BCS",
+      "tail_type": "diagnóstico",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.546,
+      "source": "glirel"
+    },
+    {
+      "head_text": "AOSD",
+      "head_type": "diagnóstico",
+      "tail_text": "prednisone",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.595,
+      "source": "glirel"
+    },
+    {
+      "head_text": "PG",
+      "head_type": "achado_clinico",
+      "tail_text": "leukocytoclastic vasculitis",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.413,
+      "source": "glirel"
+    },
+    {
+      "head_text": "OCT angiography",
+      "head_type": "exame",
+      "tail_text": "CNV",
+      "tail_type": "diagnóstico",
+      "relation": "REDUCES",
+      "confidence": 0.444,
+      "source": "glirel"
+    },
+    {
+      "head_text": "CNV",
+      "head_type": "diagnóstico",
+      "tail_text": "flow area",
+      "tail_type": "achado_clinico",
+      "relation": "REDUCES",
+      "confidence": 0.439,
+      "source": "glirel"
+    },
+    {
+      "head_text": "flow index",
+      "head_type": "achado_clinico",
+      "tail_text": "CNV",
+      "tail_type": "diagnóstico",
+      "relation": "REDUCES",
+      "confidence": 0.432,
+      "source": "glirel"
+    },
+    {
+      "head_text": "BALF",
+      "head_type": "exame",
+      "tail_text": "hemosiderin-laden macrophages",
+      "tail_type": "exame",
+      "relation": "CAUSES",
+      "confidence": 0.423,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ARVC",
+      "head_type": "diagnóstico",
+      "tail_text": "epsilon waves",
+      "tail_type": "achado_clinico",
+      "relation": "CAUSES",
+      "confidence": 0.429,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Intra-focus WR",
+      "head_type": "exame",
+      "tail_text": "circumferential calcification",
+      "tail_type": "achado_clinico",
+      "relation": "CAUSES",
+      "confidence": 0.402,
+      "source": "glirel"
+    },
+    {
+      "head_text": "olmesartan",
+      "head_type": "medicamento",
+      "tail_text": "Amlodipine",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.408,
+      "source": "glirel"
+    },
+    {
+      "head_text": "captopril",
+      "head_type": "medicamento",
+      "tail_text": "SRC",
+      "tail_type": "diagnóstico",
+      "relation": "TREATS",
+      "confidence": 0.605,
+      "source": "glirel"
+    },
+    {
+      "head_text": "allopurinol",
+      "head_type": "medicamento",
+      "tail_text": "Febuxostat",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.465,
+      "source": "glirel"
+    },
+    {
+      "head_text": "agranulocytosis",
+      "head_type": "diagnóstico",
+      "tail_text": "febuxostat",
+      "tail_type": "medicamento",
+      "relation": "CAUSES",
+      "confidence": 0.434,
+      "source": "glirel"
+    },
+    {
+      "head_text": "agranulocytosis",
+      "head_type": "diagnóstico",
+      "tail_text": "Febuxostat",
+      "tail_type": "medicamento",
+      "relation": "CAUSES",
+      "confidence": 0.43,
+      "source": "glirel"
+    },
+    {
+      "head_text": "GD",
+      "head_type": "diagnóstico",
+      "tail_text": "methimazole",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.44,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Methimazole",
+      "head_type": "medicamento",
+      "tail_text": "methimazole-induced",
+      "tail_type": "medicamento",
+      "relation": "CAUSES",
+      "confidence": 0.417,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ERT",
+      "head_type": "procedimento",
+      "tail_text": "splenomegaly",
+      "tail_type": "achado_clinico",
+      "relation": "REDUCES",
+      "confidence": 0.553,
+      "source": "glirel"
+    },
+    {
+      "head_text": "miglustat",
+      "head_type": "medicamento",
+      "tail_text": "splenomegaly",
+      "tail_type": "achado_clinico",
+      "relation": "REDUCES",
+      "confidence": 0.475,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ERT",
+      "head_type": "procedimento",
+      "tail_text": "miglustat",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.461,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ERT",
+      "head_type": "procedimento",
+      "tail_text": "hematological values",
+      "tail_type": "achado_clinico",
+      "relation": "REDUCES",
+      "confidence": 0.406,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Durant’s maneuver",
+      "head_type": "procedimento",
+      "tail_text": "Trendelenburg",
+      "tail_type": "procedimento",
+      "relation": "TREATS",
+      "confidence": 0.46,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Endurant II",
+      "head_type": "medicamento",
+      "tail_text": "AAA",
+      "tail_type": "diagnóstico",
+      "relation": "TREATS",
+      "confidence": 0.482,
+      "source": "glirel"
+    },
+    {
+      "head_text": "abdominal aortic aneurysms",
+      "head_type": "diagnóstico",
+      "tail_text": "AAA",
+      "tail_type": "diagnóstico",
+      "relation": "TREATS",
+      "confidence": 0.423,
+      "source": "glirel"
+    },
+    {
+      "head_text": "pTNM pT2",
+      "head_type": "exame",
+      "tail_text": "neuro endocrine tumor",
+      "tail_type": "tipo_cancro",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.434,
+      "source": "glirel"
+    },
+    {
+      "head_text": "pTNM pT2",
+      "head_type": "exame",
+      "tail_text": "neuroendocrine hyperplasia lesions of islets of Langerhans",
+      "tail_type": "tipo_cancro",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.425,
+      "source": "glirel"
+    },
+    {
+      "head_text": "neuro endocrine tumor",
+      "head_type": "tipo_cancro",
+      "tail_text": "neuroendocrine hyperplasia lesions of islets of Langerhans",
+      "tail_type": "tipo_cancro",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.401,
+      "source": "glirel"
+    },
+    {
+      "head_text": "laryngoscopies",
+      "head_type": "exame",
+      "tail_text": "prednisone",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.479,
+      "source": "glirel"
+    },
+    {
+      "head_text": "aryepiglottic folds",
+      "head_type": "tipo_cancro",
+      "tail_text": "prednisone",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.421,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Methotrexate",
+      "head_type": "medicamento",
+      "tail_text": "edema",
+      "tail_type": "achado_clinico",
+      "relation": "REDUCES",
+      "confidence": 0.505,
+      "source": "glirel"
+    },
+    {
+      "head_text": "prednisone",
+      "head_type": "medicamento",
+      "tail_text": "edema",
+      "tail_type": "achado_clinico",
+      "relation": "REDUCES",
+      "confidence": 0.417,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Tachypnoea",
+      "head_type": "achado_clinico",
+      "tail_text": "RR",
+      "tail_type": "achado_clinico",
+      "relation": "CAUSES",
+      "confidence": 0.479,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Tachypnoea",
+      "head_type": "achado_clinico",
+      "tail_text": "RR",
+      "tail_type": "achado_clinico",
+      "relation": "CAUSES",
+      "confidence": 0.402,
+      "source": "glirel"
+    },
+    {
+      "head_text": "NAVA",
+      "head_type": "exame",
+      "tail_text": "posterobasal atelectases",
+      "tail_type": "diagnóstico",
+      "relation": "REDUCES",
+      "confidence": 0.652,
+      "source": "glirel"
+    },
+    {
+      "head_text": "NAVA",
+      "head_type": "procedimento",
+      "tail_text": "posterobasal atelectases",
+      "tail_type": "diagnóstico",
+      "relation": "REDUCES",
+      "confidence": 0.633,
+      "source": "glirel"
+    },
+    {
+      "head_text": "NAVA",
+      "head_type": "procedimento",
+      "tail_text": "posterobasal atelectases",
+      "tail_type": "diagnóstico",
+      "relation": "REDUCES",
+      "confidence": 0.622,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Edi",
+      "head_type": "exame",
+      "tail_text": "posterobasal atelectases",
+      "tail_type": "diagnóstico",
+      "relation": "REDUCES",
+      "confidence": 0.533,
+      "source": "glirel"
+    },
+    {
+      "head_text": "PIPs",
+      "head_type": "achado_clinico",
+      "tail_text": "posterobasal atelectases",
+      "tail_type": "diagnóstico",
+      "relation": "REDUCES",
+      "confidence": 0.459,
+      "source": "glirel"
+    },
+    {
+      "head_text": "DAH",
+      "head_type": "diagnóstico",
+      "tail_text": "vasculitis",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.472,
+      "source": "glirel"
+    },
+    {
+      "head_text": "prednisolone",
+      "head_type": "medicamento",
+      "tail_text": "MCTD",
+      "tail_type": "diagnóstico",
+      "relation": "TREATS",
+      "confidence": 0.504,
+      "source": "glirel"
+    },
+    {
+      "head_text": "IVCY",
+      "head_type": "exame",
+      "tail_text": "BNP",
+      "tail_type": "exame",
+      "relation": "REDUCES",
+      "confidence": 0.402,
+      "source": "glirel"
+    },
+    {
+      "head_text": "dolutegravir",
+      "head_type": "medicamento",
+      "tail_text": "HAART",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.452,
+      "source": "glirel"
+    },
+    {
+      "head_text": "emtricitabine",
+      "head_type": "medicamento",
+      "tail_text": "HAART",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.45,
+      "source": "glirel"
+    },
+    {
+      "head_text": "tenofovir disoproxil fumarate",
+      "head_type": "medicamento",
+      "tail_text": "HAART",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.446,
+      "source": "glirel"
+    },
+    {
+      "head_text": "allopurinol",
+      "head_type": "medicamento",
+      "tail_text": "CML",
+      "tail_type": "tipo_cancro",
+      "relation": "TREATS",
+      "confidence": 0.589,
+      "source": "glirel"
+    },
+    {
+      "head_text": "allogenic bone marrow transplant",
+      "head_type": "procedimento",
+      "tail_text": "allopurinol",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.461,
+      "source": "glirel"
+    },
+    {
+      "head_text": "chemotherapy regimens",
+      "head_type": "medicamento",
+      "tail_text": "allopurinol",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.438,
+      "source": "glirel"
+    },
+    {
+      "head_text": "liver decompensation",
+      "head_type": "achado_clinico",
+      "tail_text": "LT",
+      "tail_type": "exame",
+      "relation": "TREATS",
+      "confidence": 0.483,
+      "source": "glirel"
+    },
+    {
+      "head_text": "End Stage Liver Disease score 17",
+      "head_type": "achado_clinico",
+      "tail_text": "LT",
+      "tail_type": "exame",
+      "relation": "TREATS",
+      "confidence": 0.48,
+      "source": "glirel"
+    },
+    {
+      "head_text": "splenomegaly",
+      "head_type": "achado_clinico",
+      "tail_text": "LT",
+      "tail_type": "exame",
+      "relation": "TREATS",
+      "confidence": 0.474,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ascites",
+      "head_type": "achado_clinico",
+      "tail_text": "LT",
+      "tail_type": "exame",
+      "relation": "TREATS",
+      "confidence": 0.458,
+      "source": "glirel"
+    },
+    {
+      "head_text": "bleeding esophageal varices",
+      "head_type": "diagnóstico",
+      "tail_text": "LT",
+      "tail_type": "exame",
+      "relation": "TREATS",
+      "confidence": 0.421,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ACTH",
+      "head_type": "exame",
+      "tail_text": "tumor",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.453,
+      "source": "glirel"
+    },
+    {
+      "head_text": "FI",
+      "head_type": "achado_clinico",
+      "tail_text": "spina bifida occulta",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.445,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ARM",
+      "head_type": "exame",
+      "tail_text": "DD",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.426,
+      "source": "glirel"
+    },
+    {
+      "head_text": "ARM",
+      "head_type": "exame",
+      "tail_text": "propulsive forces",
+      "tail_type": "achado_clinico",
+      "relation": "CAUSES",
+      "confidence": 0.423,
+      "source": "glirel"
+    },
+    {
+      "head_text": "SCLC",
+      "head_type": "tipo_cancro",
+      "tail_text": "encephalopathy",
+      "tail_type": "achado_clinico",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.501,
+      "source": "glirel"
+    },
+    {
+      "head_text": "SCLC",
+      "head_type": "tipo_cancro",
+      "tail_text": "prostate",
+      "tail_type": "tipo_cancro",
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.49,
+      "source": "glirel"
+    },
+    {
+      "head_text": "prednisone",
+      "head_type": "medicamento",
+      "tail_text": "azathioprine",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.586,
+      "source": "glirel"
+    },
+    {
+      "head_text": "imipenem-cilastatin",
+      "head_type": "medicamento",
+      "tail_text": "BALs",
+      "tail_type": "exame",
+      "relation": "TREATS",
+      "confidence": 0.557,
+      "source": "glirel"
+    },
+    {
+      "head_text": "Pseudomonas aeruginosa",
+      "head_type": "exame",
+      "tail_text": "imipenem-cilastatin",
+      "tail_type": "medicamento",
+      "relation": "TREATS",
+      "confidence": 0.431,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.586,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ5",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.577,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNH2",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.574,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.557,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNH2",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.55,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ5",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.55,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN4B",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.543,
+      "source": "glirel"
+    },
+    {
+      "head_text": "SCN5A",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.543,
+      "source": "glirel"
+    },
+    {
+      "head_text": "SCN4B",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.541,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNH2",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN4B",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.539,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ5",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN4B",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.533,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ5",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNH2",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.532,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNH2",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.527,
+      "source": "glirel"
+    },
+    {
+      "head_text": "SCN4B",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.525,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNJ5",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.523,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.615,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNH2",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.611,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.599,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN4B",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.587,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ2",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.581,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ2",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNH2",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.579,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ2",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.573,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ5",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNH2",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.571,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ5",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.571,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNJ5",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.566,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ5",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.565,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNQ1",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNJ2",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.564,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNH2",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.563,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ2",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN4B",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.556,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNH2",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.551,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ5",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN4B",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.546,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNH2",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN4B",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.545,
+      "source": "glirel"
+    },
+    {
+      "head_text": "KCNJ2",
+      "head_type": "tipo_cancro",
+      "tail_text": "KCNJ5",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.54,
+      "source": "glirel"
+    },
+    {
+      "head_text": "SCN5A",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.525,
+      "source": "glirel"
+    },
+    {
+      "head_text": "SCN4B",
+      "head_type": "tipo_cancro",
+      "tail_text": "SCN5A",
+      "tail_type": "tipo_cancro",
+      "relation": "CAUSES",
+      "confidence": 0.521,
+      "source": "glirel"
+    },
+    {
+      "head_text": "SCN4B",
+      "head_type": "tipo_cancro",
+      "tail_text": "LQT",
+      "tail_type": "diagnóstico",
+      "relation": "CAUSES",
+      "confidence": 0.517,
+      "source": "glirel"
+    }
+  ],
+  "gold": [
+    {
+      "head": {
+        "text": "accessory pathway",
+        "type": "DIAGNOSIS",
+        "start": 554,
+        "end": 571
+      },
+      "tail": {
+        "text": "Wolff– Parkinson– White pre-excitation pattern",
+        "type": "FINDING",
+        "start": 467,
+        "end": 513
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "prednisolone",
+        "type": "MEDICATION",
+        "start": 2415,
+        "end": 2427
+      },
+      "tail": {
+        "text": "resolution of all features",
+        "type": "FINDING",
+        "start": 2467,
+        "end": 2493
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "Cisatracurium",
+        "type": "MEDICATION",
+        "start": 212,
+        "end": 225
+      },
+      "tail": {
+        "text": "Muscle paralysis",
+        "type": "DIAGNOSIS",
+        "start": 177,
+        "end": 193
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "ascites",
+        "type": "FINDING",
+        "start": 2315,
+        "end": 2322
+      },
+      "tail": {
+        "text": "albumin infusion",
+        "type": "MEDICATION",
+        "start": 2294,
+        "end": 2310
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "ascites",
+        "type": "FINDING",
+        "start": 2315,
+        "end": 2322
+      },
+      "tail": {
+        "text": "diuretic therapy",
+        "type": "MEDICATION",
+        "start": 2263,
+        "end": 2279
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "diuretics",
+        "type": "MEDICATION",
+        "start": 2910,
+        "end": 2919
+      },
+      "tail": {
+        "text": "ascites was relatively well controlled",
+        "type": "FINDING",
+        "start": 2866,
+        "end": 2904
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "low output failure",
+        "type": "FINDING",
+        "start": 1940,
+        "end": 1958
+      },
+      "tail": {
+        "text": "failure",
+        "type": "FINDING",
+        "start": 1983,
+        "end": 1990
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "goiter",
+        "type": "DIAGNOSIS",
+        "start": 1688,
+        "end": 1694
+      },
+      "tail": {
+        "text": "stenosis",
+        "type": "FINDING",
+        "start": 1760,
+        "end": 1768
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "goiter",
+        "type": "DIAGNOSIS",
+        "start": 1831,
+        "end": 1837
+      },
+      "tail": {
+        "text": "NPPE",
+        "type": "DIAGNOSIS",
+        "start": 1801,
+        "end": 1805
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "BP readings",
+        "type": "EXAM",
+        "start": 2870,
+        "end": 2881
+      },
+      "tail": {
+        "text": "Further management",
+        "type": "PROCEDURE",
+        "start": 2777,
+        "end": 2795
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "hyperalgesia",
+        "type": "DIAGNOSIS",
+        "start": 2070,
+        "end": 2082
+      },
+      "tail": {
+        "text": "nutrition dependency",
+        "type": "DIAGNOSIS",
+        "start": 2033,
+        "end": 2053
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "dysmotility",
+        "type": "DIAGNOSIS",
+        "start": 2084,
+        "end": 2095
+      },
+      "tail": {
+        "text": "nutrition dependency",
+        "type": "DIAGNOSIS",
+        "start": 2033,
+        "end": 2053
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "malabsorption",
+        "type": "DIAGNOSIS",
+        "start": 2101,
+        "end": 2114
+      },
+      "tail": {
+        "text": "nutrition dependency",
+        "type": "DIAGNOSIS",
+        "start": 2033,
+        "end": 2053
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "persistent atrial flutter",
+        "type": "FINDING",
+        "start": 665,
+        "end": 690
+      },
+      "tail": {
+        "text": "heart failure and palpittions",
+        "type": "FINDING",
+        "start": 620,
+        "end": 649
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "dilated",
+        "type": "FINDING",
+        "start": 1474,
+        "end": 1481
+      },
+      "tail": {
+        "text": "tethering",
+        "type": "FINDING",
+        "start": 1423,
+        "end": 1432
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "tethering",
+        "type": "FINDING",
+        "start": 1423,
+        "end": 1432
+      },
+      "tail": {
+        "text": "mitral regurgitation",
+        "type": "DIAGNOSIS",
+        "start": 1334,
+        "end": 1354
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "mitral annular dilation",
+        "type": "FINDING",
+        "start": 1395,
+        "end": 1418
+      },
+      "tail": {
+        "text": "mitral regurgitation",
+        "type": "DIAGNOSIS",
+        "start": 1334,
+        "end": 1354
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "repair",
+        "type": "PROCEDURE",
+        "start": 3745,
+        "end": 3751
+      },
+      "tail": {
+        "text": "double-orifice",
+        "type": "FINDING",
+        "start": 3681,
+        "end": 3695
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "tethering",
+        "type": "FINDING",
+        "start": 3605,
+        "end": 3614
+      },
+      "tail": {
+        "text": "elbowing",
+        "type": "FINDING",
+        "start": 3544,
+        "end": 3552
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 1424,
+        "end": 1437
+      },
+      "tail": {
+        "text": "Epistaxis",
+        "type": "FINDING",
+        "start": 1386,
+        "end": 1395
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "nasal tamponament",
+        "type": "PROCEDURE",
+        "start": 1679,
+        "end": 1696
+      },
+      "tail": {
+        "text": "epistaxis",
+        "type": "FINDING",
+        "start": 1666,
+        "end": 1675
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "GH",
+        "type": "MEDICATION",
+        "start": 452,
+        "end": 454
+      },
+      "tail": {
+        "text": "beneficiary effect on his growth",
+        "type": "FINDING",
+        "start": 467,
+        "end": 499
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "furosemide",
+        "type": "MEDICATION",
+        "start": 1523,
+        "end": 1533
+      },
+      "tail": {
+        "text": "increase diuresis",
+        "type": "PROCEDURE",
+        "start": 1544,
+        "end": 1561
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "HELLP syndrome",
+        "type": "DIAGNOSIS",
+        "start": 3006,
+        "end": 3020
+      },
+      "tail": {
+        "text": "DIC",
+        "type": "DIAGNOSIS",
+        "start": 2982,
+        "end": 2985
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "DIC",
+        "type": "DIAGNOSIS",
+        "start": 2982,
+        "end": 2985
+      },
+      "tail": {
+        "text": "organ failure",
+        "type": "DIAGNOSIS",
+        "start": 2961,
+        "end": 2974
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "organ failure",
+        "type": "DIAGNOSIS",
+        "start": 2961,
+        "end": 2974
+      },
+      "tail": {
+        "text": "Death",
+        "type": "FINDING",
+        "start": 2928,
+        "end": 2933
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "diabetes mellitus",
+        "type": "DIAGNOSIS",
+        "start": 379,
+        "end": 396
+      },
+      "tail": {
+        "text": "died",
+        "type": "FINDING",
+        "start": 345,
+        "end": 349
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "autosomal recessive spastic ataxia of Charlevoix-Saguenay",
+        "type": "DIAGNOSIS",
+        "start": 2661,
+        "end": 2718
+      },
+      "tail": {
+        "text": "autosomal recessive spastic ataxia",
+        "type": "DIAGNOSIS",
+        "start": 2601,
+        "end": 2635
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "Marinesco-Sjögren syndrome",
+        "type": "DIAGNOSIS",
+        "start": 2723,
+        "end": 2749
+      },
+      "tail": {
+        "text": "autosomal recessive spastic ataxia",
+        "type": "DIAGNOSIS",
+        "start": 2601,
+        "end": 2635
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "carnitine deficiency",
+        "type": "DIAGNOSIS",
+        "start": 526,
+        "end": 546
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 493,
+        "end": 507
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "pleural effusions",
+        "type": "DIAGNOSIS",
+        "start": 703,
+        "end": 720
+      },
+      "tail": {
+        "text": "dyspnoea",
+        "type": "FINDING",
+        "start": 677,
+        "end": 685
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "aortic valve prosthesis migration",
+        "type": "FINDING",
+        "start": 1396,
+        "end": 1429
+      },
+      "tail": {
+        "text": "Valvular defects",
+        "type": "FINDING",
+        "start": 1340,
+        "end": 1356
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "aortic valve prosthesis migration",
+        "type": "FINDING",
+        "start": 1396,
+        "end": 1429
+      },
+      "tail": {
+        "text": "aortic paravalvular leakage",
+        "type": "FINDING",
+        "start": 1491,
+        "end": 1518
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "aortic valve prosthesis migration",
+        "type": "FINDING",
+        "start": 1396,
+        "end": 1429
+      },
+      "tail": {
+        "text": "mitral leaflet detachment",
+        "type": "FINDING",
+        "start": 1541,
+        "end": 1566
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "sudden cardiac death",
+        "type": "DIAGNOSIS",
+        "start": 2483,
+        "end": 2503
+      },
+      "tail": {
+        "text": "succumbed",
+        "type": "FINDING",
+        "start": 2470,
+        "end": 2479
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "MM",
+        "type": "DIAGNOSIS",
+        "start": 2105,
+        "end": 2107
+      },
+      "tail": {
+        "text": "amyloidosis",
+        "type": "DIAGNOSIS",
+        "start": 2075,
+        "end": 2086
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "Prednisolone",
+        "type": "MEDICATION",
+        "start": 545,
+        "end": 557
+      },
+      "tail": {
+        "text": "seizures",
+        "type": "FINDING",
+        "start": 589,
+        "end": 597
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "Clonazepam",
+        "type": "MEDICATION",
+        "start": 1021,
+        "end": 1031
+      },
+      "tail": {
+        "text": "seizure",
+        "type": "FINDING",
+        "start": 1049,
+        "end": 1056
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "seizures",
+        "type": "FINDING",
+        "start": 1181,
+        "end": 1189
+      },
+      "tail": {
+        "text": "neurodevelopment",
+        "type": "EXAM",
+        "start": 1265,
+        "end": 1281
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "Sebaceous carcinoma",
+        "type": "DIAGNOSIS",
+        "start": 1378,
+        "end": 1397
+      },
+      "tail": {
+        "text": "invaded",
+        "type": "FINDING",
+        "start": 1402,
+        "end": 1409
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "congestive heart failure",
+        "type": "DIAGNOSIS",
+        "start": 1519,
+        "end": 1543
+      },
+      "tail": {
+        "text": "fluid overload",
+        "type": "FINDING",
+        "start": 1491,
+        "end": 1505
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "gemcitabine",
+        "type": "MEDICATION",
+        "start": 2073,
+        "end": 2084
+      },
+      "tail": {
+        "text": "CMP",
+        "type": "DIAGNOSIS",
+        "start": 2036,
+        "end": 2039
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "ischemia",
+        "type": "FINDING",
+        "start": 2439,
+        "end": 2447
+      },
+      "tail": {
+        "text": "CMP",
+        "type": "DIAGNOSIS",
+        "start": 2462,
+        "end": 2465
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "gemcitabine",
+        "type": "MEDICATION",
+        "start": 3550,
+        "end": 3561
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 3518,
+        "end": 3532
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "gemcitabine",
+        "type": "MEDICATION",
+        "start": 3925,
+        "end": 3936
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 3945,
+        "end": 3959
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "steroid",
+        "type": "MEDICATION",
+        "start": 384,
+        "end": 391
+      },
+      "tail": {
+        "text": "diabetes",
+        "type": "DIAGNOSIS",
+        "start": 400,
+        "end": 408
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "multidrug-resistant bacteria",
+        "type": "DIAGNOSIS",
+        "start": 519,
+        "end": 547
+      },
+      "tail": {
+        "text": "respiratory infections",
+        "type": "DIAGNOSIS",
+        "start": 483,
+        "end": 505
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "MRSA",
+        "type": "DIAGNOSIS",
+        "start": 559,
+        "end": 563
+      },
+      "tail": {
+        "text": "respiratory infections",
+        "type": "DIAGNOSIS",
+        "start": 483,
+        "end": 505
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "MRSA",
+        "type": "DIAGNOSIS",
+        "start": 833,
+        "end": 837
+      },
+      "tail": {
+        "text": "infections",
+        "type": "DIAGNOSIS",
+        "start": 812,
+        "end": 822
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "multidrug-resistant Pseudomonas aeruginosa",
+        "type": "DIAGNOSIS",
+        "start": 842,
+        "end": 884
+      },
+      "tail": {
+        "text": "infections",
+        "type": "DIAGNOSIS",
+        "start": 812,
+        "end": 822
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "embolization",
+        "type": "PROCEDURE",
+        "start": 1516,
+        "end": 1528
+      },
+      "tail": {
+        "text": "blood flow",
+        "type": "EXAM",
+        "start": 1543,
+        "end": 1553
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "growth retardation",
+        "type": "FINDING",
+        "start": 382,
+        "end": 400
+      },
+      "tail": {
+        "text": "Induction of labour",
+        "type": "PROCEDURE",
+        "start": 328,
+        "end": 347
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "percutaneous endoscopic gastrostomy",
+        "type": "EXAM",
+        "start": 192,
+        "end": 227
+      },
+      "tail": {
+        "text": "site",
+        "type": "FINDING",
+        "start": 239,
+        "end": 243
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "zinc deficiency",
+        "type": "DIAGNOSIS",
+        "start": 635,
+        "end": 650
+      },
+      "tail": {
+        "text": "acrodermatitis enteropathica",
+        "type": "DIAGNOSIS",
+        "start": 579,
+        "end": 607
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "norovirus",
+        "type": "DIAGNOSIS",
+        "start": 335,
+        "end": 344
+      },
+      "tail": {
+        "text": "diarrhea",
+        "type": "FINDING",
+        "start": 321,
+        "end": 329
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "norovirus",
+        "type": "DIAGNOSIS",
+        "start": 335,
+        "end": 344
+      },
+      "tail": {
+        "text": "lymphopenia",
+        "type": "FINDING",
+        "start": 305,
+        "end": 316
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "haemorrhage",
+        "type": "DIAGNOSIS",
+        "start": 2379,
+        "end": 2390
+      },
+      "tail": {
+        "text": "fluid levels",
+        "type": "EXAM",
+        "start": 2338,
+        "end": 2350
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "low-signal components",
+        "type": "EXAM",
+        "start": 2395,
+        "end": 2416
+      },
+      "tail": {
+        "text": "fluid levels",
+        "type": "EXAM",
+        "start": 2338,
+        "end": 2350
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "insulin",
+        "type": "MEDICATION",
+        "start": 2488,
+        "end": 2495
+      },
+      "tail": {
+        "text": "hypoglycaemia",
+        "type": "FINDING",
+        "start": 2504,
+        "end": 2517
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "pain",
+        "type": "FINDING",
+        "start": 947,
+        "end": 951
+      },
+      "tail": {
+        "text": "distress",
+        "type": "FINDING",
+        "start": 931,
+        "end": 939
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "compression",
+        "type": "FINDING",
+        "start": 366,
+        "end": 377
+      },
+      "tail": {
+        "text": "hydrocephalus",
+        "type": "DIAGNOSIS",
+        "start": 345,
+        "end": 358
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "obstruction",
+        "type": "FINDING",
+        "start": 1257,
+        "end": 1268
+      },
+      "tail": {
+        "text": "enlarged",
+        "type": "FINDING",
+        "start": 1231,
+        "end": 1239
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "preeclampsia",
+        "type": "DIAGNOSIS",
+        "start": 2076,
+        "end": 2088
+      },
+      "tail": {
+        "text": "PRES syndrome",
+        "type": "DIAGNOSIS",
+        "start": 2038,
+        "end": 2051
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "fistulous communication",
+        "type": "FINDING",
+        "start": 1724,
+        "end": 1747
+      },
+      "tail": {
+        "text": "perivalvular regurgitant jet",
+        "type": "FINDING",
+        "start": 1648,
+        "end": 1676
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "calcification",
+        "type": "FINDING",
+        "start": 1129,
+        "end": 1142
+      },
+      "tail": {
+        "text": "structural deterioration",
+        "type": "DIAGNOSIS",
+        "start": 1070,
+        "end": 1094
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "rupture",
+        "type": "FINDING",
+        "start": 499,
+        "end": 506
+      },
+      "tail": {
+        "text": "aortic insufficiency",
+        "type": "FINDING",
+        "start": 469,
+        "end": 489
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "manipulation",
+        "type": "EXAM",
+        "start": 1401,
+        "end": 1413
+      },
+      "tail": {
+        "text": "epistaxis",
+        "type": "FINDING",
+        "start": 1444,
+        "end": 1453
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "dissected",
+        "type": "PROCEDURE",
+        "start": 2147,
+        "end": 2156
+      },
+      "tail": {
+        "text": "hemorrhage",
+        "type": "FINDING",
+        "start": 2237,
+        "end": 2247
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "tumor",
+        "type": "FINDING",
+        "start": 590,
+        "end": 595
+      },
+      "tail": {
+        "text": "blocking",
+        "type": "FINDING",
+        "start": 596,
+        "end": 604
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "mass",
+        "type": "FINDING",
+        "start": 895,
+        "end": 899
+      },
+      "tail": {
+        "text": "blocking",
+        "type": "FINDING",
+        "start": 900,
+        "end": 908
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "zinc deficiency",
+        "type": "DIAGNOSIS",
+        "start": 1160,
+        "end": 1175
+      },
+      "tail": {
+        "text": "AE",
+        "type": "DIAGNOSIS",
+        "start": 1116,
+        "end": 1118
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "pneumonia",
+        "type": "DIAGNOSIS",
+        "start": 126,
+        "end": 135
+      },
+      "tail": {
+        "text": "adrenal crisis",
+        "type": "DIAGNOSIS",
+        "start": 98,
+        "end": 112
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "external cardiac massage",
+        "type": "PROCEDURE",
+        "start": 3464,
+        "end": 3488
+      },
+      "tail": {
+        "text": "aortic rupture",
+        "type": "DIAGNOSIS",
+        "start": 3438,
+        "end": 3452
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "aortic rupture",
+        "type": "DIAGNOSIS",
+        "start": 3438,
+        "end": 3452
+      },
+      "tail": {
+        "text": "died",
+        "type": "FINDING",
+        "start": 3428,
+        "end": 3432
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "hematoma",
+        "type": "FINDING",
+        "start": 2737,
+        "end": 2745
+      },
+      "tail": {
+        "text": "compressing",
+        "type": "FINDING",
+        "start": 2746,
+        "end": 2757
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "blood oozing",
+        "type": "FINDING",
+        "start": 3341,
+        "end": 3353
+      },
+      "tail": {
+        "text": "hematoma",
+        "type": "FINDING",
+        "start": 3328,
+        "end": 3336
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "mass",
+        "type": "FINDING",
+        "start": 1178,
+        "end": 1182
+      },
+      "tail": {
+        "text": "ovarian tumor",
+        "type": "DIAGNOSIS",
+        "start": 1212,
+        "end": 1225
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "primary colon cancer",
+        "type": "DIAGNOSIS",
+        "start": 2055,
+        "end": 2075
+      },
+      "tail": {
+        "text": "metastases",
+        "type": "FINDING",
+        "start": 2039,
+        "end": 2049
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "metastases",
+        "type": "FINDING",
+        "start": 2039,
+        "end": 2049
+      },
+      "tail": {
+        "text": "ovarian tumors",
+        "type": "DIAGNOSIS",
+        "start": 2019,
+        "end": 2033
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "enlarged",
+        "type": "FINDING",
+        "start": 1809,
+        "end": 1817
+      },
+      "tail": {
+        "text": "obstruction",
+        "type": "DIAGNOSIS",
+        "start": 1769,
+        "end": 1780
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "renal cortical necrosis",
+        "type": "DIAGNOSIS",
+        "start": 2936,
+        "end": 2959
+      },
+      "tail": {
+        "text": "AKI",
+        "type": "DIAGNOSIS",
+        "start": 2971,
+        "end": 2974
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "Purtscher’s retinopathy",
+        "type": "DIAGNOSIS",
+        "start": 2979,
+        "end": 3002
+      },
+      "tail": {
+        "text": "blindness",
+        "type": "DIAGNOSIS",
+        "start": 3033,
+        "end": 3042
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "pancreatitis",
+        "type": "DIAGNOSIS",
+        "start": 3136,
+        "end": 3148
+      },
+      "tail": {
+        "text": "died",
+        "type": "FINDING",
+        "start": 3047,
+        "end": 3051
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "hepatitis B virus",
+        "type": "DIAGNOSIS",
+        "start": 108,
+        "end": 125
+      },
+      "tail": {
+        "text": "liver cirrhosis",
+        "type": "DIAGNOSIS",
+        "start": 77,
+        "end": 92
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "biliary duct stones",
+        "type": "DIAGNOSIS",
+        "start": 130,
+        "end": 149
+      },
+      "tail": {
+        "text": "liver cirrhosis",
+        "type": "DIAGNOSIS",
+        "start": 77,
+        "end": 92
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "carcinoma",
+        "type": "DIAGNOSIS",
+        "start": 1285,
+        "end": 1294
+      },
+      "tail": {
+        "text": "embolization",
+        "type": "FINDING",
+        "start": 1251,
+        "end": 1263
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "embolization",
+        "type": "FINDING",
+        "start": 1251,
+        "end": 1263
+      },
+      "tail": {
+        "text": "STEMI",
+        "type": "DIAGNOSIS",
+        "start": 1229,
+        "end": 1234
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "glucose control",
+        "type": "PROCEDURE",
+        "start": 1815,
+        "end": 1830
+      },
+      "tail": {
+        "text": "below 200 mg/dL",
+        "type": "FINDING",
+        "start": 1880,
+        "end": 1895
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "complications of malignancy",
+        "type": "DIAGNOSIS",
+        "start": 2754,
+        "end": 2781
+      },
+      "tail": {
+        "text": "died",
+        "type": "FINDING",
+        "start": 2744,
+        "end": 2748
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "painkillers",
+        "type": "MEDICATION",
+        "start": 179,
+        "end": 190
+      },
+      "tail": {
+        "text": "relieve",
+        "type": "FINDING",
+        "start": 158,
+        "end": 165
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "Aspergillus",
+        "type": "DIAGNOSIS",
+        "start": 2364,
+        "end": 2375
+      },
+      "tail": {
+        "text": "tracheobronchitis",
+        "type": "DIAGNOSIS",
+        "start": 2376,
+        "end": 2393
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "ventilator",
+        "type": "PROCEDURE",
+        "start": 4870,
+        "end": 4880
+      },
+      "tail": {
+        "text": "tolerate",
+        "type": "FINDING",
+        "start": 4794,
+        "end": 4802
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "PEEP",
+        "type": "EXAM",
+        "start": 4817,
+        "end": 4821
+      },
+      "tail": {
+        "text": "tolerate",
+        "type": "FINDING",
+        "start": 4794,
+        "end": 4802
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "vasculitis",
+        "type": "DIAGNOSIS",
+        "start": 995,
+        "end": 1005
+      },
+      "tail": {
+        "text": "DAH",
+        "type": "DIAGNOSIS",
+        "start": 971,
+        "end": 974
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "steroid",
+        "type": "MEDICATION",
+        "start": 1758,
+        "end": 1765
+      },
+      "tail": {
+        "text": "diabetes mellitus",
+        "type": "DIAGNOSIS",
+        "start": 1774,
+        "end": 1791
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "steroid",
+        "type": "MEDICATION",
+        "start": 2651,
+        "end": 2658
+      },
+      "tail": {
+        "text": "diabetes mellitus",
+        "type": "DIAGNOSIS",
+        "start": 2667,
+        "end": 2684
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "tooth extraction",
+        "type": "PROCEDURE",
+        "start": 3219,
+        "end": 3235
+      },
+      "tail": {
+        "text": "bleeding",
+        "type": "DIAGNOSIS",
+        "start": 3204,
+        "end": 3212
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "MCTD",
+        "type": "DIAGNOSIS",
+        "start": 2125,
+        "end": 2129
+      },
+      "tail": {
+        "text": "PAH",
+        "type": "DIAGNOSIS",
+        "start": 2141,
+        "end": 2144
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "PAH",
+        "type": "DIAGNOSIS",
+        "start": 2141,
+        "end": 2144
+      },
+      "tail": {
+        "text": "dyspnea",
+        "type": "FINDING",
+        "start": 2079,
+        "end": 2086
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "residual metastasis",
+        "type": "DIAGNOSIS",
+        "start": 2821,
+        "end": 2840
+      },
+      "tail": {
+        "text": "radiotherapy",
+        "type": "PROCEDURE",
+        "start": 2738,
+        "end": 2750
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "gastric cancer",
+        "type": "DIAGNOSIS",
+        "start": 3601,
+        "end": 3615
+      },
+      "tail": {
+        "text": "anastomotic stenosis",
+        "type": "FINDING",
+        "start": 3573,
+        "end": 3593
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "intragastric hemorrhag",
+        "type": "DIAGNOSIS",
+        "start": 3620,
+        "end": 3642
+      },
+      "tail": {
+        "text": "anastomotic stenosis",
+        "type": "FINDING",
+        "start": 3573,
+        "end": 3593
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "apatinib",
+        "type": "MEDICATION",
+        "start": 3208,
+        "end": 3216
+      },
+      "tail": {
+        "text": "hand–foot syndrome",
+        "type": "FINDING",
+        "start": 3164,
+        "end": 3182
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "apatinib",
+        "type": "MEDICATION",
+        "start": 3208,
+        "end": 3216
+      },
+      "tail": {
+        "text": "proteinuria",
+        "type": "FINDING",
+        "start": 3147,
+        "end": 3158
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "apatinib",
+        "type": "MEDICATION",
+        "start": 3208,
+        "end": 3216
+      },
+      "tail": {
+        "text": "renal dysfunction",
+        "type": "FINDING",
+        "start": 3128,
+        "end": 3145
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "apatinib",
+        "type": "MEDICATION",
+        "start": 3208,
+        "end": 3216
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "FINDING",
+        "start": 3114,
+        "end": 3126
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "apatinib",
+        "type": "MEDICATION",
+        "start": 3208,
+        "end": 3216
+      },
+      "tail": {
+        "text": "Hematologic toxicity",
+        "type": "FINDING",
+        "start": 3092,
+        "end": 3112
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "ectopic ACTH syndrome",
+        "type": "DIAGNOSIS",
+        "start": 646,
+        "end": 667
+      },
+      "tail": {
+        "text": "diabetes",
+        "type": "DIAGNOSIS",
+        "start": 623,
+        "end": 631
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "ectopic ACTH syndrome",
+        "type": "DIAGNOSIS",
+        "start": 646,
+        "end": 667
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "FINDING",
+        "start": 606,
+        "end": 618
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "tumor",
+        "type": "FINDING",
+        "start": 3687,
+        "end": 3692
+      },
+      "tail": {
+        "text": "spinal cord compression",
+        "type": "DIAGNOSIS",
+        "start": 3617,
+        "end": 3640
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "bladder carcinoma",
+        "type": "DIAGNOSIS",
+        "start": 807,
+        "end": 824
+      },
+      "tail": {
+        "text": "metastases",
+        "type": "FINDING",
+        "start": 787,
+        "end": 797
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "mass",
+        "type": "FINDING",
+        "start": 1299,
+        "end": 1303
+      },
+      "tail": {
+        "text": "thickening",
+        "type": "FINDING",
+        "start": 1388,
+        "end": 1398
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "anastomosis",
+        "type": "DIAGNOSIS",
+        "start": 1216,
+        "end": 1227
+      },
+      "tail": {
+        "text": "hemoptysis",
+        "type": "FINDING",
+        "start": 1428,
+        "end": 1438
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "metastasis",
+        "type": "FINDING",
+        "start": 2103,
+        "end": 2113
+      },
+      "tail": {
+        "text": "ascites",
+        "type": "FINDING",
+        "start": 2141,
+        "end": 2148
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "mass",
+        "type": "FINDING",
+        "start": 1263,
+        "end": 1267
+      },
+      "tail": {
+        "text": "compressing",
+        "type": "FINDING",
+        "start": 1269,
+        "end": 1280
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "lump",
+        "type": "FINDING",
+        "start": 1605,
+        "end": 1609
+      },
+      "tail": {
+        "text": "blocked",
+        "type": "FINDING",
+        "start": 1720,
+        "end": 1727
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "injury",
+        "type": "FINDING",
+        "start": 2770,
+        "end": 2776
+      },
+      "tail": {
+        "text": "gastritis",
+        "type": "DIAGNOSIS",
+        "start": 2730,
+        "end": 2739
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "UGH",
+        "type": "DIAGNOSIS",
+        "start": 4649,
+        "end": 4652
+      },
+      "tail": {
+        "text": "hepatic encephalopathy",
+        "type": "DIAGNOSIS",
+        "start": 4661,
+        "end": 4683
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "granulocyte colony-stimulating factor",
+        "type": "MEDICATION",
+        "start": 4415,
+        "end": 4452
+      },
+      "tail": {
+        "text": "recovered",
+        "type": "FINDING",
+        "start": 4369,
+        "end": 4378
+      },
+      "relation": "CAUSES"
+    },
+    {
+      "head": {
+        "text": "homozygous nonsense variant",
+        "type": "FINDING",
+        "start": 4326,
+        "end": 4353
+      },
+      "tail": {
+        "text": "JLNS1",
+        "type": "DIAGNOSIS",
+        "start": 4389,
+        "end": 4394
+      },
+      "relation": "CAUSES"
+    }
+  ]
+}

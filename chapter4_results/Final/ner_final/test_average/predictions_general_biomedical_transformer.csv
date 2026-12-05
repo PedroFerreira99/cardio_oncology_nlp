@@ -1,0 +1,1441 @@
+report_id,start,end,label,text,confidence,source
+18561524,39,79,diagnóstico,attention-deficit hyperactivity disorder,1.0,biomedical-ner
+18561524,103,113,achado_clinico,overweight,0.999,biomedical-ner
+18561524,121,136,exame,body mass index,0.994,biomedical-ner
+18561524,168,187,medicamento,quetiapine fumarate,0.833,biomedical-ner
+18561524,329,337,achado_clinico,admitted,1.0,biomedical-ner
+18561524,365,371,achado_clinico,severe,0.822,biomedical-ner
+18561524,578,596,exame,C-reactive protein,1.0,biomedical-ner
+18561524,619,624,achado_clinico,chest,1.0,biomedical-ner
+18561524,625,630,exame,X-ray,1.0,biomedical-ner
+18561524,641,649,achado_clinico,enlarged,1.0,biomedical-ner
+18561524,670,680,achado_clinico,hemoptysis,0.702,biomedical-ner
+18561524,741,750,achado_clinico,pulmonary,1.0,biomedical-ner
+18561524,787,804,diagnóstico,cardiogenic shock,0.833,biomedical-ner
+18561524,931,939,achado_clinico,referred,1.0,biomedical-ner
+18561524,982,991,achado_clinico,admission,0.999,biomedical-ner
+18561524,996,1010,exame,blood pressure,1.0,biomedical-ner
+18561524,1138,1162,exame,computed tomography scan,1.0,biomedical-ner
+18561524,1176,1185,achado_clinico,pulmonary,1.0,biomedical-ner
+18561524,1222,1243,achado_clinico,biventricular failure,0.868,biomedical-ner
+18561524,1248,1278,exame,left ventricular end diastolic,0.982,biomedical-ner
+18561524,1302,1316,achado_clinico,left ventricle,1.0,biomedical-ner
+18561524,1321,1329,achado_clinico,severely,0.95,biomedical-ner
+18561524,1350,1367,exame,ejection fraction,0.833,biomedical-ner
+18561524,1389,1428,exame,left ventricular end diastolic pressure,0.995,biomedical-ner
+18561524,1468,1476,exame,moderate,0.762,biomedical-ner
+18561524,1499,1511,achado_clinico,Intermittent,0.999,biomedical-ner
+18561524,1544,1558,exame,liver function,0.999,biomedical-ner
+18561524,1559,1567,exame,improved,0.997,biomedical-ner
+18561524,1590,1598,procedimento,dialysis,0.804,biomedical-ner
+18561524,1603,1617,exame,renal function,0.999,biomedical-ner
+18561524,1618,1630,exame,deteriorated,0.924,biomedical-ner
+18561524,1636,1646,exame,increasing,0.999,biomedical-ner
+18561524,1720,1754,exame,left ventricular systolic function,1.0,biomedical-ner
+18561524,1763,1780,exame,ejection fraction,0.833,biomedical-ner
+18561524,1803,1812,achado_clinico,pulmonary,1.0,biomedical-ner
+18561524,1840,1849,achado_clinico,pulmonary,1.0,biomedical-ner
+18561524,1940,1950,achado_clinico,low output,0.896,biomedical-ner
+18561524,1967,1972,achado_clinico,renal,1.0,biomedical-ner
+18561524,1977,1982,achado_clinico,liver,1.0,biomedical-ner
+18561524,2005,2009,achado_clinico,drug,1.0,biomedical-ner
+18561524,2010,2017,achado_clinico,induced,0.996,biomedical-ner
+18561524,2037,2052,medicamento,methylphenidate,0.736,biomedical-ner
+18561524,2057,2076,medicamento,quetiapine fumarate,0.833,biomedical-ner
+18561524,2096,2105,exame,Screening,1.0,biomedical-ner
+18561524,2110,2120,exame,infectious,0.975,biomedical-ner
+18561524,2159,2163,exame,iron,1.0,biomedical-ner
+18561524,2167,2185,exame,amyloid deposition,0.936,biomedical-ner
+18561524,2229,2240,achado_clinico,transferred,1.0,biomedical-ner
+18561524,2320,2330,medicamento,dobutamine,0.725,biomedical-ner
+18561524,2356,2365,achado_clinico,admission,1.0,biomedical-ner
+18561524,2369,2393,procedimento,intraaortic balloon pump,0.916,biomedical-ner
+18561524,2463,2483,exame,Coronary angiography,0.749,biomedical-ner
+18561524,2496,2510,achado_clinico,Endomyocardial,0.709,biomedical-ner
+18561524,2527,2542,achado_clinico,right ventricle,1.0,biomedical-ner
+18561524,2650,2668,exame,clinical situation,0.998,biomedical-ner
+18561524,2679,2687,exame,improved,0.998,biomedical-ner
+18561524,2696,2701,exame,liver,0.971,biomedical-ner
+18561524,2723,2729,exame,normal,0.856,biomedical-ner
+18561524,2735,2749,exame,renal function,1.0,biomedical-ner
+18561524,2755,2763,exame,improved,1.0,biomedical-ner
+18561524,2769,2779,exame,increasing,1.0,biomedical-ner
+18561524,2858,2865,exame,reduced,1.0,biomedical-ner
+18561524,2884,2903,achado_clinico,behavioral problems,1.0,biomedical-ner
+18561524,2908,2915,achado_clinico,adipose,0.736,biomedical-ner
+18561524,3022,3033,achado_clinico,transferred,1.0,biomedical-ner
+18561524,3073,3078,achado_clinico,liver,1.0,biomedical-ner
+18561524,3083,3088,achado_clinico,renal,0.961,biomedical-ner
+18561524,3158,3166,medicamento,enzyme (,0.93,biomedical-ner
+18561524,3184,3188,medicamento,beta,0.997,biomedical-ner
+18561524,3248,3263,exame,clinical status,1.0,biomedical-ner
+18561524,3264,3272,exame,improved,1.0,biomedical-ner
+18561524,3297,3307,achado_clinico,discharged,0.999,biomedical-ner
+18561524,3364,3371,exame,dilated,0.785,biomedical-ner
+18561524,3372,3386,achado_clinico,left ventricle,1.0,biomedical-ner
+18561524,3422,3437,exame,clinical status,1.0,biomedical-ner
+18561524,3442,3450,exame,improved,1.0,biomedical-ner
+18561524,3465,3479,exame,function class,1.0,biomedical-ner
+18666334,18,27,achado_clinico,presented,1.0,biomedical-ner
+18666334,83,96,achado_clinico,high pressure,1.0,biomedical-ner
+18666334,145,150,achado_clinico,plain,1.0,biomedical-ner
+18666334,151,160,achado_clinico,abdominal,1.0,biomedical-ner
+18666334,211,223,achado_clinico,rectosigmoid,0.784,biomedical-ner
+18666334,270,278,achado_clinico,flexible,1.0,biomedical-ner
+18666334,361,383,achado_clinico,above the rectosigmoid,0.957,biomedical-ner
+18666334,421,430,procedimento,extracted,0.999,biomedical-ner
+18666334,471,477,procedimento,remove,0.999,biomedical-ner
+18666334,494,517,achado_clinico,conventional endoscopic,0.937,biomedical-ner
+18666334,539,557,achado_clinico,polypectomy snares,0.704,biomedical-ner
+18666334,581,594,exame,sigmoidoscope,0.797,biomedical-ner
+18666334,661,671,exame,guide wire,0.999,biomedical-ner
+18666334,697,710,exame,sigmoidoscope,0.8,biomedical-ner
+18666334,862,872,exame,guide wire,0.828,biomedical-ner
+18666334,1177,1189,exame,successfully,0.998,biomedical-ner
+18666334,1190,1197,procedimento,removed,0.999,biomedical-ner
+18666334,1204,1239,achado_clinico,fluoroscopic and endoscopic control,0.917,biomedical-ner
+18787726,50,59,achado_clinico,presented,1.0,biomedical-ner
+18787726,67,79,achado_clinico,sudden onset,1.0,biomedical-ner
+18787726,116,135,procedimento,ventilatory support,0.833,biomedical-ner
+18787726,186,191,achado_clinico,chest,1.0,biomedical-ner
+18787726,290,295,achado_clinico,sinus,0.786,biomedical-ner
+18787726,330,359,exame,cardiorespiratory examination,0.916,biomedical-ner
+18787726,382,390,exame,elevated,1.0,biomedical-ner
+18787726,391,414,exame,jugular venous pressure,0.984,biomedical-ner
+18787726,442,446,achado_clinico,left,1.0,biomedical-ner
+18787726,447,452,achado_clinico,sided,0.924,biomedical-ner
+18787726,453,470,achado_clinico,third heart sound,1.0,biomedical-ner
+18787726,475,484,achado_clinico,bibasilar,0.877,biomedical-ner
+18787726,497,506,achado_clinico,both lung,1.0,biomedical-ner
+18787726,519,544,exame,complete blood cell count,1.0,biomedical-ner
+18787726,563,581,exame,cardiac biomarkers,1.0,biomedical-ner
+18787726,594,600,exame,normal,1.0,biomedical-ner
+18787726,620,637,exame,electrocardiogram,0.75,biomedical-ner
+18787726,647,660,achado_clinico,ST depression,1.0,biomedical-ner
+18787726,664,672,exame,leads V2,1.0,biomedical-ner
+18787726,694,716,diagnóstico,anterolateral ischemia,0.833,biomedical-ner
+18787726,731,736,achado_clinico,chest,1.0,biomedical-ner
+18787726,761,770,achado_clinico,pulmonary,1.0,biomedical-ner
+18787726,771,790,achado_clinico,vascular congestion,1.0,biomedical-ner
+18787726,822,831,achado_clinico,pulmonary,1.0,biomedical-ner
+18787726,853,882,exame,echocardiographic examination,0.875,biomedical-ner
+18787726,892,898,exame,normal,1.0,biomedical-ner
+18787726,899,906,exame,cardiac,0.827,biomedical-ner
+18787726,919,925,exame,normal,1.0,biomedical-ner
+18787726,926,937,exame,wall motion,1.0,biomedical-ner
+18787726,942,946,achado_clinico,mild,1.0,biomedical-ner
+18787726,947,968,diagnóstico,diastolic dysfunction,0.987,biomedical-ner
+18787726,977,1028,exame,early diastolic to late diastolic transmitral ratio,1.0,biomedical-ner
+18787726,1032,1041,exame,less than,0.999,biomedical-ner
+18787726,1045,1054,exame,prolonged,1.0,biomedical-ner
+18787726,1055,1072,exame,deceleration time,0.834,biomedical-ner
+18787726,1088,1095,exame,reduced,1.0,biomedical-ner
+18787726,1096,1128,exame,early diastolic annular velocity,0.999,biomedical-ner
+18787726,1136,1156,achado_clinico,lateral mitral valve,1.0,biomedical-ner
+18787726,1176,1186,exame,aggressive,0.999,biomedical-ner
+18787726,1210,1217,exame,minimal,0.969,biomedical-ner
+18787726,1357,1366,achado_clinico,recurrent,0.953,biomedical-ner
+18787726,1367,1376,achado_clinico,pulmonary,1.0,biomedical-ner
+18787726,1450,1473,exame,Cardiac catheterization,1.0,biomedical-ner
+18787726,1501,1507,exame,normal,0.999,biomedical-ner
+18787726,1585,1591,achado_clinico,failed,0.771,biomedical-ner
+18787726,1626,1646,exame,computed tomographic,1.0,biomedical-ner
+18787726,1861,1882,procedimento,surgical intervention,1.0,biomedical-ner
+18787726,1919,1931,exame,bronchoscopy,0.736,biomedical-ner
+18787726,1962,1969,exame,greater,1.0,biomedical-ner
+18787726,1984,2004,exame,postoperative course,0.81,biomedical-ner
+18787726,2074,2082,achado_clinico,returned,0.872,biomedical-ner
+18787726,2090,2113,achado_clinico,previous activity level,0.996,biomedical-ner
+21129213,21,30,achado_clinico,presented,1.0,biomedical-ner
+21129213,44,52,achado_clinico,bleeding,1.0,biomedical-ner
+21129213,57,65,exame,abnormal,1.0,biomedical-ner
+21129213,96,104,achado_clinico,invasive,1.0,biomedical-ner
+21129213,105,108,achado_clinico,non,1.0,biomedical-ner
+21129213,109,121,achado_clinico,keratinizing,0.818,biomedical-ner
+21129213,157,164,achado_clinico,radical,1.0,biomedical-ner
+21129213,183,204,procedimento,salpingo-oophorectomy,0.886,biomedical-ner
+21129213,224,232,exame,positive,1.0,biomedical-ner
+21129213,247,265,achado_clinico,pelvic lymph nodes,0.877,biomedical-ner
+21129213,287,311,exame,Pathological examination,0.75,biomedical-ner
+21129213,367,380,achado_clinico,lower uterine,0.793,biomedical-ner
+21129213,439,452,achado_clinico,external beam,1.0,biomedical-ner
+21129213,470,483,achado_clinico,intracavitary,0.749,biomedical-ner
+21129213,528,537,achado_clinico,presented,0.999,biomedical-ner
+21129213,570,580,achado_clinico,productive,0.991,biomedical-ner
+21129213,635,646,achado_clinico,progressive,1.0,biomedical-ner
+21129213,647,657,achado_clinico,exertional,0.999,biomedical-ner
+21129213,667,673,exame,X-rays,1.0,biomedical-ner
+21129213,681,686,achado_clinico,chest,1.0,biomedical-ner
+21129213,733,741,exame,CT scans,1.0,biomedical-ner
+21129213,760,782,achado_clinico,bilateral patchy areas,0.998,biomedical-ner
+21129213,836,848,achado_clinico,subsegmental,0.837,biomedical-ner
+21129213,849,860,achado_clinico,atelectasis,0.745,biomedical-ner
+21129213,868,872,exame,both,0.852,biomedical-ner
+21129213,927,936,diagnóstico,pneumonia,0.998,biomedical-ner
+21129213,989,1001,exame,bronchoscopy,0.719,biomedical-ner
+21129213,1003,1007,achado_clinico,left,0.973,biomedical-ner
+21129213,1029,1039,achado_clinico,open wedge,1.0,biomedical-ner
+21129213,1040,1044,achado_clinico,left,1.0,biomedical-ner
+21129213,1045,1049,achado_clinico,lung,1.0,biomedical-ner
+21129213,1058,1082,exame,Pathological examination,0.75,biomedical-ner
+21129213,1090,1094,achado_clinico,left,0.999,biomedical-ner
+21129213,1095,1099,achado_clinico,lung,1.0,biomedical-ner
+21129213,1133,1159,achado_clinico,neoplastic sheets of cells,0.916,biomedical-ner
+21129213,1243,1253,achado_clinico,subpleural,0.998,biomedical-ner
+21129213,1266,1276,achado_clinico,Subpleural,0.767,biomedical-ner
+21129213,1359,1380,achado_clinico,subpleural lymphatics,0.709,biomedical-ner
+21129213,1483,1491,exame,positive,1.0,biomedical-ner
+21129213,1495,1498,exame,p16,1.0,biomedical-ner
+21129213,1512,1550,exame,high and low molecular weight keratins,1.0,biomedical-ner
+21129213,1564,1577,exame,cytokeratin-7,0.916,biomedical-ner
+21129213,1607,1610,exame,pan,1.0,biomedical-ner
+21129213,1624,1632,exame,negative,1.0,biomedical-ner
+21129213,1708,1735,diagnóstico,lymphangitic carcinomatosis,0.873,biomedical-ner
+21129213,1743,1747,achado_clinico,lung,1.0,biomedical-ner
+21129213,1748,1758,achado_clinico,metastatic,0.997,biomedical-ner
+21129213,1802,1814,medicamento,chemotherapy,1.0,biomedical-ner
+21129213,1881,1891,achado_clinico,discharged,0.999,biomedical-ner
+21129213,1923,1934,exame,improvement,1.0,biomedical-ner
+21129213,1938,1955,achado_clinico,clinical symptoms,1.0,biomedical-ner
+21129213,1974,1994,exame,radiographic imaging,0.789,biomedical-ner
+21129213,2023,2034,exame,improvement,1.0,biomedical-ner
+21129213,2042,2064,achado_clinico,nodular opacifications,0.75,biomedical-ner
+21129213,2172,2176,achado_clinico,died,0.991,biomedical-ner
+21254744,40,48,achado_clinico,admitted,0.987,biomedical-ner
+21254744,74,87,achado_clinico,very frequent,0.974,biomedical-ner
+21254744,88,96,achado_clinico,gelastic,0.854,biomedical-ner
+21254744,160,166,achado_clinico,warmth,1.0,biomedical-ner
+21254744,182,186,achado_clinico,face,1.0,biomedical-ner
+21254744,191,200,achado_clinico,dizziness,1.0,biomedical-ner
+21254744,219,226,achado_clinico,seizure,1.0,biomedical-ner
+21254744,268,272,achado_clinico,Some,0.998,biomedical-ner
+21254744,280,288,achado_clinico,seizures,1.0,biomedical-ner
+21254744,309,314,achado_clinico,brief,0.999,biomedical-ner
+21254744,325,333,achado_clinico,laughter,1.0,biomedical-ner
+21254744,379,386,achado_clinico,seizure,1.0,biomedical-ner
+21254744,404,410,achado_clinico,sudden,1.0,biomedical-ner
+21254744,411,419,achado_clinico,laughter,1.0,biomedical-ner
+21254744,456,464,achado_clinico,seizures,1.0,biomedical-ner
+21254744,527,558,achado_clinico,impairment of his consciousness,0.999,biomedical-ner
+21254744,723,731,achado_clinico,seizures,1.0,biomedical-ner
+21254744,755,788,achado_clinico,increased progressively over time,0.999,biomedical-ner
+21254744,825,849,procedimento,anti–epileptic treatment,0.997,biomedical-ner
+21254744,867,876,achado_clinico,admission,0.999,biomedical-ner
+21254744,891,897,medicamento,Keppra,0.882,biomedical-ner
+21254744,933,942,medicamento,Phenytoin,0.729,biomedical-ner
+21254744,1007,1017,achado_clinico,assistance,0.999,biomedical-ner
+21254744,1058,1066,achado_clinico,seizures,1.0,biomedical-ner
+21254744,1088,1112,exame,neurological examination,1.0,biomedical-ner
+21254744,1163,1180,achado_clinico,minimal hypodense,0.836,biomedical-ner
+21254744,1181,1205,achado_clinico,frontal right paramedian,1.0,biomedical-ner
+21254744,1206,1212,achado_clinico,lesion,0.999,biomedical-ner
+21254744,1226,1234,achado_clinico,cerebral,1.0,biomedical-ner
+21254744,1235,1238,exame,MRI,1.0,biomedical-ner
+21254744,1263,1268,achado_clinico,small,1.0,biomedical-ner
+21254744,1269,1274,achado_clinico,right,0.957,biomedical-ner
+21254744,1287,1298,achado_clinico,homogeneous,1.0,biomedical-ner
+21254744,1299,1305,achado_clinico,lesion,0.809,biomedical-ner
+21254744,1367,1385,achado_clinico,perilesional edema,0.723,biomedical-ner
+21254744,1390,1394,achado_clinico,mass,0.996,biomedical-ner
+21254744,1416,1420,achado_clinico,both,0.991,biomedical-ner
+21254744,1424,1436,achado_clinico,T1 and T2 MR,0.968,biomedical-ner
+21254744,1448,1461,achado_clinico,non–enhancing,0.998,biomedical-ner
+21254744,1484,1492,achado_clinico,cerebral,1.0,biomedical-ner
+21254744,1493,1499,achado_clinico,lesion,1.0,biomedical-ner
+21254744,1555,1563,achado_clinico,seizures,1.0,biomedical-ner
+21254744,1569,1589,achado_clinico,medio–frontal origin,0.875,biomedical-ner
+21254744,1594,1631,achado_clinico,rare interictal epileptiform elements,1.0,biomedical-ner
+21254744,1667,1683,achado_clinico,interhemispheric,0.776,biomedical-ner
+21254744,1708,1733,achado_clinico,above the corpus callosum,1.0,biomedical-ner
+21254744,1845,1853,achado_clinico,moderate,0.999,biomedical-ner
+21254744,1915,1944,exame,anatomo–pathological analysis,0.917,biomedical-ner
+21254744,1956,1963,exame,grade Ⅱ,0.899,biomedical-ner
+21254744,1989,1998,achado_clinico,recovered,1.0,biomedical-ner
+21254744,2031,2039,achado_clinico,gelastic,0.969,biomedical-ner
+21254744,2040,2048,achado_clinico,seizures,0.999,biomedical-ner
+21254744,2052,2061,achado_clinico,epileptic,0.99,biomedical-ner
+21254744,2169,2174,achado_clinico,tumor,1.0,biomedical-ner
+21505579,21,30,achado_clinico,presented,1.0,biomedical-ner
+21505579,132,149,achado_clinico,lower extremities,1.0,biomedical-ner
+21505579,203,222,achado_clinico,atrial fibrillation,0.75,biomedical-ner
+21505579,278,293,diagnóstico,cardiac failure,1.0,biomedical-ner
+21505579,294,333,exame,NYHA (New York Heart Association) class,0.883,biomedical-ner
+21505579,337,357,exame,Physical examination,1.0,biomedical-ner
+21505579,370,385,achado_clinico,irregular pulse,1.0,biomedical-ner
+21505579,400,414,exame,blood pressure,1.0,biomedical-ner
+21505579,431,448,achado_clinico,bi–basal crackles,1.0,biomedical-ner
+21505579,452,457,achado_clinico,chest,1.0,biomedical-ner
+21505579,472,489,achado_clinico,lower extremities,1.0,biomedical-ner
+21505579,500,524,exame,Heart sounds examination,1.0,biomedical-ner
+21505579,536,547,exame,IVth degree,0.75,biomedical-ner
+21505579,548,566,achado_clinico,pansystolic murmur,0.75,biomedical-ner
+21505579,604,617,achado_clinico,jugular veins,0.749,biomedical-ner
+21505579,658,662,achado_clinico,pain,1.0,biomedical-ner
+21505579,670,691,achado_clinico,upper right abdominal,0.989,biomedical-ner
+21505579,700,708,achado_clinico,enhanced,0.999,biomedical-ner
+21505579,767,772,achado_clinico,below,0.981,biomedical-ner
+21505579,803,808,achado_clinico,liver,0.997,biomedical-ner
+21505579,853,872,achado_clinico,atrial fibrillation,0.756,biomedical-ner
+21505579,884,889,achado_clinico,right,0.98,biomedical-ner
+21505579,936,950,achado_clinico,Transabdominal,0.75,biomedical-ner
+21505579,951,961,exame,ultrasound,1.0,biomedical-ner
+21505579,983,991,achado_clinico,enlarged,1.0,biomedical-ner
+21505579,1003,1021,achado_clinico,suprahepatic veins,0.9,biomedical-ner
+21505579,1051,1069,achado_clinico,inferior vena cava,1.0,biomedical-ner
+21505579,1111,1141,exame,Transthoracic echocardiography,0.873,biomedical-ner
+21505579,1153,1160,achado_clinico,dilated,0.857,biomedical-ner
+21505579,1161,1173,achado_clinico,right atrium,1.0,biomedical-ner
+21505579,1197,1204,achado_clinico,dilated,1.0,biomedical-ner
+21505579,1205,1216,achado_clinico,left atrium,1.0,biomedical-ner
+21505579,1229,1236,achado_clinico,dilated,0.948,biomedical-ner
+21505579,1237,1251,achado_clinico,left ventricle,1.0,biomedical-ner
+21505579,1267,1274,achado_clinico,dilated,1.0,biomedical-ner
+21505579,1275,1290,achado_clinico,right ventricle,1.0,biomedical-ner
+21505579,1303,1323,diagnóstico,Atrial septal defect,0.833,biomedical-ner
+21505579,1324,1339,achado_clinico,ostium secundum,1.0,biomedical-ner
+21505579,1371,1375,achado_clinico,left,0.991,biomedical-ner
+21505579,1392,1398,achado_clinico,Severe,1.0,biomedical-ner
+21505579,1399,1422,diagnóstico,tricuspid insufficiency,0.718,biomedical-ner
+21505579,1493,1499,achado_clinico,Severe,1.0,biomedical-ner
+21505579,1500,1509,achado_clinico,pulmonary,1.0,biomedical-ner
+21505579,1510,1522,achado_clinico,hypertension,0.853,biomedical-ner
+21505579,1540,1557,exame,ejection fraction,0.844,biomedical-ner
+21505579,1587,1608,achado_clinico,Interventricular sept,0.875,biomedical-ner
+21505579,1652,1675,achado_clinico,interventricular septum,0.875,biomedical-ner
+21505579,1706,1717,exame,IVth degree,0.754,biomedical-ner
+21505579,1718,1739,diagnóstico,chronic heart failure,1.0,biomedical-ner
+21505579,1746,1766,diagnóstico,Atrial septal defect,0.833,biomedical-ner
+21505579,1767,1787,achado_clinico,ostium secundum type,0.835,biomedical-ner
+21505579,1793,1797,achado_clinico,left,0.999,biomedical-ner
+21505579,1801,1806,achado_clinico,right,0.98,biomedical-ner
+21505579,1814,1820,achado_clinico,Severe,1.0,biomedical-ner
+21505579,1879,1885,achado_clinico,Severe,1.0,biomedical-ner
+21505579,1886,1895,achado_clinico,pulmonary,1.0,biomedical-ner
+21505579,1896,1908,achado_clinico,hypertension,0.853,biomedical-ner
+21672201,22,31,achado_clinico,presented,1.0,biomedical-ner
+21672201,222,230,achado_clinico,admitted,1.0,biomedical-ner
+21672201,255,277,diagnóstico,acute pulmonary oedema,1.0,biomedical-ner
+21672201,291,306,diagnóstico,Cor triatriatum,0.75,biomedical-ner
+21672201,341,363,achado_clinico,pulmonary hypertension,1.0,biomedical-ner
+21672201,393,407,achado_clinico,left ventricle,1.0,biomedical-ner
+21672201,502,512,achado_clinico,discharged,1.0,biomedical-ner
+21672201,566,575,achado_clinico,presented,1.0,biomedical-ner
+21672201,581,602,diagnóstico,NYHA functional class,0.833,biomedical-ner
+21672201,620,633,diagnóstico,heart failure,1.0,biomedical-ner
+21672201,638,649,achado_clinico,palpittions,0.985,biomedical-ner
+21672201,695,715,exame,physical examination,1.0,biomedical-ner
+21672201,828,833,achado_clinico,right,1.0,biomedical-ner
+21672201,834,839,achado_clinico,sided,0.997,biomedical-ner
+21672201,840,853,diagnóstico,heart failure,1.0,biomedical-ner
+21672201,869,899,exame,transthoracic echocardiography,0.873,biomedical-ner
+21672201,911,921,achado_clinico,moderately,0.999,biomedical-ner
+21672201,930,944,achado_clinico,left ventricle,1.0,biomedical-ner
+21672201,978,995,achado_clinico,severely impaired,0.79,biomedical-ner
+21672201,996,1013,diagnóstico,systolic function,0.728,biomedical-ner
+21672201,1035,1046,achado_clinico,Left atrium,1.0,biomedical-ner
+21672201,1072,1078,achado_clinico,mobile,0.998,biomedical-ner
+21672201,1080,1093,achado_clinico,membrane-like,0.703,biomedical-ner
+21672201,1094,1113,achado_clinico,echogenic structure,0.743,biomedical-ner
+21672201,1123,1153,exame,Transesophageal echocardiogram,0.906,biomedical-ner
+21672201,1173,1195,achado_clinico,fibromuscular membrane,0.767,biomedical-ner
+21672201,1329,1350,achado_clinico,left atrial appendage,0.999,biomedical-ner
+21672201,1366,1374,achado_clinico,chambers,1.0,biomedical-ner
+21672201,1427,1435,achado_clinico,membrane,1.0,biomedical-ner
+21672201,1458,1470,achado_clinico,mitral valve,0.749,biomedical-ner
+21672201,1506,1518,achado_clinico,Mitral valve,0.75,biomedical-ner
+21672201,1561,1581,diagnóstico,Patent foramen ovale,1.0,biomedical-ner
+21672201,1589,1609,diagnóstico,atrial septal defect,0.833,biomedical-ner
+21672201,1685,1700,diagnóstico,cor triatriatum,0.75,biomedical-ner
+21672201,1718,1744,exame,Magnetic resonance imaging,1.0,biomedical-ner
+21672201,1747,1750,exame,MRI,1.0,biomedical-ner
+21672201,1783,1803,achado_clinico,fibromuscular septum,0.75,biomedical-ner
+21672201,1813,1824,achado_clinico,left atrium,1.0,biomedical-ner
+21672201,1842,1871,exame,ventricular ejection fraction,0.756,biomedical-ner
+21672201,1885,1898,exame,cardiac index,0.877,biomedical-ner
+21672201,1913,1927,exame,cardiac output,0.778,biomedical-ner
+21672201,1952,1972,exame,Coronary angiography,0.747,biomedical-ner
+21672201,2042,2051,achado_clinico,scheduled,1.0,biomedical-ner
+21672201,2090,2098,achado_clinico,achieved,0.99,biomedical-ner
+21672201,2133,2147,achado_clinico,administration,0.859,biomedical-ner
+21672201,2151,2157,medicamento,sodium,0.997,biomedical-ner
+21672201,2196,2202,medicamento,muscle,0.994,biomedical-ner
+21672201,2427,2459,exame,Transesophageal echocardiography,0.906,biomedical-ner
+21672201,2519,2525,procedimento,median,0.875,biomedical-ner
+21672201,2585,2593,achado_clinico,achieved,0.979,biomedical-ner
+21672201,2893,2904,achado_clinico,left atrium,1.0,biomedical-ner
+21672201,2966,2975,achado_clinico,pulmonary,1.0,biomedical-ner
+21672201,2998,3010,achado_clinico,mitral valve,0.97,biomedical-ner
+21672201,3263,3278,achado_clinico,pulmonary veins,1.0,biomedical-ner
+21672201,3323,3336,diagnóstico,atrial septum,0.75,biomedical-ner
+21672201,3383,3395,achado_clinico,right atrium,1.0,biomedical-ner
+21672201,3525,3545,diagnóstico,atrial septal defect,0.833,biomedical-ner
+21672201,3549,3555,diagnóstico,patent,0.999,biomedical-ner
+21672201,3633,3645,achado_clinico,mitral valve,0.75,biomedical-ner
+21672201,3663,3684,achado_clinico,left atrial appendage,1.0,biomedical-ner
+21672201,3712,3723,achado_clinico,left atrium,1.0,biomedical-ner
+21672201,3807,3826,procedimento,atriotomy incisions,0.733,biomedical-ner
+21672201,4241,4251,achado_clinico,discharged,1.0,biomedical-ner
+21672201,4341,4353,achado_clinico,asymptomatic,0.967,biomedical-ner
+21672201,4395,4398,exame,MRI,1.0,biomedical-ner
+21672201,4454,4471,diagnóstico,systolic function,0.831,biomedical-ner
+22665582,28,37,achado_clinico,presented,1.0,biomedical-ner
+22665582,82,91,achado_clinico,epistaxis,0.749,biomedical-ner
+22665582,93,101,achado_clinico,bleeding,0.993,biomedical-ner
+22665582,111,128,procedimento,dental extraction,0.999,biomedical-ner
+22665582,129,133,achado_clinico,site,1.0,biomedical-ner
+22665582,140,150,achado_clinico,widespread,1.0,biomedical-ner
+22665582,179,184,achado_clinico,acute,0.954,biomedical-ner
+22665582,328,338,exame,heart rate,1.0,biomedical-ner
+22665582,346,373,exame,between 50 and 60 beats per,0.999,biomedical-ner
+22665582,396,420,achado_clinico,haemo-dynamically stable,0.916,biomedical-ner
+22665582,428,434,exame,normal,1.0,biomedical-ner
+22665582,435,449,exame,blood pressure,1.0,biomedical-ner
+22665582,454,472,exame,oxygen saturations,0.834,biomedical-ner
+22665582,490,495,achado_clinico,short,1.0,biomedical-ner
+22665582,496,504,achado_clinico,systolic,0.973,biomedical-ner
+22665582,505,511,achado_clinico,murmur,1.0,biomedical-ner
+22665582,512,521,exame,grade 2/6,0.999,biomedical-ner
+22665582,529,541,achado_clinico,left sternal,1.0,biomedical-ner
+22665582,618,627,achado_clinico,extensive,0.999,biomedical-ner
+22665582,663,667,achado_clinico,rash,1.0,biomedical-ner
+22665582,692,697,achado_clinico,acute,1.0,biomedical-ner
+22665582,776,783,achado_clinico,healthy,1.0,biomedical-ner
+22665582,883,891,achado_clinico,complete,0.999,biomedical-ner
+22665582,892,903,achado_clinico,heart block,0.95,biomedical-ner
+22665582,923,931,achado_clinico,admitted,1.0,biomedical-ner
+22665582,964,969,achado_clinico,close,1.0,biomedical-ner
+22665582,1110,1116,exame,normal,1.0,biomedical-ner
+22665582,1131,1138,exame,calcium,0.993,biomedical-ner
+22665582,1151,1158,exame,glucose,0.999,biomedical-ner
+22665582,1163,1172,exame,magnesium,1.0,biomedical-ner
+22665582,1185,1201,exame,full blood count,1.0,biomedical-ner
+22665582,1211,1217,exame,normal,1.0,biomedical-ner
+22665582,1218,1229,exame,haemoglobin,0.809,biomedical-ner
+22665582,1234,1239,exame,white,1.0,biomedical-ner
+22665582,1260,1274,exame,platelet count,0.75,biomedical-ner
+22665582,1279,1282,exame,low,1.0,biomedical-ner
+22665582,1306,1320,exame,platelet count,0.75,biomedical-ner
+22665582,1377,1397,exame,antinuclear antibody,0.875,biomedical-ner
+22665582,1413,1430,exame,autoimmune screen,0.75,biomedical-ner
+22665582,1455,1472,exame,autoimmune screen,0.873,biomedical-ner
+22665582,1528,1534,exame,normal,0.999,biomedical-ner
+22665582,1535,1540,achado_clinico,heart,1.0,biomedical-ner
+22665582,1587,1595,achado_clinico,complete,0.707,biomedical-ner
+22665582,1655,1665,achado_clinico,congenital,0.996,biomedical-ner
+22665582,1666,1686,diagnóstico,complete heart block,0.887,biomedical-ner
+22665582,1729,1739,exame,heart rate,1.0,biomedical-ner
+22665582,1748,1775,exame,between 50 and 60 beats per,0.994,biomedical-ner
+22665582,1796,1808,achado_clinico,asymptomatic,0.836,biomedical-ner
+22665582,1920,1928,achado_clinico,complete,0.999,biomedical-ner
+22665582,1929,1940,achado_clinico,heart block,0.766,biomedical-ner
+22665582,1945,1955,achado_clinico,congenital,1.0,biomedical-ner
+22665582,1994,2013,diagnóstico,varicella infection,0.833,biomedical-ner
+22665582,2017,2022,achado_clinico,acute,0.999,biomedical-ner
+22665582,2067,2079,achado_clinico,asymptomatic,0.845,biomedical-ner
+22665582,2096,2106,achado_clinico,congenital,1.0,biomedical-ner
+22665582,2107,2115,achado_clinico,complete,0.999,biomedical-ner
+22665582,2116,2127,diagnóstico,heart block,0.992,biomedical-ner
+23864579,115,123,achado_clinico,admitted,1.0,biomedical-ner
+23864579,179,190,achado_clinico,progressive,1.0,biomedical-ner
+23864579,204,213,achado_clinico,recurring,1.0,biomedical-ner
+23864579,224,245,exame,Cardiological work-up,0.917,biomedical-ner
+23864579,257,266,exame,grade III,1.0,biomedical-ner
+23864579,267,273,achado_clinico,severe,1.0,biomedical-ner
+23864579,371,377,achado_clinico,severe,0.999,biomedical-ner
+23864579,378,385,achado_clinico,femoral,1.0,biomedical-ner
+23864579,421,426,achado_clinico,trans,0.965,biomedical-ner
+23864579,479,499,achado_clinico,CoreValve prosthesis,0.833,biomedical-ner
+23864579,636,644,achado_clinico,referred,1.0,biomedical-ner
+23864579,693,702,achado_clinico,bilateral,1.0,biomedical-ner
+23864579,1018,1025,procedimento,closure,0.991,biomedical-ner
+23864579,1026,1049,achado_clinico,AMPLATZER™ PFO Occluder,0.774,biomedical-ner
+23864579,1055,1059,achado_clinico,Jude,0.798,biomedical-ner
+23864579,1170,1181,achado_clinico,progressive,1.0,biomedical-ner
+23864579,1182,1195,diagnóstico,heart failure,1.0,biomedical-ner
+23864579,1216,1221,achado_clinico,acute,1.0,biomedical-ner
+23864579,1237,1246,achado_clinico,Immediate,1.0,biomedical-ner
+23864579,1275,1293,achado_clinico,moderate-to-severe,0.981,biomedical-ner
+23864579,1301,1314,diagnóstico,regurgitation,0.747,biomedical-ner
+23864579,1329,1335,achado_clinico,severe,1.0,biomedical-ner
+23864579,1628,1639,achado_clinico,transferred,1.0,biomedical-ner
+23864579,1688,1696,achado_clinico,coronary,0.974,biomedical-ner
+23864579,1807,1819,achado_clinico,conventional,0.998,biomedical-ner
+23864579,1831,1837,achado_clinico,mitral,0.893,biomedical-ner
+23864579,1860,1864,exame,well,0.776,biomedical-ner
+23864579,1932,1938,achado_clinico,median,0.951,biomedical-ner
+23864579,2127,2144,achado_clinico,Edwards Perimount,1.0,biomedical-ner
+23864579,2207,2220,procedimento,vein-grafting,0.999,biomedical-ner
+23864579,2277,2305,achado_clinico,explored via the left atrium,1.0,biomedical-ner
+23864579,2357,2374,achado_clinico,Edwards Perimount,1.0,biomedical-ner
+23864579,2617,2653,exame,adequate function of both prostheses,1.0,biomedical-ner
+23864579,2751,2760,achado_clinico,recovered,0.999,biomedical-ner
+23864579,2761,2765,exame,well,0.999,biomedical-ner
+23864579,2821,2830,achado_clinico,transient,1.0,biomedical-ner
+23864579,2831,2844,diagnóstico,renal failure,1.0,biomedical-ner
+23864579,2849,2858,achado_clinico,recurring,0.998,biomedical-ner
+23864579,2931,2941,achado_clinico,discharged,1.0,biomedical-ner
+23864579,2959,2973,procedimento,rehabilitation,0.99,biomedical-ner
+23864579,3031,3037,achado_clinico,follow,1.0,biomedical-ner
+23864579,3112,3118,exame,stable,0.999,biomedical-ner
+24518095,65,73,achado_clinico,referred,1.0,biomedical-ner
+24518095,128,143,achado_clinico,left upper lobe,1.0,biomedical-ner
+24518095,144,148,achado_clinico,lung,1.0,biomedical-ner
+24518095,149,153,achado_clinico,mass,1.0,biomedical-ner
+24518095,159,167,achado_clinico,multiple,1.0,biomedical-ner
+24518095,168,177,achado_clinico,bilateral,1.0,biomedical-ner
+24518095,205,209,achado_clinico,left,0.781,biomedical-ner
+24518095,414,446,achado_clinico,epidermal growth factor receptor,0.798,biomedical-ner
+24518095,470,482,medicamento,chemotherapy,1.0,biomedical-ner
+24518095,550,558,achado_clinico,symptoms,1.0,biomedical-ner
+24518095,590,601,achado_clinico,progressive,0.91,biomedical-ner
+24518095,613,641,achado_clinico,second opinion was requested,0.995,biomedical-ner
+24518095,680,706,achado_clinico,computed tomography–guided,1.0,biomedical-ner
+24518095,721,736,achado_clinico,left upper lobe,1.0,biomedical-ner
+24518095,737,743,achado_clinico,lesion,1.0,biomedical-ner
+24518095,836,846,medicamento,pemetrexed,0.992,biomedical-ner
+24518095,1049,1058,achado_clinico,mutations,1.0,biomedical-ner
+24518095,1081,1092,exame,PCR testing,0.75,biomedical-ner
+24518095,1094,1098,achado_clinico,Life,0.995,biomedical-ner
+24518095,1172,1187,achado_clinico,ALK break-apart,0.875,biomedical-ner
+24518095,1188,1197,exame,FISH test,0.998,biomedical-ner
+24518095,1958,1969,achado_clinico,progression,1.0,biomedical-ner
+24526194,20,29,achado_clinico,presented,1.0,biomedical-ner
+24526194,71,74,achado_clinico,low,0.999,biomedical-ner
+24526194,75,80,achado_clinico,grade,0.773,biomedical-ner
+24526194,81,86,achado_clinico,fever,1.0,biomedical-ner
+24526194,100,108,achado_clinico,vomiting,1.0,biomedical-ner
+24526194,124,130,achado_clinico,anuria,1.0,biomedical-ner
+24526194,161,168,achado_clinico,dysuria,0.839,biomedical-ner
+24526194,258,264,achado_clinico,effort,0.988,biomedical-ner
+24526194,278,283,achado_clinico,chest,0.999,biomedical-ner
+24526194,284,288,achado_clinico,pain,1.0,biomedical-ner
+24526194,305,313,achado_clinico,dyspnoea,0.704,biomedical-ner
+24526194,331,348,exame,Menstrual history,0.852,biomedical-ner
+24526194,353,372,exame,within normal limit,1.0,biomedical-ner
+24526194,390,411,exame,gradually progressive,0.999,biomedical-ner
+24526194,511,515,achado_clinico,died,0.918,biomedical-ner
+24526194,567,576,achado_clinico,conscious,1.0,biomedical-ner
+24526194,619,625,achado_clinico,Severe,1.0,biomedical-ner
+24526194,650,654,achado_clinico,mild,1.0,biomedical-ner
+24526194,655,660,achado_clinico,pedal,1.0,biomedical-ner
+24526194,669,683,exame,Blood pressure,1.0,biomedical-ner
+24526194,706,716,exame,pulse rate,1.0,biomedical-ner
+24526194,810,830,exame,Physical examination,0.948,biomedical-ner
+24526194,840,849,achado_clinico,bibasilar,0.744,biomedical-ner
+24526194,850,853,achado_clinico,end,1.0,biomedical-ner
+24526194,882,887,achado_clinico,lungs,1.0,biomedical-ner
+24526194,959,978,exame,Cardiac examination,1.0,biomedical-ner
+24526194,1013,1019,achado_clinico,severe,1.0,biomedical-ner
+24526194,1020,1029,achado_clinico,bilateral,1.0,biomedical-ner
+24526194,1030,1037,achado_clinico,hearing,0.701,biomedical-ner
+24526194,1054,1075,exame,gradually progressive,0.902,biomedical-ner
+24526194,1138,1146,achado_clinico,referred,1.0,biomedical-ner
+24526194,1202,1205,achado_clinico,eye,0.997,biomedical-ner
+24526194,1223,1236,exame,visual acuity,1.0,biomedical-ner
+24526194,1263,1272,achado_clinico,both eyes,1.0,biomedical-ner
+24526194,1309,1330,exame,Slit-lamp examination,1.0,biomedical-ner
+24526194,1338,1347,achado_clinico,bilateral,1.0,biomedical-ner
+24526194,1348,1368,achado_clinico,anterior lentiglobus,1.0,biomedical-ner
+24526194,1385,1405,achado_clinico,posterior lenticonus,0.87,biomedical-ner
+24526194,1418,1432,achado_clinico,Distant direct,1.0,biomedical-ner
+24526194,1457,1473,achado_clinico,oil droplet sign,1.0,biomedical-ner
+24526194,1537,1554,achado_clinico,peripheral retina,1.0,biomedical-ner
+24526194,1564,1572,achado_clinico,multiple,1.0,biomedical-ner
+24526194,1589,1607,achado_clinico,lesion-like flecks,0.996,biomedical-ner
+24526194,1634,1637,achado_clinico,few,0.999,biomedical-ner
+24526194,1638,1655,achado_clinico,blot haemorrhages,0.996,biomedical-ner
+24526194,1670,1690,achado_clinico,hypertensive changes,0.833,biomedical-ner
+24654246,50,59,achado_clinico,presented,1.0,biomedical-ner
+24654246,114,121,achado_clinico,gradual,1.0,biomedical-ner
+24654246,126,137,achado_clinico,progressive,1.0,biomedical-ner
+24654246,138,146,achado_clinico,swelling,1.0,biomedical-ner
+24654246,154,165,achado_clinico,lower limbs,1.0,biomedical-ner
+24654246,194,199,achado_clinico,chest,1.0,biomedical-ner
+24654246,227,236,achado_clinico,nocturnal,1.0,biomedical-ner
+24654246,281,307,exame,Cardiovascular examination,1.0,biomedical-ner
+24654246,330,338,exame,elevated,1.0,biomedical-ner
+24654246,339,362,exame,jugular venous pressure,0.834,biomedical-ner
+24654246,391,401,exame,pronounced,1.0,biomedical-ner
+24654246,427,436,achado_clinico,prominent,1.0,biomedical-ner
+24654246,437,460,achado_clinico,pericardial knock sound,0.872,biomedical-ner
+24654246,502,517,achado_clinico,pericardial rub,0.827,biomedical-ner
+24654246,533,538,achado_clinico,lungs,1.0,biomedical-ner
+24654246,544,549,exame,clear,0.993,biomedical-ner
+24654246,592,602,achado_clinico,oedematous,0.909,biomedical-ner
+24654246,648,656,achado_clinico,admitted,1.0,biomedical-ner
+24654246,669,684,exame,diagnostic work,1.0,biomedical-ner
+24654246,763,777,medicamento,antiretroviral,0.75,biomedical-ner
+24654246,847,873,diagnóstico,Renal and hepatic diseases,1.0,biomedical-ner
+24654246,897,908,exame,blood tests,1.0,biomedical-ner
+24654246,922,938,achado_clinico,Peritoneal fluid,0.809,biomedical-ner
+24654246,968,982,exame,Echocardiogram,0.75,biomedical-ner
+24654246,1009,1020,achado_clinico,pericardium,0.749,biomedical-ner
+24654246,1037,1055,achado_clinico,right heart border,1.0,biomedical-ner
+24654246,1072,1133,exame,parallel separation between epicardial and pericardial echoes,1.0,biomedical-ner
+24654246,1157,1170,exame,septal bounce,0.75,biomedical-ner
+24654246,1202,1219,achado_clinico,Annulus paradoxus,0.75,biomedical-ner
+24654246,1240,1246,achado_clinico,tissue,1.0,biomedical-ner
+24654246,1267,1301,exame,Left ventricular ejection fraction,1.0,biomedical-ner
+24654246,1315,1330,achado_clinico,right ventricle,1.0,biomedical-ner
+24654246,1335,1341,exame,normal,1.0,biomedical-ner
+24654246,1374,1382,achado_clinico,moderate,0.999,biomedical-ner
+24654246,1451,1468,achado_clinico,pericardial space,0.826,biomedical-ner
+24654246,1496,1519,diagnóstico,Constrictive physiology,0.872,biomedical-ner
+24654246,1632,1655,achado_clinico,diastolic flow reversal,0.876,biomedical-ner
+24654246,1685,1698,achado_clinico,hepatic veins,0.827,biomedical-ner
+24654246,1753,1771,achado_clinico,inferior vena cava,1.0,biomedical-ner
+24654246,1831,1836,achado_clinico,chest,1.0,biomedical-ner
+24654246,1846,1856,achado_clinico,thickening,0.979,biomedical-ner
+24654246,1864,1875,achado_clinico,pericardium,0.748,biomedical-ner
+24654246,1925,1929,achado_clinico,lung,1.0,biomedical-ner
+24654246,1939,1948,achado_clinico,Bilateral,1.0,biomedical-ner
+24654246,1949,1966,diagnóstico,pleural effusions,0.802,biomedical-ner
+24654246,2015,2019,achado_clinico,lung,1.0,biomedical-ner
+24654246,2027,2034,achado_clinico,Cardiac,1.0,biomedical-ner
+24654246,2035,2038,exame,MRI,1.0,biomedical-ner
+24654246,2077,2086,achado_clinico,thickened,0.997,biomedical-ner
+24654246,2087,2098,achado_clinico,pericardium,0.749,biomedical-ner
+24654246,2112,2130,achado_clinico,inferior vena cava,1.0,biomedical-ner
+24654246,2135,2148,achado_clinico,hepatic veins,0.833,biomedical-ner
+24654246,2181,2186,exame,rapid,1.0,biomedical-ner
+24654246,2187,2210,exame,early diastolic filling,1.0,biomedical-ner
+24654246,2236,2249,exame,septal bounce,0.75,biomedical-ner
+24654246,2272,2294,exame,late diastolic filling,1.0,biomedical-ner
+24654246,2328,2332,exame,good,1.0,biomedical-ner
+24654246,2333,2341,exame,response,0.999,biomedical-ner
+24654246,2369,2374,achado_clinico,right,1.0,biomedical-ner
+24654246,2379,2383,achado_clinico,left,1.0,biomedical-ner
+24654246,2384,2389,achado_clinico,heart,1.0,biomedical-ner
+24898994,37,43,exame,screen,1.0,biomedical-ner
+24898994,53,61,achado_clinico,invasive,1.0,biomedical-ner
+24898994,70,76,achado_clinico,breast,1.0,biomedical-ner
+24898994,100,106,achado_clinico,breast,1.0,biomedical-ner
+24898994,111,119,achado_clinico,invasive,1.0,biomedical-ner
+24898994,120,136,diagnóstico,ductal carcinoma,0.75,biomedical-ner
+24898994,183,193,exame,CT imaging,1.0,biomedical-ner
+24898994,203,213,procedimento,mastectomy,0.937,biomedical-ner
+24898994,229,235,achado_clinico,pelvic,1.0,biomedical-ner
+24898994,236,240,achado_clinico,mass,1.0,biomedical-ner
+24898994,289,296,achado_clinico,fibroid,0.829,biomedical-ner
+24898994,316,330,achado_clinico,postmenopausal,0.806,biomedical-ner
+24898994,331,339,achado_clinico,bleeding,1.0,biomedical-ner
+24898994,347,353,achado_clinico,pelvic,0.999,biomedical-ner
+24898994,585,603,achado_clinico,primary malignancy,0.974,biomedical-ner
+24898994,661,670,achado_clinico,bilateral,1.0,biomedical-ner
+24898994,671,692,procedimento,salpingo-oophorectomy,0.862,biomedical-ner
+24898994,809,833,exame,Histological examination,0.833,biomedical-ner
+24898994,869,887,achado_clinico,partially necrotic,0.998,biomedical-ner
+24898994,902,918,achado_clinico,discrete outline,1.0,biomedical-ner
+24898994,1002,1025,achado_clinico,malignant spindle cells,0.833,biomedical-ner
+24898994,1073,1090,achado_clinico,pleomorphic cells,0.82,biomedical-ner
+24898994,1139,1154,achado_clinico,osteoclast-like,0.903,biomedical-ner
+24898994,1155,1166,achado_clinico,giant cells,1.0,biomedical-ner
+24898994,1206,1214,exame,numerous,1.0,biomedical-ner
+24898994,1219,1246,achado_clinico,structurally abnormal forms,1.0,biomedical-ner
+24898994,1487,1501,diagnóstico,carcinosarcoma,0.793,biomedical-ner
+24898994,1578,1588,exame,expression,1.0,biomedical-ner
+24898994,1603,1622,exame,smooth muscle actin,1.0,biomedical-ner
+24898994,1657,1675,exame,Epithelial markers,0.833,biomedical-ner
+24898994,1867,1877,exame,CT imaging,1.0,biomedical-ner
+24898994,1904,1912,achado_clinico,multiple,1.0,biomedical-ner
+24898994,1913,1923,achado_clinico,peritoneal,0.748,biomedical-ner
+24898994,1928,1937,achado_clinico,pulmonary,1.0,biomedical-ner
+24898994,1974,1984,achado_clinico,metastatic,0.797,biomedical-ner
+24898994,2020,2030,achado_clinico,palliative,0.88,biomedical-ner
+24898994,2031,2043,procedimento,chemotherapy,1.0,biomedical-ner
+24898994,2048,2052,achado_clinico,died,0.998,biomedical-ner
+25024632,24,33,achado_clinico,presented,1.0,biomedical-ner
+25024632,53,63,achado_clinico,persistent,0.962,biomedical-ner
+25024632,65,71,achado_clinico,severe,1.0,biomedical-ner
+25024632,72,84,achado_clinico,right -sided,1.0,biomedical-ner
+25024632,85,100,achado_clinico,upper abdominal,1.0,biomedical-ner
+25024632,101,105,achado_clinico,pain,1.0,biomedical-ner
+25024632,156,161,achado_clinico,local,0.943,biomedical-ner
+25024632,193,212,achado_clinico,developed gradually,0.999,biomedical-ner
+25024632,219,231,achado_clinico,giving birth,0.996,biomedical-ner
+25024632,255,264,achado_clinico,pregnancy,0.997,biomedical-ner
+25024632,289,303,diagnóstico,HELLP syndrome,0.75,biomedical-ner
+25024632,323,328,achado_clinico,liver,1.0,biomedical-ner
+25024632,417,422,achado_clinico,liver,1.0,biomedical-ner
+25024632,508,537,diagnóstico,sexually transmitted diseases,1.0,biomedical-ner
+25024632,541,568,diagnóstico,pelvic inflammatory disease,0.858,biomedical-ner
+25024632,570,573,diagnóstico,PID,0.999,biomedical-ner
+25024632,600,605,achado_clinico,intra,1.0,biomedical-ner
+25024632,606,615,achado_clinico,abdominal,1.0,biomedical-ner
+25024632,634,639,achado_clinico,upper,1.0,biomedical-ner
+25024632,640,649,achado_clinico,abdominal,1.0,biomedical-ner
+25024632,650,676,exame,magnetic resonance imaging,1.0,biomedical-ner
+25024632,688,695,achado_clinico,density,1.0,biomedical-ner
+25024632,704,709,achado_clinico,liver,1.0,biomedical-ner
+25024632,826,834,achado_clinico,referred,1.0,biomedical-ner
+25024632,925,930,achado_clinico,thick,1.0,biomedical-ner
+25024632,948,953,achado_clinico,liver,1.0,biomedical-ner
+25024632,1131,1136,medicamento,Adept,0.997,biomedical-ner
+25024632,1171,1188,achado_clinico,peritoneal cavity,0.75,biomedical-ner
+25410034,18,27,achado_clinico,presented,1.0,biomedical-ner
+25410034,63,67,achado_clinico,rash,1.0,biomedical-ner
+25410034,75,79,achado_clinico,arms,1.0,biomedical-ner
+25410034,84,88,achado_clinico,neck,1.0,biomedical-ner
+25410034,147,173,achado_clinico,discrete ‘pin prick’ areas,1.0,biomedical-ner
+25410034,207,211,achado_clinico,rash,1.0,biomedical-ner
+25410034,253,261,achado_clinico,forearms,1.0,biomedical-ner
+25410034,271,297,achado_clinico,dorsal aspect of the hands,1.0,biomedical-ner
+25410034,305,319,achado_clinico,flexor surface,0.742,biomedical-ner
+25410034,379,383,achado_clinico,neck,1.0,biomedical-ner
+25410034,413,417,achado_clinico,rash,1.0,biomedical-ner
+25410034,448,455,exame,feeling,1.0,biomedical-ner
+25410034,767,793,exame,Physiological observations,1.0,biomedical-ner
+25410034,808,814,exame,normal,1.0,biomedical-ner
+25410034,819,827,achado_clinico,systemic,0.999,biomedical-ner
+25410034,828,839,exame,examination,0.999,biomedical-ner
+25410034,861,872,exame,examination,1.0,biomedical-ner
+25410034,880,884,achado_clinico,rash,1.0,biomedical-ner
+25410034,922,926,achado_clinico,skin,1.0,biomedical-ner
+25410034,1069,1073,achado_clinico,neck,0.996,biomedical-ner
+25410034,1227,1231,achado_clinico,rash,0.996,biomedical-ner
+25410034,1291,1302,exame,Blood tests,1.0,biomedical-ner
+25410034,1313,1329,exame,full blood count,0.997,biomedical-ner
+25410034,1331,1335,exame,urea,0.985,biomedical-ner
+25410034,1354,1373,exame,liver function test,1.0,biomedical-ner
+25410034,1378,1396,exame,C-reactive protein,0.893,biomedical-ner
+25410034,1413,1419,exame,normal,1.0,biomedical-ner
+25410034,1503,1507,achado_clinico,rash,1.0,biomedical-ner
+25410034,1551,1555,achado_clinico,rash,1.0,biomedical-ner
+25410034,1661,1671,achado_clinico,discharged,1.0,biomedical-ner
+25410034,1677,1691,medicamento,chlorphenamine,0.799,biomedical-ner
+25410034,1693,1709,medicamento,simple analgesia,0.999,biomedical-ner
+25410034,1804,1808,achado_clinico,rash,1.0,biomedical-ner
+25410034,1903,1907,achado_clinico,pain,1.0,biomedical-ner
+25410034,1942,1950,achado_clinico,scarring,0.886,biomedical-ner
+26584481,202,210,achado_clinico,admitted,1.0,biomedical-ner
+26584481,242,253,achado_clinico,progressive,1.0,biomedical-ner
+26584481,300,314,exame,blood pressure,1.0,biomedical-ner
+26584481,341,346,exame,pulse,1.0,biomedical-ner
+26584481,369,380,exame,examination,0.997,biomedical-ner
+26584481,392,400,achado_clinico,systolic,0.963,biomedical-ner
+26584481,401,407,achado_clinico,murmur,1.0,biomedical-ner
+26584481,415,427,achado_clinico,mitral focus,0.75,biomedical-ner
+26584481,433,458,achado_clinico,irradiation to the axilla,0.997,biomedical-ner
+26584481,563,579,exame,Laboratory tests,1.0,biomedical-ner
+26584481,590,598,exame,elevated,0.999,biomedical-ner
+26584481,601,609,achado_clinico,terminal,0.998,biomedical-ner
+26584481,610,639,exame,pro-brain natriuretic peptide,1.0,biomedical-ner
+26584481,644,649,achado_clinico,chest,1.0,biomedical-ner
+26584481,650,655,exame,X-ray,0.984,biomedical-ner
+26584481,672,681,achado_clinico,pulmonary,0.999,biomedical-ner
+26584481,718,726,achado_clinico,admitted,1.0,biomedical-ner
+26584481,734,758,achado_clinico,Department of Cardiology,0.999,biomedical-ner
+26584481,781,786,achado_clinico,acute,1.0,biomedical-ner
+26584481,787,800,achado_clinico,decompensated,0.81,biomedical-ner
+26584481,1028,1044,achado_clinico,several episodes,1.0,biomedical-ner
+26584481,1090,1100,medicamento,β-blockers,1.0,biomedical-ner
+26584481,1175,1179,achado_clinico,hour,0.999,biomedical-ner
+26584481,1206,1224,exame,metanephrine tests,0.875,biomedical-ner
+26584481,1241,1248,achado_clinico,Cardiac,1.0,biomedical-ner
+26584481,1249,1252,exame,MRI,1.0,biomedical-ner
+26584481,1406,1411,achado_clinico,great,1.0,biomedical-ner
+26584481,1412,1416,achado_clinico,left,0.998,biomedical-ner
+26584481,1417,1422,achado_clinico,renal,0.709,biomedical-ner
+26584481,1436,1440,achado_clinico,hour,0.997,biomedical-ner
+26584481,1480,1488,exame,elevated,1.0,biomedical-ner
+26584481,1515,1535,exame,total catecholamines,0.898,biomedical-ner
+26584481,1537,1552,exame,normetanephrine,0.8,biomedical-ner
+26584481,1557,1569,exame,metanephrine,0.749,biomedical-ner
+26584481,1575,1581,exame,normal,0.997,biomedical-ner
+26584481,1610,1624,exame,norepinephrine,0.791,biomedical-ner
+26584481,1659,1663,achado_clinico,hour,0.962,biomedical-ner
+26584481,1664,1675,exame,epinephrine,0.731,biomedical-ner
+26584481,1718,1732,exame,catecholamines,0.782,biomedical-ner
+26584481,1768,1772,achado_clinico,hour,0.894,biomedical-ner
+26584481,1773,1788,exame,normetanephrine,0.79,biomedical-ner
+26584481,1826,1830,achado_clinico,hour,0.999,biomedical-ner
+26584481,1837,1849,exame,metanephrine,0.745,biomedical-ner
+26584481,1997,2015,achado_clinico,left hypochondrium,0.801,biomedical-ner
+26584481,2017,2025,achado_clinico,Surgical,0.998,biomedical-ner
+26584481,2044,2050,achado_clinico,masses,0.999,biomedical-ner
+26584481,2072,2082,procedimento,α-blockade,0.991,biomedical-ner
+26584481,2111,2119,procedimento,blockade,0.877,biomedical-ner
+26584481,2148,2169,procedimento,laparoscopic approach,0.826,biomedical-ner
+26584481,2199,2215,diagnóstico,pheochromocytoma,0.845,biomedical-ner
+26584481,2220,2230,achado_clinico,clear cell,1.0,biomedical-ner
+26584481,2231,2246,procedimento,renal carcinoma,0.85,biomedical-ner
+26584481,2279,2293,exame,blood pressure,1.0,biomedical-ner
+26584481,2298,2308,exame,heart rate,1.0,biomedical-ner
+26584481,2354,2358,achado_clinico,hour,0.998,biomedical-ner
+26584481,2367,2380,exame,catecholamine,0.746,biomedical-ner
+26584481,2400,2412,exame,normal range,0.999,biomedical-ner
+26584481,2414,2428,exame,norepinephrine,0.731,biomedical-ner
+26584481,2447,2460,exame,catecholamine,0.701,biomedical-ner
+26584481,2761,2777,exame,Genetic analysis,1.0,biomedical-ner
+26584481,2789,2806,achado_clinico,germline mutation,0.833,biomedical-ner
+26584481,2832,2857,achado_clinico,VHL tumor suppressor gene,0.846,biomedical-ner
+26584481,2865,2874,achado_clinico,short arm,0.996,biomedical-ner
+26629302,18,27,achado_clinico,presented,0.999,biomedical-ner
+26629302,79,91,achado_clinico,small volume,1.0,biomedical-ner
+26629302,92,101,achado_clinico,epistaxis,0.749,biomedical-ner
+26629302,170,190,exame,Physical examination,0.997,biomedical-ner
+26629302,202,214,achado_clinico,left palatal,1.0,biomedical-ner
+26629302,215,221,achado_clinico,fleshy,0.999,biomedical-ner
+26629302,222,226,achado_clinico,mass,1.0,biomedical-ner
+26629302,239,243,achado_clinico,left,1.0,biomedical-ner
+26629302,264,290,exame,nasoendoscopic examination,0.755,biomedical-ner
+26629302,306,311,achado_clinico,large,0.999,biomedical-ner
+26629302,312,320,achado_clinico,swelling,1.0,biomedical-ner
+26629302,328,356,achado_clinico,floor of left anterior nasal,1.0,biomedical-ner
+26629302,378,398,achado_clinico,left inferior meatus,1.0,biomedical-ner
+26629302,416,424,achado_clinico,inferior,1.0,biomedical-ner
+26629302,436,455,exame,Computed Tomography,1.0,biomedical-ner
+26629302,468,485,achado_clinico,paranasal sinuses,0.75,biomedical-ner
+26629302,506,515,achado_clinico,expansile,0.725,biomedical-ner
+26629302,516,521,achado_clinico,lytic,1.0,biomedical-ner
+26629302,532,544,achado_clinico,left maxilla,1.0,biomedical-ner
+26629302,560,573,achado_clinico,lucent center,0.75,biomedical-ner
+26629302,578,588,achado_clinico,peripheral,0.704,biomedical-ner
+26629302,638,643,achado_clinico,large,1.0,biomedical-ner
+26629302,684,688,achado_clinico,mild,1.0,biomedical-ner
+26629302,756,770,achado_clinico,left maxillary,0.966,biomedical-ner
+26629302,795,804,achado_clinico,left hard,0.984,biomedical-ner
+26629302,843,857,achado_clinico,left maxillary,0.98,biomedical-ner
+26629302,874,888,achado_clinico,left maxillary,0.841,biomedical-ner
+26629302,937,951,achado_clinico,left maxillary,0.781,biomedical-ner
+26629302,995,999,achado_clinico,left,0.994,biomedical-ner
+26629302,1029,1036,achado_clinico,orbital,1.0,biomedical-ner
+26629302,1089,1095,exame,PET-CT,0.836,biomedical-ner
+26629302,1205,1209,achado_clinico,avid,0.771,biomedical-ner
+26629302,1232,1242,achado_clinico,trans-oral,0.984,biomedical-ner
+26629302,1243,1260,exame,incisional biopsy,0.828,biomedical-ner
+26629302,1268,1280,achado_clinico,left palatal,1.0,biomedical-ner
+26629302,1281,1285,achado_clinico,mass,1.0,biomedical-ner
+26629302,1395,1411,achado_clinico,biphasic pattern,0.833,biomedical-ner
+26629302,1422,1449,achado_clinico,sheets of small round cells,1.0,biomedical-ner
+26629302,1455,1495,achado_clinico,hemangiopericytoma-like vascular pattern,0.971,biomedical-ner
+26629302,1500,1520,achado_clinico,mature cartilaginous,0.812,biomedical-ner
+26629302,1552,1565,achado_clinico,left subtotal,0.977,biomedical-ner
+26629302,1566,1578,procedimento,maxillectomy,0.748,biomedical-ner
+26629302,1583,1590,achado_clinico,lateral,1.0,biomedical-ner
+26629302,1637,1646,exame,histology,0.998,biomedical-ner
+26629302,1671,1675,exame,high,0.947,biomedical-ner
+26629302,1731,1748,achado_clinico,resection margins,0.98,biomedical-ner
+26629302,1766,1783,achado_clinico,tumor involvement,1.0,biomedical-ner
+26692730,25,34,achado_clinico,presented,1.0,biomedical-ner
+26692730,61,75,achado_clinico,blurred vision,1.0,biomedical-ner
+26692730,79,83,exame,both,0.925,biomedical-ner
+26692730,172,178,exame,normal,0.999,biomedical-ner
+26692730,605,611,achado_clinico,Pupils,0.999,biomedical-ner
+26692730,617,622,achado_clinico,equal,1.0,biomedical-ner
+26692730,642,659,achado_clinico,reactive to light,0.991,biomedical-ner
+26692730,668,684,achado_clinico,reverse afferent,0.825,biomedical-ner
+26692730,703,718,exame,Ocular motility,0.75,biomedical-ner
+26692730,723,729,exame,normal,1.0,biomedical-ner
+26692730,733,742,achado_clinico,both eyes,1.0,biomedical-ner
+26692730,747,768,exame,slit lamp examination,1.0,biomedical-ner
+26692730,791,811,exame,intraocular pressure,0.834,biomedical-ner
+26692730,828,848,achado_clinico,Goldmann applanation,0.749,biomedical-ner
+26692730,860,892,exame,Central corneal thickness values,1.0,biomedical-ner
+26692730,910,919,achado_clinico,left eyes,0.999,biomedical-ner
+26692730,955,981,exame,Dilated fundus examination,0.833,biomedical-ner
+26692730,993,997,achado_clinico,well,1.0,biomedical-ner
+26692730,998,1008,achado_clinico,demarcated,0.996,biomedical-ner
+26692730,1026,1032,achado_clinico,lesion,0.999,biomedical-ner
+26692730,1036,1040,exame,both,0.991,biomedical-ner
+26692730,1253,1260,achado_clinico,lesions,1.0,biomedical-ner
+26692730,1363,1378,achado_clinico,stalk of tissue,1.0,biomedical-ner
+26692730,1388,1407,achado_clinico,from the optic disc,1.0,biomedical-ner
+26692730,1420,1437,achado_clinico,into the vitreous,1.0,biomedical-ner
+26692730,1450,1461,achado_clinico,Fluorescein,0.748,biomedical-ner
+26692730,1481,1498,achado_clinico,posterior segment,1.0,biomedical-ner
+26692730,1503,1531,exame,optical coherence tomography,1.0,biomedical-ner
+26692730,1539,1555,achado_clinico,optic nerve head,1.0,biomedical-ner
+27793101,23,31,achado_clinico,admitted,1.0,biomedical-ner
+27793101,66,84,exame,cardiac evaluation,1.0,biomedical-ner
+27793101,88,104,achado_clinico,abdominal aortic,1.0,biomedical-ner
+27793101,141,172,procedimento,coronary artery bypass grafting,0.874,biomedical-ner
+27793101,184,190,achado_clinico,severe,1.0,biomedical-ner
+27793101,207,232,achado_clinico,left main coronary artery,0.999,biomedical-ner
+27793101,279,309,achado_clinico,right internal thoracic artery,1.0,biomedical-ner
+27793101,311,315,achado_clinico,RITA,0.999,biomedical-ner
+27793101,324,355,achado_clinico,left anterior descending artery,0.993,biomedical-ner
+27793101,357,360,achado_clinico,LAD,0.999,biomedical-ner
+27793101,366,386,procedimento,saphenous vein graft,0.889,biomedical-ner
+27793101,400,422,achado_clinico,left circumflex artery,1.0,biomedical-ner
+27793101,461,477,achado_clinico,abdominal aortic,1.0,biomedical-ner
+27793101,478,486,diagnóstico,aneurysm,0.722,biomedical-ner
+27793101,503,510,procedimento,surgery,1.0,biomedical-ner
+27793101,526,539,achado_clinico,Left coronary,1.0,biomedical-ner
+27793101,587,592,achado_clinico,total,1.0,biomedical-ner
+27793101,593,602,achado_clinico,occlusion,0.999,biomedical-ner
+27793101,671,677,procedimento,sheath,1.0,biomedical-ner
+27793101,733,740,achado_clinico,guiding,1.0,biomedical-ner
+27793101,808,821,achado_clinico,left coronary,1.0,biomedical-ner
+27793101,1053,1077,exame,Intravascular ultrasound,0.832,biomedical-ner
+27793101,1142,1147,achado_clinico,heavy,1.0,biomedical-ner
+27793101,1365,1382,achado_clinico,Multi-Link Vision,0.999,biomedical-ner
+27793101,1390,1396,procedimento,Abbott,0.968,biomedical-ner
+27793101,1534,1550,achado_clinico,Quantum Maverick,1.0,biomedical-ner
+27793101,1551,1558,procedimento,balloon,0.999,biomedical-ner
+27793101,1584,1592,achado_clinico,residual,1.0,biomedical-ner
+27793101,1593,1603,achado_clinico,dissection,0.858,biomedical-ner
+27793101,1621,1632,exame,angiography,0.987,biomedical-ner
+27793101,1813,1820,procedimento,balloon,0.998,biomedical-ner
+27793101,1999,2004,achado_clinico,large,1.0,biomedical-ner
+27793101,2021,2042,achado_clinico,femoral puncture site,1.0,biomedical-ner
+27793101,2047,2052,achado_clinico,local,1.0,biomedical-ner
+27793101,2053,2061,achado_clinico,bleeding,1.0,biomedical-ner
+27793101,2104,2110,procedimento,sheath,1.0,biomedical-ner
+27793101,2115,2133,procedimento,manual compression,1.0,biomedical-ner
+27793101,2239,2249,achado_clinico,discharged,1.0,biomedical-ner
+27793101,2326,2334,achado_clinico,admitted,1.0,biomedical-ner
+27793101,2372,2377,achado_clinico,chest,1.0,biomedical-ner
+27793101,2378,2382,achado_clinico,pain,1.0,biomedical-ner
+27793101,2434,2445,exame,vital signs,1.0,biomedical-ner
+27793101,2475,2492,exame,Electrocardiogram,0.75,biomedical-ner
+27793101,2500,2512,achado_clinico,ST elevation,1.0,biomedical-ner
+27793101,2516,2524,exame,leads V1,0.999,biomedical-ner
+27793101,2864,2870,achado_clinico,sudden,1.0,biomedical-ner
+27793101,2907,2916,achado_clinico,immediate,1.0,biomedical-ner
+27793101,2917,2946,procedimento,cardiopulmonary resuscitation,0.916,biomedical-ner
+27793101,2963,2986,achado_clinico,spontaneous circulation,1.0,biomedical-ner
+27793101,3012,3024,achado_clinico,percutaneous,0.718,biomedical-ner
+27793101,3025,3048,procedimento,cardiopulmonary support,0.834,biomedical-ner
+27793101,3088,3095,procedimento,surgery,1.0,biomedical-ner
+27793101,3207,3212,achado_clinico,large,0.991,biomedical-ner
+27793101,3223,3228,achado_clinico,clots,0.978,biomedical-ner
+27793101,3241,3263,achado_clinico,pulmonary artery trunk,1.0,biomedical-ner
+27793101,3341,3353,achado_clinico,blood oozing,1.0,biomedical-ner
+27793101,3428,3432,achado_clinico,died,0.999,biomedical-ner
+27793101,3438,3452,diagnóstico,aortic rupture,0.789,biomedical-ner
+27793101,3464,3472,achado_clinico,external,0.976,biomedical-ner
+27980272,45,63,achado_clinico,decreased appetite,0.823,biomedical-ner
+27980272,77,86,achado_clinico,abdominal,1.0,biomedical-ner
+27980272,87,97,achado_clinico,distension,0.706,biomedical-ner
+27980272,143,148,exame,loose,0.996,biomedical-ner
+27980272,150,154,exame,soft,0.915,biomedical-ner
+27980272,172,182,exame,not watery,0.998,biomedical-ner
+27980272,210,221,exame,blood tests,1.0,biomedical-ner
+27980272,312,327,achado_clinico,upper and lower,0.999,biomedical-ner
+27980272,328,354,exame,gastrointestinal endoscopy,0.842,biomedical-ner
+27980272,421,451,exame,Helicobacter pylori antibodies,0.867,biomedical-ner
+27980272,470,487,exame,rapid urease test,1.0,biomedical-ner
+27980272,582,592,medicamento,medication,1.0,biomedical-ner
+27980272,638,646,achado_clinico,symptoms,1.0,biomedical-ner
+27980272,647,662,exame,did not improve,0.999,biomedical-ner
+27980272,671,682,exame,body weight,1.0,biomedical-ner
+27980272,745,753,achado_clinico,referred,1.0,biomedical-ner
+27980272,849,859,medicamento,Amlodipine,0.763,biomedical-ner
+27980272,913,923,medicamento,olmesartan,0.728,biomedical-ner
+27980272,1034,1045,medicamento,medications,1.0,biomedical-ner
+27980272,1140,1160,exame,Physical examination,0.999,biomedical-ner
+27980272,1211,1222,exame,body weight,0.999,biomedical-ner
+27980272,1237,1252,exame,body mass index,0.885,biomedical-ner
+27980272,1298,1308,exame,pulse rate,0.978,biomedical-ner
+27980272,1319,1333,exame,blood pressure,0.992,biomedical-ner
+27980272,1348,1364,exame,respiratory rate,0.882,biomedical-ner
+27980272,1386,1416,exame,saturation from pulse oximetry,0.876,biomedical-ner
+27980272,1487,1494,achado_clinico,jugular,0.921,biomedical-ner
+27980272,1530,1539,achado_clinico,bilateral,1.0,biomedical-ner
+27980272,1548,1553,achado_clinico,edema,1.0,biomedical-ner
+27980272,1561,1571,achado_clinico,lower legs,1.0,biomedical-ner
+27980272,1602,1613,achado_clinico,gaze-evoked,1.0,biomedical-ner
+27980272,1614,1623,achado_clinico,nystagmus,0.75,biomedical-ner
+27980272,1637,1643,achado_clinico,mildly,1.0,biomedical-ner
+27980272,1644,1669,achado_clinico,reduced tactile sensation,1.0,biomedical-ner
+27980272,1674,1681,achado_clinico,thermal,1.0,biomedical-ner
+27980272,1682,1693,achado_clinico,nociception,0.75,biomedical-ner
+27980272,1701,1705,achado_clinico,toes,1.0,biomedical-ner
+27980272,1710,1716,achado_clinico,dorsal,1.0,biomedical-ner
+27980272,1728,1732,achado_clinico,both,0.999,biomedical-ner
+27980272,1753,1772,exame,finger-to-nose test,1.0,biomedical-ner
+27980272,1785,1796,exame,tandem gait,1.0,biomedical-ner
+27980272,1829,1844,achado_clinico,Achilles tendon,1.0,biomedical-ner
+27980272,1930,1953,exame,Hasegawa Dementia Scale,0.889,biomedical-ner
+27980272,2613,2633,achado_clinico,pulmonary congestion,0.947,biomedical-ner
+27980272,2796,2819,diagnóstico,Wernicke encephalopathy,0.879,biomedical-ner
+27980272,2848,2853,achado_clinico,sinus,0.994,biomedical-ner
+27980272,2854,2865,achado_clinico,tachycardia,0.748,biomedical-ner
+27980272,2889,2900,achado_clinico,hypotension,0.774,biomedical-ner
+27980272,2922,2930,achado_clinico,symptoms,1.0,biomedical-ner
+27980272,2934,2947,diagnóstico,heart failure,1.0,biomedical-ner
+27980272,3008,3018,medicamento,vitamin B1,0.988,biomedical-ner
+27980272,3086,3109,medicamento,antihypertensive agents,0.783,biomedical-ner
+27980272,3181,3188,medicamento,vitamin,0.878,biomedical-ner
+27980272,3207,3223,achado_clinico,loss of appetite,1.0,biomedical-ner
+27980272,3225,3231,achado_clinico,nausea,0.983,biomedical-ner
+27980272,3237,3253,achado_clinico,gait disturbance,0.754,biomedical-ner
+27980272,3275,3286,exame,body weight,1.0,biomedical-ner
+27980272,3306,3315,achado_clinico,Nystagmus,0.75,biomedical-ner
+27980272,3423,3430,exame,absence,0.984,biomedical-ner
+27980272,3434,3445,achado_clinico,deep tendon,1.0,biomedical-ner
+27980272,3499,3507,achado_clinico,symptoms,1.0,biomedical-ner
+27980272,3533,3547,exame,blood pressure,1.0,biomedical-ner
+27980272,3548,3557,exame,increased,0.995,biomedical-ner
+27980272,3612,3622,medicamento,olmesartan,0.729,biomedical-ner
+27980272,3699,3717,achado_clinico,decreased appetite,0.982,biomedical-ner
+27980272,3759,3763,exame,five,1.0,biomedical-ner
+27980272,3764,3779,exame,bowel movements,0.753,biomedical-ner
+27980272,3814,3818,exame,soft,0.998,biomedical-ner
+27980272,3846,3857,exame,body weight,1.0,biomedical-ner
+27980272,3858,3867,exame,decreased,1.0,biomedical-ner
+27980272,3883,3887,achado_clinico,came,1.0,biomedical-ner
+27980272,3942,3952,medicamento,olmesartan,0.728,biomedical-ner
+27980272,4026,4036,exame,pulse rate,0.946,biomedical-ner
+27980272,4050,4064,exame,blood pressure,0.999,biomedical-ner
+27980272,4083,4102,exame,neurologic findings,0.833,biomedical-ner
+27980272,4110,4122,exame,no worsening,0.921,biomedical-ner
+27980272,4513,4519,exame,sodium,1.0,biomedical-ner
+27980272,4537,4546,exame,potassium,1.0,biomedical-ner
+27980272,4595,4600,exame,urine,1.0,biomedical-ner
+27980272,4649,4657,exame,increase,0.99,biomedical-ner
+27980272,4661,4676,exame,bowel movements,0.722,biomedical-ner
+27980272,4716,4723,exame,absence,0.998,biomedical-ner
+27980272,4727,4732,exame,HCO3-,0.798,biomedical-ner
+27980272,4742,4764,achado_clinico,gastrointestinal tract,0.847,biomedical-ner
+27980272,5023,5029,achado_clinico,nausea,1.0,biomedical-ner
+27980272,5034,5045,exame,body weight,1.0,biomedical-ner
+28057913,20,29,achado_clinico,presented,1.0,biomedical-ner
+28057913,54,65,achado_clinico,progressive,1.0,biomedical-ner
+28057913,66,75,achado_clinico,abdominal,1.0,biomedical-ner
+28057913,76,86,achado_clinico,distention,0.999,biomedical-ner
+28057913,91,100,achado_clinico,irregular,1.0,biomedical-ner
+28057913,101,108,achado_clinico,vaginal,1.0,biomedical-ner
+28057913,109,117,achado_clinico,bleeding,1.0,biomedical-ner
+28057913,148,156,achado_clinico,contrast,1.0,biomedical-ner
+28057913,160,167,achado_clinico,abdomen,1.0,biomedical-ner
+28057913,172,178,achado_clinico,pelvis,1.0,biomedical-ner
+28057913,191,194,achado_clinico,ill,1.0,biomedical-ner
+28057913,195,202,achado_clinico,defined,0.999,biomedical-ner
+28057913,204,213,achado_clinico,irregular,1.0,biomedical-ner
+28057913,226,239,achado_clinico,lower uterine,1.0,biomedical-ner
+28057913,240,255,achado_clinico,cervical region,0.994,biomedical-ner
+28057913,279,287,achado_clinico,multiple,1.0,biomedical-ner
+28057913,288,298,achado_clinico,peritoneal,0.75,biomedical-ner
+28057913,303,310,achado_clinico,omental,0.996,biomedical-ner
+28057913,319,327,achado_clinico,enlarged,1.0,biomedical-ner
+28057913,367,372,achado_clinico,large,1.0,biomedical-ner
+28057913,373,379,achado_clinico,volume,0.902,biomedical-ner
+28057913,492,506,achado_clinico,thrombocytosis,0.801,biomedical-ner
+28057913,576,579,exame,BUN,1.0,biomedical-ner
+28057913,584,594,exame,creatinine,0.75,biomedical-ner
+28057913,607,613,exame,normal,1.0,biomedical-ner
+28057913,622,638,exame,Hepatic function,0.826,biomedical-ner
+28057913,650,656,exame,normal,1.0,biomedical-ner
+28057913,700,707,achado_clinico,vaginal,1.0,biomedical-ner
+28057913,752,763,achado_clinico,endometrium,0.749,biomedical-ner
+28057913,772,779,achado_clinico,vaginal,1.0,biomedical-ner
+28057913,803,807,achado_clinico,high,0.999,biomedical-ner
+28057913,808,813,achado_clinico,grade,0.963,biomedical-ner
+28057913,839,843,achado_clinico,oval,0.994,biomedical-ner
+28057913,891,899,exame,positive,1.0,biomedical-ner
+28057913,966,970,achado_clinico,high,1.0,biomedical-ner
+28057913,971,976,achado_clinico,grade,0.967,biomedical-ner
+28057913,977,1004,diagnóstico,endometrial stromal sarcoma,0.912,biomedical-ner
+28057913,1031,1039,exame,negative,1.0,biomedical-ner
+28057913,1053,1063,achado_clinico,rare cells,0.988,biomedical-ner
+28057913,1064,1072,exame,positive,1.0,biomedical-ner
+28057913,1152,1170,achado_clinico,biphasic component,0.756,biomedical-ner
+28057913,1303,1311,exame,elevated,1.0,biomedical-ner
+28057913,1335,1343,achado_clinico,Contrast,1.0,biomedical-ner
+28057913,1347,1352,achado_clinico,chest,1.0,biomedical-ner
+28057913,1364,1375,achado_clinico,right-sided,0.992,biomedical-ner
+28057913,1376,1392,diagnóstico,pleural effusion,0.78,biomedical-ner
+28057913,1400,1410,achado_clinico,suspicious,1.0,biomedical-ner
+28057913,1470,1486,diagnóstico,operable disease,0.75,biomedical-ner
+28057913,1509,1518,procedimento,debulking,0.739,biomedical-ner
+28057913,1808,1811,achado_clinico,dry,0.999,biomedical-ner
+28057913,1834,1841,procedimento,surgery,1.0,biomedical-ner
+28057913,1846,1855,achado_clinico,cancelled,0.997,biomedical-ner
+28057913,1925,1933,exame,elevated,1.0,biomedical-ner
+28057913,1967,1976,exame,depressed,1.0,biomedical-ner
+28057913,2016,2025,exame,depressed,1.0,biomedical-ner
+28057913,2155,2166,medicamento,pamidronate,0.718,biomedical-ner
+28057913,2228,2237,achado_clinico,temporary,1.0,biomedical-ner
+28057913,2238,2250,procedimento,hemodialysis,0.994,biomedical-ner
+28057913,2255,2264,medicamento,denosumab,0.742,biomedical-ner
+28057913,2427,2439,medicamento,chemotherapy,1.0,biomedical-ner
+28057913,2452,2459,procedimento,surgery,0.999,biomedical-ner
+28057913,2525,2536,medicamento,carboplatin,0.788,biomedical-ner
+28057913,2610,2619,procedimento,radiation,1.0,biomedical-ner
+28057913,2744,2748,achado_clinico,died,0.998,biomedical-ner
+28057913,2754,2767,diagnóstico,complications,0.985,biomedical-ner
+28121940,106,116,achado_clinico,Stage IIIB,1.0,biomedical-ner
+28121940,118,124,achado_clinico,T4N2M0,0.701,biomedical-ner
+28121940,126,134,achado_clinico,squamous,0.745,biomedical-ner
+28121940,161,171,achado_clinico,definitive,1.0,biomedical-ner
+28121940,260,288,exame,positron emission tomography,0.889,biomedical-ner
+28121940,289,308,exame,computed tomography,0.95,biomedical-ner
+28121940,310,313,exame,PET,1.0,biomedical-ner
+28121940,338,351,exame,good response,0.964,biomedical-ner
+28121940,359,366,achado_clinico,primary,0.999,biomedical-ner
+28121940,406,425,achado_clinico,right adrenal gland,1.0,biomedical-ner
+28121940,430,441,achado_clinico,right femur,1.0,biomedical-ner
+28121940,461,471,procedimento,irradiated,0.745,biomedical-ner
+28121940,547,555,achado_clinico,multiple,0.996,biomedical-ner
+28121940,556,560,achado_clinico,bone,1.0,biomedical-ner
+28121940,565,577,achado_clinico,subcutaneous,0.991,biomedical-ner
+28121940,631,637,achado_clinico,severe,1.0,biomedical-ner
+28121940,698,709,medicamento,carboplatin,0.75,biomedical-ner
+28121940,738,744,achado_clinico,severe,1.0,biomedical-ner
+28121940,1018,1030,achado_clinico,subcutaneous,1.0,biomedical-ner
+28121940,1042,1055,achado_clinico,grew slightly,0.999,biomedical-ner
+28121940,1108,1131,achado_clinico,symptomatic improvement,0.751,biomedical-ner
+28121940,1156,1189,achado_clinico,improvement in general appearance,1.0,biomedical-ner
+28121940,1223,1227,achado_clinico,bone,1.0,biomedical-ner
+28121940,1265,1271,procedimento,oxygen,0.999,biomedical-ner
+28121940,1465,1474,medicamento,nivolumab,0.75,biomedical-ner
+28121940,1555,1575,achado_clinico,bacterial aspiration,1.0,biomedical-ner
+28121940,1576,1585,achado_clinico,pneumonia,1.0,biomedical-ner
+28121940,1590,1601,achado_clinico,passed away,0.985,biomedical-ner
+28151916,18,27,achado_clinico,presented,0.993,biomedical-ner
+28151916,48,56,achado_clinico,palpable,0.844,biomedical-ner
+28151916,57,61,achado_clinico,lump,1.0,biomedical-ner
+28151916,284,294,achado_clinico,tenderness,1.0,biomedical-ner
+28151916,339,355,achado_clinico,midline position,0.737,biomedical-ner
+28151916,420,437,achado_clinico,fistulous opening,0.755,biomedical-ner
+28151916,441,450,achado_clinico,discharge,1.0,biomedical-ner
+28151916,643,659,achado_clinico,subcutaneous fat,0.798,biomedical-ner
+28151916,829,837,achado_clinico,movement,1.0,biomedical-ner
+28151916,1053,1070,procedimento,Surgical excision,1.0,biomedical-ner
+28151916,1166,1178,achado_clinico,well-defined,0.834,biomedical-ner
+28202862,20,27,achado_clinico,visited,0.999,biomedical-ner
+28202862,114,120,achado_clinico,sudden,1.0,biomedical-ner
+28202862,174,187,diagnóstico,endometriosis,0.749,biomedical-ner
+28202862,205,216,achado_clinico,combination,1.0,biomedical-ner
+28202862,242,254,medicamento,drospirenone,0.729,biomedical-ner
+28202862,450,456,achado_clinico,sudden,1.0,biomedical-ner
+28202862,457,464,achado_clinico,dyspnea,0.749,biomedical-ner
+28202862,465,474,achado_clinico,on effort,1.0,biomedical-ner
+28202862,484,490,achado_clinico,walked,0.999,biomedical-ner
+28202862,567,573,achado_clinico,walked,0.999,biomedical-ner
+28202862,665,669,achado_clinico,legs,1.0,biomedical-ner
+28202862,675,682,achado_clinico,hanging,0.999,biomedical-ner
+28202862,798,818,diagnóstico,Deep vein thrombosis,1.0,biomedical-ner
+28202862,820,823,diagnóstico,DVT,0.759,biomedical-ner
+28202862,1076,1102,exame,right ventricular function,1.0,biomedical-ner
+28202862,1107,1113,exame,intact,1.0,biomedical-ner
+28202862,1125,1150,exame,pulmonary artery pressure,1.0,biomedical-ner
+28202862,1164,1171,achado_clinico,cardiac,0.998,biomedical-ner
+28202862,1348,1356,achado_clinico,admitted,0.998,biomedical-ner
+28202862,1394,1408,exame,blood pressure,1.0,biomedical-ner
+28202862,1433,1443,exame,heart rate,1.0,biomedical-ner
+28202862,1601,1608,achado_clinico,cardiac,1.0,biomedical-ner
+28202862,1609,1619,exame,ultrasound,1.0,biomedical-ner
+28202862,1677,1714,exame,factors related to thrombus formation,1.0,biomedical-ner
+28202862,1726,1735,exame,protein C,0.998,biomedical-ner
+28202862,1737,1746,exame,protein S,0.997,biomedical-ner
+28202862,1748,1760,exame,antithrombin,0.744,biomedical-ner
+28202862,1766,1793,exame,antiphospholipid antibodies,0.825,biomedical-ner
+28202862,1941,1947,achado_clinico,direct,1.0,biomedical-ner
+28202862,1953,1966,medicamento,anticoagulant,0.725,biomedical-ner
+28202862,2043,2060,achado_clinico,EINSTEIN-PE trial,0.989,biomedical-ner
+28202862,2182,2193,achado_clinico,followed up,0.999,biomedical-ner
+28207542,86,108,diagnóstico,pulmonary tuberculosis,1.0,biomedical-ner
+28207542,120,127,achado_clinico,routine,1.0,biomedical-ner
+28207542,161,165,procedimento,anti,0.714,biomedical-ner
+28207542,169,176,procedimento,therapy,0.818,biomedical-ner
+28207542,624,636,achado_clinico,fresh-frozen,1.0,biomedical-ner
+28207542,637,643,medicamento,plasma,0.998,biomedical-ner
+28207542,729,740,achado_clinico,transferred,1.0,biomedical-ner
+28207542,853,857,achado_clinico,mild,1.0,biomedical-ner
+28207542,858,866,achado_clinico,jaundice,0.987,biomedical-ner
+28207542,891,902,achado_clinico,tachycardia,0.728,biomedical-ner
+28207542,928,946,achado_clinico,weak breath sounds,1.0,biomedical-ner
+28207542,966,970,achado_clinico,left,0.981,biomedical-ner
+28207542,1291,1297,exame,normal,1.0,biomedical-ner
+28207542,1334,1340,exame,normal,1.0,biomedical-ner
+28207542,2063,2073,exame,urine test,1.0,biomedical-ner
+28207542,2081,2091,exame,blood cell,1.0,biomedical-ner
+28207542,2106,2115,exame,leukocyte,0.75,biomedical-ner
+28207542,2129,2136,exame,protein,1.0,biomedical-ner
+28207542,2148,2160,exame,urobilinogen,0.799,biomedical-ner
+28207542,2180,2190,exame,stool test,1.0,biomedical-ner
+28207542,2198,2201,exame,red,0.754,biomedical-ner
+28207542,2202,2212,exame,blood cell,1.0,biomedical-ner
+28207542,2220,2236,exame,white blood cell,0.998,biomedical-ner
+28207542,2244,2261,exame,occult blood test,1.0,biomedical-ner
+28207542,2269,2273,exame,SPOT,0.995,biomedical-ner
+28207542,2295,2330,achado_clinico,Real-time polymerase chain reaction,0.995,biomedical-ner
+28207542,2331,2360,exame,analysis for mycobacterium TB,1.0,biomedical-ner
+28207542,2385,2405,exame,Acid fast stain test,1.0,biomedical-ner
+28207542,2629,2640,achado_clinico,enlargement,0.945,biomedical-ner
+28207542,2669,2678,achado_clinico,Abdominal,1.0,biomedical-ner
+28207542,2679,2689,exame,ultrasound,1.0,biomedical-ner
+28207542,2715,2720,achado_clinico,fluid,1.0,biomedical-ner
+28207542,2737,2742,achado_clinico,liver,1.0,biomedical-ner
+28207542,2755,2772,exame,Serologic markers,0.806,biomedical-ner
+28207542,2778,2786,exame,negative,1.0,biomedical-ner
+28207542,2791,2796,achado_clinico,acute,1.0,biomedical-ner
+28207542,2800,2807,achado_clinico,chronic,0.98,biomedical-ner
+28207542,2830,2842,exame,direct Coomb,0.862,biomedical-ner
+28207542,2875,2891,achado_clinico,Peripheral blood,1.0,biomedical-ner
+28207542,2892,2908,exame,film and culture,1.0,biomedical-ner
+28207542,2924,2935,achado_clinico,Bone marrow,1.0,biomedical-ner
+28207542,2936,2960,exame,smear and medulloculture,0.834,biomedical-ner
+28207542,2985,3007,medicamento,antituberculosis drugs,0.837,biomedical-ner
+28207542,3173,3188,medicamento,immune globulin,0.847,biomedical-ner
+28207542,3240,3267,medicamento,polyene phosphatidylcholine,0.755,biomedical-ner
+28207542,3493,3502,achado_clinico,admission,0.999,biomedical-ner
+28207542,3548,3553,exame,risen,1.0,biomedical-ner
+28207542,3636,3645,achado_clinico,admission,0.999,biomedical-ner
+28207542,3677,3682,achado_clinico,liver,0.998,biomedical-ner
+28207542,3747,3766,exame,laboratory features,1.0,biomedical-ner
+28207542,3993,4002,achado_clinico,recovered,0.994,biomedical-ner
+28207542,4007,4011,achado_clinico,left,0.997,biomedical-ner
+28207542,4058,4070,medicamento,levofloxacin,0.796,biomedical-ner
+28207542,4087,4099,medicamento,streptomycin,0.71,biomedical-ner
+28207542,4167,4170,diagnóstico,DIC,0.996,biomedical-ner
+28207542,4252,4258,achado_clinico,follow,1.0,biomedical-ner
+28207542,4262,4267,achado_clinico,chest,1.0,biomedical-ner
+28265107,107,115,achado_clinico,referred,1.0,biomedical-ner
+28265107,132,144,achado_clinico,constipation,0.748,biomedical-ner
+28265107,172,184,exame,Bristol Type,1.0,biomedical-ner
+28265107,227,233,procedimento,manual,0.998,biomedical-ner
+28265107,300,306,achado_clinico,urgent,0.998,biomedical-ner
+28265107,421,429,medicamento,psyllium,0.996,biomedical-ner
+28265107,434,443,medicamento,bisacodyl,0.745,biomedical-ner
+28265107,484,491,achado_clinico,atrophy,0.979,biomedical-ner
+28265107,499,511,achado_clinico,puborectalis,0.749,biomedical-ner
+28265107,516,520,exame,poor,0.998,biomedical-ner
+28265107,521,528,exame,squeeze,0.934,biomedical-ner
+28265107,534,544,achado_clinico,EAS muscle,0.75,biomedical-ner
+28265107,554,573,exame,Anorectal manometry,0.75,biomedical-ner
+28265107,589,595,exame,normal,1.0,biomedical-ner
+28265107,596,612,exame,resting pressure,1.0,biomedical-ner
+28265107,621,644,achado_clinico,augmentation of squeeze,0.858,biomedical-ner
+28265107,671,679,diagnóstico,weak EAS,0.807,biomedical-ner
+28265107,713,735,achado_clinico,fixed perineal descent,1.0,biomedical-ner
+28265107,755,773,exame,inability to widen,0.973,biomedical-ner
+28265107,778,803,achado_clinico,posterior anorectal angle,0.999,biomedical-ner
+28265107,808,812,exame,poor,1.0,biomedical-ner
+28265107,813,835,exame,evacuation of contrast,0.962,biomedical-ner
+28265107,886,889,exame,ARM,0.732,biomedical-ner
+28265107,913,920,exame,type IV,1.0,biomedical-ner
+28265107,1078,1104,exame,Reflex and sensory testing,1.0,biomedical-ner
+28265107,1118,1124,exame,intact,1.0,biomedical-ner
+28265107,1125,1152,exame,rectoanal inhibitory reflex,0.835,biomedical-ner
+28265107,1157,1163,achado_clinico,rectal,0.875,biomedical-ner
+28265107,1201,1211,achado_clinico,management,1.0,biomedical-ner
+28265107,1217,1221,achado_clinico,home,1.0,biomedical-ner
+28265107,1226,1238,achado_clinico,conventional,1.0,biomedical-ner
+28265107,1239,1250,procedimento,biofeedback,0.744,biomedical-ner
+28265107,1292,1301,achado_clinico,temporary,1.0,biomedical-ner
+28265107,1364,1373,achado_clinico,permanent,1.0,biomedical-ner
+28353596,29,38,achado_clinico,presented,1.0,biomedical-ner
+28353596,39,52,achado_clinico,progressively,1.0,biomedical-ner
+28353596,63,67,achado_clinico,pain,1.0,biomedical-ner
+28353596,75,80,achado_clinico,chest,1.0,biomedical-ner
+28353596,87,91,achado_clinico,back,1.0,biomedical-ner
+28353596,97,124,achado_clinico,bilateral lower extremities,0.999,biomedical-ner
+28353596,217,237,exame,Physical examination,1.0,biomedical-ner
+28353596,242,254,exame,unremarkable,0.748,biomedical-ner
+28353596,265,269,achado_clinico,bone,0.992,biomedical-ner
+28353596,274,282,achado_clinico,muscular,0.998,biomedical-ner
+28353596,956,964,exame,elevated,0.997,biomedical-ner
+28353596,979,993,exame,C-telopeptides,0.999,biomedical-ner
+28353596,1012,1021,exame,decreased,0.999,biomedical-ner
+28353596,1022,1046,exame,carbon dioxide combining,0.998,biomedical-ner
+28353596,1080,1084,exame,high,1.0,biomedical-ner
+28353596,1095,1104,exame,increased,0.963,biomedical-ner
+28353596,1129,1138,exame,decreased,0.999,biomedical-ner
+28353596,1191,1201,achado_clinico,Persistent,1.0,biomedical-ner
+28353596,1202,1212,achado_clinico,glycosuria,0.811,biomedical-ner
+28353596,1260,1266,exame,normal,1.0,biomedical-ner
+28353596,1267,1272,exame,HbA1c,0.746,biomedical-ner
+28353596,1277,1291,exame,plasma glucose,1.0,biomedical-ner
+28353596,1305,1320,exame,laboratory test,1.0,biomedical-ner
+28353596,1339,1355,exame,thyroid function,1.0,biomedical-ner
+28353596,1362,1379,exame,serum parathyroid,0.987,biomedical-ner
+28353596,1414,1437,exame,protein electrophoresis,1.0,biomedical-ner
+28353596,1450,1456,exame,normal,1.0,biomedical-ner
+28353596,1484,1489,achado_clinico,serum,0.995,biomedical-ner
+28353596,1490,1495,achado_clinico,tumor,0.998,biomedical-ner
+28353596,1578,1608,exame,serum fibroblast growth factor,0.987,biomedical-ner
+28353596,1648,1695,exame,fluorodeoxyglucose positron emission tomography,0.905,biomedical-ner
+28353596,1696,1715,exame,computed tomography,0.999,biomedical-ner
+28353596,1737,1762,achado_clinico,technetium-99m octreotide,0.915,biomedical-ner
+28353596,1826,1832,achado_clinico,occult,1.0,biomedical-ner
+28353596,1833,1842,achado_clinico,causative,0.996,biomedical-ner
+28353596,1843,1848,achado_clinico,tumor,1.0,biomedical-ner
+28353596,2082,2093,exame,examination,1.0,biomedical-ner
+28353596,2101,2109,exame,elevated,0.999,biomedical-ner
+28353596,2119,2124,exame,serum,0.963,biomedical-ner
+28353596,2155,2163,exame,positive,1.0,biomedical-ner
+28353596,2186,2190,exame,anti,0.963,biomedical-ner
+28353596,2728,2737,achado_clinico,recovered,1.0,biomedical-ner
+28353596,2765,2769,achado_clinico,pain,1.0,biomedical-ner
+28353596,2774,2783,exame,increased,1.0,biomedical-ner
+28353596,2784,2800,exame,serum phosphorus,1.0,biomedical-ner
+28353604,185,189,achado_clinico,lung,1.0,biomedical-ner
+28353604,285,295,achado_clinico,exertional,0.769,biomedical-ner
+28353604,312,320,achado_clinico,admitted,1.0,biomedical-ner
+28353604,390,409,exame,computed tomography,1.0,biomedical-ner
+28353604,410,431,exame,pulmonary angiography,0.862,biomedical-ner
+28353604,479,485,achado_clinico,severe,1.0,biomedical-ner
+28353604,503,530,exame,pulmonary arterial pressure,0.828,biomedical-ner
+28353604,559,570,achado_clinico,right heart,1.0,biomedical-ner
+28353604,575,583,achado_clinico,enlarged,1.0,biomedical-ner
+28353604,589,604,achado_clinico,right ventricle,1.0,biomedical-ner
+28353604,672,680,diagnóstico,thrombus,0.829,biomedical-ner
+28353604,694,698,achado_clinico,lobe,0.984,biomedical-ner
+28353604,752,756,achado_clinico,lung,1.0,biomedical-ner
+28353604,1182,1189,achado_clinico,dyspnea,0.75,biomedical-ner
+28353604,1235,1246,medicamento,medications,0.999,biomedical-ner
+28353604,1304,1313,exame,decreased,0.998,biomedical-ner
+28353604,1338,1362,achado_clinico,other symptoms and signs,1.0,biomedical-ner
+28353604,1363,1388,exame,failed to further improve,1.0,biomedical-ner
+28353604,1408,1419,medicamento,medications,0.999,biomedical-ner
+28353604,1452,1456,achado_clinico,went,1.0,biomedical-ner
+28353604,1853,1857,achado_clinico,lung,1.0,biomedical-ner
+28353604,2165,2172,achado_clinico,dyspnea,0.75,biomedical-ner
+28353604,2275,2282,achado_clinico,visited,1.0,biomedical-ner
+28353604,2578,2584,achado_clinico,severe,1.0,biomedical-ner
+28353604,2585,2594,exame,reduction,0.999,biomedical-ner
+28353604,2628,2633,achado_clinico,lungs,1.0,biomedical-ner
+28353604,2638,2653,exame,carbon monoxide,0.996,biomedical-ner
+28353604,2668,2674,achado_clinico,minute,1.0,biomedical-ner
+28353604,2675,2684,exame,walk test,1.0,biomedical-ner
+28353604,2847,2858,achado_clinico,enlargement,1.0,biomedical-ner
+28353604,2891,2902,achado_clinico,right heart,1.0,biomedical-ner
+28353604,2982,3007,exame,Acute vasodilator testing,1.0,biomedical-ner
+28353604,3022,3042,exame,Coronary angiography,0.75,biomedical-ner
+28353604,3070,3091,exame,pulmonary ventilation,0.875,biomedical-ner
+28353604,3092,3101,exame,perfusion,0.994,biomedical-ner
+28353604,3110,3114,achado_clinico,lung,1.0,biomedical-ner
+28353604,3172,3194,exame,Bronchoalveolar lavage,0.916,biomedical-ner
+28353604,3205,3213,exame,elevated,0.999,biomedical-ner
+28353604,3234,3263,achado_clinico,hemosiderin-laden macrophages,0.936,biomedical-ner
+28353604,3273,3284,exame,Golde score,0.75,biomedical-ner
+28353604,3293,3299,exame,normal,0.981,biomedical-ner
+28353604,3813,3828,exame,monitor D-Dimer,1.0,biomedical-ner
+28353604,4000,4006,achado_clinico,rushed,1.0,biomedical-ner
+28353604,4264,4267,achado_clinico,ill,0.981,biomedical-ner
+28353604,4338,4344,achado_clinico,severe,1.0,biomedical-ner
+28353604,4385,4389,achado_clinico,life,0.991,biomedical-ner
+28353604,4416,4420,achado_clinico,lung,1.0,biomedical-ner
+28353604,4492,4501,achado_clinico,bilateral,1.0,biomedical-ner
+28353604,4502,4512,achado_clinico,sequential,1.0,biomedical-ner
+28353604,4523,4527,achado_clinico,lung,1.0,biomedical-ner
+28353604,4556,4606,procedimento,veno-arterial extra-corporeal membrane oxygenation,0.937,biomedical-ner
+28353604,4608,4611,procedimento,VA-,0.752,biomedical-ner
+28353604,4611,4615,procedimento,ECMO,0.825,biomedical-ner
+28353604,4763,4772,achado_clinico,pulmonary,0.918,biomedical-ner
+28353604,4795,4804,achado_clinico,pulmonary,1.0,biomedical-ner
+28353604,4911,4915,achado_clinico,well,1.0,biomedical-ner
+28353604,4963,4967,achado_clinico,lung,1.0,biomedical-ner
+28353604,5055,5063,achado_clinico,enlarged,1.0,biomedical-ner
+28353604,5064,5079,achado_clinico,right ventricle,0.998,biomedical-ner
+28383413,38,46,achado_clinico,admitted,1.0,biomedical-ner
+28383413,82,93,achado_clinico,progressive,1.0,biomedical-ner
+28383413,163,171,diagnóstico,cataract,0.98,biomedical-ner
+28383413,198,204,exame,relief,0.925,biomedical-ner
+28383413,236,244,achado_clinico,symptoms,0.999,biomedical-ner
+28383413,297,305,achado_clinico,left eye,1.0,biomedical-ner
+28383413,312,319,achado_clinico,tearing,1.0,biomedical-ner
+28383413,324,333,exame,increased,0.987,biomedical-ner
+28383413,354,373,exame,computed tomography,1.0,biomedical-ner
+28383413,391,396,achado_clinico,brain,1.0,biomedical-ner
+28383413,424,437,achado_clinico,sellar region,0.908,biomedical-ner
+28383413,523,532,achado_clinico,left heel,1.0,biomedical-ner
+28383413,593,601,achado_clinico,recurred,0.938,biomedical-ner
+28383413,611,634,achado_clinico,nearby the primary site,0.997,biomedical-ner
+28383413,897,905,achado_clinico,Enlarged,1.0,biomedical-ner
+28383413,906,917,achado_clinico,lymph nodes,0.833,biomedical-ner
+28383413,939,944,achado_clinico,right,0.967,biomedical-ner
+28383413,1058,1078,exame,intraocular pressure,0.833,biomedical-ner
+28383413,1230,1239,achado_clinico,both eyes,1.0,biomedical-ner
+28383413,1244,1257,diagnóstico,optic atrophy,1.0,biomedical-ner
+28383413,1265,1269,achado_clinico,left,0.975,biomedical-ner
+28383413,1275,1287,exame,Light reflex,1.0,biomedical-ner
+28383413,1292,1304,exame,eye movement,1.0,biomedical-ner
+28383413,1308,1317,achado_clinico,both eyes,1.0,biomedical-ner
+28383413,1347,1352,achado_clinico,brain,1.0,biomedical-ner
+28383413,1378,1383,achado_clinico,chest,1.0,biomedical-ner
+28383413,1415,1425,exame,ultrasound,1.0,biomedical-ner
+28383413,1445,1452,achado_clinico,abdomen,1.0,biomedical-ner
+28383413,1460,1474,achado_clinico,hepatic portal,0.829,biomedical-ner
+28383413,1479,1494,achado_clinico,retroperitoneal,0.733,biomedical-ner
+28383413,1516,1524,achado_clinico,enlarged,1.0,biomedical-ner
+28383413,1530,1534,achado_clinico,lobe,0.761,biomedical-ner
+28383413,1538,1547,achado_clinico,the liver,0.995,biomedical-ner
+28383413,1553,1564,achado_clinico,substantial,0.997,biomedical-ner
+28383413,1586,1596,exame,Ultrasound,1.0,biomedical-ner
+28383413,1612,1621,achado_clinico,bilateral,1.0,biomedical-ner
+28383413,1622,1642,achado_clinico,inguinal lymph nodes,0.888,biomedical-ner
+28383413,1663,1666,achado_clinico,low,0.99,biomedical-ner
+28383413,1748,1752,achado_clinico,echo,0.953,biomedical-ner
+28383413,1805,1818,achado_clinico,sellar region,0.999,biomedical-ner
+28383413,1886,1902,achado_clinico,obscure boundary,0.998,biomedical-ner
+28383413,1933,1940,achado_clinico,average,1.0,biomedical-ner
+28383413,2115,2125,achado_clinico,isointense,0.752,biomedical-ner
+28383413,2129,2147,exame,T1-weighted images,0.875,biomedical-ner
+28383413,2160,2178,exame,T2-weighted images,0.875,biomedical-ner
+28383413,2193,2204,achado_clinico,homogeneous,1.0,biomedical-ner
+28383413,2205,2216,achado_clinico,enhancement,1.0,biomedical-ner
+28383413,2254,2269,achado_clinico,dural tail sign,0.799,biomedical-ner
+28383413,2315,2335,achado_clinico,hyperintense signals,0.833,biomedical-ner
+28383413,2339,2344,exame,T1-WI,0.833,biomedical-ner
+28383413,2349,2368,achado_clinico,hypointense signals,0.875,biomedical-ner
+28383413,2411,2415,exame,seen,0.964,biomedical-ner
+28383413,2466,2479,achado_clinico,left internal,0.931,biomedical-ner
+28383413,2521,2525,achado_clinico,left,0.998,biomedical-ner
+28383413,2539,2554,achado_clinico,Pituitary stalk,0.831,biomedical-ner
+28383413,2562,2569,achado_clinico,shorter,1.0,biomedical-ner
+28383413,2577,2582,achado_clinico,right,1.0,biomedical-ner
+28383413,2967,2972,achado_clinico,giant,0.957,biomedical-ner
+28383413,3009,3035,achado_clinico,transnasal transsphenoidal,0.707,biomedical-ner
+28383413,3036,3043,procedimento,surgery,0.997,biomedical-ner
+28383413,3137,3141,exame,seen,0.933,biomedical-ner
+28383413,3229,3249,achado_clinico,bone in sellar floor,1.0,biomedical-ner
+28383413,3254,3274,achado_clinico,left side parasellar,1.0,biomedical-ner
+28383413,3312,3318,exame,normal,0.999,biomedical-ner
+28383413,3340,3344,exame,seen,1.0,biomedical-ner
+28383413,3427,3454,achado_clinico,extremely rich blood supply,1.0,biomedical-ner
+28383413,3602,3628,exame,frozen-section examination,1.0,biomedical-ner
+28383413,3796,3807,exame,cell nuclei,1.0,biomedical-ner
+28383413,3886,3901,exame,nuclear fission,1.0,biomedical-ner
+28383413,4150,4160,exame,Ki67 index,0.833,biomedical-ner
+28383413,4182,4188,exame,higher,1.0,biomedical-ner
+28383413,4408,4414,exame,relief,0.999,biomedical-ner
+28383413,4419,4423,exame,seen,0.998,biomedical-ner
+28383413,4427,4439,exame,visual field,1.0,biomedical-ner
+28383413,4512,4518,exame,normal,1.0,biomedical-ner
+28383413,4524,4543,medicamento,hormone replacement,1.0,biomedical-ner
+28383413,4571,4576,achado_clinico,liver,0.965,biomedical-ner
+28383413,4577,4584,achado_clinico,lesions,1.0,biomedical-ner
+28383413,4669,4690,procedimento,surgical intervention,1.0,biomedical-ner
+28383413,4719,4729,achado_clinico,discharged,1.0,biomedical-ner
+28383413,4768,4775,diagnóstico,disease,0.984,biomedical-ner
+28383413,4865,4881,achado_clinico,metastatic sites,0.75,biomedical-ner
+28383413,4889,4893,achado_clinico,skin,0.999,biomedical-ner
+28383413,4944,4954,achado_clinico,left groin,0.957,biomedical-ner
+28383413,5002,5008,achado_clinico,follow,1.0,biomedical-ner
+28383413,5114,5120,achado_clinico,follow,0.78,biomedical-ner
+28383413,5199,5206,achado_clinico,sensory,0.999,biomedical-ner
+28383413,5236,5250,achado_clinico,could not move,0.959,biomedical-ner
+28383413,5285,5293,achado_clinico,impaired,0.918,biomedical-ner
+28383413,5355,5362,achado_clinico,nursing,0.961,biomedical-ner
+28559815,40,49,achado_clinico,presented,1.0,biomedical-ner
+28559815,84,102,achado_clinico,intensely pruritic,0.798,biomedical-ner
+28559815,103,114,achado_clinico,generalized,1.0,biomedical-ner
+28559815,136,144,achado_clinico,delivery,0.999,biomedical-ner
+28559815,184,189,achado_clinico,itchy,1.0,biomedical-ner
+28559815,190,194,achado_clinico,rash,1.0,biomedical-ner
+28559815,296,300,achado_clinico,rash,1.0,biomedical-ner
+28559815,368,376,achado_clinico,eruption,1.0,biomedical-ner
+28559815,381,401,achado_clinico,progressively spread,1.0,biomedical-ner
+28559815,422,426,achado_clinico,legs,1.0,biomedical-ner
+28559815,435,442,achado_clinico,itching,1.0,biomedical-ner
+28559815,477,492,procedimento,prenatal course,0.811,biomedical-ner
+28559815,513,525,exame,gained 13 kg,1.0,biomedical-ner
+28559815,583,590,achado_clinico,healthy,0.963,biomedical-ner
+28559815,608,617,achado_clinico,delivered,1.0,biomedical-ner
+28559815,621,638,procedimento,caesarean section,0.75,biomedical-ner
+28559815,878,892,exame,blood pressure,1.0,biomedical-ner
+28559815,905,928,exame,Examination of the skin,1.0,biomedical-ner
+28559815,938,950,achado_clinico,erythematous,0.752,biomedical-ner
+28559815,963,973,achado_clinico,urticarial,0.895,biomedical-ner
+28559815,974,981,achado_clinico,plaques,1.0,biomedical-ner
+28559815,996,1012,achado_clinico,abdominal striae,0.918,biomedical-ner
+28559815,1348,1359,medicamento,medications,0.999,biomedical-ner
+28559815,1390,1401,medicamento,medications,0.999,biomedical-ner
+28559815,1453,1462,procedimento,injection,0.977,biomedical-ner
+28559815,1528,1533,procedimento,drawn,0.999,biomedical-ner
+28559815,1578,1587,procedimento,injection,0.997,biomedical-ner

@@ -1,0 +1,19 @@
+=== FINAL RE ORACLE — REPORTS ===
+
+Cases: 33
+Reviewed directed pairs: 94
+Frozen threshold: 0.20
+
+Positive relations — micro:
+P=0.083
+R=0.031
+F1=0.045
+
+Positive relations — macro:
+P=0.067
+R=0.020
+F1=0.030
+
+Accuracy including NONE=0.596
+Micro-F1 95% CI=[0.000, 0.148]
+Macro-F1 95% CI=[0.000, 0.118]

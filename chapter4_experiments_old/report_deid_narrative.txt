@@ -1,0 +1,9 @@
+Cardio-Oncology Follow-Up Narrative
+
+John Smith, a 67-year-old patient, was reviewed by Dr. Kevin O'Brien on 15/08/2026 at Porto Central Hospital in Porto. The consultation was scheduled after the oncology team identified a reduction in left ventricular ejection fraction during treatment with doxorubicin.
+
+During the appointment, Dr. Kevin O'Brien confirmed that John Smith had developed mild left ventricular systolic dysfunction. His previous medical history included hypertension, type 2 diabetes mellitus, and dyslipidaemia. The patient reported progressive fatigue and exertional dyspnoea after the fourth chemotherapy cycle.
+
+The hospital record was associated with MRN 45871234. For follow-up purposes, John Smith was contacted at 617-555-1234 and by email at john.smith@example.com. A new cardiac magnetic resonance examination was scheduled for 22/09/2026 at Porto Central Hospital.
+
+The patient was advised to continue carvedilol and enalapril. Dr. Kevin O'Brien requested repeat measurement of troponin I and NT-proBNP before the next oncology treatment. John Smith will return to Porto Central Hospital for reassessment after completion of the cardiac examination.

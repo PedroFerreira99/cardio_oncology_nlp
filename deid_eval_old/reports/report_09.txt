@@ -1,0 +1,29 @@
+PROGRESS NOTE
+Duke University Hospital
+Location: Chicago, IL
+Date: 03/01/2024
+
+Patient Identification: Patricia Rodriguez, DOB 04/09/1974, MRN DUH-2024-9835
+Age: 28    Occupation: construction worker
+Emergency Contact Phone: (597) 281-8908
+
+Attending: Dr. James Nakashima
+Oncology Attending: Dr. Andrew Patel
+
+SUBJECTIVE
+
+Patricia Rodriguez is a 28-year-old construction worker on cycle 3 of ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for Hodgkin lymphoma. Reports increasing dyspnea over the past week and one episode of near-syncope yesterday evening.
+
+OBJECTIVE
+
+Vital signs stable. Cardiac auscultation reveals a soft S3 gallop. Echocardiogram performed today, 11/16/2024, demonstrates a follow-up LVEF of 48%, a decrease from the baseline of a preserved baseline LVEF of 58% obtained prior to initiation of chemotherapy in 05/03/2024.
+
+ASSESSMENT
+
+Cancer therapy-related cardiac dysfunction, meeting criteria per the 2014 imaging consensus. Discussed with Dr. Andrew Patel at Duke University Hospital.
+
+PLAN
+
+Initiate low-dose carvedilol and lisinopril. Cardio-oncology follow-up on March 17, 2025. Patient's home contact remains (597) 281-8908.
+
+Dr. James Nakashima

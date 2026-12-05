@@ -1,0 +1,26 @@
+FINAL SEMANTIC NORMALISATION EVALUATION
+
+Total cases: 100
+Positive in-scope cases: 75
+Negative/unmapped cases: 25
+
+Positive coverage: 1.000
+Mapping accuracy among mapped positives: 1.000
+End-to-end positive accuracy: 1.000
+
+Correct rejection rate: 1.000
+False mapping rate: 0.000
+
+EXACT
+N=41
+Coverage=1.000
+Accuracy=1.000
+
+PARTIAL
+N=34
+Coverage=1.000
+Accuracy=1.000
+
+UNMAPPED
+N=25
+Correct rejection=1.000

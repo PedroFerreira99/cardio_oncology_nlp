@@ -1,0 +1,32 @@
+report_id,start,end,label,PHI category,text
+report_01,27,35,AGE,Age,71 years
+report_01,203,235,HOSP,Hospital,Cambridge Cardio-Oncology Centre
+report_01,561,593,HOSP,Hospital,Cambridge Cardio-Oncology Centre
+report_02,27,35,AGE,Age,64 years
+report_03,27,35,AGE,Age,59 years
+report_04,29,37,AGE,Age,52 years
+report_05,28,36,AGE,Age,47 years
+report_05,211,236,HOSP,Hospital,Texas Heart Oncology Unit
+report_05,525,550,HOSP,Hospital,Texas Heart Oncology Unit
+report_06,26,34,AGE,Age,68 years
+report_07,27,35,AGE,Age,43 years
+report_08,27,35,AGE,Age,56 years
+report_09,28,36,AGE,Age,62 years
+report_10,28,36,AGE,Age,50 years
+report_10,201,229,HOSP,Hospital,Silver State Oncology Centre
+report_10,497,525,HOSP,Hospital,Silver State Oncology Centre
+report_11,28,36,AGE,Age,45 years
+report_12,30,38,AGE,Age,73 years
+report_12,210,240,HOSP,Hospital,Arizona Cardio-Oncology Clinic
+report_12,533,563,HOSP,Hospital,Arizona Cardio-Oncology Clinic
+report_13,29,37,AGE,Age,58 years
+report_13,527,561,HOSP,Hospital,Peachtree Cancer Cardiology Centre
+report_14,28,36,AGE,Age,40 years
+report_15,29,37,AGE,Age,66 years
+report_16,27,35,AGE,Age,61 years
+report_17,27,35,AGE,Age,49 years
+report_17,209,245,HOSP,Hospital,Orange County Cardio-Oncology Centre
+report_17,554,590,HOSP,Hospital,Orange County Cardio-Oncology Centre
+report_18,26,34,AGE,Age,57 years
+report_19,27,35,AGE,Age,54 years
+report_20,27,35,AGE,Age,70 years

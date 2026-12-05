@@ -1,0 +1,27 @@
+=== MACCROBAT RE VALIDATION — SEMANTIC PROMPTS ===
+
+Validation documents: 30
+Threshold: 0.4
+top_k: 1
+Same-sentence gold relations: 2035
+Predicted relations: 66
+
+PRIMARY — SAME-SENTENCE, DIRECTIONAL
+P=0.000 R=0.000 F1=0.000 (TP=0 FP=66 FN=2035)
+Macro P=0.000 R=0.000 F1=0.000
+
+SECONDARY — IDENTICAL AS SYMMETRIC
+P=0.000 R=0.000 F1=0.000
+
+PER RELATION
+MODIFY          N=1640  Pred=0     P=0.000 R=0.000 F1=0.000 (TP=0 FP=0 FN=1640)
+BEFORE          N=90    Pred=1     P=0.000 R=0.000 F1=0.000 (TP=0 FP=1 FN=90)
+AFTER           N=33    Pred=1     P=0.000 R=0.000 F1=0.000 (TP=0 FP=1 FN=33)
+CAUSE           N=17    Pred=64    P=0.000 R=0.000 F1=0.000 (TP=0 FP=64 FN=17)
+IDENTICAL       N=52    Pred=0     P=0.000 R=0.000 F1=0.000 (TP=0 FP=0 FN=52)
+SUB_PROCEDURE   N=203   Pred=0     P=0.000 R=0.000 F1=0.000 (TP=0 FP=0 FN=203)
+
+RAW GLiREL LABEL COUNTS
+causes: 64
+occurs after: 1
+occurs before: 1

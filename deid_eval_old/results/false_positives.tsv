@@ -1,0 +1,188 @@
+report	predicted_label	text	source
+report_01	NAME	Dr. Andrew Patel	regex
+report_01	HOSP	CSMC	roberta
+report_02	NAME	Dr. Lisa Bergstrom at Cleveland Clinic documented	regex
+report_02	NAME	Dr. Lisa Bergstrom
+Date	regex
+report_02	NAME	Daniel Okonkwo
+Age	regex
+report_02	PATIENT	KevinO'Brien	roberta
+report_02	STAFF	Okonkwo	roberta
+report_02	STAFF	Daniel	roberta
+report_02	ID	Age:	roberta
+report_02	ID	66
+	roberta
+report_03	NAME	Dr. Marcus Williams for cardiac monitoring during treatment of Ewing sarcoma	regex
+report_03	NAME	Dr. Marcus Williams	regex
+report_03	NAME	Nancy Delacroix	regex
+report_03	STAFF	Delacroix	roberta
+report_03	STAFF	Nancy	roberta
+report_03	HOSP	DU	roberta
+report_04	NAME	Dr. Thomas McKenzie
+
+SUBJECTIVE
+
+Karen Petrov is	regex
+report_04	NAME	Dr. Benjamin Ross
+Oncology Attending	regex
+report_04	NAME	Dr. Thomas McKenzie at Cedars	regex
+report_04	ID	Patient Identification	regex
+report_04	NAME	Dr. Benjamin Ross	regex
+report_04	PHONE	24-7232	roberta
+report_04	HOSP	CSMC	roberta
+report_04	DATE	2014	roberta
+report_05	NAME	Dr. Thomas McKenzie
+Consulting Cardiologist	regex
+report_05	NAME	Dr. Lisa Bergstrom
+Date of Assessment	regex
+report_05	NAME	Dr. Lisa Bergstrom was unremarkable	regex
+report_05	NAME	Dr. Lisa Bergstrom	regex
+report_05	NAME	Dr. Lisa Bergstrom	regex
+report_05	NAME	Nancy Delacroix	regex
+report_05	PATIENT	Bergstrom	roberta
+report_05	STAFF	Signed,	roberta
+report_05	PATIENT	Nancy	roberta
+report_05	ID	Age:	roberta
+report_05	ID	78
+	roberta
+report_06	NAME	Dr. Priya Iyer	regex
+report_06	HOSP	MGH	roberta
+report_07	NAME	Dr. Rachel Goldman has been notified of these recommendations by phone at	regex
+report_07	NAME	Dr. Thomas McKenzie at Memorial Sloan Kettering documented	regex
+report_07	NAME	Dr. Rachel Goldman
+Performed by	regex
+report_07	NAME	Dr. Thomas McKenzie
+Date	regex
+report_07	NAME	Jennifer Martinez
+Age	regex
+report_07	PATIENT	RachelGoldman	roberta
+report_07	STAFF	Jennifer	roberta
+report_07	STAFF	Martinez	roberta
+report_07	ID	Age:	roberta
+report_07	ID	79
+	roberta
+report_08	NAME	Dr. Marcus Williams for cardiac monitoring during treatment of multiple myeloma	regex
+report_08	NAME	Dr. Marcus Williams	regex
+report_08	NAME	Dr. Andrew Patel	regex
+report_08	NAME	Daniel Okonkwo	regex
+report_08	STAFF	Okonkwo	roberta
+report_08	STAFF	Daniel	roberta
+report_08	HOSP	DU	roberta
+report_09	NAME	Dr. Andrew Patel
+
+SUBJECTIVE
+
+Patricia Rodriguez is	regex
+report_09	NAME	Dr. Andrew Patel at Duke University Hospital	regex
+report_09	NAME	Dr. James Nakashima
+Oncology Attending	regex
+report_09	ID	Patient Identification	regex
+report_09	NAME	Dr. James Nakashima	regex
+report_09	DATE	2014	roberta
+report_09	HOSP	DUH	roberta
+report_10	NAME	Dr. Thomas McKenzie
+Consulting Cardiologist	regex
+report_10	NAME	Margaret Zhao	regex
+report_10	STAFF	Signed,	roberta
+report_10	PATIENT	Zhao	roberta
+report_10	ID	Age:	roberta
+report_10	ID	82
+	roberta
+report_11	NAME	Dr. Sarah Mitchell
+
+HISTORY OF PRESENT ILLNESS
+
+Susan Cohen	regex
+report_11	NAME	Dr. James Nakashima	regex
+report_11	NAME	Dr. Sarah Mitchell	regex
+report_12	NAME	Dr. James Nakashima has been notified of these recommendations by phone at	regex
+report_12	NAME	Dr. Rachel Goldman at Mayo Clinic Rochester documented	regex
+report_12	NAME	Dr. James Nakashima
+Performed by	regex
+report_12	NAME	Dr. Rachel Goldman
+Date	regex
+report_12	NAME	Charles Silva
+Age	regex
+report_12	PATIENT	JamesNakashima	roberta
+report_12	STAFF	Charles	roberta
+report_12	STAFF	Silva
+	roberta
+report_12	ID	Age:	roberta
+report_12	ID	38
+	roberta
+report_13	NAME	Dr. Emily Zhang for cardiac monitoring during treatment of mantle cell lymphoma	regex
+report_13	NAME	Dr. Rachel Goldman	regex
+report_13	NAME	Nancy Delacroix	regex
+report_13	NAME	Dr. Emily Zhang	regex
+report_13	STAFF	Delacroix	roberta
+report_13	STAFF	Nancy	roberta
+report_13	ID	NY	roberta
+report_14	NAME	Dr. Marcus Williams at Massachusetts General Hospital	regex
+report_14	NAME	Dr. Marcus Williams
+
+SUBJECTIVE
+
+Daniel Okonkwo is	regex
+report_14	ID	Patient Identification	regex
+report_14	ID	Age:	roberta
+report_14	DATE	2014	roberta
+report_14	HOSP	MGH	roberta
+report_15	NAME	Dr. Priya Iyer
+Consulting Cardiologist	regex
+report_15	NAME	Dr. Emily Zhang
+Date of Assessment	regex
+report_15	NAME	Dr. Emily Zhang was unremarkable	regex
+report_15	NAME	Dr. Emily Zhang	regex
+report_15	NAME	Dr. Emily Zhang	regex
+report_15	NAME	Linda Chen	regex
+report_15	STAFF	Signed,	roberta
+report_15	PATIENT	Zhang	roberta
+report_15	PATIENT	Chen	roberta
+report_15	HOSP	CSMC	roberta
+report_15	ID	Age:	roberta
+report_15	ID	76
+	roberta
+report_15	DATE	20	roberta
+report_16	NAME	Dr. Lisa Bergstrom
+
+HISTORY OF PRESENT ILLNESS
+
+Susan Cohen	regex
+report_16	NAME	Dr. Thomas McKenzie	regex
+report_16	NAME	Dr. Lisa Bergstrom	regex
+report_17	NAME	Dr. Lisa Bergstrom at Johns Hopkins Hospital documented	regex
+report_17	NAME	Dr. Lisa Bergstrom
+Date	regex
+report_17	NAME	Nancy Delacroix
+Age	regex
+report_17	PATIENT	KevinO'Brien	roberta
+report_17	STAFF	Delacroix	roberta
+report_17	STAFF	Nancy	roberta
+report_17	ID	Age:	roberta
+report_17	ID	68
+	roberta
+report_18	NAME	Dr. Lisa Bergstrom for cardiac monitoring during treatment of osteosarcoma	regex
+report_18	NAME	Dr. Lisa Bergstrom	regex
+report_18	NAME	Dr. Andrew Patel	regex
+report_18	NAME	Thomas Reeves	regex
+report_18	STAFF	Thomas	roberta
+report_18	STAFF	Reeves	roberta
+report_19	NAME	Dr. Andrew Patel
+
+SUBJECTIVE
+
+Jennifer Martinez is	regex
+report_19	NAME	Dr. Andrew Patel at Mayo Clinic Rochester	regex
+report_19	ID	Patient Identification	regex
+report_19	DATE	2014	roberta
+report_20	NAME	Dr. Lisa Bergstrom
+Consulting Cardiologist	regex
+report_20	NAME	Dr. James Nakashima
+Date of Assessment	regex
+report_20	NAME	Dr. James Nakashima was unremarkable	regex
+report_20	NAME	Dr. James Nakashima	regex
+report_20	NAME	Dr. James Nakashima	regex
+report_20	NAME	Linda Chen	regex
+report_20	STAFF	Signed,	roberta
+report_20	PATIENT	Chen	roberta
+report_20	ID	Age:	roberta

@@ -1,0 +1,87 @@
+{
+  "n_reports": 20,
+  "gold_total": 400,
+  "micro": {
+    "precision": 0.7137,
+    "recall": 0.8475,
+    "f1": 0.7749,
+    "tp": 339,
+    "fp": 136,
+    "fn": 61
+  },
+  "per_category": {
+    "AGE": {
+      "recall": 0.9,
+      "tp": 36,
+      "fn": 4
+    },
+    "DATE": {
+      "recall": 1.0,
+      "tp": 96,
+      "fn": 0
+    },
+    "DOCTOR": {
+      "recall": 0.8947,
+      "tp": 68,
+      "fn": 8
+    },
+    "HOSPITAL": {
+      "recall": 1.0,
+      "tp": 44,
+      "fn": 0
+    },
+    "ID": {
+      "recall": 0.7,
+      "tp": 14,
+      "fn": 6
+    },
+    "LOCATION": {
+      "recall": 0.85,
+      "tp": 17,
+      "fn": 3
+    },
+    "PATIENT": {
+      "recall": 0.7778,
+      "tp": 28,
+      "fn": 8
+    },
+    "PHONE": {
+      "recall": 1.0,
+      "tp": 36,
+      "fn": 0
+    },
+    "PROFESSION": {
+      "recall": 0.0,
+      "tp": 0,
+      "fn": 32
+    }
+  },
+  "gold_to_system_label_mapping": {
+    "PATIENT": [
+      "PATIENT"
+    ],
+    "DOCTOR": [
+      "STAFF"
+    ],
+    "HOSPITAL": [
+      "HOSP"
+    ],
+    "LOCATION": [
+      "LOC"
+    ],
+    "PROFESSION": [],
+    "DATE": [
+      "DATE"
+    ],
+    "AGE": [
+      "AGE"
+    ],
+    "ID": [
+      "ID"
+    ],
+    "PHONE": [
+      "CONTACT",
+      "PHONE"
+    ]
+  }
+}

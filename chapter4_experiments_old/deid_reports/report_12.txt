@@ -1,0 +1,11 @@
+Patient: George Mitchell
+Age: 73 years
+Record: MRN 35681924
+Telephone: 602-555-7416
+Email: george.mitchell@example.org
+
+On 03/12/2026, George Mitchell, a aged 73 patient, was reviewed by Nurse Claire Rogers at Arizona Cardio-Oncology Clinic in Phoenix.
+
+The patient underwent CAR-T-cell therapy for relapsed lymphoma. During admission, transient hypotension and sinus tachycardia occurred in association with cytokine release syndrome. Ventricular function remained preserved.
+
+A follow-up appointment was arranged for 07/01/2027 at Arizona Cardio-Oncology Clinic.

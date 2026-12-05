@@ -1,0 +1,26 @@
+FINAL HELD-OUT SEMANTIC NORMALISATION EVALUATION
+
+Total cases: 50
+Positive semantic cases: 35
+Negative/unmapped cases: 15
+
+Positive coverage: 0.800
+Mapping accuracy among mapped positives: 0.929
+End-to-end positive accuracy: 0.743
+
+Correct rejection rate: 1.000
+False mapping rate: 0.000
+
+SUPPORTED_VARIANT
+N=25
+Coverage=1.000
+End-to-end accuracy=1.000
+
+UNSEEN_ALIAS
+N=10
+Coverage=0.300
+End-to-end accuracy=0.100
+
+NEGATIVE
+N=15
+Correct rejection=1.000

@@ -1,0 +1,6 @@
+entity_type,internal_type,reference
+Diagnosis,diagnóstico,168
+Medication,medicamento,141
+Procedure,procedimento,143
+Examination,exame,1004
+Clinical finding,achado_clinico,1474

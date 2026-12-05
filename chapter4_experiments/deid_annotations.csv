@@ -1,0 +1,261 @@
+report_id,start,end,label,text
+report_01,9,21,PATIENT,Alice Morgan
+report_01,27,35,AGE,71 years
+report_01,44,56,ID,MRN 60421873
+report_01,68,80,PHONE,617-555-9041
+report_01,88,112,EMAIL,alice.morgan@example.org
+report_01,117,127,DATE,14/01/2026
+report_01,129,141,PATIENT,Alice Morgan
+report_01,145,156,AGE,71-year-old
+report_01,182,199,STAFF,Dr. Nathan Brooks
+report_01,203,235,HOSP,Cambridge Cardio-Oncology Centre
+report_01,239,248,LOC,Cambridge
+report_01,547,557,DATE,11/02/2026
+report_01,561,593,HOSP,Cambridge Cardio-Oncology Centre
+report_02,9,21,PATIENT,Peter Lawson
+report_02,27,35,AGE,64 years
+report_02,44,61,ID,Patient ID Z84K21
+report_02,73,85,PHONE,212-555-6304
+report_02,93,117,EMAIL,peter.lawson@example.org
+report_02,122,132,DATE,26/02/2026
+report_02,134,146,PATIENT,Peter Lawson
+report_02,150,157,AGE,aged 64
+report_02,183,202,STAFF,Prof. Amelia Foster
+report_02,206,235,HOSP,Hudson Cancer Heart Institute
+report_02,239,247,LOC,New York
+report_02,521,531,DATE,19/03/2026
+report_02,535,564,HOSP,Hudson Cancer Heart Institute
+report_03,9,21,PATIENT,Helen Parker
+report_03,27,35,AGE,59 years
+report_03,44,56,ID,MRN 73194520
+report_03,68,80,PHONE,305-555-4826
+report_03,88,112,EMAIL,helen.parker@example.org
+report_03,117,127,DATE,09/03/2026
+report_03,129,141,PATIENT,Helen Parker
+report_03,145,156,AGE,59-year-old
+report_03,182,200,STAFF,Dr. Marcus Bennett
+report_03,204,229,HOSP,Bayside Oncology Hospital
+report_03,233,238,LOC,Miami
+report_03,515,525,DATE,06/04/2026
+report_03,529,554,HOSP,Bayside Oncology Hospital
+report_04,9,23,PATIENT,Edward Collins
+report_04,29,37,AGE,52 years
+report_04,46,58,ID,MRN 84531762
+report_04,70,82,PHONE,206-555-1743
+report_04,90,116,EMAIL,edward.collins@example.org
+report_04,121,131,DATE,21/04/2026
+report_04,133,147,PATIENT,Edward Collins
+report_04,151,158,AGE,aged 52
+report_04,184,204,STAFF,Dr. Chloe Richardson
+report_04,208,242,HOSP,Northwest Cancer Cardiology Centre
+report_04,246,253,LOC,Seattle
+report_04,506,516,DATE,18/05/2026
+report_04,520,554,HOSP,Northwest Cancer Cardiology Centre
+report_05,9,22,PATIENT,Rachel Turner
+report_05,28,36,AGE,47 years
+report_05,45,62,ID,Patient ID M36Q92
+report_05,74,86,PHONE,713-555-8250
+report_05,94,119,EMAIL,rachel.turner@example.org
+report_05,124,134,DATE,05/05/2026
+report_05,136,149,PATIENT,Rachel Turner
+report_05,153,164,AGE,47-year-old
+report_05,190,207,STAFF,Nurse Megan Price
+report_05,211,236,HOSP,Texas Heart Oncology Unit
+report_05,240,247,LOC,Houston
+report_05,511,521,DATE,02/06/2026
+report_05,525,550,HOSP,Texas Heart Oncology Unit
+report_06,9,20,PATIENT,Thomas Reed
+report_06,26,34,AGE,68 years
+report_06,43,55,ID,MRN 21876345
+report_06,67,79,PHONE,312-555-7018
+report_06,87,110,EMAIL,thomas.reed@example.org
+report_06,115,125,DATE,17/06/2026
+report_06,127,138,PATIENT,Thomas Reed
+report_06,142,149,AGE,aged 68
+report_06,175,190,STAFF,Dr. Isabel Ward
+report_06,194,227,HOSP,Lakeview Cardio-Oncology Hospital
+report_06,231,238,LOC,Chicago
+report_06,496,506,DATE,15/07/2026
+report_06,510,543,HOSP,Lakeview Cardio-Oncology Hospital
+report_07,9,21,PATIENT,Diana Cooper
+report_07,27,35,AGE,43 years
+report_07,44,56,ID,MRN 59248136
+report_07,68,80,PHONE,646-555-2847
+report_07,88,112,EMAIL,diana.cooper@example.org
+report_07,117,127,DATE,28/07/2026
+report_07,129,141,PATIENT,Diana Cooper
+report_07,145,156,AGE,43-year-old
+report_07,182,200,STAFF,Prof. Samuel Hayes
+report_07,204,233,HOSP,Manhattan Cancer Heart Centre
+report_07,237,245,LOC,New York
+report_07,506,516,DATE,25/08/2026
+report_07,520,549,HOSP,Manhattan Cancer Heart Centre
+report_08,9,21,PATIENT,Brian Hughes
+report_08,27,35,AGE,56 years
+report_08,44,61,ID,Patient ID R47D18
+report_08,73,85,PHONE,202-555-9381
+report_08,93,117,EMAIL,brian.hughes@example.org
+report_08,122,132,DATE,12/08/2026
+report_08,134,146,PATIENT,Brian Hughes
+report_08,150,157,AGE,aged 56
+report_08,183,199,STAFF,Dr. Grace Murphy
+report_08,203,229,HOSP,Capital Oncology Institute
+report_08,233,243,LOC,Washington
+report_08,476,486,DATE,09/09/2026
+report_08,490,516,HOSP,Capital Oncology Institute
+report_09,9,22,PATIENT,Olivia Foster
+report_09,28,36,AGE,62 years
+report_09,45,57,ID,MRN 41785209
+report_09,69,81,PHONE,213-555-3468
+report_09,89,114,EMAIL,olivia.foster@example.org
+report_09,119,129,DATE,24/09/2026
+report_09,131,144,PATIENT,Olivia Foster
+report_09,148,159,AGE,62-year-old
+report_09,185,202,STAFF,Dr. Henry Coleman
+report_09,206,237,HOSP,Pacific Cardiac Cancer Hospital
+report_09,241,252,LOC,Los Angeles
+report_09,510,520,DATE,22/10/2026
+report_09,524,555,HOSP,Pacific Cardiac Cancer Hospital
+report_10,9,22,PATIENT,Kevin Russell
+report_10,28,36,AGE,50 years
+report_10,45,57,ID,MRN 96320541
+report_10,69,81,PHONE,702-555-6159
+report_10,89,114,EMAIL,kevin.russell@example.org
+report_10,119,129,DATE,07/10/2026
+report_10,131,144,PATIENT,Kevin Russell
+report_10,148,155,AGE,aged 50
+report_10,181,197,STAFF,Dr. Lucy Simmons
+report_10,201,229,HOSP,Silver State Oncology Centre
+report_10,233,242,LOC,Las Vegas
+report_10,483,493,DATE,04/11/2026
+report_10,497,525,HOSP,Silver State Oncology Centre
+report_11,9,22,PATIENT,Monica Bailey
+report_11,28,36,AGE,45 years
+report_11,45,62,ID,Patient ID L25S74
+report_11,74,86,PHONE,214-555-2093
+report_11,94,119,EMAIL,monica.bailey@example.org
+report_11,124,134,DATE,18/11/2026
+report_11,136,149,PATIENT,Monica Bailey
+report_11,153,164,AGE,45-year-old
+report_11,190,207,STAFF,Dr. Aaron Jenkins
+report_11,211,240,HOSP,Trinity Cancer Heart Hospital
+report_11,244,250,LOC,Dallas
+report_11,506,516,DATE,16/12/2026
+report_11,520,549,HOSP,Trinity Cancer Heart Hospital
+report_12,9,24,PATIENT,George Mitchell
+report_12,30,38,AGE,73 years
+report_12,47,59,ID,MRN 35681924
+report_12,71,83,PHONE,602-555-7416
+report_12,91,118,EMAIL,george.mitchell@example.org
+report_12,123,133,DATE,03/12/2026
+report_12,135,150,PATIENT,George Mitchell
+report_12,154,161,AGE,aged 73
+report_12,187,206,STAFF,Nurse Claire Rogers
+report_12,210,240,HOSP,Arizona Cardio-Oncology Clinic
+report_12,244,251,LOC,Phoenix
+report_12,519,529,DATE,07/01/2027
+report_12,533,563,HOSP,Arizona Cardio-Oncology Clinic
+report_13,9,23,PATIENT,Sophie Bennett
+report_13,29,37,AGE,58 years
+report_13,46,58,ID,MRN 68423197
+report_13,70,82,PHONE,404-555-3802
+report_13,90,116,EMAIL,sophie.bennett@example.org
+report_13,121,131,DATE,15/01/2027
+report_13,133,147,PATIENT,Sophie Bennett
+report_13,151,162,AGE,58-year-old
+report_13,188,206,STAFF,Dr. Victor Ramirez
+report_13,210,244,HOSP,Peachtree Cancer Cardiology Centre
+report_13,248,255,LOC,Atlanta
+report_13,513,523,DATE,12/02/2027
+report_13,527,561,HOSP,Peachtree Cancer Cardiology Centre
+report_14,9,22,PATIENT,Mark Sullivan
+report_14,28,36,AGE,40 years
+report_14,45,62,ID,Patient ID B68N31
+report_14,74,86,PHONE,303-555-5264
+report_14,94,119,EMAIL,mark.sullivan@example.org
+report_14,124,134,DATE,27/02/2027
+report_14,136,149,PATIENT,Mark Sullivan
+report_14,153,160,AGE,aged 40
+report_14,186,204,STAFF,Prof. Irene Powell
+report_14,208,239,HOSP,Rocky Mountain Cancer Institute
+report_14,243,249,LOC,Denver
+report_14,510,520,DATE,27/03/2027
+report_14,524,555,HOSP,Rocky Mountain Cancer Institute
+report_15,9,23,PATIENT,Caroline Evans
+report_15,29,37,AGE,66 years
+report_15,46,58,ID,MRN 72905418
+report_15,70,82,PHONE,503-555-4681
+report_15,90,116,EMAIL,caroline.evans@example.org
+report_15,121,131,DATE,10/04/2027
+report_15,133,147,PATIENT,Caroline Evans
+report_15,151,162,AGE,66-year-old
+report_15,188,205,STAFF,Dr. Adrian Flores
+report_15,209,238,HOSP,Cascade Oncology Heart Centre
+report_15,242,250,LOC,Portland
+report_15,497,507,DATE,08/05/2027
+report_15,511,540,HOSP,Cascade Oncology Heart Centre
+report_16,9,21,PATIENT,Steven Kelly
+report_16,27,35,AGE,61 years
+report_16,44,56,ID,MRN 84137620
+report_16,68,80,PHONE,210-555-5937
+report_16,88,112,EMAIL,steven.kelly@example.org
+report_16,117,127,DATE,19/05/2027
+report_16,129,141,PATIENT,Steven Kelly
+report_16,145,152,AGE,aged 61
+report_16,178,193,STAFF,Dr. Natalie Cox
+report_16,197,228,HOSP,Lone Star Cancer Heart Hospital
+report_16,232,243,LOC,San Antonio
+report_16,506,516,DATE,16/06/2027
+report_16,520,551,HOSP,Lone Star Cancer Heart Hospital
+report_17,9,21,PATIENT,Julia Morris
+report_17,27,35,AGE,49 years
+report_17,44,61,ID,Patient ID T52F93
+report_17,73,85,PHONE,407-555-8612
+report_17,93,117,EMAIL,julia.morris@example.org
+report_17,122,132,DATE,30/06/2027
+report_17,134,146,PATIENT,Julia Morris
+report_17,150,161,AGE,49-year-old
+report_17,187,205,STAFF,Dr. Colin Peterson
+report_17,209,245,HOSP,Orange County Cardio-Oncology Centre
+report_17,249,256,LOC,Orlando
+report_17,540,550,DATE,28/07/2027
+report_17,554,590,HOSP,Orange County Cardio-Oncology Centre
+report_18,9,20,PATIENT,Arthur Bell
+report_18,26,34,AGE,57 years
+report_18,43,55,ID,MRN 27540981
+report_18,67,79,PHONE,801-555-2475
+report_18,87,110,EMAIL,arthur.bell@example.org
+report_18,115,125,DATE,11/08/2027
+report_18,127,138,PATIENT,Arthur Bell
+report_18,142,149,AGE,aged 57
+report_18,175,191,STAFF,Dr. Vanessa Gray
+report_18,195,229,HOSP,Wasatch Cancer Cardiology Hospital
+report_18,233,247,LOC,Salt Lake City
+report_18,527,537,DATE,08/09/2027
+report_18,541,575,HOSP,Wasatch Cancer Cardiology Hospital
+report_19,9,21,PATIENT,Megan Brooks
+report_19,27,35,AGE,54 years
+report_19,44,56,ID,MRN 53821476
+report_19,68,80,PHONE,617-555-3320
+report_19,88,112,EMAIL,megan.brooks@example.org
+report_19,117,127,DATE,22/09/2027
+report_19,129,141,PATIENT,Megan Brooks
+report_19,145,156,AGE,54-year-old
+report_19,182,202,STAFF,Prof. Ethan Campbell
+report_19,206,238,HOSP,Charles River Oncology Institute
+report_19,242,248,LOC,Boston
+report_19,520,530,DATE,20/10/2027
+report_19,534,566,HOSP,Charles River Oncology Institute
+report_20,9,21,PATIENT,Leonard Wood
+report_20,27,35,AGE,70 years
+report_20,44,61,ID,Patient ID V91C46
+report_20,73,85,PHONE,415-555-7148
+report_20,93,117,EMAIL,leonard.wood@example.org
+report_20,122,132,DATE,02/11/2027
+report_20,134,146,PATIENT,Leonard Wood
+report_20,150,157,AGE,aged 70
+report_20,183,201,STAFF,Dr. Hannah Stewart
+report_20,205,236,HOSP,Golden Gate Cancer Heart Centre
+report_20,240,253,LOC,San Francisco
+report_20,509,519,DATE,30/11/2027
+report_20,523,554,HOSP,Golden Gate Cancer Heart Centre

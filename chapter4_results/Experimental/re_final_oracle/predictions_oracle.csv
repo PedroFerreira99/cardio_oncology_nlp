@@ -1,0 +1,112 @@
+case_id,entity_condition,strategy,head_text,head_start,head_end,head_type,relation,tail_text,tail_start,tail_end,tail_type,confidence,source
+R001,oracle,glirel,Doxorubicin,0,11,MEDICATION,causes,cardiotoxicity,19,33,CARDIOTOXICITY,0.409,glirel
+R005,oracle,glirel,Doxorubicin,0,11,MEDICATION,causes,left ventricular dysfunction,19,47,DIAGNOSIS,0.413,glirel
+R007,oracle,glirel,heart failure,18,31,DIAGNOSIS,treats,Carvedilol,0,10,MEDICATION,0.719,glirel
+R007,oracle,glirel,Carvedilol,0,10,MEDICATION,treats,heart failure,18,31,DIAGNOSIS,0.703,glirel
+R008,oracle,glirel,heart failure,17,30,DIAGNOSIS,treats,Enalapril,0,9,MEDICATION,0.703,glirel
+R008,oracle,glirel,Enalapril,0,9,MEDICATION,treats,heart failure,17,30,DIAGNOSIS,0.693,glirel
+R009,oracle,glirel,left ventricular dysfunction,18,46,DIAGNOSIS,treats,Lisinopril,0,10,MEDICATION,0.718,glirel
+R009,oracle,glirel,Lisinopril,0,10,MEDICATION,treats,left ventricular dysfunction,18,46,DIAGNOSIS,0.697,glirel
+R010,oracle,glirel,cardiomyopathy,18,32,DIAGNOSIS,treats,Metoprolol,0,10,MEDICATION,0.801,glirel
+R010,oracle,glirel,Metoprolol,0,10,MEDICATION,treats,cardiomyopathy,18,32,DIAGNOSIS,0.797,glirel
+R011,oracle,glirel,heart failure,22,35,DIAGNOSIS,treats,Spironolactone,0,14,MEDICATION,0.71,glirel
+R011,oracle,glirel,Spironolactone,0,14,MEDICATION,treats,heart failure,22,35,DIAGNOSIS,0.697,glirel
+R012,oracle,glirel,systolic dysfunction,18,38,DIAGNOSIS,treats,Carvedilol,0,10,MEDICATION,0.775,glirel
+R012,oracle,glirel,Carvedilol,0,10,MEDICATION,treats,systolic dysfunction,18,38,DIAGNOSIS,0.759,glirel
+R019,oracle,glirel,cardiomyopathy,42,56,DIAGNOSIS,contraindicated for,Doxorubicin,0,11,MEDICATION,0.59,glirel
+R019,oracle,glirel,Doxorubicin,0,11,MEDICATION,contraindicated for,cardiomyopathy,42,56,DIAGNOSIS,0.554,glirel
+R020,oracle,glirel,heart failure,41,54,DIAGNOSIS,contraindicated for,Epirubicin,0,10,MEDICATION,0.527,glirel
+R020,oracle,glirel,Epirubicin,0,10,MEDICATION,contraindicated for,heart failure,41,54,DIAGNOSIS,0.463,glirel
+R021,oracle,glirel,left ventricular dysfunction,42,70,DIAGNOSIS,contraindicated for,Trastuzumab,0,11,MEDICATION,0.589,glirel
+R021,oracle,glirel,Trastuzumab,0,11,MEDICATION,contraindicated for,left ventricular dysfunction,42,70,DIAGNOSIS,0.496,glirel
+R022,oracle,glirel,cardiac failure,44,59,DIAGNOSIS,contraindicated for,Doxorubicin,0,11,MEDICATION,0.564,glirel
+R022,oracle,glirel,Doxorubicin,0,11,MEDICATION,contraindicated for,cardiac failure,44,59,DIAGNOSIS,0.497,glirel
+R023,oracle,glirel,cardiomyopathy,43,57,DIAGNOSIS,contraindicated for,Mitoxantrone,0,12,MEDICATION,0.59,glirel
+R023,oracle,glirel,Mitoxantrone,0,12,MEDICATION,contraindicated for,cardiomyopathy,43,57,DIAGNOSIS,0.553,glirel
+R024,oracle,glirel,systolic dysfunction,41,61,DIAGNOSIS,contraindicated for,Epirubicin,0,10,MEDICATION,0.524,glirel
+R024,oracle,glirel,Epirubicin,0,10,MEDICATION,contraindicated for,systolic dysfunction,41,61,DIAGNOSIS,0.465,glirel
+R026,oracle,glirel,arrhythmia,34,44,DIAGNOSIS,associated with,Cardiomyopathy,0,14,DIAGNOSIS,0.449,glirel
+R026,oracle,glirel,Cardiomyopathy,0,14,DIAGNOSIS,associated with,arrhythmia,34,44,DIAGNOSIS,0.444,glirel
+R037,oracle,glirel,Carvedilol,0,10,MEDICATION,reduces,cardiotoxicity,19,33,CARDIOTOXICITY,0.561,glirel
+R037,oracle,glirel,cardiotoxicity,19,33,CARDIOTOXICITY,reduces,Carvedilol,0,10,MEDICATION,0.545,glirel
+R038,oracle,glirel,Enalapril,0,9,MEDICATION,reduces,left ventricular dysfunction,18,46,DIAGNOSIS,0.557,glirel
+R038,oracle,glirel,left ventricular dysfunction,18,46,DIAGNOSIS,reduces,Enalapril,0,9,MEDICATION,0.539,glirel
+R039,oracle,glirel,Carvedilol,0,10,MEDICATION,reduces,heart failure,19,32,DIAGNOSIS,0.492,glirel
+R039,oracle,glirel,heart failure,19,32,DIAGNOSIS,reduces,Carvedilol,0,10,MEDICATION,0.478,glirel
+R040,oracle,glirel,Spironolactone,0,14,MEDICATION,reduces,heart failure,23,36,DIAGNOSIS,0.519,glirel
+R040,oracle,glirel,heart failure,23,36,DIAGNOSIS,reduces,Spironolactone,0,14,MEDICATION,0.486,glirel
+R041,oracle,glirel,Metoprolol,0,10,MEDICATION,reduces,arrhythmia,19,29,DIAGNOSIS,0.567,glirel
+R041,oracle,glirel,arrhythmia,19,29,DIAGNOSIS,reduces,Metoprolol,0,10,MEDICATION,0.562,glirel
+R042,oracle,glirel,Enalapril,0,9,MEDICATION,reduces,cardiotoxicity,18,32,CARDIOTOXICITY,0.607,glirel
+R042,oracle,glirel,cardiotoxicity,18,32,CARDIOTOXICITY,reduces,Enalapril,0,9,MEDICATION,0.573,glirel
+R045,oracle,glirel,cardiotoxicity,30,44,CARDIOTOXICITY,increases risk of,Trastuzumab,0,11,MEDICATION,0.405,glirel
+R001,oracle,rules,Doxorubicin,0,11,MEDICATION,causes,cardiotoxicity,19,33,CARDIOTOXICITY,0.85,rule-based
+R002,oracle,rules,Epirubicin,0,10,MEDICATION,causes,cardiotoxicity,18,32,CARDIOTOXICITY,0.85,rule-based
+R003,oracle,rules,Trastuzumab,0,11,MEDICATION,causes,cardiotoxicity,19,33,CARDIOTOXICITY,0.85,rule-based
+R004,oracle,rules,Cyclophosphamide,0,16,MEDICATION,causes,cardiotoxicity,24,38,CARDIOTOXICITY,0.85,rule-based
+R007,oracle,rules,Carvedilol,0,10,MEDICATION,treats,heart failure,18,31,DIAGNOSIS,0.8,rule-based
+R008,oracle,rules,Enalapril,0,9,MEDICATION,treats,heart failure,17,30,DIAGNOSIS,0.8,rule-based
+R009,oracle,rules,Lisinopril,0,10,MEDICATION,treats,left ventricular dysfunction,18,46,DIAGNOSIS,0.8,rule-based
+R010,oracle,rules,Metoprolol,0,10,MEDICATION,treats,cardiomyopathy,18,32,DIAGNOSIS,0.8,rule-based
+R011,oracle,rules,Spironolactone,0,14,MEDICATION,treats,heart failure,22,35,DIAGNOSIS,0.8,rule-based
+R012,oracle,rules,Carvedilol,0,10,MEDICATION,treats,systolic dysfunction,18,38,DIAGNOSIS,0.8,rule-based
+R038,oracle,rules,Enalapril,0,9,MEDICATION,treats,left ventricular dysfunction,18,46,DIAGNOSIS,0.8,rule-based
+R039,oracle,rules,Carvedilol,0,10,MEDICATION,treats,heart failure,19,32,DIAGNOSIS,0.8,rule-based
+R040,oracle,rules,Spironolactone,0,14,MEDICATION,treats,heart failure,23,36,DIAGNOSIS,0.8,rule-based
+R043,oracle,rules,Doxorubicin,0,11,MEDICATION,causes,cardiotoxicity,30,44,CARDIOTOXICITY,0.85,rule-based
+R044,oracle,rules,Epirubicin,0,10,MEDICATION,causes,cardiotoxicity,29,43,CARDIOTOXICITY,0.85,rule-based
+R045,oracle,rules,Trastuzumab,0,11,MEDICATION,causes,cardiotoxicity,30,44,CARDIOTOXICITY,0.85,rule-based
+R049,oracle,rules,Doxorubicin,0,11,MEDICATION,causes,cardiotoxicity,33,47,CARDIOTOXICITY,0.85,rule-based
+R050,oracle,rules,Carvedilol,0,10,MEDICATION,treats,heart failure,49,62,DIAGNOSIS,0.8,rule-based
+R001,oracle,combined,Doxorubicin,0,11,MEDICATION,causes,cardiotoxicity,19,33,CARDIOTOXICITY,0.409,glirel
+R002,oracle,combined,Epirubicin,0,10,MEDICATION,causes,cardiotoxicity,18,32,CARDIOTOXICITY,0.85,rule-based
+R003,oracle,combined,Trastuzumab,0,11,MEDICATION,causes,cardiotoxicity,19,33,CARDIOTOXICITY,0.85,rule-based
+R004,oracle,combined,Cyclophosphamide,0,16,MEDICATION,causes,cardiotoxicity,24,38,CARDIOTOXICITY,0.85,rule-based
+R005,oracle,combined,Doxorubicin,0,11,MEDICATION,causes,left ventricular dysfunction,19,47,DIAGNOSIS,0.413,glirel
+R007,oracle,combined,heart failure,18,31,DIAGNOSIS,treats,Carvedilol,0,10,MEDICATION,0.719,glirel
+R007,oracle,combined,Carvedilol,0,10,MEDICATION,treats,heart failure,18,31,DIAGNOSIS,0.703,glirel
+R008,oracle,combined,heart failure,17,30,DIAGNOSIS,treats,Enalapril,0,9,MEDICATION,0.703,glirel
+R008,oracle,combined,Enalapril,0,9,MEDICATION,treats,heart failure,17,30,DIAGNOSIS,0.693,glirel
+R009,oracle,combined,left ventricular dysfunction,18,46,DIAGNOSIS,treats,Lisinopril,0,10,MEDICATION,0.718,glirel
+R009,oracle,combined,Lisinopril,0,10,MEDICATION,treats,left ventricular dysfunction,18,46,DIAGNOSIS,0.697,glirel
+R010,oracle,combined,cardiomyopathy,18,32,DIAGNOSIS,treats,Metoprolol,0,10,MEDICATION,0.801,glirel
+R010,oracle,combined,Metoprolol,0,10,MEDICATION,treats,cardiomyopathy,18,32,DIAGNOSIS,0.797,glirel
+R011,oracle,combined,heart failure,22,35,DIAGNOSIS,treats,Spironolactone,0,14,MEDICATION,0.71,glirel
+R011,oracle,combined,Spironolactone,0,14,MEDICATION,treats,heart failure,22,35,DIAGNOSIS,0.697,glirel
+R012,oracle,combined,systolic dysfunction,18,38,DIAGNOSIS,treats,Carvedilol,0,10,MEDICATION,0.775,glirel
+R012,oracle,combined,Carvedilol,0,10,MEDICATION,treats,systolic dysfunction,18,38,DIAGNOSIS,0.759,glirel
+R019,oracle,combined,cardiomyopathy,42,56,DIAGNOSIS,contraindicated for,Doxorubicin,0,11,MEDICATION,0.59,glirel
+R019,oracle,combined,Doxorubicin,0,11,MEDICATION,contraindicated for,cardiomyopathy,42,56,DIAGNOSIS,0.554,glirel
+R020,oracle,combined,heart failure,41,54,DIAGNOSIS,contraindicated for,Epirubicin,0,10,MEDICATION,0.527,glirel
+R020,oracle,combined,Epirubicin,0,10,MEDICATION,contraindicated for,heart failure,41,54,DIAGNOSIS,0.463,glirel
+R021,oracle,combined,left ventricular dysfunction,42,70,DIAGNOSIS,contraindicated for,Trastuzumab,0,11,MEDICATION,0.589,glirel
+R021,oracle,combined,Trastuzumab,0,11,MEDICATION,contraindicated for,left ventricular dysfunction,42,70,DIAGNOSIS,0.496,glirel
+R022,oracle,combined,cardiac failure,44,59,DIAGNOSIS,contraindicated for,Doxorubicin,0,11,MEDICATION,0.564,glirel
+R022,oracle,combined,Doxorubicin,0,11,MEDICATION,contraindicated for,cardiac failure,44,59,DIAGNOSIS,0.497,glirel
+R023,oracle,combined,cardiomyopathy,43,57,DIAGNOSIS,contraindicated for,Mitoxantrone,0,12,MEDICATION,0.59,glirel
+R023,oracle,combined,Mitoxantrone,0,12,MEDICATION,contraindicated for,cardiomyopathy,43,57,DIAGNOSIS,0.553,glirel
+R024,oracle,combined,systolic dysfunction,41,61,DIAGNOSIS,contraindicated for,Epirubicin,0,10,MEDICATION,0.524,glirel
+R024,oracle,combined,Epirubicin,0,10,MEDICATION,contraindicated for,systolic dysfunction,41,61,DIAGNOSIS,0.465,glirel
+R026,oracle,combined,arrhythmia,34,44,DIAGNOSIS,associated with,Cardiomyopathy,0,14,DIAGNOSIS,0.449,glirel
+R026,oracle,combined,Cardiomyopathy,0,14,DIAGNOSIS,associated with,arrhythmia,34,44,DIAGNOSIS,0.444,glirel
+R037,oracle,combined,Carvedilol,0,10,MEDICATION,reduces,cardiotoxicity,19,33,CARDIOTOXICITY,0.561,glirel
+R037,oracle,combined,cardiotoxicity,19,33,CARDIOTOXICITY,reduces,Carvedilol,0,10,MEDICATION,0.545,glirel
+R038,oracle,combined,Enalapril,0,9,MEDICATION,reduces,left ventricular dysfunction,18,46,DIAGNOSIS,0.557,glirel
+R038,oracle,combined,left ventricular dysfunction,18,46,DIAGNOSIS,reduces,Enalapril,0,9,MEDICATION,0.539,glirel
+R038,oracle,combined,Enalapril,0,9,MEDICATION,treats,left ventricular dysfunction,18,46,DIAGNOSIS,0.8,rule-based
+R039,oracle,combined,Carvedilol,0,10,MEDICATION,reduces,heart failure,19,32,DIAGNOSIS,0.492,glirel
+R039,oracle,combined,heart failure,19,32,DIAGNOSIS,reduces,Carvedilol,0,10,MEDICATION,0.478,glirel
+R039,oracle,combined,Carvedilol,0,10,MEDICATION,treats,heart failure,19,32,DIAGNOSIS,0.8,rule-based
+R040,oracle,combined,Spironolactone,0,14,MEDICATION,reduces,heart failure,23,36,DIAGNOSIS,0.519,glirel
+R040,oracle,combined,heart failure,23,36,DIAGNOSIS,reduces,Spironolactone,0,14,MEDICATION,0.486,glirel
+R040,oracle,combined,Spironolactone,0,14,MEDICATION,treats,heart failure,23,36,DIAGNOSIS,0.8,rule-based
+R041,oracle,combined,Metoprolol,0,10,MEDICATION,reduces,arrhythmia,19,29,DIAGNOSIS,0.567,glirel
+R041,oracle,combined,arrhythmia,19,29,DIAGNOSIS,reduces,Metoprolol,0,10,MEDICATION,0.562,glirel
+R042,oracle,combined,Enalapril,0,9,MEDICATION,reduces,cardiotoxicity,18,32,CARDIOTOXICITY,0.607,glirel
+R042,oracle,combined,cardiotoxicity,18,32,CARDIOTOXICITY,reduces,Enalapril,0,9,MEDICATION,0.573,glirel
+R043,oracle,combined,Doxorubicin,0,11,MEDICATION,causes,cardiotoxicity,30,44,CARDIOTOXICITY,0.85,rule-based
+R044,oracle,combined,Epirubicin,0,10,MEDICATION,causes,cardiotoxicity,29,43,CARDIOTOXICITY,0.85,rule-based
+R045,oracle,combined,cardiotoxicity,30,44,CARDIOTOXICITY,increases risk of,Trastuzumab,0,11,MEDICATION,0.405,glirel
+R045,oracle,combined,Trastuzumab,0,11,MEDICATION,causes,cardiotoxicity,30,44,CARDIOTOXICITY,0.85,rule-based
+R049,oracle,combined,Doxorubicin,0,11,MEDICATION,causes,cardiotoxicity,33,47,CARDIOTOXICITY,0.85,rule-based
+R050,oracle,combined,Carvedilol,0,10,MEDICATION,treats,heart failure,49,62,DIAGNOSIS,0.8,rule-based

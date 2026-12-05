@@ -1,0 +1,11 @@
+Patient: Steven Kelly
+Age: 61 years
+Record: MRN 84137620
+Telephone: 210-555-5937
+Email: steven.kelly@example.org
+
+On 19/05/2027, Steven Kelly, a aged 61 patient, was reviewed by Dr. Natalie Cox at Lone Star Cancer Heart Hospital in San Antonio.
+
+The patient has metastatic prostate cancer treated with abiraterone. Follow-up laboratory tests showed hypokalaemia and worsening hypertension. Potassium replacement and closer blood-pressure monitoring were arranged.
+
+A follow-up appointment was arranged for 16/06/2027 at Lone Star Cancer Heart Hospital.

@@ -1,0 +1,7 @@
+relation_type,total,same_sentence,cross_sentence,unresolved_endpoint,discontinuous_endpoint,sentence_unresolved
+MODIFY,1657,1643,3,0,10,1
+BEFORE,298,90,206,0,2,0
+AFTER,65,33,32,0,0,0
+CAUSE,17,17,0,0,0,0
+IDENTICAL,102,52,44,0,6,0
+SUB_PROCEDURE,223,203,13,0,7,0

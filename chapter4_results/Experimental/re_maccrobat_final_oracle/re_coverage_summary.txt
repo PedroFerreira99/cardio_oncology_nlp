@@ -1,0 +1,20 @@
+MACCROBAT RELATION EXTRACTION — EVALUATION COVERAGE
+
+Test documents: 30
+Gold relations: 2151
+Resolved contiguous relations: 2149
+Same-sentence relations: 1860
+Cross-sentence relations: 289
+Same-sentence share of all gold: 86.471%
+Same-sentence share of resolved gold: 86.552%
+Unresolved endpoints: 0
+Discontinuous endpoints excluded: 2
+Sentence assignment failures: 0
+
+Native relation taxonomy:
+  AFTER: 54
+  BEFORE: 268
+  CAUSE: 17
+  IDENTICAL: 123
+  MODIFY: 1525
+  SUB_PROCEDURE: 164

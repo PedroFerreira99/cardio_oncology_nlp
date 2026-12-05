@@ -1,0 +1,10 @@
+﻿FROM hf.co/QuantFactory/OpenBioLLM-Llama3-8B-GGUF:Q4_K_M
+
+TEMPLATE """<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+{{ .System }}<|eot_id|><|start_header_id|>user<|end_header_id|>
+{{ .Prompt }}<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+"""
+
+PARAMETER temperature 0.3
+PARAMETER num_predict 1024
+PARAMETER stop "<|eot_id|>"

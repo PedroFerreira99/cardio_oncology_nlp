@@ -1,0 +1,11 @@
+Patient: Arthur Bell
+Age: 57 years
+Record: MRN 27540981
+Telephone: 801-555-2475
+Email: arthur.bell@example.org
+
+On 11/08/2027, Arthur Bell, a aged 57 patient, was reviewed by Dr. Vanessa Gray at Wasatch Cancer Cardiology Hospital in Salt Lake City.
+
+The patient is receiving trastuzumab and pertuzumab for HER2-positive breast cancer. He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF. Treatment was continued with closer monitoring.
+
+A follow-up appointment was arranged for 08/09/2027 at Wasatch Cancer Cardiology Hospital.

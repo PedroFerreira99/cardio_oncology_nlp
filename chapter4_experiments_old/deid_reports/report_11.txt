@@ -1,0 +1,11 @@
+Patient: Monica Bailey
+Age: 45 years
+Record: Patient ID L25S74
+Telephone: 214-555-2093
+Email: monica.bailey@example.org
+
+On 18/11/2026, Monica Bailey, a 45-year-old patient, was reviewed by Dr. Aaron Jenkins at Trinity Cancer Heart Hospital in Dallas.
+
+The patient is receiving osimertinib for lung cancer. ECG monitoring demonstrated QT prolongation without ventricular arrhythmia. Serum potassium and magnesium were checked and found to be within normal limits.
+
+A follow-up appointment was arranged for 16/12/2026 at Trinity Cancer Heart Hospital.

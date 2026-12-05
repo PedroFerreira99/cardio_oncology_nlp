@@ -1,0 +1,273 @@
+{
+  "dataset": "data\\maccrobat_holdout",
+  "n_docs": 40,
+  "n_entities": 4633,
+  "matching": "partial",
+  "results": [
+    {
+      "approach": "regex",
+      "precision": 0.4848,
+      "recall": 0.004,
+      "f1": 0.0079,
+      "tp": 16,
+      "fp": 17,
+      "fn": 3982,
+      "per_label": {
+        "tipo_cancro": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 7,
+          "fn": 0
+        },
+        "achado_clinico": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2018
+        },
+        "diagnóstico": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 212
+        },
+        "exame": {
+          "f1": 0.0159,
+          "tp": 11,
+          "fp": 1,
+          "fn": 1364
+        },
+        "procedimento": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 206
+        },
+        "cardiotoxicidade": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 9,
+          "fn": 0
+        },
+        "medicamento": {
+          "f1": 0.0521,
+          "tp": 5,
+          "fp": 0,
+          "fn": 182
+        }
+      }
+    },
+    {
+      "approach": "transformer",
+      "precision": 0.6605,
+      "recall": 0.4585,
+      "f1": 0.5413,
+      "tp": 1833,
+      "fp": 942,
+      "fn": 2165,
+      "per_label": {
+        "achado_clinico": {
+          "f1": 0.7366,
+          "tp": 1295,
+          "fp": 203,
+          "fn": 723
+        },
+        "diagnóstico": {
+          "f1": 0.6322,
+          "tp": 110,
+          "fp": 26,
+          "fn": 102
+        },
+        "procedimento": {
+          "f1": 0.2708,
+          "tp": 135,
+          "fp": 656,
+          "fn": 71
+        },
+        "exame": {
+          "f1": 0.2155,
+          "tp": 167,
+          "fp": 8,
+          "fn": 1208
+        },
+        "medicamento": {
+          "f1": 0.6961,
+          "tp": 126,
+          "fp": 49,
+          "fn": 61
+        },
+        "tipo_cancro": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "cardiotoxicidade": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "approach": "gliner",
+      "precision": 0.6339,
+      "recall": 0.2581,
+      "f1": 0.3669,
+      "tp": 1032,
+      "fp": 596,
+      "fn": 2966,
+      "per_label": {
+        "achado_clinico": {
+          "f1": 0.3195,
+          "tp": 416,
+          "fp": 170,
+          "fn": 1602
+        },
+        "diagnóstico": {
+          "f1": 0.4877,
+          "tp": 99,
+          "fp": 95,
+          "fn": 113
+        },
+        "procedimento": {
+          "f1": 0.3636,
+          "tp": 88,
+          "fp": 190,
+          "fn": 118
+        },
+        "tipo_cancro": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 88,
+          "fn": 0
+        },
+        "exame": {
+          "f1": 0.3644,
+          "tp": 311,
+          "fp": 21,
+          "fn": 1064
+        },
+        "medicamento": {
+          "f1": 0.7045,
+          "tp": 118,
+          "fp": 30,
+          "fn": 69
+        },
+        "cardiotoxicidade": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "approach": "finetuned",
+      "precision": 0.8457,
+      "recall": 0.469,
+      "f1": 0.6034,
+      "tp": 1875,
+      "fp": 342,
+      "fn": 2123,
+      "per_label": {
+        "achado_clinico": {
+          "f1": 0.4837,
+          "tp": 690,
+          "fp": 145,
+          "fn": 1328
+        },
+        "procedimento": {
+          "f1": 0.5801,
+          "tp": 96,
+          "fp": 29,
+          "fn": 110
+        },
+        "exame": {
+          "f1": 0.7776,
+          "tp": 953,
+          "fp": 123,
+          "fn": 422
+        },
+        "tipo_cancro": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 22,
+          "fn": 0
+        },
+        "diagnóstico": {
+          "f1": 0.2403,
+          "tp": 31,
+          "fp": 15,
+          "fn": 181
+        },
+        "medicamento": {
+          "f1": 0.7,
+          "tp": 105,
+          "fp": 8,
+          "fn": 82
+        },
+        "cardiotoxicidade": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "approach": "ensemble",
+      "precision": 0.6902,
+      "recall": 0.7221,
+      "f1": 0.7058,
+      "tp": 2887,
+      "fp": 1296,
+      "fn": 1111,
+      "per_label": {
+        "achado_clinico": {
+          "f1": 0.7614,
+          "tp": 1458,
+          "fp": 354,
+          "fn": 560
+        },
+        "diagnóstico": {
+          "f1": 0.6398,
+          "tp": 119,
+          "fp": 41,
+          "fn": 93
+        },
+        "procedimento": {
+          "f1": 0.2992,
+          "tp": 158,
+          "fp": 692,
+          "fn": 48
+        },
+        "exame": {
+          "f1": 0.8043,
+          "tp": 1011,
+          "fp": 128,
+          "fn": 364
+        },
+        "tipo_cancro": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 22,
+          "fn": 0
+        },
+        "medicamento": {
+          "f1": 0.7287,
+          "tp": 141,
+          "fp": 59,
+          "fn": 46
+        },
+        "cardiotoxicidade": {
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    }
+  ]
+}

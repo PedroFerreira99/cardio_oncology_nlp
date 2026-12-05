@@ -1,0 +1,17 @@
+criterion,relation,support,predicted,tp,fp,fn,precision,recall,f1
+exact,causes,8,41,0,41,8,0.0,0.0,0.0
+exact,treats,8,6,0,6,8,0.0,0.0,0.0
+exact,indicates,8,3,0,3,8,0.0,0.0,0.0
+exact,contraindicated for,8,1,0,1,8,0.0,0.0,0.0
+exact,associated with,8,6,0,6,8,0.0,0.0,0.0
+exact,reveals,8,0,0,0,8,0.0,0.0,0.0
+exact,reduces,8,30,0,30,8,0.0,0.0,0.0
+exact,increases risk of,8,5,0,5,8,0.0,0.0,0.0
+overlap,causes,8,41,1,40,7,0.024390243902439025,0.125,0.04081632653061225
+overlap,treats,8,6,1,5,7,0.16666666666666666,0.125,0.14285714285714288
+overlap,indicates,8,3,0,3,8,0.0,0.0,0.0
+overlap,contraindicated for,8,1,0,1,8,0.0,0.0,0.0
+overlap,associated with,8,6,0,6,8,0.0,0.0,0.0
+overlap,reveals,8,0,0,0,8,0.0,0.0,0.0
+overlap,reduces,8,30,0,30,8,0.0,0.0,0.0
+overlap,increases risk of,8,5,0,5,8,0.0,0.0,0.0

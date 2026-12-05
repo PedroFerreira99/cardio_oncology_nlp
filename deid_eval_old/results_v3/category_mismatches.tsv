@@ -1,0 +1,68 @@
+report	gold_category	predicted_label	text
+report_01	HOSPITAL	HOSP	Cedars-Sinai Medical Center
+report_01	LOCATION	LOC	Houston, TX
+report_01	ID	HOSP	CSMC-2024-4175
+report_01	HOSPITAL	HOSP	Cedars-Sinai Medical Center
+report_02	HOSPITAL	HOSP	Cleveland Clinic
+report_02	LOCATION	LOC	Cleveland, OH
+report_02	HOSPITAL	HOSP	Cleveland Clinic
+report_02	DOCTOR	PATIENT	Dr. Kevin O'Brien
+report_03	HOSPITAL	HOSP	Duke University Hospital
+report_03	LOCATION	LOC	Los Angeles, CA
+report_03	HOSPITAL	HOSP	Duke University Hospital
+report_04	HOSPITAL	HOSP	Cedars-Sinai Medical Center
+report_04	LOCATION	LOC	Seattle, WA
+report_04	ID	HOSP	CSMC-2024-7232
+report_04	HOSPITAL	HOSP	Cedars-Sinai Medical Center
+report_05	HOSPITAL	HOSP	Dana-Farber Cancer Institute
+report_05	HOSPITAL	HOSP	Dana-Farber Cancer Institute
+report_05	HOSPITAL	HOSP	Dana-Farber Cancer Institute
+report_06	HOSPITAL	HOSP	Massachusetts General Hospital
+report_06	LOCATION	LOC	Rochester, MN
+report_06	HOSPITAL	HOSP	Massachusetts General Hospital
+report_07	HOSPITAL	HOSP	Memorial Sloan Kettering
+report_07	LOCATION	LOC	Seattle, WA
+report_07	HOSPITAL	HOSP	Memorial Sloan Kettering
+report_08	HOSPITAL	HOSP	Duke University Hospital
+report_08	HOSPITAL	HOSP	Duke University Hospital
+report_09	HOSPITAL	HOSP	Duke University Hospital
+report_09	LOCATION	LOC	Chicago, IL
+report_09	HOSPITAL	HOSP	Duke University Hospital
+report_10	HOSPITAL	HOSP	Johns Hopkins Hospital
+report_10	LOCATION	LOC	Houston, TX
+report_10	HOSPITAL	HOSP	Johns Hopkins Hospital
+report_10	HOSPITAL	HOSP	Johns Hopkins Hospital
+report_11	HOSPITAL	HOSP	Cleveland Clinic
+report_11	HOSPITAL	HOSP	Cleveland Clinic
+report_12	HOSPITAL	HOSP	Mayo Clinic Rochester
+report_12	LOCATION	LOC	Durham, NC
+report_12	HOSPITAL	HOSP	Mayo Clinic Rochester
+report_13	HOSPITAL	HOSP	NewYork-Presbyterian Hospital
+report_13	LOCATION	LOC	Durham, NC
+report_13	HOSPITAL	HOSP	NewYork-Presbyterian Hospital
+report_14	HOSPITAL	HOSP	Massachusetts General Hospital
+report_14	LOCATION	LOC	Houston, TX
+report_14	ID	HOSP	MGH-2024-5543
+report_14	HOSPITAL	HOSP	Massachusetts General Hospital
+report_15	HOSPITAL	HOSP	Cedars-Sinai Medical Center
+report_15	LOCATION	LOC	Seattle, WA
+report_15	ID	HOSP	CSMC-2023-8224
+report_15	HOSPITAL	HOSP	Cedars-Sinai Medical Center
+report_15	HOSPITAL	HOSP	Cedars-Sinai Medical Center
+report_16	HOSPITAL	HOSP	UCSF Medical Center
+report_16	LOCATION	LOC	Seattle, WA
+report_16	HOSPITAL	HOSP	UCSF Medical Center
+report_17	HOSPITAL	HOSP	Johns Hopkins Hospital
+report_17	LOCATION	LOC	San Francisco, CA
+report_17	HOSPITAL	HOSP	Johns Hopkins Hospital
+report_17	DOCTOR	PATIENT	Dr. Kevin O'Brien
+report_18	HOSPITAL	HOSP	Northwestern Memorial Hospital
+report_18	LOCATION	LOC	Rochester, MN
+report_18	HOSPITAL	HOSP	Northwestern Memorial Hospital
+report_19	HOSPITAL	HOSP	Mayo Clinic Rochester
+report_19	LOCATION	LOC	Los Angeles, CA
+report_19	HOSPITAL	HOSP	Mayo Clinic Rochester
+report_20	HOSPITAL	HOSP	NewYork-Presbyterian Hospital
+report_20	LOCATION	LOC	Cleveland, OH
+report_20	HOSPITAL	HOSP	NewYork-Presbyterian Hospital
+report_20	HOSPITAL	HOSP	NewYork-Presbyterian Hospital

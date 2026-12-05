@@ -1,0 +1,11 @@
+Patient: Helen Parker
+Age: 59 years
+Record: MRN 73194520
+Telephone: 305-555-4826
+Email: helen.parker@example.org
+
+On 09/03/2026, Helen Parker, a 59-year-old patient, was reviewed by Dr. Marcus Bennett at Bayside Oncology Hospital in Miami.
+
+The patient is being treated with capecitabine for colorectal cancer. She developed transient chest tightness during infusion. The ECG showed temporary ST-segment depression, and treatment-related coronary vasospasm was considered.
+
+A follow-up appointment was arranged for 06/04/2026 at Bayside Oncology Hospital.

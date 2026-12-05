@@ -1,0 +1,11 @@
+Patient: Edward Collins
+Age: 52 years
+Record: MRN 84531762
+Telephone: 206-555-1743
+Email: edward.collins@example.org
+
+On 21/04/2026, Edward Collins, a aged 52 patient, was reviewed by Dr. Chloe Richardson at Northwest Cancer Cardiology Centre in Seattle.
+
+The patient has metastatic renal cell carcinoma and is receiving a VEGF-pathway inhibitor. New hypertension developed during treatment. Renal function was preserved and antihypertensive therapy was adjusted.
+
+A follow-up appointment was arranged for 18/05/2026 at Northwest Cancer Cardiology Centre.

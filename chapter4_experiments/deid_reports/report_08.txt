@@ -1,0 +1,11 @@
+Patient: Brian Hughes
+Age: 56 years
+Record: Patient ID R47D18
+Telephone: 202-555-9381
+Email: brian.hughes@example.org
+
+On 12/08/2026, Brian Hughes, a aged 56 patient, was reviewed by Dr. Grace Murphy at Capital Oncology Institute in Washington.
+
+The patient has chronic myeloid leukaemia and is receiving ponatinib. Blood pressure increased after treatment initiation. The ECG remained unchanged and smoking cessation was reinforced.
+
+A follow-up appointment was arranged for 09/09/2026 at Capital Oncology Institute.

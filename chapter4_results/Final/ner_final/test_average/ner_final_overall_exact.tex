@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Final held-out NER performance using exact span matching.}
+\label{tab:ner_final_overall_exact}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Approach} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-score} \\
+\midrule
+Regex baseline & 0.800 & 0.003 & 0.005 \\
+General biomedical transformer & 0.765 & 0.376 & 0.504 \\
+GLiNER-BioMed zero-shot & 0.517 & 0.238 & 0.325 \\
+Adapted GLiNER-BioMed & 0.719 & 0.470 & 0.569 \\
+Ensemble & 0.717 & 0.653 & 0.684 \\
+\bottomrule
+\end{tabular}
+\end{table}

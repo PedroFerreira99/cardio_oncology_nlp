@@ -1,0 +1,79 @@
+FINAL RELATION EXTRACTION EVALUATION SUMMARY
+
+===== CHALLENGE — ORACLE =====
+=== FINAL RE ORACLE — CHALLENGE ===
+
+Cases: 96
+Reviewed directed pairs: 192
+Frozen threshold: 0.20
+
+Positive relations — micro:
+P=0.243
+R=0.406
+F1=0.304
+
+Positive relations — macro:
+P=0.220
+R=0.406
+F1=0.270
+
+Accuracy including NONE=0.427
+Micro-F1 95% CI=[0.225, 0.385]
+Macro-F1 95% CI=[0.187, 0.325]
+
+===== CHALLENGE — PIPELINE =====
+=== FINAL RE PIPELINE — CHALLENGE ===
+
+Cases: 96
+Frozen RE threshold: 0.20
+
+Exact endpoint + type matching:
+P=0.000
+R=0.000
+F1=0.000
+Macro-F1=0.000
+
+Overlap endpoint + type matching:
+P=0.022
+R=0.031
+F1=0.026
+Macro-F1=0.023
+
+===== CARDIO-ONCOLOGY REPORTS — ORACLE =====
+=== FINAL RE ORACLE — REPORTS ===
+
+Cases: 33
+Reviewed directed pairs: 94
+Frozen threshold: 0.20
+
+Positive relations — micro:
+P=0.083
+R=0.031
+F1=0.045
+
+Positive relations — macro:
+P=0.067
+R=0.020
+F1=0.030
+
+Accuracy including NONE=0.596
+Micro-F1 95% CI=[0.000, 0.148]
+Macro-F1 95% CI=[0.000, 0.118]
+
+===== CARDIO-ONCOLOGY REPORTS — PIPELINE =====
+=== FINAL RE PIPELINE — REPORTS ===
+
+Cases: 33
+Frozen RE threshold: 0.20
+
+Exact endpoint + type matching:
+P=0.000
+R=0.000
+F1=0.000
+Macro-F1=0.000
+
+Overlap endpoint + type matching:
+P=0.000
+R=0.000
+F1=0.000
+Macro-F1=0.000

@@ -1,0 +1,19 @@
+MACCROBAT RE VALIDATION — SEMANTIC PROMPTS
+
+Validation documents: 30
+Gold relations: 2367
+Resolved contiguous relations: 2335
+Same-sentence relations: 2035
+Cross-sentence relations: 300
+Same-sentence share of all gold: 85.974%
+Unresolved endpoints: 0
+Discontinuous endpoints excluded: 28
+Sentence assignment failures: 1
+
+Semantic label prompts:
+  MODIFY -> 'modifies or describes' (gold=1657)
+  BEFORE -> 'occurs before' (gold=298)
+  AFTER -> 'occurs after' (gold=65)
+  CAUSE -> 'causes' (gold=17)
+  IDENTICAL -> 'refers to the same entity or event as' (gold=102)
+  SUB_PROCEDURE -> 'is a subprocedure of' (gold=223)

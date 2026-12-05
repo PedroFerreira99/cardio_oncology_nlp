@@ -1,0 +1,16 @@
+=== FINAL RE PIPELINE — REPORTS ===
+
+Cases: 33
+Frozen RE threshold: 0.20
+
+Exact endpoint + type matching:
+P=0.000
+R=0.000
+F1=0.000
+Macro-F1=0.000
+
+Overlap endpoint + type matching:
+P=0.000
+R=0.000
+F1=0.000
+Macro-F1=0.000

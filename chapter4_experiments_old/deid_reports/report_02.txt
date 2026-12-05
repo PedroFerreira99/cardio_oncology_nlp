@@ -1,0 +1,11 @@
+Patient: Peter Lawson
+Age: 64 years
+Record: Patient ID Z84K21
+Telephone: 212-555-6304
+Email: peter.lawson@example.org
+
+On 26/02/2026, Peter Lawson, a aged 64 patient, was reviewed by Prof. Amelia Foster at Hudson Cancer Heart Institute in New York.
+
+The patient is receiving trastuzumab for HER2-positive gastric cancer. Cardiac biomarkers remained normal, while echocardiography demonstrated an LVEF of 54%. Continued treatment with closer cardiac surveillance was recommended.
+
+A follow-up appointment was arranged for 19/03/2026 at Hudson Cancer Heart Institute.

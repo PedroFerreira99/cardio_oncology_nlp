@@ -1,0 +1,111 @@
+case_id,report_id,gold_label,pred_label,head_text,tail_text,text
+TST_CAU_01,TST,causes,reduces,Epirubicin,a new reduction in ventricular contractility,Epirubicin produced a new reduction in ventricular contractility.
+TST_CAU_01,TST,NONE,reduces,a new reduction in ventricular contractility,Epirubicin,Epirubicin produced a new reduction in ventricular contractility.
+TST_CAU_02,TST,NONE,causes,acute decompensated heart failure,Carfilzomib,Carfilzomib caused acute decompensated heart failure.
+TST_CAU_03,TST,NONE,causes,coronary vasospasm,Fluoropyrimidine treatment,Fluoropyrimidine treatment induced coronary vasospasm during infusion.
+TST_CAU_04,TST,causes,NONE,Radiation injury,restrictive cardiomyopathy,Radiation injury led to restrictive cardiomyopathy.
+TST_CAU_05,TST,causes,NONE,High-dose interleukin therapy,atrial fibrillation,High-dose interleukin therapy precipitated atrial fibrillation.
+TST_CAU_06,TST,causes,NONE,Abiraterone-associated mineralocorticoid excess,severe hypertension,Abiraterone-associated mineralocorticoid excess caused severe hypertension.
+TST_CAU_07,TST,NONE,causes,ventricular ectopy,Cisplatin-induced electrolyte loss,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_TRE_01,TST,treats,causes,Metoprolol,symptomatic tachycardia,Metoprolol was initiated for symptomatic tachycardia.
+TST_TRE_01,TST,NONE,treats,symptomatic tachycardia,Metoprolol,Metoprolol was initiated for symptomatic tachycardia.
+TST_TRE_02,TST,NONE,treats,pulmonary congestion,Furosemide,Furosemide was given to treat pulmonary congestion.
+TST_TRE_03,TST,NONE,treats,chronic heart failure,Spironolactone,Spironolactone was prescribed for chronic heart failure.
+TST_TRE_04,TST,treats,causes,Pertuzumab,HER2-positive breast cancer,Pertuzumab was administered for HER2-positive breast cancer.
+TST_TRE_05,TST,NONE,treats,metastatic melanoma,Pembrolizumab,Pembrolizumab was used to treat metastatic melanoma.
+TST_TRE_06,TST,treats,NONE,Radiotherapy,mediastinal lymphoma,Radiotherapy was delivered for mediastinal lymphoma.
+TST_TRE_07,TST,treats,NONE,Potassium replacement,hypokalaemia,Potassium replacement was started for hypokalaemia.
+TST_TRE_08,TST,treats,causes,Diuretic therapy,volume overload,Diuretic therapy was given for volume overload.
+TST_IND_01,TST,indicates,NONE,A marked troponin rise,acute myocardial injury,A marked troponin rise indicated acute myocardial injury.
+TST_IND_02,TST,indicates,NONE,Progressive BNP elevation,worsening heart failure,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_03,TST,indicates,NONE,Diffuse ST elevation,acute pericarditis,Diffuse ST elevation was consistent with acute pericarditis.
+TST_IND_04,TST,indicates,NONE,Reduced global longitudinal strain,early cardiotoxicity,Reduced global longitudinal strain suggested early cardiotoxicity.
+TST_IND_05,TST,indicates,NONE,A new ventricular arrhythmia,cardiac involvement,A new ventricular arrhythmia indicated cardiac involvement.
+TST_IND_06,TST,indicates,causes,Persistent tachycardia,cytokine release syndrome,Persistent tachycardia suggested cytokine release syndrome.
+TST_IND_06,TST,NONE,causes,cytokine release syndrome,Persistent tachycardia,Persistent tachycardia suggested cytokine release syndrome.
+TST_IND_07,TST,indicates,NONE,Elevated filling pressures,diastolic dysfunction,Elevated filling pressures indicated diastolic dysfunction.
+TST_IND_08,TST,indicates,NONE,A prolonged QTc interval,drug-related electrical instability,A prolonged QTc interval suggested drug-related electrical instability.
+TST_CON_01,TST,NONE,contraindicated for,advanced systolic heart failure,Doxorubicin,Doxorubicin was contraindicated in advanced systolic heart failure.
+TST_CON_02,TST,contraindicated for,NONE,Further anthracycline therapy,severe cardiotoxicity,Further anthracycline therapy was contraindicated because of severe cardiotoxicity.
+TST_CON_03,TST,NONE,contraindicated for,uncontrolled arterial hypertension,Ponatinib,Ponatinib was contraindicated in uncontrolled arterial hypertension.
+TST_CON_04,TST,NONE,contraindicated for,persistent severe ventricular dysfunction,Trastuzumab,Trastuzumab was contraindicated for persistent severe ventricular dysfunction.
+TST_CON_05,TST,NONE,contraindicated for,congenital long-QT syndrome,QT-prolonging therapy,QT-prolonging therapy was contraindicated in congenital long-QT syndrome.
+TST_CON_06,TST,NONE,contraindicated for,uncontrolled hypertension,Bevacizumab,Bevacizumab was contraindicated because of uncontrolled hypertension.
+TST_CON_07,TST,contraindicated for,NONE,High-dose cyclophosphamide,severe ventricular failure,High-dose cyclophosphamide was contraindicated in severe ventricular failure.
+TST_CON_08,TST,contraindicated for,NONE,Additional cisplatin,advanced renal dysfunction,Additional cisplatin was contraindicated for advanced renal dysfunction.
+TST_ASS_01,TST,associated with,NONE,Anthracycline exposure,reduced global longitudinal strain,Anthracycline exposure was associated with reduced global longitudinal strain.
+TST_ASS_02,TST,NONE,associated with,myocarditis,Immune checkpoint inhibitor therapy,Immune checkpoint inhibitor therapy was associated with myocarditis.
+TST_ASS_03,TST,associated with,NONE,Carfilzomib treatment,worsening hypertension,Carfilzomib treatment was associated with worsening hypertension.
+TST_ASS_03,TST,NONE,associated with,worsening hypertension,Carfilzomib treatment,Carfilzomib treatment was associated with worsening hypertension.
+TST_ASS_04,TST,NONE,associated with,late valvular disease,Thoracic radiotherapy,Thoracic radiotherapy was associated with late valvular disease.
+TST_ASS_05,TST,associated with,NONE,Fluoropyrimidine exposure,recurrent chest discomfort,Fluoropyrimidine exposure was associated with recurrent chest discomfort.
+TST_ASS_06,TST,associated with,NONE,Cytokine release syndrome,transient hypotension,Cytokine release syndrome was associated with transient hypotension.
+TST_ASS_07,TST,NONE,associated with,hypokalaemia,Abiraterone therapy,Abiraterone therapy was associated with hypokalaemia.
+TST_ASS_08,TST,NONE,associated with,coronary artery disease,Mediastinal irradiation,Mediastinal irradiation was associated with coronary artery disease.
+TST_REV_01,TST,reveals,indicates,Surveillance echocardiography,an LVEF of 45%,Surveillance echocardiography showed an LVEF of 45%.
+TST_REV_02,TST,reveals,NONE,The electrocardiogram,new atrial fibrillation,The electrocardiogram revealed new atrial fibrillation.
+TST_REV_03,TST,reveals,NONE,Cardiac MRI,late gadolinium enhancement,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_04,TST,reveals,NONE,Coronary angiography,severe left anterior descending stenosis,Coronary angiography detected severe left anterior descending stenosis.
+TST_REV_05,TST,reveals,NONE,Repeat echocardiography,impaired relaxation,Repeat echocardiography demonstrated impaired relaxation.
+TST_REV_06,TST,reveals,causes,Holter monitoring,frequent ventricular ectopy,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_07,TST,reveals,NONE,Laboratory testing,marked hypokalaemia,Laboratory testing showed marked hypokalaemia.
+TST_REV_08,TST,reveals,NONE,CT imaging,a moderate pericardial effusion,CT imaging revealed a moderate pericardial effusion.
+TST_RED_01,TST,NONE,reduces,the resting heart rate,Bisoprolol,Bisoprolol reduced the resting heart rate.
+TST_RED_02,TST,NONE,reduces,systolic blood pressure,Ramipril,Ramipril lowered systolic blood pressure.
+TST_RED_03,TST,NONE,reduces,ankle oedema,Loop diuretic therapy,Loop diuretic therapy reduced ankle oedema.
+TST_RED_04,TST,NONE,reduces,ventricular ectopy,Magnesium replacement,Magnesium replacement reduced ventricular ectopy.
+TST_RED_05,TST,reduces,NONE,Dose interruption,the QTc interval,Dose interruption reduced the QTc interval.
+TST_RED_05,TST,NONE,reduces,the QTc interval,Dose interruption,Dose interruption reduced the QTc interval.
+TST_RED_07,TST,NONE,reduces,the decline in ejection fraction,Cardioprotective therapy,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_08,TST,NONE,reduces,pulmonary congestion,Diuresis,Diuresis reduced pulmonary congestion.
+TST_RSK_01,TST,increases risk of,NONE,Cumulative doxorubicin exposure,cardiomyopathy,Cumulative doxorubicin exposure increases the risk of cardiomyopathy.
+TST_RSK_02,TST,increases risk of,causes,Trastuzumab therapy,ventricular dysfunction,Trastuzumab therapy increases the risk of ventricular dysfunction.
+TST_RSK_02,TST,NONE,increases risk of,ventricular dysfunction,Trastuzumab therapy,Trastuzumab therapy increases the risk of ventricular dysfunction.
+TST_RSK_03,TST,NONE,increases risk of,myocarditis,Immune checkpoint inhibition,Immune checkpoint inhibition increases the risk of myocarditis.
+TST_RSK_04,TST,increases risk of,NONE,Thoracic irradiation,valvular heart disease,Thoracic irradiation increases the risk of valvular heart disease.
+TST_RSK_05,TST,increases risk of,causes,Androgen-deprivation therapy,metabolic complications,Androgen-deprivation therapy increases the risk of metabolic complications.
+TST_RSK_05,TST,NONE,increases risk of,metabolic complications,Androgen-deprivation therapy,Androgen-deprivation therapy increases the risk of metabolic complications.
+TST_RSK_06,TST,NONE,increases risk of,arterial hypertension,VEGF-pathway inhibition,VEGF-pathway inhibition increases the risk of arterial hypertension.
+TST_RSK_07,TST,increases risk of,NONE,Ponatinib exposure,arterial occlusive events,Ponatinib exposure increases the risk of arterial occlusive events.
+TST_RSK_07,TST,NONE,increases risk of,arterial occlusive events,Ponatinib exposure,Ponatinib exposure increases the risk of arterial occlusive events.
+TST_RSK_08,TST,NONE,increases risk of,coronary atherosclerosis,Mediastinal radiotherapy,Mediastinal radiotherapy increases the risk of coronary atherosclerosis.
+TST_NEG_01,TST,NONE,causes,Doxorubicin,the ejection fraction,Doxorubicin was given and the ejection fraction remained unchanged.
+TST_NEG_01,TST,NONE,causes,the ejection fraction,Doxorubicin,Doxorubicin was given and the ejection fraction remained unchanged.
+TST_NEG_02,TST,NONE,causes,trastuzumab,Cardiomyopathy,Cardiomyopathy was present before trastuzumab was initiated.
+TST_NEG_03,TST,NONE,causes,carvedilol,heart failure,"The patient received carvedilol, but heart failure was not diagnosed."
+TST_NEG_04,TST,NONE,causes,Trastuzumab,breast cancer,Trastuzumab was discussed for breast cancer but was not administered.
+TST_NEG_04,TST,NONE,contraindicated for,breast cancer,Trastuzumab,Trastuzumab was discussed for breast cancer but was not administered.
+TST_NEG_05,TST,NONE,causes,Troponin,suspected myocarditis,Troponin was within the reference range despite suspected myocarditis.
+TST_NEG_05,TST,NONE,causes,suspected myocarditis,Troponin,Troponin was within the reference range despite suspected myocarditis.
+TST_NEG_07,TST,NONE,causes,ST-segment depression,myocardial ischaemia,ST-segment depression was absent despite concern for myocardial ischaemia.
+TST_NEG_09,TST,NONE,contraindicated for,Anthracycline therapy,mild hypertension,Anthracycline therapy was considered safe and was not contraindicated by mild hypertension.
+TST_NEG_09,TST,NONE,contraindicated for,mild hypertension,Anthracycline therapy,Anthracycline therapy was considered safe and was not contraindicated by mild hypertension.
+TST_NEG_10,TST,NONE,contraindicated for,Ponatinib,controlled blood pressure,Ponatinib was not contraindicated in controlled blood pressure.
+TST_NEG_10,TST,NONE,contraindicated for,controlled blood pressure,Ponatinib,Ponatinib was not contraindicated in controlled blood pressure.
+TST_NEG_12,TST,NONE,causes,Cisplatin,renal function,Cisplatin was continued because renal function remained normal.
+TST_NEG_13,TST,NONE,associated with,carfilzomib,arrhythmia,No association was observed between carfilzomib and arrhythmia.
+TST_NEG_13,TST,NONE,associated with,arrhythmia,carfilzomib,No association was observed between carfilzomib and arrhythmia.
+TST_NEG_15,TST,NONE,causes,immune checkpoint inhibitor exposure,Myocarditis,Myocarditis was excluded despite immune checkpoint inhibitor exposure.
+TST_NEG_15,TST,NONE,causes,Myocarditis,immune checkpoint inhibitor exposure,Myocarditis was excluded despite immune checkpoint inhibitor exposure.
+TST_NEG_16,TST,NONE,causes,thoracic radiotherapy,Valvular disease,Valvular disease preceded thoracic radiotherapy by several years.
+TST_NEG_16,TST,NONE,causes,Valvular disease,thoracic radiotherapy,Valvular disease preceded thoracic radiotherapy by several years.
+TST_NEG_17,TST,NONE,reduces,Echocardiography,a possible reduction in ejection fraction,Echocardiography was planned to assess a possible reduction in ejection fraction.
+TST_NEG_17,TST,NONE,reduces,a possible reduction in ejection fraction,Echocardiography,Echocardiography was planned to assess a possible reduction in ejection fraction.
+TST_NEG_18,TST,NONE,causes,The ECG,possible QT prolongation,The ECG was ordered to investigate possible QT prolongation.
+TST_NEG_21,TST,NONE,reduces,Bisoprolol,the resting heart rate,Bisoprolol did not reduce the resting heart rate.
+TST_NEG_21,TST,NONE,reduces,the resting heart rate,Bisoprolol,Bisoprolol did not reduce the resting heart rate.
+TST_NEG_22,TST,NONE,reduces,Ramipril,systolic blood pressure,Ramipril failed to lower systolic blood pressure.
+TST_NEG_22,TST,NONE,reduces,systolic blood pressure,Ramipril,Ramipril failed to lower systolic blood pressure.
+TST_NEG_23,TST,NONE,reduces,Diuretic therapy,ankle oedema,Diuretic therapy did not reduce ankle oedema.
+TST_NEG_23,TST,NONE,reduces,ankle oedema,Diuretic therapy,Diuretic therapy did not reduce ankle oedema.
+TST_NEG_24,TST,NONE,causes,Magnesium replacement,ventricular ectopy,Magnesium replacement had no effect on ventricular ectopy.
+TST_NEG_24,TST,NONE,causes,ventricular ectopy,Magnesium replacement,Magnesium replacement had no effect on ventricular ectopy.
+TST_NEG_25,TST,NONE,increases risk of,Doxorubicin exposure,cardiomyopathy,Doxorubicin exposure did not increase the risk of cardiomyopathy in this analysis.
+TST_NEG_25,TST,NONE,increases risk of,cardiomyopathy,Doxorubicin exposure,Doxorubicin exposure did not increase the risk of cardiomyopathy in this analysis.
+TST_NEG_26,TST,NONE,increases risk of,immune checkpoint inhibition,myocarditis,No increased risk of myocarditis was attributed to immune checkpoint inhibition.
+TST_NEG_26,TST,NONE,increases risk of,myocarditis,immune checkpoint inhibition,No increased risk of myocarditis was attributed to immune checkpoint inhibition.
+TST_NEG_29,TST,NONE,causes,Carfilzomib,hypertension,Carfilzomib and hypertension were both listed in the history without a stated link.
+TST_NEG_29,TST,NONE,causes,hypertension,Carfilzomib,Carfilzomib and hypertension were both listed in the history without a stated link.
+TST_NEG_30,TST,NONE,causes,Echocardiography,troponin,Echocardiography and troponin were obtained during the same visit.
+TST_NEG_31,TST,NONE,causes,Metoprolol,symptomatic tachycardia,Metoprolol was stopped before symptomatic tachycardia developed.
+TST_NEG_31,TST,NONE,causes,symptomatic tachycardia,Metoprolol,Metoprolol was stopped before symptomatic tachycardia developed.

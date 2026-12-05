@@ -1,0 +1,600 @@
+report	predicted_label	text	source
+report_01	HOSP	Cedars-Sinai Medical	roberta
+report_01	HOSP	Center	roberta
+report_01	LOC	Houston	roberta
+report_01	LOC	TX	roberta
+report_01	PATIENT	Martinez	roberta
+report_01	HOSP	CSMC	roberta
+report_01	DATE	01/	roberta
+report_01	PHONE	(566)	roberta
+report_01	PHONE	616-6951	roberta
+report_01	STAFF	Kevin	roberta
+report_01	PATIENT	Martinez	roberta
+report_01	HOSP	Cedars-Sinai Medical	roberta
+report_01	HOSP	Center	roberta
+report_01	DATE	2024	roberta
+report_01	DATE	02/	roberta
+report_01	DATE	2024	roberta
+report_01	STAFF	Andrew	roberta
+report_01	STAFF	Patel	roberta
+report_01	DATE	05/18/20	roberta
+report_01	DATE	24	roberta
+report_01	STAFF	Kevin	roberta
+report_01	DATE	2025	roberta
+report_01	PHONE	(566)	roberta
+report_01	PHONE	616-6951	roberta
+report_01	AGE	76-year-old	regex
+report_02	HOSP	Cleveland	roberta
+report_02	HOSP	Clinic	roberta
+report_02	LOC	Cleveland	roberta
+report_02	LOC	OH	roberta
+report_02	ID	MR	roberta
+report_02	ID	22-	roberta
+report_02	DATE	11/19	roberta
+report_02	DATE	/1979	roberta
+report_02	PHONE	(948)	roberta
+report_02	PHONE	575-3160	roberta
+report_02	STAFF	Daniel	roberta
+report_02	STAFF	Okonkwo	roberta
+report_02	ID	Age:	roberta
+report_02	ID	66
+	roberta
+report_02	STAFF	Kevin	roberta
+report_02	STAFF	Lisa	roberta
+report_02	STAFF	Bergstrom	roberta
+report_02	DATE	2022	roberta
+report_02	DATE	11/08/20	roberta
+report_02	STAFF	Lisa	roberta
+report_02	STAFF	Bergstrom	roberta
+report_02	HOSP	Cleveland	roberta
+report_02	HOSP	Clinic	roberta
+report_02	DATE	2023	roberta
+report_02	PATIENT	Kevin	roberta
+report_02	PATIENT	O'Brien	roberta
+report_02	PHONE	(948)	roberta
+report_02	PHONE	575-3160	roberta
+report_02	DATE	12/05/2022	regex
+report_02	AGE	66-year-old	regex
+report_03	HOSP	Duke University	roberta
+report_03	HOSP	Hospital	roberta
+report_03	LOC	Los	roberta
+report_03	LOC	Angeles	roberta
+report_03	LOC	CA	roberta
+report_03	STAFF	Nancy	roberta
+report_03	STAFF	Delacroix	roberta
+report_03	HOSP	DU	roberta
+report_03	DATE	2023	roberta
+report_03	PHONE	(610)	roberta
+report_03	PHONE	873-8774	roberta
+report_03	PATIENT	Nancy	roberta
+report_03	STAFF	Marcus	roberta
+report_03	STAFF	Williams	roberta
+report_03	DATE	10/08/	roberta
+report_03	DATE	2023	roberta
+report_03	STAFF	Kevin	roberta
+report_03	DATE	12/15/	roberta
+report_03	DATE	2023	roberta
+report_03	DATE	2024	roberta
+report_03	STAFF	Marcus	roberta
+report_03	STAFF	Williams	roberta
+report_03	HOSP	Duke University	roberta
+report_03	HOSP	Hospital	roberta
+report_03	AGE	63 years old	regex
+report_03	AGE	63-year-old	regex
+report_04	HOSP	Cedars-Sinai Medical	roberta
+report_04	HOSP	Center	roberta
+report_04	LOC	Seattle	roberta
+report_04	LOC	WA	roberta
+report_04	DATE	07/04/20	roberta
+report_04	PATIENT	Karen	roberta
+report_04	DATE	04/	roberta
+report_04	DATE	25/1949	roberta
+report_04	HOSP	CSMC	roberta
+report_04	PHONE	24-7232	roberta
+report_04	PHONE	(459)	roberta
+report_04	PHONE	506-6406	roberta
+report_04	STAFF	Benjamin	roberta
+report_04	STAFF	Ross
+	roberta
+report_04	STAFF	Thomas	roberta
+report_04	STAFF	McKenzie	roberta
+report_04	PATIENT	Karen	roberta
+report_04	DATE	12/23/	roberta
+report_04	DATE	2024	roberta
+report_04	DATE	10/20/	roberta
+report_04	DATE	2024	roberta
+report_04	DATE	2014	roberta
+report_04	STAFF	Thomas	roberta
+report_04	STAFF	McKenzie	roberta
+report_04	HOSP	Cedars-Sinai Medical	roberta
+report_04	HOSP	Center	roberta
+report_04	DATE	2025	roberta
+report_04	PHONE	(459)	roberta
+report_04	PHONE	506-6406	roberta
+report_04	STAFF	Benjamin	roberta
+report_04	STAFF	Ross
+	roberta
+report_04	ID	Patient Identification	regex
+report_04	AGE	34-year-old	regex
+report_05	HOSP	Dana-Farber Cancer	roberta
+report_05	HOSP	Institute	roberta
+report_05	PATIENT	Nancy	roberta
+report_05	PATIENT	Delacroix	roberta
+report_05	DATE	09/22/	roberta
+report_05	DATE	1966	roberta
+report_05	ID	Age:	roberta
+report_05	ID	78
+	roberta
+report_05	PHONE	(982)	roberta
+report_05	PHONE	222-2436	roberta
+report_05	STAFF	Thomas	roberta
+report_05	STAFF	McKenzie	roberta
+report_05	STAFF	Lisa	roberta
+report_05	STAFF	Bergstrom	roberta
+report_05	DATE	2023	roberta
+report_05	PATIENT	Nancy	roberta
+report_05	DATE	10/18/20	roberta
+report_05	DATE	23	roberta
+report_05	HOSP	Dana-Farber Cancer	roberta
+report_05	HOSP	Institute	roberta
+report_05	STAFF	Lisa	roberta
+report_05	STAFF	Bergstrom	roberta
+report_05	DATE	12/19/20	roberta
+report_05	DATE	23	roberta
+report_05	PATIENT	Bergstrom	roberta
+report_05	DATE	2024	roberta
+report_05	PHONE	(982)	roberta
+report_05	PHONE	222-2436	roberta
+report_05	STAFF	Signed,	roberta
+report_05	STAFF	Lisa	roberta
+report_05	STAFF	Bergstrom	roberta
+report_05	HOSP	Dana-Farber Cancer	roberta
+report_05	HOSP	Institute	roberta
+report_05	AGE	78-year-old	regex
+report_06	HOSP	Massachusetts General	roberta
+report_06	HOSP	Hospital	roberta
+report_06	LOC	Rochester	roberta
+report_06	LOC	MN	roberta
+report_06	PATIENT	Cohen
+	roberta
+report_06	HOSP	MGH	roberta
+report_06	DATE	06/02/20	roberta
+report_06	PHONE	(667)	roberta
+report_06	PHONE	618-6452	roberta
+report_06	STAFF	Kevin	roberta
+report_06	PATIENT	Cohen	roberta
+report_06	HOSP	Massachusetts General	roberta
+report_06	HOSP	Hospital	roberta
+report_06	DATE	2024	roberta
+report_06	DATE	07/	roberta
+report_06	DATE	24	roberta
+report_06	STAFF	Pri	roberta
+report_06	STAFF	ya	roberta
+report_06	STAFF	Iyer	roberta
+report_06	DATE	10/07/20	roberta
+report_06	DATE	24	roberta
+report_06	STAFF	Kevin	roberta
+report_06	DATE	2025	roberta
+report_06	PHONE	(667)	roberta
+report_06	PHONE	618-6452	roberta
+report_06	AGE	31-year-old	regex
+report_07	HOSP	Memorial Sloan	roberta
+report_07	HOSP	Kettering	roberta
+report_07	LOC	Seattle	roberta
+report_07	LOC	WA	roberta
+report_07	DATE	04	roberta
+report_07	DATE	/17/1976	roberta
+report_07	PHONE	(878)	roberta
+report_07	PHONE	984-3	roberta
+report_07	STAFF	Jennifer	roberta
+report_07	STAFF	Martinez	roberta
+report_07	ID	Age:	roberta
+report_07	ID	79
+	roberta
+report_07	STAFF	Rachel	roberta
+report_07	STAFF	Goldman	roberta
+report_07	STAFF	Thomas	roberta
+report_07	STAFF	McKenzie	roberta
+report_07	DATE	2022	roberta
+report_07	DATE	04/06/20	roberta
+report_07	STAFF	Thomas	roberta
+report_07	STAFF	McKenzie	roberta
+report_07	HOSP	Memorial Sloan	roberta
+report_07	HOSP	Kettering	roberta
+report_07	DATE	07/24/20	roberta
+report_07	DATE	2023	roberta
+report_07	PATIENT	Rachel	roberta
+report_07	PATIENT	Goldman	roberta
+report_07	PHONE	(878)	roberta
+report_07	PHONE	984-3290	roberta
+report_07	AGE	79-year-old	regex
+report_08	HOSP	Duke University	roberta
+report_08	HOSP	Hospital	roberta
+report_08	STAFF	Daniel	roberta
+report_08	STAFF	Okonkwo	roberta
+report_08	HOSP	DU	roberta
+report_08	DATE	2024	roberta
+report_08	PHONE	(450)	roberta
+report_08	PHONE	976-5722	roberta
+report_08	PATIENT	Daniel	roberta
+report_08	STAFF	Marcus	roberta
+report_08	STAFF	Williams	roberta
+report_08	DATE	11/03/20	roberta
+report_08	DATE	24	roberta
+report_08	STAFF	Andrew	roberta
+report_08	STAFF	Patel	roberta
+report_08	DATE	12/02/	roberta
+report_08	DATE	2024	roberta
+report_08	DATE	2025	roberta
+report_08	STAFF	Marcus	roberta
+report_08	STAFF	Williams	roberta
+report_08	HOSP	Duke University	roberta
+report_08	HOSP	Hospital	roberta
+report_08	AGE	56 years old	regex
+report_08	AGE	56-year-old	regex
+report_09	HOSP	Duke University	roberta
+report_09	HOSP	Hospital	roberta
+report_09	LOC	Chicago	roberta
+report_09	LOC	IL	roberta
+report_09	DATE	03/01/	roberta
+report_09	PATIENT	Patricia	roberta
+report_09	DATE	04/	roberta
+report_09	DATE	1974	roberta
+report_09	HOSP	DUH	roberta
+report_09	ID	Age:	roberta
+report_09	PHONE	(597)	roberta
+report_09	PHONE	281-8908	roberta
+report_09	STAFF	James	roberta
+report_09	STAFF	Nakash	roberta
+report_09	STAFF	Andrew	roberta
+report_09	STAFF	Patel	roberta
+report_09	PATIENT	Patricia	roberta
+report_09	DATE	11/16/	roberta
+report_09	DATE	2024	roberta
+report_09	DATE	05/03/	roberta
+report_09	DATE	2024	roberta
+report_09	DATE	2014	roberta
+report_09	STAFF	Andrew	roberta
+report_09	STAFF	Patel	roberta
+report_09	HOSP	Duke University	roberta
+report_09	HOSP	Hospital	roberta
+report_09	DATE	2025	roberta
+report_09	PHONE	(597)	roberta
+report_09	PHONE	281-8908	roberta
+report_09	STAFF	James	roberta
+report_09	STAFF	Nakash	roberta
+report_09	ID	Patient Identification	regex
+report_09	AGE	28-year-old	regex
+report_10	HOSP	Johns Hopkins	roberta
+report_10	HOSP	Hospital	roberta
+report_10	LOC	Houston	roberta
+report_10	LOC	TX	roberta
+report_10	PATIENT	Margaret	roberta
+report_10	PATIENT	Zhao	roberta
+report_10	DATE	03/14/	roberta
+report_10	DATE	1977	roberta
+report_10	ID	Age:	roberta
+report_10	ID	82
+	roberta
+report_10	PHONE	(688)	roberta
+report_10	PHONE	410-2408	roberta
+report_10	STAFF	Thomas	roberta
+report_10	STAFF	McKenzie	roberta
+report_10	STAFF	Kevin	roberta
+report_10	DATE	2022	roberta
+report_10	PATIENT	Zhao	roberta
+report_10	DATE	11/18	roberta
+report_10	DATE	22	roberta
+report_10	HOSP	Johns Hopkins	roberta
+report_10	HOSP	Hospital	roberta
+report_10	STAFF	Kevin	roberta
+report_10	DATE	12/14/20	roberta
+report_10	DATE	22	roberta
+report_10	DATE	2023	roberta
+report_10	PHONE	(688)	roberta
+report_10	PHONE	410-2408	roberta
+report_10	STAFF	Signed,	roberta
+report_10	STAFF	Kevin	roberta
+report_10	HOSP	Johns Hopkins	roberta
+report_10	HOSP	Hospital	roberta
+report_10	AGE	82-year-old	regex
+report_11	HOSP	Cleveland	roberta
+report_11	HOSP	Clinic	roberta
+report_11	PATIENT	Cohen
+	roberta
+report_11	DATE	06/09/20	roberta
+report_11	PHONE	(422)	roberta
+report_11	PHONE	402-6642	roberta
+report_11	STAFF	Sarah	roberta
+report_11	STAFF	Mitchell	roberta
+report_11	PATIENT	Cohen	roberta
+report_11	HOSP	Cleveland	roberta
+report_11	HOSP	Clinic	roberta
+report_11	DATE	2024	roberta
+report_11	DATE	07/	roberta
+report_11	DATE	2024	roberta
+report_11	STAFF	James	roberta
+report_11	STAFF	Nakashima	roberta
+report_11	DATE	11/22/	roberta
+report_11	STAFF	Sarah	roberta
+report_11	STAFF	Mitchell	roberta
+report_11	DATE	2025	roberta
+report_11	PHONE	(422)	roberta
+report_11	PHONE	402-6642	roberta
+report_11	AGE	44-year-old	regex
+report_12	HOSP	Mayo Clinic	roberta
+report_12	HOSP	Rochester	roberta
+report_12	LOC	NC	roberta
+report_12	ID	MR	roberta
+report_12	DATE	11/	roberta
+report_12	DATE	28/1972	roberta
+report_12	PHONE	(488)	roberta
+report_12	PHONE	274-5168	roberta
+report_12	STAFF	Charles	roberta
+report_12	STAFF	Silva
+	roberta
+report_12	ID	Age:	roberta
+report_12	ID	38
+	roberta
+report_12	STAFF	James	roberta
+report_12	STAFF	Nakash	roberta
+report_12	STAFF	Rachel	roberta
+report_12	STAFF	Goldman	roberta
+report_12	DATE	2023	roberta
+report_12	DATE	07/13/20	roberta
+report_12	DATE	23	roberta
+report_12	STAFF	Rachel	roberta
+report_12	STAFF	Goldman	roberta
+report_12	HOSP	Mayo Clinic	roberta
+report_12	HOSP	Rochester	roberta
+report_12	DATE	11/20/20	roberta
+report_12	DATE	23	roberta
+report_12	DATE	2024	roberta
+report_12	PATIENT	James	roberta
+report_12	PATIENT	Nakashima	roberta
+report_12	PHONE	(488)	roberta
+report_12	PHONE	274-5168	roberta
+report_12	AGE	38-year-old	regex
+report_13	HOSP	NewYork-Presbyterian	roberta
+report_13	HOSP	Hospital	roberta
+report_13	LOC	Durham	roberta
+report_13	LOC	NC	roberta
+report_13	STAFF	Nancy	roberta
+report_13	STAFF	Delacroix	roberta
+report_13	ID	NY	roberta
+report_13	DATE	2022	roberta
+report_13	PHONE	(228)	roberta
+report_13	PHONE	262-4339	roberta
+report_13	PATIENT	Nancy	roberta
+report_13	STAFF	Emily	roberta
+report_13	STAFF	Zhang	roberta
+report_13	DATE	10/23/	roberta
+report_13	DATE	2022	roberta
+report_13	STAFF	Rachel	roberta
+report_13	STAFF	Goldman	roberta
+report_13	DATE	12/19/	roberta
+report_13	DATE	2022	roberta
+report_13	DATE	2023	roberta
+report_13	STAFF	Emily	roberta
+report_13	STAFF	Zhang	roberta
+report_13	HOSP	NewYork-Presbyterian	roberta
+report_13	HOSP	Hospital	roberta
+report_13	AGE	76 years old	regex
+report_13	AGE	76-year-old	regex
+report_14	HOSP	Massachusetts General	roberta
+report_14	HOSP	Hospital	roberta
+report_14	LOC	Houston	roberta
+report_14	LOC	TX	roberta
+report_14	DATE	09/01/20	roberta
+report_14	PATIENT	Daniel	roberta
+report_14	DATE	10/06	roberta
+report_14	DATE	/1950	roberta
+report_14	HOSP	MGH	roberta
+report_14	ID	Age:	roberta
+report_14	PHONE	(742)	roberta
+report_14	PHONE	458-8406	roberta
+report_14	STAFF	Kevin	roberta
+report_14	STAFF	Marcus	roberta
+report_14	STAFF	Williams	roberta
+report_14	DATE	12/14/	roberta
+report_14	DATE	2024	roberta
+report_14	DATE	10/09/	roberta
+report_14	DATE	2024	roberta
+report_14	DATE	2014	roberta
+report_14	STAFF	Marcus	roberta
+report_14	STAFF	Williams	roberta
+report_14	HOSP	Massachusetts General	roberta
+report_14	HOSP	Hospital	roberta
+report_14	DATE	2025	roberta
+report_14	PHONE	(742)	roberta
+report_14	PHONE	458-8406	roberta
+report_14	STAFF	Kevin	roberta
+report_14	ID	Patient Identification	regex
+report_14	AGE	28-year-old	regex
+report_15	HOSP	Cedars-Sinai Medical	roberta
+report_15	HOSP	Center	roberta
+report_15	LOC	Seattle	roberta
+report_15	LOC	WA	roberta
+report_15	PATIENT	Linda	roberta
+report_15	PATIENT	Chen	roberta
+report_15	HOSP	CSMC	roberta
+report_15	DATE	20	roberta
+report_15	DATE	07/19/	roberta
+report_15	DATE	1971	roberta
+report_15	ID	Age:	roberta
+report_15	ID	76
+	roberta
+report_15	PHONE	(476)	roberta
+report_15	PHONE	523-15	roberta
+report_15	STAFF	Pri	roberta
+report_15	STAFF	ya	roberta
+report_15	STAFF	Iyer	roberta
+report_15	STAFF	Emily	roberta
+report_15	STAFF	Zhang	roberta
+report_15	DATE	2023	roberta
+report_15	PATIENT	Chen	roberta
+report_15	DATE	04/16	roberta
+report_15	DATE	/2023	roberta
+report_15	HOSP	Cedars-Sinai Medical	roberta
+report_15	HOSP	Center	roberta
+report_15	STAFF	Emily	roberta
+report_15	STAFF	Zhang	roberta
+report_15	DATE	10/23/20	roberta
+report_15	DATE	23	roberta
+report_15	PATIENT	Zhang	roberta
+report_15	DATE	2024	roberta
+report_15	PHONE	(476)	roberta
+report_15	PHONE	523-1519	roberta
+report_15	STAFF	Signed,	roberta
+report_15	STAFF	Emily	roberta
+report_15	STAFF	Zhang	roberta
+report_15	HOSP	Cedars-Sinai Medical	roberta
+report_15	HOSP	Center	roberta
+report_15	AGE	76-year-old	regex
+report_16	HOSP	UCSF Medical	roberta
+report_16	HOSP	Center	roberta
+report_16	LOC	Seattle	roberta
+report_16	LOC	WA	roberta
+report_16	PATIENT	Cohen
+	roberta
+report_16	DATE	06/24/20	roberta
+report_16	PHONE	(787)	roberta
+report_16	PHONE	645-6028	roberta
+report_16	STAFF	Lisa	roberta
+report_16	STAFF	Bergstrom	roberta
+report_16	PATIENT	Cohen	roberta
+report_16	HOSP	UCSF Medical	roberta
+report_16	HOSP	Center	roberta
+report_16	DATE	2024	roberta
+report_16	DATE	08/	roberta
+report_16	DATE	2024	roberta
+report_16	STAFF	Thomas	roberta
+report_16	STAFF	McKenzie	roberta
+report_16	DATE	12/24/	roberta
+report_16	STAFF	Lisa	roberta
+report_16	STAFF	Bergstrom	roberta
+report_16	DATE	2025	roberta
+report_16	PHONE	(787)	roberta
+report_16	PHONE	645-6028	roberta
+report_16	AGE	74-year-old	regex
+report_17	HOSP	Johns Hopkins	roberta
+report_17	HOSP	Hospital	roberta
+report_17	LOC	San	roberta
+report_17	LOC	Francisco	roberta
+report_17	LOC	CA	roberta
+report_17	DATE	05/	roberta
+report_17	DATE	25/1970	roberta
+report_17	PHONE	(670)	roberta
+report_17	PHONE	749-1990	roberta
+report_17	STAFF	Nancy	roberta
+report_17	STAFF	Delacroix	roberta
+report_17	ID	Age:	roberta
+report_17	ID	68
+	roberta
+report_17	STAFF	Kevin	roberta
+report_17	STAFF	Lisa	roberta
+report_17	STAFF	Bergstrom	roberta
+report_17	DATE	2023	roberta
+report_17	DATE	10/07/20	roberta
+report_17	DATE	23	roberta
+report_17	STAFF	Lisa	roberta
+report_17	STAFF	Bergstrom	roberta
+report_17	HOSP	Johns Hopkins	roberta
+report_17	HOSP	Hospital	roberta
+report_17	DATE	12/12/20	roberta
+report_17	DATE	23	roberta
+report_17	DATE	2024	roberta
+report_17	PATIENT	Kevin	roberta
+report_17	PATIENT	O'Brien	roberta
+report_17	PHONE	(670)	roberta
+report_17	PHONE	749-1990	roberta
+report_17	AGE	68-year-old	regex
+report_18	HOSP	Northwestern Memorial	roberta
+report_18	HOSP	Hospital	roberta
+report_18	LOC	Rochester	roberta
+report_18	LOC	MN	roberta
+report_18	STAFF	Thomas	roberta
+report_18	STAFF	Reeves	roberta
+report_18	ID	NW	roberta
+report_18	DATE	2022	roberta
+report_18	PHONE	(435)	roberta
+report_18	PHONE	927-9973	roberta
+report_18	PATIENT	Reeves	roberta
+report_18	STAFF	Lisa	roberta
+report_18	STAFF	Bergstrom	roberta
+report_18	DATE	09/23/20	roberta
+report_18	DATE	22	roberta
+report_18	STAFF	Andrew	roberta
+report_18	STAFF	Patel	roberta
+report_18	DATE	11/22/	roberta
+report_18	DATE	2023	roberta
+report_18	STAFF	Lisa	roberta
+report_18	STAFF	Bergstrom	roberta
+report_18	HOSP	Northwestern Memorial	roberta
+report_18	HOSP	Hospital	roberta
+report_18	AGE	69 years old	regex
+report_18	AGE	69-year-old	regex
+report_19	HOSP	Mayo Clinic	roberta
+report_19	HOSP	Rochester	roberta
+report_19	LOC	Los	roberta
+report_19	LOC	Angeles	roberta
+report_19	LOC	CA	roberta
+report_19	DATE	01/11/20	roberta
+report_19	PATIENT	Martinez	roberta
+report_19	DATE	04/	roberta
+report_19	DATE	28/1946	roberta
+report_19	PHONE	(258)	roberta
+report_19	PHONE	771-1243	roberta
+report_19	STAFF	Kevin	roberta
+report_19	STAFF	Andrew	roberta
+report_19	STAFF	Patel	roberta
+report_19	PATIENT	Martinez	roberta
+report_19	DATE	06/15/	roberta
+report_19	DATE	2024	roberta
+report_19	DATE	02/04/	roberta
+report_19	DATE	2024	roberta
+report_19	DATE	2014	roberta
+report_19	STAFF	Andrew	roberta
+report_19	STAFF	Patel	roberta
+report_19	HOSP	Mayo Clinic	roberta
+report_19	HOSP	Rochester	roberta
+report_19	DATE	2025	roberta
+report_19	PHONE	(258)	roberta
+report_19	PHONE	771-1243	roberta
+report_19	STAFF	Kevin	roberta
+report_19	ID	Patient Identification	regex
+report_19	AGE	49-year-old	regex
+report_20	HOSP	NewYork-Presbyterian	roberta
+report_20	HOSP	Hospital	roberta
+report_20	LOC	Cleveland	roberta
+report_20	LOC	OH	roberta
+report_20	PATIENT	Linda	roberta
+report_20	PATIENT	Chen	roberta
+report_20	DATE	10/09/	roberta
+report_20	DATE	1978	roberta
+report_20	ID	Age:	roberta
+report_20	PHONE	(810)	roberta
+report_20	PHONE	920-3019	roberta
+report_20	STAFF	Lisa	roberta
+report_20	STAFF	Bergstrom	roberta
+report_20	STAFF	James	roberta
+report_20	STAFF	Nakash	roberta
+report_20	DATE	2024	roberta
+report_20	PATIENT	Chen	roberta
+report_20	DATE	04/	roberta
+report_20	DATE	25/2024	roberta
+report_20	HOSP	NewYork-Presbyterian	roberta
+report_20	HOSP	Hospital	roberta
+report_20	STAFF	James	roberta
+report_20	STAFF	Nakashima	roberta
+report_20	DATE	09/19/20	roberta
+report_20	DATE	24	roberta
+report_20	DATE	2025	roberta
+report_20	PHONE	(810)	roberta
+report_20	PHONE	920-3019	roberta
+report_20	STAFF	Signed,	roberta
+report_20	STAFF	James	roberta
+report_20	STAFF	Nakashima	roberta
+report_20	HOSP	NewYork-Presbyterian	roberta
+report_20	HOSP	Hospital	roberta
+report_20	AGE	29-year-old	regex

@@ -1,0 +1,11 @@
+Patient: Kevin Russell
+Age: 50 years
+Record: MRN 96320541
+Telephone: 702-555-6159
+Email: kevin.russell@example.org
+
+On 07/10/2026, Kevin Russell, a aged 50 patient, was reviewed by Dr. Lucy Simmons at Silver State Oncology Centre in Las Vegas.
+
+The patient has soft-tissue sarcoma and cumulative anthracycline exposure. Global longitudinal strain decreased despite a preserved LVEF. Cardioprotective therapy and repeat imaging were planned.
+
+A follow-up appointment was arranged for 04/11/2026 at Silver State Oncology Centre.

@@ -1,0 +1,31 @@
+report_id,start,end,label,text,confidence,source
+16778410,1081,1088,tipo_cancro,sarcoma,0.9,regex
+19214295,52,65,cardiotoxicidade,heart failure,0.9,regex
+22814979,1232,1235,exame,ECG,0.9,regex
+22814979,1435,1449,exame,echocardiogram,0.9,regex
+22814979,1420,1430,medicamento,furosemide,0.9,regex
+23033875,1523,1533,medicamento,furosemide,0.9,regex
+23678274,368,382,exame,echocardiogram,0.9,regex
+23678274,1583,1600,exame,electrocardiogram,0.9,regex
+23678274,742,752,medicamento,furosemide,0.9,regex
+23678274,754,768,medicamento,spironolactone,0.9,regex
+23678274,770,779,medicamento,enalapril,0.9,regex
+23678274,785,795,medicamento,carvedilol,0.9,regex
+23678274,3406,3419,cardiotoxicidade,heart failure,0.9,regex
+23678274,3551,3565,cardiotoxicidade,cardiomyopathy,0.9,regex
+24781756,1096,1100,exame,Echo,0.9,regex
+24781756,2348,2362,cardiotoxicidade,cardiomyopathy,0.9,regex
+25743872,766,769,exame,ECG,0.9,regex
+25743872,1350,1364,medicamento,spironolactone,0.9,regex
+25743872,1380,1390,medicamento,metoprolol,0.9,regex
+26257516,1774,1791,exame,Electrocardiogram,0.9,regex
+26257516,1793,1796,exame,ECG,0.9,regex
+26257516,2863,2873,medicamento,furosemide,0.9,regex
+26264228,130,139,tipo_cancro,carcinoma,0.9,regex
+26309459,552,555,exame,ECG,0.9,regex
+26309459,537,550,cardiotoxicidade,heart failure,0.9,regex
+26361431,1227,1236,tipo_cancro,carcinoma,0.9,regex
+27057898,314,331,exame,electrocardiogram,0.9,regex
+27974938,2489,2492,exame,ECG,0.9,regex
+27998312,1194,1198,exame,echo,0.9,regex
+28321073,1115,1124,tipo_cancro,carcinoma,0.9,regex

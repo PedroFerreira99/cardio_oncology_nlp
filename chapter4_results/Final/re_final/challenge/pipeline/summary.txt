@@ -1,0 +1,16 @@
+=== FINAL RE PIPELINE — CHALLENGE ===
+
+Cases: 96
+Frozen RE threshold: 0.20
+
+Exact endpoint + type matching:
+P=0.000
+R=0.000
+F1=0.000
+Macro-F1=0.000
+
+Overlap endpoint + type matching:
+P=0.022
+R=0.031
+F1=0.026
+Macro-F1=0.023

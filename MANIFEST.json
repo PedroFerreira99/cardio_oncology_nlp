@@ -1,0 +1,187 @@
+[
+  {
+    "path": "DECISION_SUMMARY.txt",
+    "sha256": "f2db2ce1b2e9c22204202a334015f2416b4ad0ebe285b84775df440aaac3d27b",
+    "bytes": 1119
+  },
+  {
+    "path": "PATCH_IF_NEEDED/glirel_re.py",
+    "sha256": "8eccc68d65b4584e522f0e65c30cb849b093fa694a28972918349ca61bb75cf1",
+    "bytes": 15447
+  },
+  {
+    "path": "chapter4_experiments/re_final/00_validate_references.ps1",
+    "sha256": "c83d167e55545ba92e338093de6ebe9ae6b5bba2df47602618c762c4815e1bc7",
+    "bytes": 99
+  },
+  {
+    "path": "chapter4_experiments/re_final/01_select_threshold.ps1",
+    "sha256": "408b50224ee9a562bb82404606fab0055d1ef169f05093aa586c87051c7b24ac",
+    "bytes": 263
+  },
+  {
+    "path": "chapter4_experiments/re_final/01_validate_reference_sets.py",
+    "sha256": "373a1884c4cf417fb2384d38b8e7a4b8e7274c5edfc653f20f48c0bcb5be722f",
+    "bytes": 1992
+  },
+  {
+    "path": "chapter4_experiments/re_final/02_final_challenge_oracle.ps1",
+    "sha256": "faf1dc549bdbd53b2240501cee57ce278f3818b2479bf594132476b0fde1321d",
+    "bytes": 136
+  },
+  {
+    "path": "chapter4_experiments/re_final/02_select_threshold.py",
+    "sha256": "de004d9130f88134ec78cf350d7c9cab457257d04be8934c9f0156d06961d623",
+    "bytes": 3190
+  },
+  {
+    "path": "chapter4_experiments/re_final/03_evaluate_oracle.py",
+    "sha256": "a51bb620097c8c0bbd811654e44b4b815cef909c0bf3ef4e7d04a1a835373348",
+    "bytes": 3991
+  },
+  {
+    "path": "chapter4_experiments/re_final/03_final_challenge_pipeline.ps1",
+    "sha256": "7a644919115849a20ae2a0462b8ad1be906feb907da46c6529bc17d459d3fcfb",
+    "bytes": 197
+  },
+  {
+    "path": "chapter4_experiments/re_final/04_evaluate_pipeline.py",
+    "sha256": "c16e9ec0a0685745ee11dc996959298381937f91ed8785b4afcfd6b698cd25c9",
+    "bytes": 3805
+  },
+  {
+    "path": "chapter4_experiments/re_final/04_final_reports_oracle.ps1",
+    "sha256": "cb2cb6133383dd99302c4c9690afdcdd66c55f9f7d960a99b7463178a4e68997",
+    "bytes": 134
+  },
+  {
+    "path": "chapter4_experiments/re_final/05_aggregate_summary.py",
+    "sha256": "1debc72ff5d51268c25328ce24318ad2d470bc9b69ed32acce35f778be4ad7f0",
+    "bytes": 1043
+  },
+  {
+    "path": "chapter4_experiments/re_final/05_final_reports_pipeline.ps1",
+    "sha256": "82fd4bf50a79f6ea62f666111ca0764fdca1beb139973aa20bf701832b08f504",
+    "bytes": 195
+  },
+  {
+    "path": "chapter4_experiments/re_final/06_aggregate_re_results.ps1",
+    "sha256": "8dd2e10df9adba062c8e5a9295a21dc720aba8f08b62699f4e28f800355cec6b",
+    "bytes": 93
+  },
+  {
+    "path": "chapter4_experiments/re_final/README_FINAL_RE.md",
+    "sha256": "61be5c12d3ac52066a059b7a2f5e6e30f7ddad776ed29f82116d282902a12413",
+    "bytes": 3019
+  },
+  {
+    "path": "chapter4_experiments/re_final/RUN_RE_COMPLETE.ps1",
+    "sha256": "01ebda979794570f2d464bfc16303a760508b54967eca3a81819f9a102a44d0e",
+    "bytes": 1058
+  },
+  {
+    "path": "chapter4_experiments/re_final/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "chapter4_experiments/re_final/__pycache__/01_validate_reference_sets.cpython-313.pyc",
+    "sha256": "4c564488100a7912be27ac4c2742610a43f2c48da98daafbb1bda4753fefaf4d",
+    "bytes": 3360
+  },
+  {
+    "path": "chapter4_experiments/re_final/__pycache__/02_select_threshold.cpython-313.pyc",
+    "sha256": "b0f23d6e121b3bc3a3df150a8b06a9979383cca1204935a4bd952656979789d1",
+    "bytes": 4729
+  },
+  {
+    "path": "chapter4_experiments/re_final/__pycache__/03_evaluate_oracle.cpython-313.pyc",
+    "sha256": "9f371c2239b508186d732096645c1020e62c37db6897439b3c7602c77a79228e",
+    "bytes": 6544
+  },
+  {
+    "path": "chapter4_experiments/re_final/__pycache__/04_evaluate_pipeline.cpython-313.pyc",
+    "sha256": "8f1c411803fbc13995c111ef5f409b3c56170fda718db82931aeb73316340dbf",
+    "bytes": 5885
+  },
+  {
+    "path": "chapter4_experiments/re_final/__pycache__/05_aggregate_summary.cpython-313.pyc",
+    "sha256": "be01b77b8f615b06c26087321286dd9ad71fe21fa6a0f1de785e749fb40be189",
+    "bytes": 1922
+  },
+  {
+    "path": "chapter4_experiments/re_final/__pycache__/__init__.cpython-313.pyc",
+    "sha256": "ce7209dabeba0baa600e691b2292b0633cc220fcfafcf74abc58bf87db752eaa",
+    "bytes": 172
+  },
+  {
+    "path": "chapter4_experiments/re_final/__pycache__/re_common.cpython-313.pyc",
+    "sha256": "1e809b5787fa80a753f8f06d685eff7735f40cab899ef47a6ea78b65d04ee585",
+    "bytes": 23218
+  },
+  {
+    "path": "chapter4_experiments/re_final/re_common.py",
+    "sha256": "8f813ce80b7410da13e5cf70b8fafdb5a3cb4c6e83b13bf40658f56dd861b022",
+    "bytes": 13591
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/CORPUS_DECISION.md",
+    "sha256": "4af3f5999affeae5d091d58286f987100310b31ad475aa2907db5cc7b3a37ae3",
+    "bytes": 1745
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/DEFENCE_NOTES.md",
+    "sha256": "f4176fa87005c2a4219050bf45585652fd197e132ffd4e02120fb5eae773b216",
+    "bytes": 2347
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/RELATION_ANNOTATION_GUIDELINES.md",
+    "sha256": "ffd328af4077215be2a1ce1b970007cc7c8eea592bcdf13bf4cfc181a8f6a120",
+    "bytes": 2833
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/REVIEW_cardio_oncology_reports.csv",
+    "sha256": "360b958b3a903a9c9f5115bf93e00ec6443f565aa97cae92b4b67815de490524",
+    "bytes": 22596
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/REVIEW_development_challenge.csv",
+    "sha256": "ed1f14043d0fbba783c9e6d7967067563e5fc1e44cfb425d5f7dc5a8f2bf8d5f",
+    "bytes": 14147
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/REVIEW_final_challenge.csv",
+    "sha256": "ce2978e31cb16c03bb9692ec333f8e10a9cc997c32bc70881e42eea770d0856c",
+    "bytes": 28975
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/THESIS_RE_SECTION_TEMPLATE.tex",
+    "sha256": "4f7c268c3f9488cc5db04a8a82f32451934dc0c7659697caac729b968a21d6ed",
+    "bytes": 3018
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/maccrobat_60_cue_audit.json",
+    "sha256": "309a6453d591752f94010b6e32fed532261771de6aed29d3ea22537db01b3d72",
+    "bytes": 1473
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/re_development_challenge.jsonl",
+    "sha256": "1e94627e6c5f08ec2d2baed913512241e9ec4ff9abeb1f6d5572dab67fd35015",
+    "bytes": 21281
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/re_final_cardio_oncology_reports.jsonl",
+    "sha256": "8c30470f6c829dfa821a4524eafe63c607e3fdbe3440eee914ca5b7b6dd7efa1",
+    "bytes": 19380
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/re_final_challenge.jsonl",
+    "sha256": "c34cfad96c8ead71f8889fd903a38ebc55d05549b3357478f9bc277f56808662",
+    "bytes": 42963
+  },
+  {
+    "path": "chapter4_experiments/re_final_data/re_reference_summary.json",
+    "sha256": "9d5a43d6d2b8854e26c26a3b25170b1029630ff37594ee09be70d01dfa28366a",
+    "bytes": 858
+  }
+]

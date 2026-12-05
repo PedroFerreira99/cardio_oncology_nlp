@@ -1,0 +1,53 @@
+report_id,start,end,label,PHI category,text,score
+report_01,27,29,AGE,Age,71,0.999
+report_01,81,86,STAFF,Healthcare professional,Email,0.986
+report_01,203,212,HOSP,Hospital,Cambridge,0.990
+report_01,561,570,HOSP,Hospital,Cambridge,0.986
+report_02,27,29,AGE,Age,64,0.964
+report_02,86,91,STAFF,Healthcare professional,Email,0.994
+report_03,27,29,AGE,Age,59,0.998
+report_03,81,86,STAFF,Healthcare professional,Email,0.979
+report_04,29,31,AGE,Age,52,1.000
+report_04,83,88,STAFF,Healthcare professional,Email,0.976
+report_05,28,30,AGE,Age,47,1.000
+report_05,87,92,STAFF,Healthcare professional,Email,0.990
+report_05,211,222,HOSP,Hospital,Texas Heart,0.998
+report_05,525,536,HOSP,Hospital,Texas Heart,0.998
+report_06,26,28,AGE,Age,68,0.973
+report_06,80,85,STAFF,Healthcare professional,Email,0.992
+report_07,27,29,AGE,Age,43,1.000
+report_07,81,86,STAFF,Healthcare professional,Email,0.980
+report_08,27,29,AGE,Age,56,0.811
+report_08,86,91,STAFF,Healthcare professional,Email,0.990
+report_09,28,30,AGE,Age,62,0.998
+report_09,82,87,STAFF,Healthcare professional,Email,0.974
+report_10,28,30,AGE,Age,50,1.000
+report_10,82,87,STAFF,Healthcare professional,Email,0.986
+report_10,201,216,HOSP,Hospital,Silver State On,0.964
+report_10,217,222,HOSP,Hospital,ology,0.956
+report_10,497,509,HOSP,Hospital,Silver State,0.966
+report_11,28,30,AGE,Age,45,1.000
+report_11,87,92,STAFF,Healthcare professional,Email,0.965
+report_12,30,32,AGE,Age,73,0.997
+report_12,84,89,STAFF,Healthcare professional,Email,0.914
+report_12,210,217,HOSP,Hospital,Arizona,0.783
+report_12,234,240,HOSP,Hospital,Clinic,0.983
+report_13,29,31,AGE,Age,58,0.957
+report_13,83,88,STAFF,Healthcare professional,Email,0.966
+report_13,527,554,HOSP,Hospital,Peachtree Cancer Cardiology,0.951
+report_14,28,30,AGE,Age,40,1.000
+report_14,87,92,STAFF,Healthcare professional,Email,0.980
+report_15,29,31,AGE,Age,66,0.993
+report_15,83,88,STAFF,Healthcare professional,Email,0.982
+report_16,27,29,AGE,Age,61,0.993
+report_16,81,86,STAFF,Healthcare professional,Email,0.991
+report_17,27,29,AGE,Age,49,1.000
+report_17,86,91,STAFF,Healthcare professional,Email,0.974
+report_17,209,227,HOSP,Hospital,Orange County Card,0.959
+report_17,554,567,HOSP,Hospital,Orange County,0.990
+report_18,26,28,AGE,Age,57,0.989
+report_18,80,85,STAFF,Healthcare professional,Email,0.987
+report_19,27,29,AGE,Age,54,1.000
+report_19,81,86,STAFF,Healthcare professional,Email,0.996
+report_20,27,29,AGE,Age,70,0.942
+report_20,86,91,STAFF,Healthcare professional,Email,0.987

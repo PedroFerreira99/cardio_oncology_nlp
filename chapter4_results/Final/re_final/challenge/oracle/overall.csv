@@ -1,0 +1,2 @@
+dataset,threshold,cases,pairs,accuracy_including_none,micro_precision,micro_recall,micro_f1,macro_precision,macro_recall,macro_f1
+challenge,0.2,96,192,0.4270833333333333,0.24299065420560748,0.40625,0.30409356725146197,0.21988601676101677,0.40625,0.2701084634758834

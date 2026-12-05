@@ -1,0 +1,18 @@
+{
+  "threshold": 0.2,
+  "top_k": 1,
+  "selection_dataset": "controlled development challenge set",
+  "selection_metric": "positive-class macro-F1; positive-relation micro-F1 tie-break; higher threshold final tie-break",
+  "development_macro_f1": 0.30621009425357254,
+  "development_micro_f1": 0.3448275862068966,
+  "relation_labels": [
+    "causes",
+    "treats",
+    "indicates",
+    "contraindicated for",
+    "associated with",
+    "reveals",
+    "reduces",
+    "increases risk of"
+  ]
+}

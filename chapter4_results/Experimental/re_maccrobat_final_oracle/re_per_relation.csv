@@ -1,0 +1,7 @@
+relation_type,reference,predicted,tp,fp,fn,precision,recall,f1
+AFTER,33,9,0,9,33,0.0,0.0,0.0
+BEFORE,79,7,0,7,79,0.0,0.0,0.0
+CAUSE,17,21,0,21,17,0.0,0.0,0.0
+IDENTICAL,62,0,0,0,62,0.0,0.0,0.0
+MODIFY,1519,0,0,0,1519,0.0,0.0,0.0
+SUB_PROCEDURE,150,0,0,0,150,0.0,0.0,0.0

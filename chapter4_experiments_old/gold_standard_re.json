@@ -1,0 +1,5209 @@
+{
+  "metadata": {
+    "description": "Gold standard for Relation Extraction evaluation in cardio-oncology",
+    "n_documents": 100,
+    "n_relations": 306,
+    "relation_types": [
+      "CAUSES",
+      "TREATS",
+      "INDICATES",
+      "CONTRAINDICATED",
+      "ASSOCIATED_WITH",
+      "REVEALS",
+      "REDUCES",
+      "INCREASES"
+    ]
+  },
+  "documents": [
+    {
+      "doc_id": "report_001",
+      "text": "Patient with breast cancer treated with doxorubicin. Echocardiogram reveals left ventricular ejection fraction of 35%. Heart failure was diagnosed, likely caused by doxorubicin. Metoprolol was prescribed to treat heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "doxorubicin",
+            "type": "MEDICATION",
+            "start": 40,
+            "end": 51
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 213,
+            "end": 226
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 53,
+            "end": 67
+          },
+          "tail": {
+            "text": "left ventricular ejection fraction",
+            "type": "FINDING",
+            "start": 76,
+            "end": 110
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 178,
+            "end": 188
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 213,
+            "end": 226
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_002",
+      "text": "A 58-year-old woman with ovarian cancer received cisplatin and doxorubicin. Follow-up echocardiography showed reduced ejection fraction. Doxorubicin is known to cause cardiotoxicity. Enalapril was started to treat ventricular dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "doxorubicin",
+            "type": "MEDICATION",
+            "start": 63,
+            "end": 74
+          },
+          "tail": {
+            "text": "cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 167,
+            "end": 181
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "echocardiography",
+            "type": "EXAM",
+            "start": 86,
+            "end": 102
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 110,
+            "end": 135
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "Enalapril",
+            "type": "MEDICATION",
+            "start": 183,
+            "end": 192
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 214,
+            "end": 237
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_003",
+      "text": "Patient diagnosed with non-Hodgkin lymphoma and treated with cyclophosphamide. Cardiac MRI reveals mild pericardial effusion. Cyclophosphamide increases risk of cardiac complications. Troponin I levels elevated at 0.5 ng/mL.",
+      "relations": [
+        {
+          "head": {
+            "text": "Cardiac MRI",
+            "type": "EXAM",
+            "start": 79,
+            "end": 90
+          },
+          "tail": {
+            "text": "mild pericardial effusion",
+            "type": "FINDING",
+            "start": 99,
+            "end": 124
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cyclophosphamide",
+            "type": "MEDICATION",
+            "start": 61,
+            "end": 77
+          },
+          "tail": {
+            "text": "cardiac complications",
+            "type": "DIAGNOSIS",
+            "start": 161,
+            "end": 182
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Troponin I",
+            "type": "EXAM",
+            "start": 184,
+            "end": 194
+          },
+          "tail": {
+            "text": "elevated",
+            "type": "FINDING",
+            "start": 202,
+            "end": 210
+          },
+          "relation": "INDICATES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_004",
+      "text": "Patient with lung cancer stage IIIB treated with paclitaxel. Electrocardiogram reveals QT prolongation. Paclitaxel is associated with cardiac arrhythmias. Amiodarone was prescribed to treat arrhythmia.",
+      "relations": [
+        {
+          "head": {
+            "text": "Electrocardiogram",
+            "type": "EXAM",
+            "start": 61,
+            "end": 78
+          },
+          "tail": {
+            "text": "QT prolongation",
+            "type": "FINDING",
+            "start": 87,
+            "end": 102
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "paclitaxel",
+            "type": "MEDICATION",
+            "start": 49,
+            "end": 59
+          },
+          "tail": {
+            "text": "cardiac arrhythmias",
+            "type": "DIAGNOSIS",
+            "start": 134,
+            "end": 153
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Amiodarone",
+            "type": "MEDICATION",
+            "start": 155,
+            "end": 165
+          },
+          "tail": {
+            "text": "arrhythmia",
+            "type": "DIAGNOSIS",
+            "start": 142,
+            "end": 152
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_005",
+      "text": "A 65-year-old male with colon cancer received 5-fluorouracil. Echocardiogram reveals coronary vasospasm. 5-fluorouracil causes coronary vasospasm. Nitroglycerin was administered to treat vasospasm.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 62,
+            "end": 76
+          },
+          "tail": {
+            "text": "coronary vasospasm",
+            "type": "FINDING",
+            "start": 85,
+            "end": 103
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "5-fluorouracil",
+            "type": "MEDICATION",
+            "start": 105,
+            "end": 119
+          },
+          "tail": {
+            "text": "coronary vasospasm",
+            "type": "DIAGNOSIS",
+            "start": 127,
+            "end": 145
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Nitroglycerin",
+            "type": "MEDICATION",
+            "start": 147,
+            "end": 160
+          },
+          "tail": {
+            "text": "vasospasm",
+            "type": "DIAGNOSIS",
+            "start": 94,
+            "end": 103
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_006",
+      "text": "Patient with metastatic melanoma treated with ipilimumab. Troponin levels indicate myocarditis. Ipilimumab causes immune-mediated myocarditis. Corticosteroids were given to treat myocarditis.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin",
+            "type": "EXAM",
+            "start": 58,
+            "end": 66
+          },
+          "tail": {
+            "text": "myocarditis",
+            "type": "DIAGNOSIS",
+            "start": 83,
+            "end": 94
+          },
+          "relation": "INDICATES"
+        },
+        {
+          "head": {
+            "text": "ipilimumab",
+            "type": "MEDICATION",
+            "start": 46,
+            "end": 56
+          },
+          "tail": {
+            "text": "immune-mediated myocarditis",
+            "type": "DIAGNOSIS",
+            "start": 114,
+            "end": 141
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Corticosteroids",
+            "type": "MEDICATION",
+            "start": 143,
+            "end": 158
+          },
+          "tail": {
+            "text": "myocarditis",
+            "type": "DIAGNOSIS",
+            "start": 179,
+            "end": 190
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_007",
+      "text": "A 72-year-old patient with multiple myeloma received carfilzomib. Blood pressure monitoring reveals hypertension. Carfilzomib increases risk of hypertension. Amlodipine was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Blood pressure monitoring",
+            "type": "EXAM",
+            "start": 66,
+            "end": 91
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 100,
+            "end": 112
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "carfilzomib",
+            "type": "MEDICATION",
+            "start": 53,
+            "end": 64
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 144,
+            "end": 156
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Amlodipine",
+            "type": "MEDICATION",
+            "start": 158,
+            "end": 168
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 193,
+            "end": 205
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_008",
+      "text": "Patient with chronic myeloid leukemia on dasatinib therapy. Chest X-ray reveals pleural effusion. Dasatinib is associated with pleural effusion. Furosemide was used to treat fluid retention.",
+      "relations": [
+        {
+          "head": {
+            "text": "Chest X-ray",
+            "type": "EXAM",
+            "start": 60,
+            "end": 71
+          },
+          "tail": {
+            "text": "pleural effusion",
+            "type": "FINDING",
+            "start": 80,
+            "end": 96
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "dasatinib",
+            "type": "MEDICATION",
+            "start": 41,
+            "end": 50
+          },
+          "tail": {
+            "text": "pleural effusion",
+            "type": "DIAGNOSIS",
+            "start": 127,
+            "end": 143
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Furosemide",
+            "type": "MEDICATION",
+            "start": 145,
+            "end": 155
+          },
+          "tail": {
+            "text": "fluid retention",
+            "type": "DIAGNOSIS",
+            "start": 174,
+            "end": 189
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_009",
+      "text": "A 55-year-old woman with breast cancer treated with trastuzumab. Echocardiogram reveals left ventricular dysfunction. Trastuzumab causes cardiotoxicity. Carvedilol was started to treat left ventricular dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 65,
+            "end": 79
+          },
+          "tail": {
+            "text": "left ventricular dysfunction",
+            "type": "FINDING",
+            "start": 88,
+            "end": 116
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "trastuzumab",
+            "type": "MEDICATION",
+            "start": 52,
+            "end": 63
+          },
+          "tail": {
+            "text": "cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 137,
+            "end": 151
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Carvedilol",
+            "type": "MEDICATION",
+            "start": 153,
+            "end": 163
+          },
+          "tail": {
+            "text": "left ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 88,
+            "end": 116
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_010",
+      "text": "Patient with renal cell carcinoma on sunitinib. Echocardiogram reveals reduced ejection fraction of 40%. Sunitinib increases risk of heart failure. Ramipril was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 48,
+            "end": 62
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 71,
+            "end": 96
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "sunitinib",
+            "type": "MEDICATION",
+            "start": 37,
+            "end": 46
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 133,
+            "end": 146
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 148,
+            "end": 156
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 181,
+            "end": 200
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_011",
+      "text": "Patient with Hodgkin lymphoma treated with bleomycin. Pulmonary function test reveals reduced lung capacity. Bleomycin causes pulmonary toxicity. Prednisolone was prescribed to treat inflammation.",
+      "relations": [
+        {
+          "head": {
+            "text": "Pulmonary function test",
+            "type": "EXAM",
+            "start": 54,
+            "end": 77
+          },
+          "tail": {
+            "text": "reduced lung capacity",
+            "type": "FINDING",
+            "start": 86,
+            "end": 107
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "bleomycin",
+            "type": "MEDICATION",
+            "start": 43,
+            "end": 52
+          },
+          "tail": {
+            "text": "pulmonary toxicity",
+            "type": "DIAGNOSIS",
+            "start": 126,
+            "end": 144
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Prednisolone",
+            "type": "MEDICATION",
+            "start": 146,
+            "end": 158
+          },
+          "tail": {
+            "text": "inflammation",
+            "type": "DIAGNOSIS",
+            "start": 183,
+            "end": 195
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_012",
+      "text": "A 60-year-old man with prostate cancer received docetaxel. ECG reveals sinus tachycardia. Docetaxel is associated with cardiac conduction abnormalities. Bisoprolol was started to treat tachycardia.",
+      "relations": [
+        {
+          "head": {
+            "text": "ECG",
+            "type": "EXAM",
+            "start": 59,
+            "end": 62
+          },
+          "tail": {
+            "text": "sinus tachycardia",
+            "type": "FINDING",
+            "start": 71,
+            "end": 88
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "docetaxel",
+            "type": "MEDICATION",
+            "start": 48,
+            "end": 57
+          },
+          "tail": {
+            "text": "cardiac conduction abnormalities",
+            "type": "DIAGNOSIS",
+            "start": 119,
+            "end": 151
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Bisoprolol",
+            "type": "MEDICATION",
+            "start": 153,
+            "end": 163
+          },
+          "tail": {
+            "text": "tachycardia",
+            "type": "DIAGNOSIS",
+            "start": 77,
+            "end": 88
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_013",
+      "text": "Patient with gastric cancer treated with capecitabine. Angiography reveals coronary artery spasm. Capecitabine causes angina pectoris. Isosorbide dinitrate was used to treat angina.",
+      "relations": [
+        {
+          "head": {
+            "text": "Angiography",
+            "type": "EXAM",
+            "start": 55,
+            "end": 66
+          },
+          "tail": {
+            "text": "coronary artery spasm",
+            "type": "FINDING",
+            "start": 75,
+            "end": 96
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "capecitabine",
+            "type": "MEDICATION",
+            "start": 41,
+            "end": 53
+          },
+          "tail": {
+            "text": "angina pectoris",
+            "type": "DIAGNOSIS",
+            "start": 118,
+            "end": 133
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Isosorbide dinitrate",
+            "type": "MEDICATION",
+            "start": 135,
+            "end": 155
+          },
+          "tail": {
+            "text": "angina",
+            "type": "DIAGNOSIS",
+            "start": 118,
+            "end": 124
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_014",
+      "text": "A 48-year-old woman with acute lymphoblastic leukemia received imatinib. Echocardiogram reveals normal cardiac function. Imatinib is associated with peripheral edema. Spironolactone was prescribed to treat edema.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 73,
+            "end": 87
+          },
+          "tail": {
+            "text": "normal cardiac function",
+            "type": "FINDING",
+            "start": 96,
+            "end": 119
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "imatinib",
+            "type": "MEDICATION",
+            "start": 63,
+            "end": 71
+          },
+          "tail": {
+            "text": "peripheral edema",
+            "type": "DIAGNOSIS",
+            "start": 149,
+            "end": 165
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Spironolactone",
+            "type": "MEDICATION",
+            "start": 167,
+            "end": 181
+          },
+          "tail": {
+            "text": "edema",
+            "type": "DIAGNOSIS",
+            "start": 160,
+            "end": 165
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_015",
+      "text": "Patient with testicular cancer treated with etoposide. Holter monitoring reveals ventricular ectopy. Etoposide increases risk of cardiac arrhythmia. Lidocaine was administered to treat ventricular ectopy.",
+      "relations": [
+        {
+          "head": {
+            "text": "Holter monitoring",
+            "type": "EXAM",
+            "start": 55,
+            "end": 72
+          },
+          "tail": {
+            "text": "ventricular ectopy",
+            "type": "FINDING",
+            "start": 81,
+            "end": 99
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "etoposide",
+            "type": "MEDICATION",
+            "start": 44,
+            "end": 53
+          },
+          "tail": {
+            "text": "cardiac arrhythmia",
+            "type": "DIAGNOSIS",
+            "start": 129,
+            "end": 147
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Lidocaine",
+            "type": "MEDICATION",
+            "start": 149,
+            "end": 158
+          },
+          "tail": {
+            "text": "ventricular ectopy",
+            "type": "DIAGNOSIS",
+            "start": 185,
+            "end": 203
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_016",
+      "text": "A 70-year-old patient with pancreatic cancer received gemcitabine. Chest CT reveals pulmonary embolism. Gemcitabine is associated with thromboembolic events. Enoxaparin was started to treat pulmonary embolism.",
+      "relations": [
+        {
+          "head": {
+            "text": "Chest CT",
+            "type": "EXAM",
+            "start": 67,
+            "end": 75
+          },
+          "tail": {
+            "text": "pulmonary embolism",
+            "type": "FINDING",
+            "start": 84,
+            "end": 102
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "gemcitabine",
+            "type": "MEDICATION",
+            "start": 54,
+            "end": 65
+          },
+          "tail": {
+            "text": "thromboembolic events",
+            "type": "DIAGNOSIS",
+            "start": 135,
+            "end": 156
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Enoxaparin",
+            "type": "MEDICATION",
+            "start": 158,
+            "end": 168
+          },
+          "tail": {
+            "text": "pulmonary embolism",
+            "type": "DIAGNOSIS",
+            "start": 190,
+            "end": 208
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_017",
+      "text": "Patient with thyroid cancer on lenvatinib. Blood pressure measurement reveals grade 3 hypertension. Lenvatinib causes hypertension. Nifedipine was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Blood pressure measurement",
+            "type": "EXAM",
+            "start": 43,
+            "end": 69
+          },
+          "tail": {
+            "text": "grade 3 hypertension",
+            "type": "FINDING",
+            "start": 78,
+            "end": 98
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "lenvatinib",
+            "type": "MEDICATION",
+            "start": 31,
+            "end": 41
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 167,
+            "end": 179
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Nifedipine",
+            "type": "MEDICATION",
+            "start": 132,
+            "end": 142
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 167,
+            "end": 179
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_018",
+      "text": "A 63-year-old female with cervical cancer received bevacizumab. Echocardiogram reveals preserved ejection fraction. Bevacizumab increases risk of thromboembolism. Aspirin was started to reduce thrombotic risk.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 64,
+            "end": 78
+          },
+          "tail": {
+            "text": "preserved ejection fraction",
+            "type": "FINDING",
+            "start": 87,
+            "end": 114
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "bevacizumab",
+            "type": "MEDICATION",
+            "start": 51,
+            "end": 62
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 146,
+            "end": 161
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Aspirin",
+            "type": "MEDICATION",
+            "start": 163,
+            "end": 170
+          },
+          "tail": {
+            "text": "thrombotic risk",
+            "type": "DIAGNOSIS",
+            "start": 193,
+            "end": 208
+          },
+          "relation": "REDUCES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_019",
+      "text": "Patient with hepatocellular carcinoma treated with sorafenib. ECG monitoring reveals QT interval prolongation. Sorafenib is associated with cardiac ischemia. Atenolol was used to treat cardiac symptoms.",
+      "relations": [
+        {
+          "head": {
+            "text": "ECG monitoring",
+            "type": "EXAM",
+            "start": 62,
+            "end": 76
+          },
+          "tail": {
+            "text": "QT interval prolongation",
+            "type": "FINDING",
+            "start": 85,
+            "end": 109
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "sorafenib",
+            "type": "MEDICATION",
+            "start": 51,
+            "end": 60
+          },
+          "tail": {
+            "text": "cardiac ischemia",
+            "type": "DIAGNOSIS",
+            "start": 140,
+            "end": 156
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Atenolol",
+            "type": "MEDICATION",
+            "start": 158,
+            "end": 166
+          },
+          "tail": {
+            "text": "cardiac symptoms",
+            "type": "DIAGNOSIS",
+            "start": 185,
+            "end": 201
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_020",
+      "text": "A 52-year-old woman with breast cancer received pertuzumab. Cardiac MRI reveals myocardial fibrosis. Pertuzumab causes left ventricular dysfunction. Sacubitril was prescribed to treat heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "Cardiac MRI",
+            "type": "EXAM",
+            "start": 60,
+            "end": 71
+          },
+          "tail": {
+            "text": "myocardial fibrosis",
+            "type": "FINDING",
+            "start": 80,
+            "end": 99
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "pertuzumab",
+            "type": "MEDICATION",
+            "start": 48,
+            "end": 58
+          },
+          "tail": {
+            "text": "left ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 119,
+            "end": 147
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Sacubitril",
+            "type": "MEDICATION",
+            "start": 149,
+            "end": 159
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 184,
+            "end": 197
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_021",
+      "text": "Patient with breast cancer treated with doxorubicin and trastuzumab. Doxorubicin causes cardiotoxicity. Trastuzumab increases risk of heart failure. Echocardiogram reveals reduced ejection fraction. Carvedilol was prescribed to treat heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "doxorubicin",
+            "type": "MEDICATION",
+            "start": 40,
+            "end": 51
+          },
+          "tail": {
+            "text": "cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 88,
+            "end": 102
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "trastuzumab",
+            "type": "MEDICATION",
+            "start": 56,
+            "end": 67
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 134,
+            "end": 147
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 149,
+            "end": 163
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 172,
+            "end": 197
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "Carvedilol",
+            "type": "MEDICATION",
+            "start": 199,
+            "end": 209
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 234,
+            "end": 247
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_022",
+      "text": "A 67-year-old man with colorectal cancer received oxaliplatin. Nerve conduction study reveals peripheral neuropathy. Oxaliplatin causes peripheral neuropathy. Gabapentin was used to treat neuropathic pain. BNP levels indicate cardiac stress.",
+      "relations": [
+        {
+          "head": {
+            "text": "Nerve conduction study",
+            "type": "EXAM",
+            "start": 63,
+            "end": 85
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "FINDING",
+            "start": 94,
+            "end": 115
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "oxaliplatin",
+            "type": "MEDICATION",
+            "start": 50,
+            "end": 61
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 136,
+            "end": 157
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Gabapentin",
+            "type": "MEDICATION",
+            "start": 159,
+            "end": 169
+          },
+          "tail": {
+            "text": "neuropathic pain",
+            "type": "DIAGNOSIS",
+            "start": 188,
+            "end": 204
+          },
+          "relation": "TREATS"
+        },
+        {
+          "head": {
+            "text": "BNP levels",
+            "type": "EXAM",
+            "start": 206,
+            "end": 216
+          },
+          "tail": {
+            "text": "cardiac stress",
+            "type": "FINDING",
+            "start": 226,
+            "end": 240
+          },
+          "relation": "INDICATES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_023",
+      "text": "Patient with gastric cancer treated with ramucirumab. Ramucirumab causes hypertension. Blood pressure monitoring reveals elevated blood pressure. Losartan was prescribed to treat hypertension. Ramucirumab increases risk of hemorrhage.",
+      "relations": [
+        {
+          "head": {
+            "text": "ramucirumab",
+            "type": "MEDICATION",
+            "start": 41,
+            "end": 52
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 73,
+            "end": 85
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Blood pressure monitoring",
+            "type": "EXAM",
+            "start": 87,
+            "end": 112
+          },
+          "tail": {
+            "text": "elevated blood pressure",
+            "type": "FINDING",
+            "start": 121,
+            "end": 144
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "Losartan",
+            "type": "MEDICATION",
+            "start": 146,
+            "end": 154
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 179,
+            "end": 191
+          },
+          "relation": "TREATS"
+        },
+        {
+          "head": {
+            "text": "ramucirumab",
+            "type": "MEDICATION",
+            "start": 41,
+            "end": 52
+          },
+          "tail": {
+            "text": "hemorrhage",
+            "type": "DIAGNOSIS",
+            "start": 223,
+            "end": 233
+          },
+          "relation": "INCREASES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_024",
+      "text": "A 45-year-old patient with sarcoma treated with ifosfamide. Urinalysis reveals hematuria. Ifosfamide causes hemorrhagic cystitis. Mesna was given to reduce bladder toxicity. ECG shows normal sinus rhythm.",
+      "relations": [
+        {
+          "head": {
+            "text": "Urinalysis",
+            "type": "EXAM",
+            "start": 60,
+            "end": 70
+          },
+          "tail": {
+            "text": "hematuria",
+            "type": "FINDING",
+            "start": 79,
+            "end": 88
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "ifosfamide",
+            "type": "MEDICATION",
+            "start": 48,
+            "end": 58
+          },
+          "tail": {
+            "text": "hemorrhagic cystitis",
+            "type": "DIAGNOSIS",
+            "start": 108,
+            "end": 128
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Mesna",
+            "type": "MEDICATION",
+            "start": 130,
+            "end": 135
+          },
+          "tail": {
+            "text": "bladder toxicity",
+            "type": "DIAGNOSIS",
+            "start": 156,
+            "end": 172
+          },
+          "relation": "REDUCES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_025",
+      "text": "Patient with ovarian cancer received carboplatin. Complete blood count reveals thrombocytopenia. Carboplatin causes myelosuppression. Filgrastim was administered to treat neutropenia. Platelet transfusion was given to treat thrombocytopenia.",
+      "relations": [
+        {
+          "head": {
+            "text": "Complete blood count",
+            "type": "EXAM",
+            "start": 50,
+            "end": 70
+          },
+          "tail": {
+            "text": "thrombocytopenia",
+            "type": "FINDING",
+            "start": 79,
+            "end": 95
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "carboplatin",
+            "type": "MEDICATION",
+            "start": 37,
+            "end": 48
+          },
+          "tail": {
+            "text": "myelosuppression",
+            "type": "DIAGNOSIS",
+            "start": 116,
+            "end": 132
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Filgrastim",
+            "type": "MEDICATION",
+            "start": 134,
+            "end": 144
+          },
+          "tail": {
+            "text": "neutropenia",
+            "type": "DIAGNOSIS",
+            "start": 171,
+            "end": 182
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_026",
+      "text": "A 59-year-old woman with endometrial cancer treated with doxorubicin. Troponin T levels indicate myocardial injury. Doxorubicin causes cardiomyopathy. Lisinopril was started to treat cardiomyopathy. NT-proBNP indicates heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin T",
+            "type": "EXAM",
+            "start": 70,
+            "end": 80
+          },
+          "tail": {
+            "text": "myocardial injury",
+            "type": "FINDING",
+            "start": 97,
+            "end": 114
+          },
+          "relation": "INDICATES"
+        },
+        {
+          "head": {
+            "text": "doxorubicin",
+            "type": "MEDICATION",
+            "start": 57,
+            "end": 68
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 135,
+            "end": 149
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 151,
+            "end": 161
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 183,
+            "end": 197
+          },
+          "relation": "TREATS"
+        },
+        {
+          "head": {
+            "text": "NT-proBNP",
+            "type": "EXAM",
+            "start": 199,
+            "end": 208
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 219,
+            "end": 232
+          },
+          "relation": "INDICATES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_027",
+      "text": "Patient with non-small cell lung cancer on pembrolizumab. Cardiac MRI reveals acute myocarditis. Pembrolizumab causes immune-related myocarditis. High-dose methylprednisolone was given to treat myocarditis.",
+      "relations": [
+        {
+          "head": {
+            "text": "Cardiac MRI",
+            "type": "EXAM",
+            "start": 58,
+            "end": 69
+          },
+          "tail": {
+            "text": "acute myocarditis",
+            "type": "FINDING",
+            "start": 78,
+            "end": 95
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "pembrolizumab",
+            "type": "MEDICATION",
+            "start": 43,
+            "end": 56
+          },
+          "tail": {
+            "text": "immune-related myocarditis",
+            "type": "DIAGNOSIS",
+            "start": 118,
+            "end": 144
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "methylprednisolone",
+            "type": "MEDICATION",
+            "start": 156,
+            "end": 174
+          },
+          "tail": {
+            "text": "myocarditis",
+            "type": "DIAGNOSIS",
+            "start": 194,
+            "end": 205
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_028",
+      "text": "A 71-year-old man with bladder cancer received cisplatin. Audiometry reveals sensorineural hearing loss. Cisplatin causes ototoxicity. Cisplatin is associated with nephrotoxicity. Mannitol was used to reduce renal toxicity.",
+      "relations": [
+        {
+          "head": {
+            "text": "Audiometry",
+            "type": "EXAM",
+            "start": 58,
+            "end": 68
+          },
+          "tail": {
+            "text": "sensorineural hearing loss",
+            "type": "FINDING",
+            "start": 77,
+            "end": 103
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cisplatin",
+            "type": "MEDICATION",
+            "start": 47,
+            "end": 56
+          },
+          "tail": {
+            "text": "ototoxicity",
+            "type": "DIAGNOSIS",
+            "start": 122,
+            "end": 133
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "cisplatin",
+            "type": "MEDICATION",
+            "start": 47,
+            "end": 56
+          },
+          "tail": {
+            "text": "nephrotoxicity",
+            "type": "DIAGNOSIS",
+            "start": 164,
+            "end": 178
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Mannitol",
+            "type": "MEDICATION",
+            "start": 180,
+            "end": 188
+          },
+          "tail": {
+            "text": "renal toxicity",
+            "type": "DIAGNOSIS",
+            "start": 208,
+            "end": 222
+          },
+          "relation": "REDUCES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_029",
+      "text": "Patient with chronic lymphocytic leukemia on ibrutinib. ECG reveals atrial fibrillation. Ibrutinib increases risk of atrial fibrillation. Rivaroxaban was prescribed to reduce stroke risk. Metoprolol was started to treat atrial fibrillation.",
+      "relations": [
+        {
+          "head": {
+            "text": "ECG",
+            "type": "EXAM",
+            "start": 56,
+            "end": 59
+          },
+          "tail": {
+            "text": "atrial fibrillation",
+            "type": "FINDING",
+            "start": 68,
+            "end": 87
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "ibrutinib",
+            "type": "MEDICATION",
+            "start": 45,
+            "end": 54
+          },
+          "tail": {
+            "text": "atrial fibrillation",
+            "type": "DIAGNOSIS",
+            "start": 117,
+            "end": 136
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Rivaroxaban",
+            "type": "MEDICATION",
+            "start": 138,
+            "end": 149
+          },
+          "tail": {
+            "text": "stroke risk",
+            "type": "DIAGNOSIS",
+            "start": 175,
+            "end": 186
+          },
+          "relation": "REDUCES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 188,
+            "end": 198
+          },
+          "tail": {
+            "text": "atrial fibrillation",
+            "type": "DIAGNOSIS",
+            "start": 220,
+            "end": 239
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_030",
+      "text": "A 50-year-old patient with diffuse large B-cell lymphoma received rituximab plus CHOP. Echocardiogram reveals preserved left ventricular function. Doxorubicin causes dose-dependent cardiotoxicity. Dexrazoxane was given to reduce cardiotoxicity risk.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 87,
+            "end": 101
+          },
+          "tail": {
+            "text": "preserved left ventricular function",
+            "type": "FINDING",
+            "start": 110,
+            "end": 145
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "Doxorubicin",
+            "type": "MEDICATION",
+            "start": 147,
+            "end": 158
+          },
+          "tail": {
+            "text": "dose-dependent cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 166,
+            "end": 195
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Dexrazoxane",
+            "type": "MEDICATION",
+            "start": 197,
+            "end": 208
+          },
+          "tail": {
+            "text": "cardiotoxicity risk",
+            "type": "CARDIOTOXICITY",
+            "start": 229,
+            "end": 248
+          },
+          "relation": "REDUCES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_031",
+      "text": "Patient with glioblastoma treated with temozolomide. Complete blood count reveals pancytopenia. Temozolomide causes bone marrow suppression.",
+      "relations": [
+        {
+          "head": {
+            "text": "Complete blood count",
+            "type": "EXAM",
+            "start": 53,
+            "end": 73
+          },
+          "tail": {
+            "text": "pancytopenia",
+            "type": "FINDING",
+            "start": 82,
+            "end": 94
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "temozolomide",
+            "type": "MEDICATION",
+            "start": 39,
+            "end": 51
+          },
+          "tail": {
+            "text": "bone marrow suppression",
+            "type": "DIAGNOSIS",
+            "start": 116,
+            "end": 139
+          },
+          "relation": "CAUSES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_032",
+      "text": "A 66-year-old woman with breast cancer on tamoxifen. Ultrasound reveals endometrial thickening. Tamoxifen increases risk of endometrial cancer. Tamoxifen treats breast cancer.",
+      "relations": [
+        {
+          "head": {
+            "text": "Ultrasound",
+            "type": "EXAM",
+            "start": 53,
+            "end": 63
+          },
+          "tail": {
+            "text": "endometrial thickening",
+            "type": "FINDING",
+            "start": 72,
+            "end": 94
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "tamoxifen",
+            "type": "MEDICATION",
+            "start": 42,
+            "end": 51
+          },
+          "tail": {
+            "text": "endometrial cancer",
+            "type": "DIAGNOSIS",
+            "start": 124,
+            "end": 142
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Tamoxifen",
+            "type": "MEDICATION",
+            "start": 96,
+            "end": 105
+          },
+          "tail": {
+            "text": "breast cancer",
+            "type": "DIAGNOSIS",
+            "start": 25,
+            "end": 38
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_033",
+      "text": "Patient with acute promyelocytic leukemia on arsenic trioxide. ECG reveals QT prolongation. Arsenic trioxide causes QT prolongation. Magnesium supplementation was given to reduce arrhythmia risk.",
+      "relations": [
+        {
+          "head": {
+            "text": "ECG",
+            "type": "EXAM",
+            "start": 63,
+            "end": 66
+          },
+          "tail": {
+            "text": "QT prolongation",
+            "type": "FINDING",
+            "start": 75,
+            "end": 90
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "arsenic trioxide",
+            "type": "MEDICATION",
+            "start": 45,
+            "end": 61
+          },
+          "tail": {
+            "text": "QT prolongation",
+            "type": "DIAGNOSIS",
+            "start": 116,
+            "end": 131
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Magnesium supplementation",
+            "type": "MEDICATION",
+            "start": 133,
+            "end": 158
+          },
+          "tail": {
+            "text": "arrhythmia risk",
+            "type": "DIAGNOSIS",
+            "start": 179,
+            "end": 194
+          },
+          "relation": "REDUCES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_034",
+      "text": "A 74-year-old man with prostate cancer received enzalutamide. Blood pressure monitoring reveals systolic hypertension. Enzalutamide is associated with cardiovascular events. Lisinopril treats hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Blood pressure monitoring",
+            "type": "EXAM",
+            "start": 62,
+            "end": 87
+          },
+          "tail": {
+            "text": "systolic hypertension",
+            "type": "FINDING",
+            "start": 96,
+            "end": 117
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "enzalutamide",
+            "type": "MEDICATION",
+            "start": 48,
+            "end": 60
+          },
+          "tail": {
+            "text": "cardiovascular events",
+            "type": "DIAGNOSIS",
+            "start": 151,
+            "end": 172
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 174,
+            "end": 184
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 105,
+            "end": 117
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_035",
+      "text": "Patient with gastrointestinal stromal tumor on regorafenib. Echocardiogram reveals normal systolic function. Regorafenib increases risk of hypertension. Valsartan was prescribed to treat elevated blood pressure.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 60,
+            "end": 74
+          },
+          "tail": {
+            "text": "normal systolic function",
+            "type": "FINDING",
+            "start": 83,
+            "end": 107
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "regorafenib",
+            "type": "MEDICATION",
+            "start": 47,
+            "end": 58
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 139,
+            "end": 151
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Valsartan",
+            "type": "MEDICATION",
+            "start": 153,
+            "end": 162
+          },
+          "tail": {
+            "text": "elevated blood pressure",
+            "type": "DIAGNOSIS",
+            "start": 187,
+            "end": 210
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_036",
+      "text": "A 57-year-old woman with multiple myeloma treated with bortezomib. Echocardiography reveals diastolic dysfunction. Bortezomib is associated with cardiac failure. Diuretics were prescribed to treat fluid overload.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiography",
+            "type": "EXAM",
+            "start": 67,
+            "end": 83
+          },
+          "tail": {
+            "text": "diastolic dysfunction",
+            "type": "FINDING",
+            "start": 92,
+            "end": 113
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "bortezomib",
+            "type": "MEDICATION",
+            "start": 55,
+            "end": 65
+          },
+          "tail": {
+            "text": "cardiac failure",
+            "type": "DIAGNOSIS",
+            "start": 145,
+            "end": 160
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Diuretics",
+            "type": "MEDICATION",
+            "start": 162,
+            "end": 171
+          },
+          "tail": {
+            "text": "fluid overload",
+            "type": "DIAGNOSIS",
+            "start": 197,
+            "end": 211
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_037",
+      "text": "Patient with head and neck cancer treated with cetuximab. Skin examination reveals acneiform rash. Cetuximab causes dermatologic toxicity. Doxycycline was used to treat skin reaction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Skin examination",
+            "type": "EXAM",
+            "start": 58,
+            "end": 74
+          },
+          "tail": {
+            "text": "acneiform rash",
+            "type": "FINDING",
+            "start": 83,
+            "end": 97
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cetuximab",
+            "type": "MEDICATION",
+            "start": 47,
+            "end": 56
+          },
+          "tail": {
+            "text": "dermatologic toxicity",
+            "type": "DIAGNOSIS",
+            "start": 116,
+            "end": 137
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Doxycycline",
+            "type": "MEDICATION",
+            "start": 139,
+            "end": 150
+          },
+          "tail": {
+            "text": "skin reaction",
+            "type": "DIAGNOSIS",
+            "start": 169,
+            "end": 182
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_038",
+      "text": "A 62-year-old patient with kidney cancer on axitinib. Thyroid function test reveals hypothyroidism. Axitinib causes thyroid dysfunction. Levothyroxine was started to treat hypothyroidism.",
+      "relations": [
+        {
+          "head": {
+            "text": "Thyroid function test",
+            "type": "EXAM",
+            "start": 54,
+            "end": 75
+          },
+          "tail": {
+            "text": "hypothyroidism",
+            "type": "FINDING",
+            "start": 84,
+            "end": 98
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "axitinib",
+            "type": "MEDICATION",
+            "start": 44,
+            "end": 52
+          },
+          "tail": {
+            "text": "thyroid dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 116,
+            "end": 135
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Levothyroxine",
+            "type": "MEDICATION",
+            "start": 137,
+            "end": 150
+          },
+          "tail": {
+            "text": "hypothyroidism",
+            "type": "DIAGNOSIS",
+            "start": 172,
+            "end": 186
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_039",
+      "text": "Patient with chronic myeloid leukemia treated with ponatinib. Ankle-brachial index reveals peripheral arterial occlusion. Ponatinib increases risk of arterial thrombosis. Clopidogrel was prescribed to reduce thrombotic events.",
+      "relations": [
+        {
+          "head": {
+            "text": "Ankle-brachial index",
+            "type": "EXAM",
+            "start": 62,
+            "end": 82
+          },
+          "tail": {
+            "text": "peripheral arterial occlusion",
+            "type": "FINDING",
+            "start": 91,
+            "end": 120
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "ponatinib",
+            "type": "MEDICATION",
+            "start": 51,
+            "end": 60
+          },
+          "tail": {
+            "text": "arterial thrombosis",
+            "type": "DIAGNOSIS",
+            "start": 150,
+            "end": 169
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Clopidogrel",
+            "type": "MEDICATION",
+            "start": 171,
+            "end": 182
+          },
+          "tail": {
+            "text": "thrombotic events",
+            "type": "DIAGNOSIS",
+            "start": 208,
+            "end": 225
+          },
+          "relation": "REDUCES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_040",
+      "text": "A 53-year-old woman with HER2-positive breast cancer received lapatinib. Echocardiogram reveals mildly reduced ejection fraction. Lapatinib causes cardiac dysfunction. Enalapril treats ventricular dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 73,
+            "end": 87
+          },
+          "tail": {
+            "text": "mildly reduced ejection fraction",
+            "type": "FINDING",
+            "start": 96,
+            "end": 128
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "lapatinib",
+            "type": "MEDICATION",
+            "start": 62,
+            "end": 71
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 147,
+            "end": 166
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Enalapril",
+            "type": "MEDICATION",
+            "start": 168,
+            "end": 177
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 185,
+            "end": 208
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_041",
+      "text": "Patient with Ewing sarcoma treated with vincristine. Neurological exam reveals sensory neuropathy. Vincristine causes peripheral neurotoxicity. Duloxetine was used to treat neuropathic symptoms.",
+      "relations": [
+        {
+          "head": {
+            "text": "Neurological exam",
+            "type": "EXAM",
+            "start": 53,
+            "end": 70
+          },
+          "tail": {
+            "text": "sensory neuropathy",
+            "type": "FINDING",
+            "start": 79,
+            "end": 97
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "vincristine",
+            "type": "MEDICATION",
+            "start": 40,
+            "end": 51
+          },
+          "tail": {
+            "text": "peripheral neurotoxicity",
+            "type": "DIAGNOSIS",
+            "start": 118,
+            "end": 142
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Duloxetine",
+            "type": "MEDICATION",
+            "start": 144,
+            "end": 154
+          },
+          "tail": {
+            "text": "neuropathic symptoms",
+            "type": "DIAGNOSIS",
+            "start": 173,
+            "end": 193
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_042",
+      "text": "A 68-year-old man with liver cancer on nivolumab. Liver function test reveals elevated transaminases. Nivolumab causes immune-mediated hepatitis. Budesonide was given to treat hepatitis.",
+      "relations": [
+        {
+          "head": {
+            "text": "Liver function test",
+            "type": "EXAM",
+            "start": 50,
+            "end": 69
+          },
+          "tail": {
+            "text": "elevated transaminases",
+            "type": "FINDING",
+            "start": 78,
+            "end": 100
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "nivolumab",
+            "type": "MEDICATION",
+            "start": 39,
+            "end": 48
+          },
+          "tail": {
+            "text": "immune-mediated hepatitis",
+            "type": "DIAGNOSIS",
+            "start": 119,
+            "end": 144
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Budesonide",
+            "type": "MEDICATION",
+            "start": 146,
+            "end": 156
+          },
+          "tail": {
+            "text": "hepatitis",
+            "type": "DIAGNOSIS",
+            "start": 135,
+            "end": 144
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_043",
+      "text": "Patient with small cell lung cancer treated with topotecan. Blood count reveals severe neutropenia. Topotecan causes myelosuppression. Pegfilgrastim was administered to treat neutropenia.",
+      "relations": [
+        {
+          "head": {
+            "text": "Blood count",
+            "type": "EXAM",
+            "start": 60,
+            "end": 71
+          },
+          "tail": {
+            "text": "severe neutropenia",
+            "type": "FINDING",
+            "start": 80,
+            "end": 98
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "topotecan",
+            "type": "MEDICATION",
+            "start": 49,
+            "end": 58
+          },
+          "tail": {
+            "text": "myelosuppression",
+            "type": "DIAGNOSIS",
+            "start": 117,
+            "end": 133
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Pegfilgrastim",
+            "type": "MEDICATION",
+            "start": 135,
+            "end": 148
+          },
+          "tail": {
+            "text": "neutropenia",
+            "type": "DIAGNOSIS",
+            "start": 87,
+            "end": 98
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_044",
+      "text": "A 46-year-old woman with ovarian cancer received olaparib. Blood pressure is normal. Olaparib is associated with anemia. Iron supplementation was started to treat anemia.",
+      "relations": [
+        {
+          "head": {
+            "text": "olaparib",
+            "type": "MEDICATION",
+            "start": 49,
+            "end": 57
+          },
+          "tail": {
+            "text": "anemia",
+            "type": "DIAGNOSIS",
+            "start": 113,
+            "end": 119
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Iron supplementation",
+            "type": "MEDICATION",
+            "start": 121,
+            "end": 141
+          },
+          "tail": {
+            "text": "anemia",
+            "type": "DIAGNOSIS",
+            "start": 113,
+            "end": 119
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_045",
+      "text": "Patient with bladder cancer on atezolizumab. Urinalysis reveals proteinuria. Atezolizumab is associated with nephritis. Prednisone was prescribed to treat nephritis.",
+      "relations": [
+        {
+          "head": {
+            "text": "Urinalysis",
+            "type": "EXAM",
+            "start": 45,
+            "end": 55
+          },
+          "tail": {
+            "text": "proteinuria",
+            "type": "FINDING",
+            "start": 64,
+            "end": 75
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "atezolizumab",
+            "type": "MEDICATION",
+            "start": 31,
+            "end": 43
+          },
+          "tail": {
+            "text": "nephritis",
+            "type": "DIAGNOSIS",
+            "start": 109,
+            "end": 118
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Prednisone",
+            "type": "MEDICATION",
+            "start": 120,
+            "end": 130
+          },
+          "tail": {
+            "text": "nephritis",
+            "type": "DIAGNOSIS",
+            "start": 155,
+            "end": 164
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_046",
+      "text": "A 75-year-old patient with colorectal cancer on cetuximab and irinotecan. Stool test reveals diarrhea. Irinotecan causes severe diarrhea. Loperamide was used to treat diarrhea.",
+      "relations": [
+        {
+          "head": {
+            "text": "Stool test",
+            "type": "EXAM",
+            "start": 74,
+            "end": 84
+          },
+          "tail": {
+            "text": "diarrhea",
+            "type": "FINDING",
+            "start": 93,
+            "end": 101
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "irinotecan",
+            "type": "MEDICATION",
+            "start": 62,
+            "end": 72
+          },
+          "tail": {
+            "text": "severe diarrhea",
+            "type": "DIAGNOSIS",
+            "start": 121,
+            "end": 136
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Loperamide",
+            "type": "MEDICATION",
+            "start": 138,
+            "end": 148
+          },
+          "tail": {
+            "text": "diarrhea",
+            "type": "DIAGNOSIS",
+            "start": 167,
+            "end": 175
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_047",
+      "text": "Patient with advanced melanoma treated with vemurafenib. Dermatological assessment reveals photosensitivity. Vemurafenib causes cutaneous squamous cell carcinoma. Sunscreen was recommended to reduce skin damage.",
+      "relations": [
+        {
+          "head": {
+            "text": "Dermatological assessment",
+            "type": "EXAM",
+            "start": 57,
+            "end": 82
+          },
+          "tail": {
+            "text": "photosensitivity",
+            "type": "FINDING",
+            "start": 91,
+            "end": 107
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "vemurafenib",
+            "type": "MEDICATION",
+            "start": 44,
+            "end": 55
+          },
+          "tail": {
+            "text": "cutaneous squamous cell carcinoma",
+            "type": "DIAGNOSIS",
+            "start": 128,
+            "end": 161
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Sunscreen",
+            "type": "MEDICATION",
+            "start": 163,
+            "end": 172
+          },
+          "tail": {
+            "text": "skin damage",
+            "type": "DIAGNOSIS",
+            "start": 199,
+            "end": 210
+          },
+          "relation": "REDUCES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_048",
+      "text": "A 64-year-old man with lung cancer received crizotinib. ECG reveals bradycardia. Crizotinib causes QT prolongation. Crizotinib is associated with visual disturbances. Atropine was given to treat bradycardia.",
+      "relations": [
+        {
+          "head": {
+            "text": "ECG",
+            "type": "EXAM",
+            "start": 56,
+            "end": 59
+          },
+          "tail": {
+            "text": "bradycardia",
+            "type": "FINDING",
+            "start": 68,
+            "end": 79
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "crizotinib",
+            "type": "MEDICATION",
+            "start": 44,
+            "end": 54
+          },
+          "tail": {
+            "text": "QT prolongation",
+            "type": "DIAGNOSIS",
+            "start": 99,
+            "end": 114
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "crizotinib",
+            "type": "MEDICATION",
+            "start": 44,
+            "end": 54
+          },
+          "tail": {
+            "text": "visual disturbances",
+            "type": "DIAGNOSIS",
+            "start": 146,
+            "end": 165
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Atropine",
+            "type": "MEDICATION",
+            "start": 167,
+            "end": 175
+          },
+          "tail": {
+            "text": "bradycardia",
+            "type": "DIAGNOSIS",
+            "start": 195,
+            "end": 206
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_049",
+      "text": "Patient with medullary thyroid cancer on vandetanib. Blood pressure check reveals severe hypertension. Vandetanib causes QT prolongation. Amlodipine was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Blood pressure check",
+            "type": "EXAM",
+            "start": 53,
+            "end": 73
+          },
+          "tail": {
+            "text": "severe hypertension",
+            "type": "FINDING",
+            "start": 82,
+            "end": 101
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "vandetanib",
+            "type": "MEDICATION",
+            "start": 41,
+            "end": 51
+          },
+          "tail": {
+            "text": "QT prolongation",
+            "type": "DIAGNOSIS",
+            "start": 121,
+            "end": 136
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Amlodipine",
+            "type": "MEDICATION",
+            "start": 138,
+            "end": 148
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 89,
+            "end": 101
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_050",
+      "text": "A 55-year-old woman with breast cancer received epirubicin. Echocardiogram reveals decreased contractility. Epirubicin causes myocardial damage. Ramipril was started to treat ventricular impairment. Troponin indicates cardiac injury.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 60,
+            "end": 74
+          },
+          "tail": {
+            "text": "decreased contractility",
+            "type": "FINDING",
+            "start": 83,
+            "end": 106
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "epirubicin",
+            "type": "MEDICATION",
+            "start": 48,
+            "end": 58
+          },
+          "tail": {
+            "text": "myocardial damage",
+            "type": "DIAGNOSIS",
+            "start": 126,
+            "end": 143
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 145,
+            "end": 153
+          },
+          "tail": {
+            "text": "ventricular impairment",
+            "type": "DIAGNOSIS",
+            "start": 175,
+            "end": 197
+          },
+          "relation": "TREATS"
+        },
+        {
+          "head": {
+            "text": "Troponin",
+            "type": "EXAM",
+            "start": 199,
+            "end": 207
+          },
+          "tail": {
+            "text": "cardiac injury",
+            "type": "FINDING",
+            "start": 218,
+            "end": 232
+          },
+          "relation": "INDICATES"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_051",
+      "text": "A 55-year-old man with thyroid cancer treated with cabozantinib. Echocardiogram reveals reduced ejection fraction. cabozantinib causes heart failure. Lisinopril was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 65,
+            "end": 79
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 88,
+            "end": 113
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cabozantinib",
+            "type": "MEDICATION",
+            "start": 115,
+            "end": 127
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 135,
+            "end": 148
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 150,
+            "end": 160
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 185,
+            "end": 197
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_052",
+      "text": "A 77-year-old woman with ovarian cancer treated with paclitaxel. Doppler ultrasound reveals valvular regurgitation. paclitaxel causes heart failure. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 65,
+            "end": 83
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 92,
+            "end": 114
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "paclitaxel",
+            "type": "MEDICATION",
+            "start": 116,
+            "end": 126
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 134,
+            "end": 147
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 149,
+            "end": 159
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 184,
+            "end": 203
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_053",
+      "text": "A 54-year-old man with bladder cancer treated with cisplatin. ECG reveals ST-segment changes. cisplatin causes cardiotoxicity. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "ECG",
+            "type": "EXAM",
+            "start": 62,
+            "end": 65
+          },
+          "tail": {
+            "text": "ST-segment changes",
+            "type": "FINDING",
+            "start": 74,
+            "end": 92
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cisplatin",
+            "type": "MEDICATION",
+            "start": 94,
+            "end": 103
+          },
+          "tail": {
+            "text": "cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 111,
+            "end": 125
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 127,
+            "end": 135
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 160,
+            "end": 174
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_054",
+      "text": "A 54-year-old woman with melanoma treated with vemurafenib. Doppler ultrasound reveals valvular regurgitation. vemurafenib increases risk of cardiac arrhythmia. Bisoprolol was prescribed to treat tachycardia.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 60,
+            "end": 78
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 87,
+            "end": 109
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "vemurafenib",
+            "type": "MEDICATION",
+            "start": 111,
+            "end": 122
+          },
+          "tail": {
+            "text": "cardiac arrhythmia",
+            "type": "DIAGNOSIS",
+            "start": 141,
+            "end": 159
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Bisoprolol",
+            "type": "MEDICATION",
+            "start": 161,
+            "end": 171
+          },
+          "tail": {
+            "text": "tachycardia",
+            "type": "DIAGNOSIS",
+            "start": 196,
+            "end": 207
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_055",
+      "text": "A 67-year-old woman with non-small cell lung cancer treated with osimertinib. Echocardiogram reveals reduced ejection fraction. osimertinib causes ventricular dysfunction. Enalapril was prescribed to treat ventricular dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 78,
+            "end": 92
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 101,
+            "end": 126
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "osimertinib",
+            "type": "MEDICATION",
+            "start": 128,
+            "end": 139
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 147,
+            "end": 170
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Enalapril",
+            "type": "MEDICATION",
+            "start": 172,
+            "end": 181
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 147,
+            "end": 170
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_056",
+      "text": "A 46-year-old man with hepatocellular carcinoma treated with sorafenib. Troponin levels reveals elevated troponin. sorafenib causes hypertension. Amlodipine was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin levels",
+            "type": "EXAM",
+            "start": 72,
+            "end": 87
+          },
+          "tail": {
+            "text": "elevated troponin",
+            "type": "FINDING",
+            "start": 96,
+            "end": 113
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "sorafenib",
+            "type": "MEDICATION",
+            "start": 115,
+            "end": 124
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 132,
+            "end": 144
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Amlodipine",
+            "type": "MEDICATION",
+            "start": 146,
+            "end": 156
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 132,
+            "end": 144
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_057",
+      "text": "A 78-year-old woman with multiple myeloma treated with carfilzomib. Echocardiography reveals wall motion abnormalities. carfilzomib causes heart failure. Amlodipine was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiography",
+            "type": "EXAM",
+            "start": 68,
+            "end": 84
+          },
+          "tail": {
+            "text": "wall motion abnormalities",
+            "type": "FINDING",
+            "start": 93,
+            "end": 118
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "carfilzomib",
+            "type": "MEDICATION",
+            "start": 120,
+            "end": 131
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 139,
+            "end": 152
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Amlodipine",
+            "type": "MEDICATION",
+            "start": 154,
+            "end": 164
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 189,
+            "end": 201
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_058",
+      "text": "A 64-year-old man with bladder cancer treated with cisplatin. Doppler ultrasound reveals valvular regurgitation. cisplatin causes cardiomyopathy. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 62,
+            "end": 80
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 89,
+            "end": 111
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cisplatin",
+            "type": "MEDICATION",
+            "start": 113,
+            "end": 122
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 130,
+            "end": 144
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 146,
+            "end": 156
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 181,
+            "end": 200
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_059",
+      "text": "A 76-year-old man with melanoma treated with vemurafenib. CT angiography reveals coronary stenosis. vemurafenib causes ventricular dysfunction. Amlodipine was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "CT angiography",
+            "type": "EXAM",
+            "start": 58,
+            "end": 72
+          },
+          "tail": {
+            "text": "coronary stenosis",
+            "type": "FINDING",
+            "start": 81,
+            "end": 98
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "vemurafenib",
+            "type": "MEDICATION",
+            "start": 100,
+            "end": 111
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 119,
+            "end": 142
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Amlodipine",
+            "type": "MEDICATION",
+            "start": 144,
+            "end": 154
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 179,
+            "end": 191
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_060",
+      "text": "A 58-year-old man with prostate cancer treated with enzalutamide. Echocardiogram reveals reduced ejection fraction. enzalutamide causes heart failure. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 66,
+            "end": 80
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 89,
+            "end": 114
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "enzalutamide",
+            "type": "MEDICATION",
+            "start": 116,
+            "end": 128
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 136,
+            "end": 149
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 151,
+            "end": 159
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 184,
+            "end": 198
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_061",
+      "text": "A 69-year-old woman with gastrointestinal stromal tumor treated with imatinib. BNP measurement reveals elevated BNP. imatinib causes heart failure. Lisinopril was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "BNP measurement",
+            "type": "EXAM",
+            "start": 79,
+            "end": 94
+          },
+          "tail": {
+            "text": "elevated BNP",
+            "type": "FINDING",
+            "start": 103,
+            "end": 115
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "imatinib",
+            "type": "MEDICATION",
+            "start": 117,
+            "end": 125
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 133,
+            "end": 146
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 148,
+            "end": 158
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 183,
+            "end": 195
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_062",
+      "text": "A 57-year-old man with renal cell carcinoma treated with sunitinib. Echocardiography reveals wall motion abnormalities. sunitinib causes myocarditis. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiography",
+            "type": "EXAM",
+            "start": 68,
+            "end": 84
+          },
+          "tail": {
+            "text": "wall motion abnormalities",
+            "type": "FINDING",
+            "start": 93,
+            "end": 118
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "sunitinib",
+            "type": "MEDICATION",
+            "start": 120,
+            "end": 129
+          },
+          "tail": {
+            "text": "myocarditis",
+            "type": "DIAGNOSIS",
+            "start": 137,
+            "end": 148
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 150,
+            "end": 158
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 183,
+            "end": 197
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_063",
+      "text": "A 50-year-old woman with breast cancer treated with palbociclib. Doppler ultrasound reveals valvular regurgitation. palbociclib causes hypertension. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 65,
+            "end": 83
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 92,
+            "end": 114
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "palbociclib",
+            "type": "MEDICATION",
+            "start": 116,
+            "end": 127
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 135,
+            "end": 147
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 149,
+            "end": 157
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 182,
+            "end": 196
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_064",
+      "text": "A 60-year-old man with multiple myeloma treated with carfilzomib. Doppler ultrasound reveals valvular regurgitation. carfilzomib causes ventricular dysfunction. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 66,
+            "end": 84
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 93,
+            "end": 115
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "carfilzomib",
+            "type": "MEDICATION",
+            "start": 117,
+            "end": 128
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 136,
+            "end": 159
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 161,
+            "end": 169
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 194,
+            "end": 208
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_065",
+      "text": "A 57-year-old man with gastrointestinal stromal tumor treated with imatinib. Echocardiography reveals wall motion abnormalities. imatinib causes cardiotoxicity. Bisoprolol was prescribed to treat tachycardia.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiography",
+            "type": "EXAM",
+            "start": 77,
+            "end": 93
+          },
+          "tail": {
+            "text": "wall motion abnormalities",
+            "type": "FINDING",
+            "start": 102,
+            "end": 127
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "imatinib",
+            "type": "MEDICATION",
+            "start": 129,
+            "end": 137
+          },
+          "tail": {
+            "text": "cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 145,
+            "end": 159
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Bisoprolol",
+            "type": "MEDICATION",
+            "start": 161,
+            "end": 171
+          },
+          "tail": {
+            "text": "tachycardia",
+            "type": "DIAGNOSIS",
+            "start": 196,
+            "end": 207
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_066",
+      "text": "A 71-year-old woman with colorectal cancer treated with bevacizumab. Echocardiography reveals wall motion abnormalities. bevacizumab causes QT prolongation. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiography",
+            "type": "EXAM",
+            "start": 69,
+            "end": 85
+          },
+          "tail": {
+            "text": "wall motion abnormalities",
+            "type": "FINDING",
+            "start": 94,
+            "end": 119
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "bevacizumab",
+            "type": "MEDICATION",
+            "start": 121,
+            "end": 132
+          },
+          "tail": {
+            "text": "QT prolongation",
+            "type": "DIAGNOSIS",
+            "start": 140,
+            "end": 155
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 157,
+            "end": 165
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 190,
+            "end": 204
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_067",
+      "text": "A 48-year-old man with thyroid cancer treated with cabozantinib. Cardiac MRI reveals myocardial edema. cabozantinib causes cardiomyopathy. Lisinopril was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Cardiac MRI",
+            "type": "EXAM",
+            "start": 65,
+            "end": 76
+          },
+          "tail": {
+            "text": "myocardial edema",
+            "type": "FINDING",
+            "start": 85,
+            "end": 101
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cabozantinib",
+            "type": "MEDICATION",
+            "start": 103,
+            "end": 115
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 123,
+            "end": 137
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 139,
+            "end": 149
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 174,
+            "end": 186
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_068",
+      "text": "A 77-year-old woman with ovarian cancer treated with olaparib. Doppler ultrasound reveals valvular regurgitation. olaparib is associated with peripheral neuropathy. Lisinopril was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 63,
+            "end": 81
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 90,
+            "end": 112
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "olaparib",
+            "type": "MEDICATION",
+            "start": 114,
+            "end": 122
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 142,
+            "end": 163
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 165,
+            "end": 175
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 200,
+            "end": 212
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_069",
+      "text": "A 48-year-old woman with non-small cell lung cancer treated with osimertinib. Echocardiography reveals wall motion abnormalities. osimertinib increases risk of thromboembolism. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiography",
+            "type": "EXAM",
+            "start": 78,
+            "end": 94
+          },
+          "tail": {
+            "text": "wall motion abnormalities",
+            "type": "FINDING",
+            "start": 103,
+            "end": 128
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "osimertinib",
+            "type": "MEDICATION",
+            "start": 130,
+            "end": 141
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 160,
+            "end": 175
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 177,
+            "end": 185
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 210,
+            "end": 224
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_070",
+      "text": "A 80-year-old man with HER2-positive breast cancer treated with trastuzumab. ECG reveals ST-segment changes. trastuzumab causes cardiotoxicity. Enalapril was prescribed to treat ventricular dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "ECG",
+            "type": "EXAM",
+            "start": 77,
+            "end": 80
+          },
+          "tail": {
+            "text": "ST-segment changes",
+            "type": "FINDING",
+            "start": 89,
+            "end": 107
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "trastuzumab",
+            "type": "MEDICATION",
+            "start": 109,
+            "end": 120
+          },
+          "tail": {
+            "text": "cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 128,
+            "end": 142
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Enalapril",
+            "type": "MEDICATION",
+            "start": 144,
+            "end": 153
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 178,
+            "end": 201
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_071",
+      "text": "A 64-year-old woman with prostate cancer treated with abiraterone. CT angiography reveals coronary stenosis. abiraterone increases risk of thromboembolism. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "CT angiography",
+            "type": "EXAM",
+            "start": 67,
+            "end": 81
+          },
+          "tail": {
+            "text": "coronary stenosis",
+            "type": "FINDING",
+            "start": 90,
+            "end": 107
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "abiraterone",
+            "type": "MEDICATION",
+            "start": 109,
+            "end": 120
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 139,
+            "end": 154
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 156,
+            "end": 166
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 191,
+            "end": 210
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_072",
+      "text": "A 75-year-old man with breast cancer treated with palbociclib. Doppler ultrasound reveals valvular regurgitation. palbociclib causes cardiomyopathy. Lisinopril was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 63,
+            "end": 81
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 90,
+            "end": 112
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "palbociclib",
+            "type": "MEDICATION",
+            "start": 114,
+            "end": 125
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 133,
+            "end": 147
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 149,
+            "end": 159
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 184,
+            "end": 196
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_073",
+      "text": "A 61-year-old man with prostate cancer treated with abiraterone. Doppler ultrasound reveals valvular regurgitation. abiraterone causes heart failure. Lisinopril was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 65,
+            "end": 83
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 92,
+            "end": 114
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "abiraterone",
+            "type": "MEDICATION",
+            "start": 116,
+            "end": 127
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 135,
+            "end": 148
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 150,
+            "end": 160
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 185,
+            "end": 197
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_074",
+      "text": "A 40-year-old woman with non-Hodgkin lymphoma treated with rituximab. Cardiac MRI reveals myocardial edema. rituximab increases risk of thromboembolism. Furosemide was prescribed to treat fluid overload.",
+      "relations": [
+        {
+          "head": {
+            "text": "Cardiac MRI",
+            "type": "EXAM",
+            "start": 70,
+            "end": 81
+          },
+          "tail": {
+            "text": "myocardial edema",
+            "type": "FINDING",
+            "start": 90,
+            "end": 106
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "rituximab",
+            "type": "MEDICATION",
+            "start": 108,
+            "end": 117
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 136,
+            "end": 151
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Furosemide",
+            "type": "MEDICATION",
+            "start": 153,
+            "end": 163
+          },
+          "tail": {
+            "text": "fluid overload",
+            "type": "DIAGNOSIS",
+            "start": 188,
+            "end": 202
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_075",
+      "text": "A 80-year-old woman with chronic myeloid leukemia treated with ponatinib. Doppler ultrasound reveals valvular regurgitation. ponatinib causes hypertension. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 74,
+            "end": 92
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 101,
+            "end": 123
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "ponatinib",
+            "type": "MEDICATION",
+            "start": 125,
+            "end": 134
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 142,
+            "end": 154
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 156,
+            "end": 166
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 191,
+            "end": 210
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_076",
+      "text": "A 49-year-old woman with thyroid cancer treated with cabozantinib. CT angiography reveals coronary stenosis. cabozantinib is associated with peripheral neuropathy. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "CT angiography",
+            "type": "EXAM",
+            "start": 67,
+            "end": 81
+          },
+          "tail": {
+            "text": "coronary stenosis",
+            "type": "FINDING",
+            "start": 90,
+            "end": 107
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cabozantinib",
+            "type": "MEDICATION",
+            "start": 109,
+            "end": 121
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 141,
+            "end": 162
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 164,
+            "end": 172
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 197,
+            "end": 211
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_077",
+      "text": "A 40-year-old woman with ovarian cancer treated with rucaparib. Doppler ultrasound reveals valvular regurgitation. rucaparib causes hypertension. Losartan was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 64,
+            "end": 82
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 91,
+            "end": 113
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "rucaparib",
+            "type": "MEDICATION",
+            "start": 115,
+            "end": 124
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 132,
+            "end": 144
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Losartan",
+            "type": "MEDICATION",
+            "start": 146,
+            "end": 154
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 132,
+            "end": 144
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_078",
+      "text": "A 59-year-old man with chronic myeloid leukemia treated with dasatinib. ECG reveals ST-segment changes. dasatinib causes cardiotoxicity. Amlodipine was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "ECG",
+            "type": "EXAM",
+            "start": 72,
+            "end": 75
+          },
+          "tail": {
+            "text": "ST-segment changes",
+            "type": "FINDING",
+            "start": 84,
+            "end": 102
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "dasatinib",
+            "type": "MEDICATION",
+            "start": 104,
+            "end": 113
+          },
+          "tail": {
+            "text": "cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 121,
+            "end": 135
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Amlodipine",
+            "type": "MEDICATION",
+            "start": 137,
+            "end": 147
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 172,
+            "end": 184
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_079",
+      "text": "A 45-year-old woman with bladder cancer treated with cisplatin. CT angiography reveals coronary stenosis. cisplatin increases risk of cardiac arrhythmia. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "CT angiography",
+            "type": "EXAM",
+            "start": 64,
+            "end": 78
+          },
+          "tail": {
+            "text": "coronary stenosis",
+            "type": "FINDING",
+            "start": 87,
+            "end": 104
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cisplatin",
+            "type": "MEDICATION",
+            "start": 106,
+            "end": 115
+          },
+          "tail": {
+            "text": "cardiac arrhythmia",
+            "type": "DIAGNOSIS",
+            "start": 134,
+            "end": 152
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 154,
+            "end": 164
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 189,
+            "end": 208
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_080",
+      "text": "A 70-year-old man with HER2-positive breast cancer treated with trastuzumab. Cardiac MRI reveals myocardial edema. trastuzumab is associated with peripheral neuropathy. Enalapril was prescribed to treat ventricular dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Cardiac MRI",
+            "type": "EXAM",
+            "start": 77,
+            "end": 88
+          },
+          "tail": {
+            "text": "myocardial edema",
+            "type": "FINDING",
+            "start": 97,
+            "end": 113
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "trastuzumab",
+            "type": "MEDICATION",
+            "start": 115,
+            "end": 126
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 146,
+            "end": 167
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Enalapril",
+            "type": "MEDICATION",
+            "start": 169,
+            "end": 178
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 203,
+            "end": 226
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_081",
+      "text": "A 53-year-old man with hepatocellular carcinoma treated with sorafenib. CT angiography reveals coronary stenosis. sorafenib is associated with peripheral neuropathy. Bisoprolol was prescribed to treat tachycardia.",
+      "relations": [
+        {
+          "head": {
+            "text": "CT angiography",
+            "type": "EXAM",
+            "start": 72,
+            "end": 86
+          },
+          "tail": {
+            "text": "coronary stenosis",
+            "type": "FINDING",
+            "start": 95,
+            "end": 112
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "sorafenib",
+            "type": "MEDICATION",
+            "start": 114,
+            "end": 123
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 143,
+            "end": 164
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Bisoprolol",
+            "type": "MEDICATION",
+            "start": 166,
+            "end": 176
+          },
+          "tail": {
+            "text": "tachycardia",
+            "type": "DIAGNOSIS",
+            "start": 201,
+            "end": 212
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_082",
+      "text": "A 68-year-old woman with prostate cancer treated with enzalutamide. BNP measurement reveals elevated BNP. enzalutamide causes ventricular dysfunction. Amlodipine was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "BNP measurement",
+            "type": "EXAM",
+            "start": 68,
+            "end": 83
+          },
+          "tail": {
+            "text": "elevated BNP",
+            "type": "FINDING",
+            "start": 92,
+            "end": 104
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "enzalutamide",
+            "type": "MEDICATION",
+            "start": 106,
+            "end": 118
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 126,
+            "end": 149
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Amlodipine",
+            "type": "MEDICATION",
+            "start": 151,
+            "end": 161
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 186,
+            "end": 198
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_083",
+      "text": "A 61-year-old man with lymphoma treated with cyclophosphamide. Troponin levels reveals elevated troponin. cyclophosphamide increases risk of cardiac arrhythmia. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin levels",
+            "type": "EXAM",
+            "start": 63,
+            "end": 78
+          },
+          "tail": {
+            "text": "elevated troponin",
+            "type": "FINDING",
+            "start": 87,
+            "end": 104
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cyclophosphamide",
+            "type": "MEDICATION",
+            "start": 106,
+            "end": 122
+          },
+          "tail": {
+            "text": "cardiac arrhythmia",
+            "type": "DIAGNOSIS",
+            "start": 141,
+            "end": 159
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 161,
+            "end": 171
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 196,
+            "end": 215
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_084",
+      "text": "A 54-year-old man with non-small cell lung cancer treated with osimertinib. Troponin levels reveals elevated troponin. osimertinib is associated with peripheral neuropathy. Sacubitril was prescribed to treat heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin levels",
+            "type": "EXAM",
+            "start": 76,
+            "end": 91
+          },
+          "tail": {
+            "text": "elevated troponin",
+            "type": "FINDING",
+            "start": 100,
+            "end": 117
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "osimertinib",
+            "type": "MEDICATION",
+            "start": 119,
+            "end": 130
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 150,
+            "end": 171
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Sacubitril",
+            "type": "MEDICATION",
+            "start": 173,
+            "end": 183
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 208,
+            "end": 221
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_085",
+      "text": "A 42-year-old woman with HER2-positive breast cancer treated with trastuzumab. Troponin levels reveals elevated troponin. trastuzumab causes cardiotoxicity. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin levels",
+            "type": "EXAM",
+            "start": 79,
+            "end": 94
+          },
+          "tail": {
+            "text": "elevated troponin",
+            "type": "FINDING",
+            "start": 103,
+            "end": 120
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "trastuzumab",
+            "type": "MEDICATION",
+            "start": 122,
+            "end": 133
+          },
+          "tail": {
+            "text": "cardiotoxicity",
+            "type": "CARDIOTOXICITY",
+            "start": 141,
+            "end": 155
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 157,
+            "end": 167
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 192,
+            "end": 211
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_086",
+      "text": "A 71-year-old man with HER2-positive breast cancer treated with trastuzumab. Troponin levels reveals elevated troponin. trastuzumab is associated with peripheral neuropathy. Lisinopril was prescribed to treat hypertension.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin levels",
+            "type": "EXAM",
+            "start": 77,
+            "end": 92
+          },
+          "tail": {
+            "text": "elevated troponin",
+            "type": "FINDING",
+            "start": 101,
+            "end": 118
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "trastuzumab",
+            "type": "MEDICATION",
+            "start": 120,
+            "end": 131
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 151,
+            "end": 172
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Lisinopril",
+            "type": "MEDICATION",
+            "start": 174,
+            "end": 184
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 209,
+            "end": 221
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_087",
+      "text": "A 70-year-old man with melanoma treated with vemurafenib. CT angiography reveals coronary stenosis. vemurafenib causes hypertension. Sacubitril was prescribed to treat heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "CT angiography",
+            "type": "EXAM",
+            "start": 58,
+            "end": 72
+          },
+          "tail": {
+            "text": "coronary stenosis",
+            "type": "FINDING",
+            "start": 81,
+            "end": 98
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "vemurafenib",
+            "type": "MEDICATION",
+            "start": 100,
+            "end": 111
+          },
+          "tail": {
+            "text": "hypertension",
+            "type": "DIAGNOSIS",
+            "start": 119,
+            "end": 131
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Sacubitril",
+            "type": "MEDICATION",
+            "start": 133,
+            "end": 143
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 168,
+            "end": 181
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_088",
+      "text": "A 46-year-old woman with chronic myeloid leukemia treated with dasatinib. Troponin levels reveals elevated troponin. dasatinib increases risk of thromboembolism. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin levels",
+            "type": "EXAM",
+            "start": 74,
+            "end": 89
+          },
+          "tail": {
+            "text": "elevated troponin",
+            "type": "FINDING",
+            "start": 98,
+            "end": 115
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "dasatinib",
+            "type": "MEDICATION",
+            "start": 117,
+            "end": 126
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 145,
+            "end": 160
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 162,
+            "end": 172
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 197,
+            "end": 216
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_089",
+      "text": "A 43-year-old man with lung cancer treated with nivolumab. BNP measurement reveals elevated BNP. nivolumab increases risk of thromboembolism. Furosemide was prescribed to treat fluid overload.",
+      "relations": [
+        {
+          "head": {
+            "text": "BNP measurement",
+            "type": "EXAM",
+            "start": 59,
+            "end": 74
+          },
+          "tail": {
+            "text": "elevated BNP",
+            "type": "FINDING",
+            "start": 83,
+            "end": 95
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "nivolumab",
+            "type": "MEDICATION",
+            "start": 97,
+            "end": 106
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 125,
+            "end": 140
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Furosemide",
+            "type": "MEDICATION",
+            "start": 142,
+            "end": 152
+          },
+          "tail": {
+            "text": "fluid overload",
+            "type": "DIAGNOSIS",
+            "start": 177,
+            "end": 191
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_090",
+      "text": "A 55-year-old man with bladder cancer treated with cisplatin. Echocardiography reveals wall motion abnormalities. cisplatin increases risk of thromboembolism. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiography",
+            "type": "EXAM",
+            "start": 62,
+            "end": 78
+          },
+          "tail": {
+            "text": "wall motion abnormalities",
+            "type": "FINDING",
+            "start": 87,
+            "end": 112
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cisplatin",
+            "type": "MEDICATION",
+            "start": 114,
+            "end": 123
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 142,
+            "end": 157
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 159,
+            "end": 169
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 194,
+            "end": 213
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_091",
+      "text": "A 67-year-old man with colorectal cancer treated with bevacizumab. Holter monitoring reveals premature ventricular contractions. bevacizumab is associated with peripheral neuropathy. Enalapril was prescribed to treat ventricular dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Holter monitoring",
+            "type": "EXAM",
+            "start": 67,
+            "end": 84
+          },
+          "tail": {
+            "text": "premature ventricular contractions",
+            "type": "FINDING",
+            "start": 93,
+            "end": 127
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "bevacizumab",
+            "type": "MEDICATION",
+            "start": 129,
+            "end": 140
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 160,
+            "end": 181
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Enalapril",
+            "type": "MEDICATION",
+            "start": 183,
+            "end": 192
+          },
+          "tail": {
+            "text": "ventricular dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 217,
+            "end": 240
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_092",
+      "text": "A 68-year-old man with hepatocellular carcinoma treated with sorafenib. Troponin levels reveals elevated troponin. sorafenib causes cardiomyopathy. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Troponin levels",
+            "type": "EXAM",
+            "start": 72,
+            "end": 87
+          },
+          "tail": {
+            "text": "elevated troponin",
+            "type": "FINDING",
+            "start": 96,
+            "end": 113
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "sorafenib",
+            "type": "MEDICATION",
+            "start": 115,
+            "end": 124
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 132,
+            "end": 146
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 148,
+            "end": 158
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 183,
+            "end": 202
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_093",
+      "text": "A 55-year-old man with bladder cancer treated with cisplatin. Echocardiogram reveals reduced ejection fraction. cisplatin is associated with peripheral neuropathy. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 62,
+            "end": 76
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 85,
+            "end": 110
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "cisplatin",
+            "type": "MEDICATION",
+            "start": 112,
+            "end": 121
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 141,
+            "end": 162
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 164,
+            "end": 174
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 199,
+            "end": 218
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_094",
+      "text": "A 65-year-old man with chronic lymphocytic leukemia treated with ibrutinib. Holter monitoring reveals premature ventricular contractions. ibrutinib causes cardiomyopathy. Ramipril was prescribed to treat cardiomyopathy.",
+      "relations": [
+        {
+          "head": {
+            "text": "Holter monitoring",
+            "type": "EXAM",
+            "start": 76,
+            "end": 93
+          },
+          "tail": {
+            "text": "premature ventricular contractions",
+            "type": "FINDING",
+            "start": 102,
+            "end": 136
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "ibrutinib",
+            "type": "MEDICATION",
+            "start": 138,
+            "end": 147
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 155,
+            "end": 169
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Ramipril",
+            "type": "MEDICATION",
+            "start": 171,
+            "end": 179
+          },
+          "tail": {
+            "text": "cardiomyopathy",
+            "type": "DIAGNOSIS",
+            "start": 155,
+            "end": 169
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_095",
+      "text": "A 56-year-old woman with renal cell carcinoma treated with sunitinib. Echocardiogram reveals reduced ejection fraction. sunitinib increases risk of thromboembolism. Bisoprolol was prescribed to treat tachycardia.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 70,
+            "end": 84
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 93,
+            "end": 118
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "sunitinib",
+            "type": "MEDICATION",
+            "start": 120,
+            "end": 129
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 148,
+            "end": 163
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Bisoprolol",
+            "type": "MEDICATION",
+            "start": 165,
+            "end": 175
+          },
+          "tail": {
+            "text": "tachycardia",
+            "type": "DIAGNOSIS",
+            "start": 200,
+            "end": 211
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_096",
+      "text": "A 49-year-old man with non-Hodgkin lymphoma treated with rituximab. Doppler ultrasound reveals valvular regurgitation. rituximab increases risk of thromboembolism. Furosemide was prescribed to treat fluid overload.",
+      "relations": [
+        {
+          "head": {
+            "text": "Doppler ultrasound",
+            "type": "EXAM",
+            "start": 68,
+            "end": 86
+          },
+          "tail": {
+            "text": "valvular regurgitation",
+            "type": "FINDING",
+            "start": 95,
+            "end": 117
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "rituximab",
+            "type": "MEDICATION",
+            "start": 119,
+            "end": 128
+          },
+          "tail": {
+            "text": "thromboembolism",
+            "type": "DIAGNOSIS",
+            "start": 147,
+            "end": 162
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Furosemide",
+            "type": "MEDICATION",
+            "start": 164,
+            "end": 174
+          },
+          "tail": {
+            "text": "fluid overload",
+            "type": "DIAGNOSIS",
+            "start": 199,
+            "end": 213
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_097",
+      "text": "A 74-year-old man with non-Hodgkin lymphoma treated with rituximab. Echocardiogram reveals reduced ejection fraction. rituximab increases risk of cardiac arrhythmia. Sacubitril was prescribed to treat heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 68,
+            "end": 82
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 91,
+            "end": 116
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "rituximab",
+            "type": "MEDICATION",
+            "start": 118,
+            "end": 127
+          },
+          "tail": {
+            "text": "cardiac arrhythmia",
+            "type": "DIAGNOSIS",
+            "start": 146,
+            "end": 164
+          },
+          "relation": "INCREASES"
+        },
+        {
+          "head": {
+            "text": "Sacubitril",
+            "type": "MEDICATION",
+            "start": 166,
+            "end": 176
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 201,
+            "end": 214
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_098",
+      "text": "A 77-year-old woman with ovarian cancer treated with olaparib. Echocardiogram reveals reduced ejection fraction. olaparib causes myocarditis. Carvedilol was prescribed to treat heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "Echocardiogram",
+            "type": "EXAM",
+            "start": 63,
+            "end": 77
+          },
+          "tail": {
+            "text": "reduced ejection fraction",
+            "type": "FINDING",
+            "start": 86,
+            "end": 111
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "olaparib",
+            "type": "MEDICATION",
+            "start": 113,
+            "end": 121
+          },
+          "tail": {
+            "text": "myocarditis",
+            "type": "DIAGNOSIS",
+            "start": 129,
+            "end": 140
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Carvedilol",
+            "type": "MEDICATION",
+            "start": 142,
+            "end": 152
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 177,
+            "end": 190
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_099",
+      "text": "A 72-year-old man with chronic myeloid leukemia treated with ponatinib. Cardiac MRI reveals myocardial edema. ponatinib is associated with peripheral neuropathy. Carvedilol was prescribed to treat heart failure.",
+      "relations": [
+        {
+          "head": {
+            "text": "Cardiac MRI",
+            "type": "EXAM",
+            "start": 72,
+            "end": 83
+          },
+          "tail": {
+            "text": "myocardial edema",
+            "type": "FINDING",
+            "start": 92,
+            "end": 108
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "ponatinib",
+            "type": "MEDICATION",
+            "start": 110,
+            "end": 119
+          },
+          "tail": {
+            "text": "peripheral neuropathy",
+            "type": "DIAGNOSIS",
+            "start": 139,
+            "end": 160
+          },
+          "relation": "ASSOCIATED_WITH"
+        },
+        {
+          "head": {
+            "text": "Carvedilol",
+            "type": "MEDICATION",
+            "start": 162,
+            "end": 172
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 197,
+            "end": 210
+          },
+          "relation": "TREATS"
+        }
+      ]
+    },
+    {
+      "doc_id": "report_100",
+      "text": "A 55-year-old woman with renal cell carcinoma treated with sunitinib. CT angiography reveals coronary stenosis. sunitinib causes heart failure. Metoprolol was prescribed to treat cardiac dysfunction.",
+      "relations": [
+        {
+          "head": {
+            "text": "CT angiography",
+            "type": "EXAM",
+            "start": 70,
+            "end": 84
+          },
+          "tail": {
+            "text": "coronary stenosis",
+            "type": "FINDING",
+            "start": 93,
+            "end": 110
+          },
+          "relation": "REVEALS"
+        },
+        {
+          "head": {
+            "text": "sunitinib",
+            "type": "MEDICATION",
+            "start": 112,
+            "end": 121
+          },
+          "tail": {
+            "text": "heart failure",
+            "type": "DIAGNOSIS",
+            "start": 129,
+            "end": 142
+          },
+          "relation": "CAUSES"
+        },
+        {
+          "head": {
+            "text": "Metoprolol",
+            "type": "MEDICATION",
+            "start": 144,
+            "end": 154
+          },
+          "tail": {
+            "text": "cardiac dysfunction",
+            "type": "DIAGNOSIS",
+            "start": 179,
+            "end": 198
+          },
+          "relation": "TREATS"
+        }
+      ]
+    }
+  ]
+}

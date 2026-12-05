@@ -1,0 +1,70 @@
+{
+  "validation": {
+    "causal_language": {
+      "matches": 24,
+      "documents_with_match": 12
+    },
+    "treatment_language": {
+      "matches": 15,
+      "documents_with_match": 11
+    },
+    "indication_language": {
+      "matches": 11,
+      "documents_with_match": 9
+    },
+    "contraindication_language": {
+      "matches": 0,
+      "documents_with_match": 0
+    },
+    "association_language": {
+      "matches": 6,
+      "documents_with_match": 5
+    },
+    "examination_result_language": {
+      "matches": 158,
+      "documents_with_match": 29
+    },
+    "reduction_language": {
+      "matches": 15,
+      "documents_with_match": 11
+    },
+    "risk_language": {
+      "matches": 1,
+      "documents_with_match": 1
+    }
+  },
+  "test": {
+    "causal_language": {
+      "matches": 28,
+      "documents_with_match": 17
+    },
+    "treatment_language": {
+      "matches": 15,
+      "documents_with_match": 8
+    },
+    "indication_language": {
+      "matches": 17,
+      "documents_with_match": 11
+    },
+    "contraindication_language": {
+      "matches": 0,
+      "documents_with_match": 0
+    },
+    "association_language": {
+      "matches": 3,
+      "documents_with_match": 3
+    },
+    "examination_result_language": {
+      "matches": 157,
+      "documents_with_match": 30
+    },
+    "reduction_language": {
+      "matches": 14,
+      "documents_with_match": 7
+    },
+    "risk_language": {
+      "matches": 0,
+      "documents_with_match": 0
+    }
+  }
+}

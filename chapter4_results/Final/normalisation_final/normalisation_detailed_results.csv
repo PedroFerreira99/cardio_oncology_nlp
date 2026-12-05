@@ -1,0 +1,101 @@
+id,input_text,category,expected_status,expected_normalized_term,expected_umls_cui,expected_snomed_id,expected_code,notes,observed_match_type,mapped,observed_normalized_term,observed_umls_cui,observed_snomed_id,observed_code,correct
+N001,doxorubicin,Medication,exact,Doxorubicin,C0013089,387172005,L01DB01,Direct dictionary entry,exact,1,Doxorubicin,C0013089,387172005,L01DB01,1
+N002,epirubicin,Medication,exact,Epirubicin,C0014582,387303005,L01DB03,Direct dictionary entry,exact,1,Epirubicin,C0014582,387303005,L01DB03,1
+N003,idarubicin,Medication,exact,Idarubicin,C0064027,387281007,L01DB06,Direct dictionary entry,exact,1,Idarubicin,C0064027,387281007,L01DB06,1
+N004,daunorubicin,Medication,exact,Daunorubicin,C0011015,387289008,L01DB02,Direct dictionary entry,exact,1,Daunorubicin,C0011015,387289008,L01DB02,1
+N005,mitoxantrone,Medication,exact,Mitoxantrone,C0026259,372817009,L01DB07,Direct dictionary entry,exact,1,Mitoxantrone,C0026259,372817009,L01DB07,1
+N006,cyclophosphamide,Medication,exact,Cyclophosphamide,C0010583,387420009,L01AA01,Direct dictionary entry,exact,1,Cyclophosphamide,C0010583,387420009,L01AA01,1
+N007,trastuzumab,Medication,exact,Trastuzumab,C0728747,387003005,L01FD01,Direct dictionary entry,exact,1,Trastuzumab,C0728747,387003005,L01FD01,1
+N008,pertuzumab,Medication,exact,Pertuzumab,C1876500,703715006,L01FD02,Direct dictionary entry,exact,1,Pertuzumab,C1876500,703715006,L01FD02,1
+N009,bevacizumab,Medication,exact,Bevacizumab,C0796392,395926009,L01FG01,Direct dictionary entry,exact,1,Bevacizumab,C0796392,395926009,L01FG01,1
+N010,paclitaxel,Medication,exact,Paclitaxel,C0144576,387374002,L01CD01,Direct dictionary entry,exact,1,Paclitaxel,C0144576,387374002,L01CD01,1
+N011,docetaxel,Medication,exact,Docetaxel,C0246415,387364007,L01CD02,Direct dictionary entry,exact,1,Docetaxel,C0246415,387364007,L01CD02,1
+N012,5-fu,Medication,exact,Fluorouracil,C0016360,387172005,L01BC02,Direct dictionary entry,exact,1,Fluorouracil,C0016360,387172005,L01BC02,1
+N013,carvedilol,Medication,exact,Carvedilol,C0054836,386870007,C07AG02,Direct dictionary entry,exact,1,Carvedilol,C0054836,386870007,C07AG02,1
+N014,enalapril,Medication,exact,Enalapril,C0014025,387149000,C09AA02,Direct dictionary entry,exact,1,Enalapril,C0014025,387149000,C09AA02,1
+N015,spironolactone,Medication,exact,Spironolactone,C0037982,387078006,C03DA01,Direct dictionary entry,exact,1,Spironolactone,C0037982,387078006,C03DA01,1
+N016,cardiotoxicity,Diagnosis/Cardiotoxicity,exact,Cardiotoxicity,C0876994,111975006,I51.8,Direct dictionary entry,exact,1,Cardiotoxicity,C0876994,111975006,I51.8,1
+N017,anthracycline-induced cardiotoxicity,Diagnosis/Cardiotoxicity,exact,Anthracycline cardiotoxicity,C0876994,111975006,I51.8,Direct dictionary entry,exact,1,Anthracycline cardiotoxicity,C0876994,111975006,I51.8,1
+N018,cardiomyopathy,Diagnosis/Cardiotoxicity,exact,Cardiomyopathy,C0878544,85898001,I42.9,Direct dictionary entry,exact,1,Cardiomyopathy,C0878544,85898001,I42.9,1
+N019,heart failure,Diagnosis/Cardiotoxicity,exact,Heart failure,C0018801,84114007,I50.9,Direct dictionary entry,exact,1,Heart failure,C0018801,84114007,I50.9,1
+N020,left ventricular dysfunction,Diagnosis/Cardiotoxicity,exact,LV dysfunction,C0242698,703272007,I50.9,Direct dictionary entry,exact,1,LV dysfunction,C0242698,703272007,I50.9,1
+N021,diastolic dysfunction,Diagnosis/Cardiotoxicity,exact,Diastolic dysfunction,C1145672,3545003,I50.3,Direct dictionary entry,exact,1,Diastolic dysfunction,C1145672,3545003,I50.3,1
+N022,systolic dysfunction,Diagnosis/Cardiotoxicity,exact,Systolic dysfunction,C1277187,703272007,I50.2,Direct dictionary entry,exact,1,Systolic dysfunction,C1277187,703272007,I50.2,1
+N023,pericardial effusion,Diagnosis/Cardiotoxicity,exact,Pericardial effusion,C0031039,373945007,I31.3,Direct dictionary entry,exact,1,Pericardial effusion,C0031039,373945007,I31.3,1
+N024,hypertension,Diagnosis/Cardiotoxicity,exact,Hypertension,C0020538,38341003,I10,Direct dictionary entry,exact,1,Hypertension,C0020538,38341003,I10,1
+N025,atrial fibrillation,Diagnosis/Cardiotoxicity,exact,Atrial fibrillation,C0004238,49436004,I48.9,Direct dictionary entry,exact,1,Atrial fibrillation,C0004238,49436004,I48.9,1
+N026,breast cancer,Cancer type,exact,Breast cancer,C0006142,254837009,C50.9,Direct dictionary entry,exact,1,Breast cancer,C0006142,254837009,C50.9,1
+N027,lymphoma,Cancer type,exact,Lymphoma,C0024299,118600007,C85.9,Direct dictionary entry,exact,1,Lymphoma,C0024299,118600007,C85.9,1
+N028,diffuse large b-cell lymphoma,Cancer type,exact,DLBCL,C0079744,109979007,C83.3,Direct dictionary entry,exact,1,DLBCL,C0079744,109979007,C83.3,1
+N029,dlbcl,Cancer type,exact,DLBCL,C0079744,109979007,C83.3,Direct dictionary entry,exact,1,DLBCL,C0079744,109979007,C83.3,1
+N030,hodgkin,Cancer type,exact,Hodgkin lymphoma,C0019829,118599009,C81.9,Direct dictionary entry,exact,1,Hodgkin lymphoma,C0019829,118599009,C81.9,1
+N031,leukaemia,Cancer type,exact,Leukemia,C0023418,93143009,C95.9,Direct dictionary entry,exact,1,Leukemia,C0023418,93143009,C95.9,1
+N032,sarcoma,Cancer type,exact,Sarcoma,C0036220,395728006,C49.9,Direct dictionary entry,exact,1,Sarcoma,C0036220,395728006,C49.9,1
+N033,her2-positive,Cancer type,exact,HER2-positive,C1960398,427685005,,Direct dictionary entry,exact,1,HER2-positive,C1960398,427685005,,1
+N034,echocardiogram,Examination/Biomarker,exact,Echocardiography,C0013516,40701008,,Direct dictionary entry,exact,1,Echocardiography,C0013516,40701008,,1
+N035,transthoracic echocardiogram,Examination/Biomarker,exact,Transthoracic echocardiography,C0430462,433236007,,Direct dictionary entry,exact,1,Transthoracic echocardiography,C0430462,433236007,,1
+N036,ecg,Examination/Biomarker,exact,Electrocardiography,C0013798,29303009,,Direct dictionary entry,exact,1,Electrocardiography,C0013798,29303009,,1
+N037,lvef,Examination/Biomarker,exact,LV ejection fraction,C0428772,250908004,,Direct dictionary entry,exact,1,LV ejection fraction,C0428772,250908004,,1
+N038,global longitudinal strain,Examination/Biomarker,exact,Global longitudinal strain,C4086340,789825006,,Direct dictionary entry,exact,1,Global longitudinal strain,C4086340,789825006,,1
+N039,troponin i,Examination/Biomarker,exact,Troponin I,C0770299,105717006,,Direct dictionary entry,exact,1,Troponin I,C0770299,105717006,,1
+N040,nt-probnp,Examination/Biomarker,exact,NT-proBNP,C1449903,444869000,,Direct dictionary entry,exact,1,NT-proBNP,C1449903,444869000,,1
+N041,pet-ct,Examination/Biomarker,exact,PET-CT,C1699633,450436003,,Direct dictionary entry,exact,1,PET-CT,C1699633,450436003,,1
+N042,treatment with doxorubicin,Medication,partial,Doxorubicin,C0013089,387172005,L01DB01,Known term embedded in a longer clinical phrase,partial,1,Doxorubicin,C0013089,387172005,L01DB01,1
+N043,received epirubicin,Medication,partial,Epirubicin,C0014582,387303005,L01DB03,Known term embedded in a longer clinical phrase,partial,1,Epirubicin,C0014582,387303005,L01DB03,1
+N044,prior cyclophosphamide therapy,Medication,partial,Cyclophosphamide,C0010583,387420009,L01AA01,Known term embedded in a longer clinical phrase,partial,1,Cyclophosphamide,C0010583,387420009,L01AA01,1
+N045,trastuzumab treatment,Medication,partial,Trastuzumab,C0728747,387003005,L01FD01,Known term embedded in a longer clinical phrase,partial,1,Trastuzumab,C0728747,387003005,L01FD01,1
+N046,maintenance pertuzumab,Medication,partial,Pertuzumab,C1876500,703715006,L01FD02,Known term embedded in a longer clinical phrase,partial,1,Pertuzumab,C1876500,703715006,L01FD02,1
+N047,weekly paclitaxel,Medication,partial,Paclitaxel,C0144576,387374002,L01CD01,Known term embedded in a longer clinical phrase,partial,1,Paclitaxel,C0144576,387374002,L01CD01,1
+N048,oral capecitabine,Medication,partial,Capecitabine,C0671970,386920008,L01BC06,Known term embedded in a longer clinical phrase,partial,1,Capecitabine,C0671970,386920008,L01BC06,1
+N049,carvedilol therapy,Medication,partial,Carvedilol,C0054836,386870007,C07AG02,Known term embedded in a longer clinical phrase,partial,1,Carvedilol,C0054836,386870007,C07AG02,1
+N050,enalapril treatment,Medication,partial,Enalapril,C0014025,387149000,C09AA02,Known term embedded in a longer clinical phrase,partial,1,Enalapril,C0014025,387149000,C09AA02,1
+N051,high-dose atorvastatin,Medication,partial,Atorvastatin,C0286651,373444002,C10AA05,Known term embedded in a longer clinical phrase,partial,1,Atorvastatin,C0286651,373444002,C10AA05,1
+N052,anthracycline-related cardiotoxicity,Diagnosis/Cardiotoxicity,partial,Cardiotoxicity,C0876994,111975006,I51.8,Known term embedded in a longer clinical phrase,partial,1,Cardiotoxicity,C0876994,111975006,I51.8,1
+N053,chronic heart failure,Diagnosis/Cardiotoxicity,partial,Heart failure,C0018801,84114007,I50.9,Known term embedded in a longer clinical phrase,partial,1,Heart failure,C0018801,84114007,I50.9,1
+N054,severe cardiomyopathy,Diagnosis/Cardiotoxicity,partial,Cardiomyopathy,C0878544,85898001,I42.9,Known term embedded in a longer clinical phrase,partial,1,Cardiomyopathy,C0878544,85898001,I42.9,1
+N055,new left ventricular dysfunction,Diagnosis/Cardiotoxicity,partial,LV dysfunction,C0242698,703272007,I50.9,Known term embedded in a longer clinical phrase,partial,1,LV dysfunction,C0242698,703272007,I50.9,1
+N056,grade 2 diastolic dysfunction,Diagnosis/Cardiotoxicity,partial,Diastolic dysfunction,C1145672,3545003,I50.3,Known term embedded in a longer clinical phrase,partial,1,Diastolic dysfunction,C1145672,3545003,I50.3,1
+N057,moderate pericardial effusion,Diagnosis/Cardiotoxicity,partial,Pericardial effusion,C0031039,373945007,I31.3,Known term embedded in a longer clinical phrase,partial,1,Pericardial effusion,C0031039,373945007,I31.3,1
+N058,history of hypertension,Diagnosis/Cardiotoxicity,partial,Hypertension,C0020538,38341003,I10,Known term embedded in a longer clinical phrase,partial,1,Hypertension,C0020538,38341003,I10,1
+N059,persistent atrial fibrillation,Diagnosis/Cardiotoxicity,partial,Atrial fibrillation,C0004238,49436004,I48.9,Known term embedded in a longer clinical phrase,partial,1,Atrial fibrillation,C0004238,49436004,I48.9,1
+N060,metastatic breast cancer,Cancer type,partial,Breast cancer,C0006142,254837009,C50.9,Known term embedded in a longer clinical phrase,partial,1,Breast cancer,C0006142,254837009,C50.9,1
+N061,relapsed diffuse large b-cell lymphoma,Cancer type,partial,DLBCL,C0079744,109979007,C83.3,Known term embedded in a longer clinical phrase,partial,1,DLBCL,C0079744,109979007,C83.3,1
+N062,history of dlbcl,Cancer type,partial,DLBCL,C0079744,109979007,C83.3,Known term embedded in a longer clinical phrase,partial,1,DLBCL,C0079744,109979007,C83.3,1
+N063,hodgkin disease,Cancer type,partial,Hodgkin lymphoma,C0019829,118599009,C81.9,Known term embedded in a longer clinical phrase,partial,1,Hodgkin lymphoma,C0019829,118599009,C81.9,1
+N064,acute leukaemia,Cancer type,partial,Leukemia,C0023418,93143009,C95.9,Known term embedded in a longer clinical phrase,partial,1,Leukemia,C0023418,93143009,C95.9,1
+N065,soft tissue sarcoma,Cancer type,partial,Sarcoma,C0036220,395728006,C49.9,Known term embedded in a longer clinical phrase,partial,1,Sarcoma,C0036220,395728006,C49.9,1
+N066,baseline echocardiogram,Examination/Biomarker,partial,Echocardiography,C0013516,40701008,,Known term embedded in a longer clinical phrase,partial,1,Echocardiography,C0013516,40701008,,1
+N067,follow-up transthoracic echocardiogram,Examination/Biomarker,partial,Transthoracic echocardiography,C0430462,433236007,,Known term embedded in a longer clinical phrase,partial,1,Transthoracic echocardiography,C0430462,433236007,,1
+N068,12-lead ecg,Examination/Biomarker,partial,Electrocardiography,C0013798,29303009,,Known term embedded in a longer clinical phrase,partial,1,Electrocardiography,C0013798,29303009,,1
+N069,reduced lvef,Examination/Biomarker,partial,LV ejection fraction,C0428772,250908004,,Known term embedded in a longer clinical phrase,partial,1,LV ejection fraction,C0428772,250908004,,1
+N070,abnormal ejection fraction,Examination/Biomarker,partial,LV ejection fraction,C0428772,250908004,,Known term embedded in a longer clinical phrase,partial,1,LV ejection fraction,C0428772,250908004,,1
+N071,impaired global longitudinal strain,Examination/Biomarker,partial,Global longitudinal strain,C4086340,789825006,,Known term embedded in a longer clinical phrase,partial,1,Global longitudinal strain,C4086340,789825006,,1
+N072,elevated troponin i,Examination/Biomarker,partial,Troponin I,C0770299,105717006,,Known term embedded in a longer clinical phrase,partial,1,Troponin I,C0770299,105717006,,1
+N073,serial troponin t,Examination/Biomarker,partial,Troponin T,C0299942,105717006,,Known term embedded in a longer clinical phrase,partial,1,Troponin T,C0299942,105717006,,1
+N074,elevated nt-probnp,Examination/Biomarker,partial,NT-proBNP,C1449903,444869000,,Known term embedded in a longer clinical phrase,partial,1,NT-proBNP,C1449903,444869000,,1
+N075,whole-body pet-ct,Examination/Biomarker,partial,PET-CT,C1699633,450436003,,Known term embedded in a longer clinical phrase,partial,1,PET-CT,C1699633,450436003,,1
+N076,renal failure,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,renal failure,,,,1
+N077,acute kidney injury,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,acute kidney injury,,,,1
+N078,myocardial infarction,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,myocardial infarction,,,,1
+N079,pulmonary embolism,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,pulmonary embolism,,,,1
+N080,diabetes mellitus,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,diabetes mellitus,,,,1
+N081,asthma,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,asthma,,,,1
+N082,pneumonia,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,pneumonia,,,,1
+N083,creatinine,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,creatinine,,,,1
+N084,haemoglobin,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,haemoglobin,,,,1
+N085,platelet count,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,platelet count,,,,1
+N086,cardiac magnetic resonance,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,cardiac magnetic resonance,,,,1
+N087,computed tomography,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,computed tomography,,,,1
+N088,radiotherapy,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,radiotherapy,,,,1
+N089,cisplatin,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,cisplatin,,,,1
+N090,tamoxifen,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,tamoxifen,,,,1
+N091,warfarin,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,warfarin,,,,1
+N092,apixaban,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,apixaban,,,,1
+N093,melanoma,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,melanoma,,,,1
+N094,lung cancer,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,lung cancer,,,,1
+N095,prostate cancer,Negative/Out-of-scope,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,prostate cancer,,,,1
+N096,failure,Negative/Substring trap,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,failure,,,,1
+N097,dysfunction,Negative/Substring trap,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,dysfunction,,,,1
+N098,cancer,Negative/Substring trap,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,cancer,,,,1
+N099,echo,Negative/Substring trap,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,echo,,,,1
+N100,fraction,Negative/Substring trap,unmapped,,,,,Expected rejection; term is not a standalone entry in the curated ontology,unmapped,0,fraction,,,,1

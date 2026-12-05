@@ -1,0 +1,11 @@
+Patient: Rachel Turner
+Age: 47 years
+Record: Patient ID M36Q92
+Telephone: 713-555-8250
+Email: rachel.turner@example.org
+
+On 05/05/2026, Rachel Turner, a 47-year-old patient, was reviewed by Nurse Megan Price at Texas Heart Oncology Unit in Houston.
+
+The patient has multiple myeloma and is receiving carfilzomib. She reported worsening fatigue and ankle swelling. NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+
+A follow-up appointment was arranged for 02/06/2026 at Texas Heart Oncology Unit.

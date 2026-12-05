@@ -1,0 +1,34 @@
+FINAL HELD-OUT NER EVALUATION
+
+Partition: test
+Documents: 30
+Mapped reference entities: 2930
+
+Scored entity types:
+Diagnosis, Medication, Procedure, Examination, Clinical finding
+
+Excluded from primary MACCROBAT scoring:
+Cancer type, Cardiotoxicity
+
+ENSEMBLE — EXACT
+TP=1914 FP=755 FN=1016
+Precision=0.717
+Recall=0.653
+F1=0.684
+
+ENSEMBLE — OVERLAP
+TP=2202 FP=467 FN=728
+Precision=0.825
+Recall=0.752
+F1=0.787
+
+COMPLEMENTARITY — OVERLAP
+Adapted correct=1566
+Transformer correct=1297
+Both=659
+Adapted only=907
+Transformer only=638
+Union=2204
+Missed by both=726
+Ensemble correct=2202
+Jaccard=0.299

@@ -1,0 +1,34 @@
+NER VALIDATION EVALUATION
+
+Partition: validation
+Documents: 30
+Mapped reference entities: 3070
+
+Scored entity types:
+Diagnosis, Medication, Procedure, Examination, Clinical finding
+
+Excluded from primary MACCROBAT scoring:
+Cancer type, Cardiotoxicity
+
+ENSEMBLE — EXACT
+TP=1782 FP=1258 FN=1288
+Precision=0.586
+Recall=0.580
+F1=0.583
+
+ENSEMBLE — OVERLAP
+TP=2401 FP=639 FN=669
+Precision=0.790
+Recall=0.782
+F1=0.786
+
+COMPLEMENTARITY — OVERLAP
+Adapted correct=1552
+Transformer correct=1662
+Both=811
+Adapted only=741
+Transformer only=851
+Union=2403
+Missed by both=667
+Ensemble correct=2401
+Jaccard=0.337

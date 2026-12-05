@@ -1,0 +1,11 @@
+Patient: Julia Morris
+Age: 49 years
+Record: Patient ID T52F93
+Telephone: 407-555-8612
+Email: julia.morris@example.org
+
+On 30/06/2027, Julia Morris, a 49-year-old patient, was reviewed by Dr. Colin Peterson at Orange County Cardio-Oncology Centre in Orlando.
+
+The patient is receiving fluoropyrimidine-based chemotherapy for gastric cancer. Chest discomfort developed shortly after infusion. Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+
+A follow-up appointment was arranged for 28/07/2027 at Orange County Cardio-Oncology Centre.

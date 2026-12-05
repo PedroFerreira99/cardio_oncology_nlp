@@ -1,0 +1,37 @@
+{
+  "total_cases": 100,
+  "positive_cases": 75,
+  "negative_cases": 25,
+  "mapped_positive": 75,
+  "correct_positive": 75,
+  "coverage": 1.0,
+  "mapping_accuracy_among_mapped": 1.0,
+  "end_to_end_positive_accuracy": 1.0,
+  "correct_rejections": 25,
+  "false_mappings": 0,
+  "rejection_accuracy": 1.0,
+  "false_mapping_rate": 0.0,
+  "by_expected_status": {
+    "exact": {
+      "n": 41,
+      "mapped": 41,
+      "correct": 41,
+      "coverage": 1.0,
+      "accuracy": 1.0
+    },
+    "partial": {
+      "n": 34,
+      "mapped": 34,
+      "correct": 34,
+      "coverage": 1.0,
+      "accuracy": 1.0
+    },
+    "unmapped": {
+      "n": 25,
+      "mapped": 0,
+      "correct": 25,
+      "coverage": null,
+      "accuracy": 1.0
+    }
+  }
+}

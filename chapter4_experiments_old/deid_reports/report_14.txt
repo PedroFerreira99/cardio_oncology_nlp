@@ -1,0 +1,11 @@
+Patient: Mark Sullivan
+Age: 40 years
+Record: Patient ID B68N31
+Telephone: 303-555-5264
+Email: mark.sullivan@example.org
+
+On 27/02/2027, Mark Sullivan, a aged 40 patient, was reviewed by Prof. Irene Powell at Rocky Mountain Cancer Institute in Denver.
+
+The patient previously received cisplatin-based chemotherapy. Long-term assessment focused on hypertension, lipid profile, glucose metabolism, and symptoms suggestive of vascular disease. No chest pain was reported.
+
+A follow-up appointment was arranged for 27/03/2027 at Rocky Mountain Cancer Institute.

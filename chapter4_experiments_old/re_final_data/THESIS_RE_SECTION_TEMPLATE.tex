@@ -1,0 +1,54 @@
+\subsection{Relation Extraction}
+\label{sec:re_eval}
+
+Relation extraction was evaluated using a dedicated reference protocol aligned
+with the relation schema implemented by the system. MACCROBAT was retained as
+the benchmark for named entity recognition but not as the final relation
+reference. Its native relation taxonomy represents a different annotation task
+and its clinical case reports are not specific to cardio-oncology; directly
+mapping these relations onto the system labels would therefore alter their
+semantics.
+
+The final relation schema comprised \texttt{causes}, \texttt{treats},
+\texttt{indicates}, \texttt{contraindicated for},
+\texttt{associated with}, \texttt{reveals}, \texttt{reduces}, and
+\texttt{increases risk of}. A \texttt{NONE} decision was retained for reviewed
+directed entity pairs for which none of the eight relations was supported by
+the sentence. Annotation followed explicit operational definitions, with
+negated relations, temporal proximity without semantic evidence, and mere
+co-occurrence treated as negative cases.
+
+Two complementary reference sets were used. The first was a controlled
+relation challenge set designed to provide support for every implemented
+relation and to include hard negative cases. A separate development portion
+was used exclusively for confidence-threshold selection, after which the
+configuration was frozen. The second reference set was derived from controlled
+cardio-oncology reports and was used to examine performance in longer,
+target-domain clinical contexts. Because this report set reflects the
+relations actually present in the source material, per-relation conclusions are
+restricted to classes with observed support.
+
+Each final set was evaluated under two entity conditions. In the oracle
+condition, manually verified reference entities were supplied to GLiREL,
+isolating relation classification from upstream entity-recognition errors. In
+the pipeline condition, the final NER ensemble supplied the entities, thereby
+measuring the propagation of NER errors into relation extraction. The final
+GLiREL adapter operated sentence by sentence, requested the highest-ranked
+relation per directed entity pair, and did not use medication-specific,
+diagnosis-specific, or lexical relation rules.
+
+Performance was measured using precision, recall and F1-score. Micro-averaged
+metrics summarise relation-instance performance, while macro-F1 gives equal
+weight to supported positive relation classes. Per-relation results, confusion
+analysis and document/case-level bootstrap 95\% confidence intervals were also
+computed. Accuracy including \texttt{NONE} is reported only as a secondary
+measure because the negative class is more frequent than any individual
+positive relation.
+
+% Replace the placeholders after RUN_RE_COMPLETE.ps1:
+% Frozen threshold = ...
+% Challenge oracle micro P/R/F1 = ...
+% Challenge oracle macro-F1 = ...
+% Challenge pipeline exact/overlap F1 = ...
+% Report oracle micro P/R/F1 = ...
+% Report pipeline exact/overlap F1 = ...

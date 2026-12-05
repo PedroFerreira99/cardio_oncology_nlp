@@ -1,0 +1,45 @@
+# ── Orchestration ─────────────────────────────────────────────────────────────
+langgraph>=0.2.0
+langchain>=0.3.0
+
+# ── NLP — estado da arte 2026 ────────────────────────────────────────────────
+gliner>=0.2.0                   # GLiNER-BioMed: zero-shot NER (Bioinformatics 2026)
+glirel>=0.1.0                   # GLiREL: zero-shot RE (ACL 2025)
+transformers>=4.40.0            # RoBERTa i2b2, d4data, Opus-MT
+torch>=2.0.0
+spacy>=3.7.0
+
+# ── Tradução PT→EN (Helsinki-NLP Opus-MT) ────────────────────────────────────
+sentencepiece>=0.1.99           # Tokenizador do Opus-MT
+sacremoses>=0.1.1               # Pré-processamento de texto para Marian
+
+# ── De-identification ─────────────────────────────────────────────────────────
+# obi/deid_roberta_i2b2 loaded via transformers (no extra install needed)
+
+# ── Schemas & validation ──────────────────────────────────────────────────────
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# ── API ───────────────────────────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.12
+
+# ── HTTP (Ollama) ─────────────────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Data & export ─────────────────────────────────────────────────────────────
+pandas>=2.0.0
+
+# ── Evaluation ────────────────────────────────────────────────────────────────
+scikit-learn>=1.3.0
+seqeval>=1.2.2
+matplotlib>=3.7.0
+
+# ── Utils ─────────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+loguru>=0.7.0
+
+# Fine-tuning (opcional — só necessário para training/)
+# accelerate>=0.27.0     # GPU training acceleration
+# datasets>=2.18.0       # HuggingFace datasets

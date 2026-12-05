@@ -1,0 +1,7 @@
+category,n,mapped,correct,accuracy,false_mappings
+Cancer type,14,14,14,1.0,0
+Diagnosis/Cardiotoxicity,18,18,18,1.0,0
+Examination/Biomarker,18,18,18,1.0,0
+Medication,25,25,25,1.0,0
+Negative/Out-of-scope,20,0,20,1.0,0
+Negative/Substring trap,5,0,5,1.0,0

@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Final held-out NER performance using overlap span matching.}
+\label{tab:ner_final_overall_overlap}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Approach} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-score} \\
+\midrule
+Regex baseline & 0.360 & 0.003 & 0.006 \\
+General biomedical transformer & 0.448 & 0.313 & 0.369 \\
+GLiNER-BioMed zero-shot & 0.597 & 0.243 & 0.346 \\
+Adapted GLiNER-BioMed & 0.827 & 0.443 & 0.577 \\
+Ensemble & 0.573 & 0.596 & 0.584 \\
+\bottomrule
+\end{tabular}
+\end{table}

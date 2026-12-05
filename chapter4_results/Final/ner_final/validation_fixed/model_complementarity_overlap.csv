@@ -1,0 +1,2 @@
+adapted_correct,transformer_correct,both,adapted_only,transformer_only,union,missed_by_both,ensemble_correct,jaccard
+1552,1662,811,741,851,2403,667,2401,0.33749479816895545

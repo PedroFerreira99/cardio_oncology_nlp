@@ -1,0 +1,11 @@
+Patient: Thomas Reed
+Age: 68 years
+Record: MRN 21876345
+Telephone: 312-555-7018
+Email: thomas.reed@example.org
+
+On 17/06/2026, Thomas Reed, a aged 68 patient, was reviewed by Dr. Isabel Ward at Lakeview Cardio-Oncology Hospital in Chicago.
+
+The patient has prostate cancer treated with androgen-deprivation therapy. Assessment identified hypertension, dyslipidaemia, and impaired fasting glucose. Cardiovascular risk-factor optimisation was recommended.
+
+A follow-up appointment was arranged for 15/07/2026 at Lakeview Cardio-Oncology Hospital.

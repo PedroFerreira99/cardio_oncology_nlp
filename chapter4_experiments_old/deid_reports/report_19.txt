@@ -1,0 +1,11 @@
+Patient: Megan Brooks
+Age: 54 years
+Record: MRN 53821476
+Telephone: 617-555-3320
+Email: megan.brooks@example.org
+
+On 22/09/2027, Megan Brooks, a 54-year-old patient, was reviewed by Prof. Ethan Campbell at Charles River Oncology Institute in Boston.
+
+The patient has acute myeloid leukaemia and has received anthracycline-based chemotherapy. High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function.
+
+A follow-up appointment was arranged for 20/10/2027 at Charles River Oncology Institute.

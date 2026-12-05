@@ -1,0 +1,6 @@
+entity_type,internal_type,reference,tp,fp,fn,precision,recall,f1
+Diagnosis,diagnóstico,172,0,0,172,0.0,0.0,0.0
+Medication,medicamento,151,8,1,143,0.8888888888888888,0.052980132450331126,0.1
+Procedure,procedimento,131,0,0,131,0.0,0.0,0.0
+Examination,exame,1131,10,2,1121,0.8333333333333334,0.008841732979664015,0.017497812773403325
+Clinical finding,achado_clinico,1485,0,0,1485,0.0,0.0,0.0

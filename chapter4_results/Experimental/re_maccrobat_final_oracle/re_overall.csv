@@ -1,0 +1,4 @@
+scope,reference,predicted,tp,fp,fn,precision,recall,f1,macro_precision,macro_recall,macro_f1
+same_sentence_directional,1860,37,0,37,1860,0.0,0.0,0.0,0.0,0.0,0.0
+same_sentence_identical_symmetric,1860,37,0,37,1860,0.0,0.0,0.0,,,
+all_resolved_gold_effective,2149,37,0,37,2149,0.0,0.0,0.0,,,

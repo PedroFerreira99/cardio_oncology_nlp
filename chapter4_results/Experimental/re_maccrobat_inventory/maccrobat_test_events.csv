@@ -1,0 +1,1915 @@
+doc_id,event_id,trigger_type,trigger_text,role,target_id,target_label,target_text,raw
+18561524,E1,Disease_disorder,attention-deficit hyperactivity disorder,,,,,E1	Disease_disorder:T3
+18561524,E2,Disease_disorder,ADHD,,,,,E2	Disease_disorder:T4
+18561524,E3,Date,2005,,,,,E3	Date:T5
+18561524,E4,Diagnostic_procedure,body mass index,,,,,E4	Diagnostic_procedure:T6
+18561524,E5,Diagnostic_procedure,BMI,,,,,E5	Diagnostic_procedure:T7
+18561524,E6,Sign_symptom,overweight,,,,,E6	Sign_symptom:T10
+18561524,E7,Medication,quetiapine fumarate,,,,,E7	Medication:T11
+18561524,E8,Medication,(Seroquel®),,,,,E8	Medication:T12
+18561524,E9,Date,April 2005,,,,,E9	Date:T14
+18561524,E10,Medication,methylphenidate,,,,,E10	Medication:T15
+18561524,E11,Medication,(Concerta®),,,,,E11	Medication:T16
+18561524,E12,Date,September 2005,,,,,E12	Date:T18
+18561524,E13,Date,beginning of August 2006,,,,,E13	Date:T19
+18561524,E14,Clinical_event,admitted,,,,,E14	Clinical_event:T20
+18561524,E15,Sign_symptom,dyspnoea,,,,,E15	Sign_symptom:T23
+18561524,E16,Sign_symptom,tachypnea,,,,,E16	Sign_symptom:T24
+18561524,E17,Sign_symptom,tachycardia,,,,,E17	Sign_symptom:T25
+18561524,E18,Sign_symptom,cyanosis,,,,,E18	Sign_symptom:T26
+18561524,E19,Clinical_event,admission,,,,,E19	Clinical_event:T27
+18561524,E20,Diagnostic_procedure,blood pressure,,,,,E20	Diagnostic_procedure:T28
+18561524,E21,Diagnostic_procedure,arterial blood gas,,,,,E21	Diagnostic_procedure:T30
+18561524,E22,Diagnostic_procedure,pH,,,,,E22	Diagnostic_procedure:T31
+18561524,E23,Diagnostic_procedure,pCO2,,,,,E23	Diagnostic_procedure:T33
+18561524,E24,Diagnostic_procedure,paO2,,,,,E24	Diagnostic_procedure:T34
+18561524,E25,Diagnostic_procedure,BE,,,,,E25	Diagnostic_procedure:T35
+18561524,E26,Diagnostic_procedure,C-reactive protein,,,,,E26	Diagnostic_procedure:T39
+18561524,E27,Diagnostic_procedure,X-ray,,,,,E27	Diagnostic_procedure:T42
+18561524,E28,Sign_symptom,enlarged heart,,,,,E28	Sign_symptom:T45
+18561524,E29,Sign_symptom,hemoptysis,,,,,E29	Sign_symptom:T43
+18561524,E30,Medication,heparin,,,,,E30	Medication:T44
+18561524,E31,Sign_symptom,embolism,,,,,E31	Sign_symptom:T48
+18561524,E32,Disease_disorder,cardiogenic shock,,,,,E32	Disease_disorder:T49
+18561524,E33,Medication,vasoactive drugs,,,,,E33	Medication:T50
+18561524,E34,Sign_symptom,oliguric,,,,,E34	Sign_symptom:T51
+18561524,E35,Diagnostic_procedure,liver enzymes,,,,,E35	Diagnostic_procedure:T52
+18561524,E36,Clinical_event,referred,,,,,E36	Clinical_event:T54
+18561524,E37,Clinical_event,admission,,,,,E37	Clinical_event:T56
+18561524,E38,Diagnostic_procedure,blood pressure,,,,,E38	Diagnostic_procedure:T57
+18561524,E39,Medication,noradrenaline,,,,,E39	Medication:T59
+18561524,E40,Diagnostic_procedure,heart rate,,,,,E40	Diagnostic_procedure:T61
+18561524,E41,Diagnostic_procedure,temperature,,,,,E41	Diagnostic_procedure:T63
+18561524,E42,Diagnostic_procedure,computed tomography scan,,,,,E42	Diagnostic_procedure:T65
+18561524,E43,Sign_symptom,did not show pulmonary embolism,,,,,E43	Sign_symptom:T67
+18561524,E44,Diagnostic_procedure,Echocardiography,,,,,E44	Diagnostic_procedure:T68
+18561524,E45,Sign_symptom,biventricular failure,,,,,E45	Sign_symptom:T69
+18561524,E46,Diagnostic_procedure,left ventricular end diastolic diameter,,,,,E46	Diagnostic_procedure:T71
+18561524,E47,Diagnostic_procedure,ejection fraction,,,,,E47	Diagnostic_procedure:T75
+18561524,E48,Diagnostic_procedure,EF,,,,,E48	Diagnostic_procedure:T76
+18561524,E49,Diagnostic_procedure,left ventricular end diastolic pressure,,,,,E49	Diagnostic_procedure:T78
+18561524,E50,Sign_symptom,mitral regurgitation,,,,,E50	Sign_symptom:T80
+18561524,E51,Therapeutic_procedure,hemodialysis,,,,,E51	Therapeutic_procedure:T82
+18561524,E52,Diagnostic_procedure,liver function,,,,,E52	Diagnostic_procedure:T84
+18561524,E53,Coreference,dialysis,,,,,E53	Coreference:T85
+18561524,E54,Diagnostic_procedure,renal function,,,,,E54	Diagnostic_procedure:T86
+18561524,E55,Diagnostic_procedure,creatinine values,,,,,E55	Diagnostic_procedure:T90
+18561524,E56,Date,After three days,,,,,E56	Date:T92
+18561524,E57,Diagnostic_procedure,left ventricular systolic function,,,,,E57	Diagnostic_procedure:T93
+18561524,E58,Diagnostic_procedure,ejection fraction,,,,,E58	Diagnostic_procedure:T95
+18561524,E59,Sign_symptom,pulmonary hypertension,,,,,E59	Sign_symptom:T97
+18561524,E60,Diagnostic_procedure,systolic pulmonary pressure,,,,,E60	Diagnostic_procedure:T98
+18561524,E61,Disease_disorder,cardiomyopathy,,,,,E61	Disease_disorder:T100
+18561524,E62,Sign_symptom,low output failure,,,,,E62	Sign_symptom:T102
+18561524,E63,Sign_symptom,failure,,,,,E63	Sign_symptom:T103
+18561524,E64,Coreference,cardiomyopathy,,,,,E64	Coreference:T106
+18561524,E65,Medication,methylphenidate,,,,,E65	Medication:T108
+18561524,E66,Medication,quetiapine fumarate,,,,,E66	Medication:T109
+18561524,E67,Diagnostic_procedure,Screening for infectious pathogens,,,,,E67	Diagnostic_procedure:T110
+18561524,E68,Diagnostic_procedure,immunological markers,,,,,E68	Diagnostic_procedure:T111
+18561524,E69,Diagnostic_procedure,iron,,,,,E69	Diagnostic_procedure:T112
+18561524,E70,Diagnostic_procedure,amyloid deposition,,,,,E70	Diagnostic_procedure:T113
+18561524,E71,Medication,noradrenaline,,,,,E71	Medication:T116
+18561524,E72,Medication,dobutamine,,,,,E72	Medication:T117
+18561524,E73,Therapeutic_procedure,intraaortic balloon pump,,,,,E73	Therapeutic_procedure:T119
+18561524,E74,Therapeutic_procedure,IABP,,,,,E74	Therapeutic_procedure:T120
+18561524,E75,Clinical_event,admission,,,,,E75	Clinical_event:T121
+18561524,E76,Coreference,noradrenaline,,,,,E76	Coreference:T122
+18561524,E77,Medication,nitroprusside,,,,,E77	Medication:T123
+18561524,E78,Diagnostic_procedure,Coronary angiography,,,,,E78	Diagnostic_procedure:T124
+18561524,E79,Diagnostic_procedure,biopsy,,,,,E79	Diagnostic_procedure:T126
+18561524,E80,Disease_disorder,myocardial pathology,,,,,E80	Disease_disorder:T129
+18561524,E81,Coreference,IABP,,,,,E81	Coreference:T130
+18561524,E82,Coreference,nitroprusside,,,,,E82	Coreference:T131
+18561524,E84,Diagnostic_procedure,liver function,,,,,E84	Diagnostic_procedure:T133
+18561524,E85,Diagnostic_procedure,clinical situation,,,,,E85	Diagnostic_procedure:T135
+18561524,E86,Diagnostic_procedure,renal function,,,,,E86	Diagnostic_procedure:T137
+18561524,E87,Sign_symptom,diuresis,,,,,E87	Sign_symptom:T139
+18561524,E88,Diagnostic_procedure,creatinine,,,,,E88	Diagnostic_procedure:T140
+18561524,E89,Diagnostic_procedure,EF,,,,,E89	Diagnostic_procedure:T143
+18561524,E90,Sign_symptom,behavioral problems,,,,,E90	Sign_symptom:T146
+18561524,E91,Sign_symptom,adipose stature,,,,,E91	Sign_symptom:T147
+18561524,E92,Therapeutic_procedure,heart transplant,,,,,E92	Therapeutic_procedure:T148
+18561524,E93,Clinical_event,denied,,,,,E93	Clinical_event:T149
+18561524,E94,Coreference,IABP,,,,,E94	Coreference:T150
+18561524,E95,Duration,26 days,,,,,E95	Duration:T151
+18561524,E96,Duration,after 28 days,,,,,E96	Duration:T152
+18561524,E97,Clinical_event,transferred,,,,,E97	Clinical_event:T153
+18561524,E98,Diagnostic_procedure,liver and renal functions,,,,,E98	Diagnostic_procedure:T155
+18561524,E99,Medication,angiotensin-converting enzyme (ACE)-inhibitor,,,,,E99	Medication:T157
+18561524,E100,Medication,beta-blocker,,,,,E100	Medication:T158
+18561524,E101,Medication,diuretics,,,,,E101	Medication:T159
+18561524,E102,Clinical_event,discharged,,,,,E102	Clinical_event:T160
+18561524,E103,Duration,two weeks,,,,,E103	Duration:T161
+18561524,E104,Diagnostic_procedure,clinical status,,,,,E104	Diagnostic_procedure:T162
+18561524,E105,Diagnostic_procedure,echocardiography,,,,,E105	Diagnostic_procedure:T164
+18561524,E106,Diagnostic_procedure,EF,,,,,E106	Diagnostic_procedure:T165
+18561524,E107,Date,March 2007,,,,,E107	Date:T167
+18561524,E108,Diagnostic_procedure,clinical status,,,,,E108	Diagnostic_procedure:T170
+18561524,E109,Diagnostic_procedure,function class,,,,,E109	Diagnostic_procedure:T172
+18561524,E111,Diagnostic_procedure,EF,,,,,E111	Diagnostic_procedure:T175
+18561524,E112,Diagnostic_procedure,echocardiography,,,,,E112	Diagnostic_procedure:T176
+18561524,E110,Clinical_event,transferred,,,,,E110	Clinical_event:T178
+18561524,E113,Date,After three days,,,,,E113	Date:T179
+18561524,E83,Therapeutic_procedure,dialysis,,,,,E83	Therapeutic_procedure:T132
+18666334,E1,Clinical_event,presented,,,,,E1	Clinical_event:T3
+18666334,E2,Activity,insertion,,,,,E2	Activity:T5
+18666334,E3,Time,12 h after,,,,,E3	Time:T6
+18666334,E4,Diagnostic_procedure,radiograph,,,,,E4	Diagnostic_procedure:T9
+18666334,E5,Disease_disorder,perforation,,,,,E5	Disease_disorder:T12
+18666334,E6,Sign_symptom,container,,,,,E6	Sign_symptom:T13
+18666334,E7,Diagnostic_procedure,sigmoidoscopy,,,,,E7	Diagnostic_procedure:T15
+18666334,E8,Medication,conscious sedation,,,,,E8	Medication:T17
+18666334,E9,Sign_symptom,object,,,,,E9	Sign_symptom:T18
+18666334,E10,Coreference,container,,,,,E10	Coreference:T20
+18666334,E11,Therapeutic_procedure,extracted,,,,,E11	Therapeutic_procedure:T21
+18666334,E12,Therapeutic_procedure,bimanual manipulation,,,,,E12	Therapeutic_procedure:T22
+18666334,E13,Therapeutic_procedure,remove,,,,,E13	Therapeutic_procedure:T23
+18666334,E14,Diagnostic_procedure,sigmoidoscope,,,,,E14	Diagnostic_procedure:T27
+18666334,E15,Coreference,foreign body,,,,,E15	Coreference:T28
+18666334,E16,Coreference,object,,,,,E16	Coreference:T29
+18666334,E17,Diagnostic_procedure,pneumatic dilatation balloon,,,,,E17	Diagnostic_procedure:T30
+18666334,E18,Coreference,container,,,,,E18	Coreference:T32
+18666334,E19,Diagnostic_procedure,sigmoidoscope,,,,,E19	Diagnostic_procedure:T33
+18666334,E20,Diagnostic_procedure,guide wire,,,,,E20	Diagnostic_procedure:T34
+18666334,E21,Diagnostic_procedure,guide wire,,,,,E21	Diagnostic_procedure:T35
+18666334,E22,Diagnostic_procedure,sigmoidoscope,,,,,E22	Diagnostic_procedure:T36
+18666334,E23,Coreference,balloon,,,,,E23	Coreference:T37
+18666334,E24,Coreference,container,,,,,E24	Coreference:T38
+18666334,E25,Coreference,balloon,,,,,E25	Coreference:T40
+18666334,E26,Coreference,container,,,,,E26	Coreference:T41
+18666334,E27,Therapeutic_procedure,removed,,,,,E27	Therapeutic_procedure:T42
+18787726,E1,Sign_symptom,dyspnea,,,,,E1	Sign_symptom:T4
+18787726,E2,Therapeutic_procedure,intubation,,,,,E2	Therapeutic_procedure:T5
+18787726,E3,Therapeutic_procedure,ventilatory support,,,,,E3	Therapeutic_procedure:T6
+18787726,E4,Clinical_event,presented,,,,,E4	Clinical_event:T9
+18787726,E5,Sign_symptom,discomfort,,,,,E5	Sign_symptom:T10
+18787726,E6,Sign_symptom,palpitations,,,,,E6	Sign_symptom:T12
+18787726,E7,Sign_symptom,syncope,,,,,E7	Sign_symptom:T13
+18787726,E8,Disease_disorder,infection,,,,,E8	Disease_disorder:T14
+18787726,E9,Sign_symptom,afebrile,,,,,E9	Sign_symptom:T15
+18787726,E10,Sign_symptom,normotensive,,,,,E10	Sign_symptom:T16
+18787726,E11,Sign_symptom,tachycardia,,,,,E11	Sign_symptom:T17
+18787726,E12,Diagnostic_procedure,cardiorespiratory examination,,,,,E12	Diagnostic_procedure:T20
+18787726,E13,Diagnostic_procedure,jugular venous pressure,,,,,E13	Diagnostic_procedure:T21
+18787726,E14,Sign_symptom,third heart sound,,,,,E14	Sign_symptom:T24
+18787726,E15,Sign_symptom,crackles,,,,,E15	Sign_symptom:T26
+18787726,E16,Diagnostic_procedure,complete blood cell count,,,,,E16	Diagnostic_procedure:T29
+18787726,E17,Diagnostic_procedure,electrolytes,,,,,E17	Diagnostic_procedure:T30
+18787726,E18,Diagnostic_procedure,cardiac biomarkers,,,,,E18	Diagnostic_procedure:T31
+18787726,E19,Diagnostic_procedure,electrocardiogram,,,,,E19	Diagnostic_procedure:T33
+18787726,E20,Sign_symptom,ST depression,,,,,E20	Sign_symptom:T34
+18787726,E21,Diagnostic_procedure,leads V2 to V6,,,,,E21	Diagnostic_procedure:T35
+18787726,E22,Disease_disorder,anterolateral ischemia,,,,,E22	Disease_disorder:T36
+18787726,E23,Diagnostic_procedure,radiograph,,,,,E23	Diagnostic_procedure:T37
+18787726,E24,Sign_symptom,vascular congestion,,,,,E24	Sign_symptom:T39
+18787726,E25,Disease_disorder,pulmonary edema,,,,,E25	Disease_disorder:T41
+18787726,E26,Diagnostic_procedure,echocardiographic examination,,,,,E26	Diagnostic_procedure:T42
+18787726,E27,Diagnostic_procedure,cardiac dimensions,,,,,E27	Diagnostic_procedure:T43
+18787726,E28,Diagnostic_procedure,wall motion,,,,,E28	Diagnostic_procedure:T45
+18787726,E29,Disease_disorder,diastolic dysfunction,,,,,E29	Disease_disorder:T47
+18787726,E30,Diagnostic_procedure,early diastolic to late diastolic transmitral ratio,,,,,E30	Diagnostic_procedure:T49
+18787726,E31,Diagnostic_procedure,deceleration time,,,,,E31	Diagnostic_procedure:T51
+18787726,E32,Diagnostic_procedure,early diastolic annular velocity,,,,,E32	Diagnostic_procedure:T55
+18787726,E33,Sign_symptom,diuresis,,,,,E33	Sign_symptom:T57
+18787726,E34,Therapeutic_procedure,ventilatory support,,,,,E34	Therapeutic_procedure:T58
+18787726,E35,Therapeutic_procedure,diuresis,,,,,E35	Therapeutic_procedure:T59
+18787726,E36,Therapeutic_procedure,extubated,,,,,E36	Therapeutic_procedure:T62
+18787726,E37,Date,one day following,,,,,E37	Date:T63
+18787726,E38,Time,Within 1 h,,,,,E38	Time:T64
+18787726,E39,Disease_disorder,pulmonary edema,,,,,E39	Disease_disorder:T65
+18787726,E40,Diagnostic_procedure,radiographically,,,,,E40	Diagnostic_procedure:T67
+18787726,E41,Therapeutic_procedure,mechanical ventilation,,,,,E41	Therapeutic_procedure:T68
+18787726,E42,Diagnostic_procedure,Cardiac catheterization,,,,,E42	Diagnostic_procedure:T69
+18787726,E43,Date,On day 4,,,,,E43	Date:T72
+18787726,E44,Clinical_event,admission,,,,,E44	Clinical_event:T73
+18787726,E45,Therapeutic_procedure,extubation,,,,,E45	Therapeutic_procedure:T75
+18787726,E46,Diagnostic_procedure,computed tomographic,,,,,E46	Diagnostic_procedure:T77
+18787726,E47,Disease_disorder,goiter,,,,,E47	Disease_disorder:T78
+18787726,E48,Sign_symptom,stenosis,,,,,E48	Sign_symptom:T82
+18787726,E49,Disease_disorder,NPPE,,,,,E49	Disease_disorder:T84
+18787726,E50,Disease_disorder,goiter,,,,,E50	Disease_disorder:T85
+18787726,E51,Therapeutic_procedure,surgical intervention,,,,,E51	Therapeutic_procedure:T87
+18787726,E52,Therapeutic_procedure,thyroidectomy,,,,,E52	Therapeutic_procedure:T88
+18787726,E53,Diagnostic_procedure,bronchoscopy,,,,,E53	Diagnostic_procedure:T89
+18787726,E54,Sign_symptom,stenosis,,,,,E54	Sign_symptom:T92
+18787726,E55,Diagnostic_procedure,postoperative course,,,,,E55	Diagnostic_procedure:T94
+18787726,E56,Date,three months following,,,,,E56	Date:T96
+18787726,E57,Clinical_event,discharge,,,,,E57	Clinical_event:T97
+18787726,E58,Outcome,returned,,,,,E58	Outcome:T98
+18787726,E59,Sign_symptom,dyspnea,,,,,E59	Sign_symptom:T100
+18787726,E60,Coreference,extubation,,,,,E60	Coreference:T101
+18787726,E61,Lab_value,reduced,,,,,E61	Lab_value:T56
+18787726,E62,Lab_value,prolonged,,,,,E62	Lab_value:T53
+18787726,E63,Lab_value,less than 1,,,,,E63	Lab_value:T50
+18787726,E64,Lab_value,normal,,,,,E64	Lab_value:T46
+18787726,E65,Lab_value,normal,,,,,E65	Lab_value:T44
+18787726,E66,Clinical_event,failed,,,,,E66	Clinical_event:T76
+18787726,E67,Lab_value,elevated,,,,,E67	Lab_value:T22
+18787726,E68,Lab_value,within normal limits,,,,,E68	Lab_value:T32
+18787726,E69,Lab_value,uncomplicated,,,,,E69	Lab_value:T95
+21129213,E1,Sign_symptom,bleeding,,,,,E1	Sign_symptom:T3
+21129213,E2,Diagnostic_procedure,Pap smears,,,,,E2	Diagnostic_procedure:T5
+21129213,E3,Disease_disorder,SCC,,,,,E3	Disease_disorder:T7
+21129213,E4,Therapeutic_procedure,hysterectomy,,,,,E4	Therapeutic_procedure:T11
+21129213,E5,Therapeutic_procedure,salpingo-oophorectomy,,,,,E5	Therapeutic_procedure:T13
+21129213,E6,Sign_symptom,positive spread,,,,,E6	Sign_symptom:T16
+21129213,E7,Coreference,tumour,,,,,E7	Coreference:T18
+21129213,E8,Diagnostic_procedure,Pathological examination,,,,,E8	Diagnostic_procedure:T19
+21129213,E9,Date,5 months after this surgery,,,,,E9	Date:T20
+21129213,E10,Therapeutic_procedure,radiotherapy,,,,,E10	Therapeutic_procedure:T21
+21129213,E11,Therapeutic_procedure,brachytherapy,,,,,E11	Therapeutic_procedure:T23
+21129213,E12,Date,Two years later,,,,,E12	Date:T25
+21129213,E13,Duration,three-month,,,,,E13	Duration:T26
+21129213,E14,Sign_symptom,cough,,,,,E14	Sign_symptom:T27
+21129213,E15,Sign_symptom,shortness of breath,,,,,E15	Sign_symptom:T29
+21129213,E16,Duration,2-3 week,,,,,E16	Duration:T30
+21129213,E17,Sign_symptom,dyspnea,,,,,E17	Sign_symptom:T31
+21129213,E18,Diagnostic_procedure,X-rays,,,,,E18	Diagnostic_procedure:T34
+21129213,E19,Diagnostic_procedure,CT scans,,,,,E19	Diagnostic_procedure:T36
+21129213,E20,Diagnostic_procedure,bronchoscopy,,,,,E20	Diagnostic_procedure:T37
+21129213,E21,Diagnostic_procedure,thoracoscopy,,,,,E21	Diagnostic_procedure:T38
+21129213,E22,Diagnostic_procedure,biopsy,,,,,E22	Diagnostic_procedure:T40
+21129213,E23,Diagnostic_procedure,Pathological examination,,,,,E23	Diagnostic_procedure:T43
+21129213,E24,Disease_disorder,lymphangitic carcinomatosis,,,,,E24	Disease_disorder:T44
+21129213,E25,Medication,Taxol,,,,,E25	Medication:T46
+21129213,E26,Medication,Carbo,,,,,E26	Medication:T47
+21129213,E27,Medication,corticosteroids,,,,,E27	Medication:T48
+21129213,E28,Clinical_event,discharged,,,,,E28	Clinical_event:T49
+21129213,E29,Coreference,biopsy,,,,,E29	Coreference:T50
+21129213,E30,Sign_symptom,neoplastic sheets of cells,,,,,E30	Sign_symptom:T57
+21129213,E31,Diagnostic_procedure,radiographic imaging,,,,,E31	Diagnostic_procedure:T58
+21129213,E32,Outcome,died,,,,,E32	Outcome:T59
+21129213,E33,Date,13 months after the initial diagnosis,,,,,E33	Date:T60
+21129213,E34,Disease_disorder,pneumonia,,,,,E34	Disease_disorder:T61
+21129213,E35,Sign_symptom,edema,,,,,E35	Sign_symptom:T63
+21129213,E36,Sign_symptom,scarring,,,,,E36	Sign_symptom:T67
+21129213,E37,Sign_symptom,atelectasis,,,,,E37	Sign_symptom:T68
+21129213,E38,Coreference,neoplastic cells,,,,,E38	Coreference:T71
+21129213,E39,Sign_symptom,nodules,,,,,E39	Sign_symptom:T72
+21129213,E40,Disease_disorder,LC,,,,,E40	Disease_disorder:T74
+21129213,E41,Diagnostic_procedure,immunohistochemical analysis,,,,,E41	Diagnostic_procedure:T76
+21129213,E42,Diagnostic_procedure,p16,,,,,E42	Diagnostic_procedure:T77
+21129213,E43,Diagnostic_procedure,high and low molecular weight keratins,,,,,E43	Diagnostic_procedure:T78
+21129213,E44,Diagnostic_procedure,cytokeratin-7,,,,,E44	Diagnostic_procedure:T79
+21129213,E45,Diagnostic_procedure,CK19,,,,,E45	Diagnostic_procedure:T80
+21129213,E46,Diagnostic_procedure,pan keratin,,,,,E46	Diagnostic_procedure:T81
+21129213,E47,Diagnostic_procedure,CK20,,,,,E47	Diagnostic_procedure:T82
+21129213,E48,Diagnostic_procedure,p63,,,,,E48	Diagnostic_procedure:T83
+21129213,E49,Diagnostic_procedure,EGFR,,,,,E49	Diagnostic_procedure:T84
+21129213,E50,Sign_symptom,metastatic,,,,,E50	Sign_symptom:T87
+21129213,E51,Disease_disorder,SCC,,,,,E51	Disease_disorder:T88
+21129213,E52,Sign_symptom,interstitial thickening,,,,,E52	Sign_symptom:T90
+21129213,E53,Sign_symptom,nodular opacifications,,,,,E53	Sign_symptom:T91
+21129213,E54,Sign_symptom,clinical symptoms,,,,,E54	Sign_symptom:T93
+21129213,E55,Medication,chemotherapy,,,,,E55	Medication:T95
+21129213,E56,Date,ten days later,,,,,E56	Date:T96
+21129213,E57,Clinical_event,presented,,,,,E57	Clinical_event:T97
+21254744,E1,Duration,2 years,,,,,E1	Duration:T5
+21254744,E2,Disease_disorder,gelastic seizures,,,,,E2	Disease_disorder:T6
+21254744,E3,Sign_symptom,aura–like symptoms,,,,,E3	Sign_symptom:T8
+21254744,E4,Sign_symptom,warmth,,,,,E4	Sign_symptom:T9
+21254744,E5,Sign_symptom,dizziness,,,,,E5	Sign_symptom:T11
+21254744,E6,Sign_symptom,affective connotation,,,,,E6	Sign_symptom:T12
+21254744,E7,Sign_symptom,seizure,,,,,E7	Sign_symptom:T13
+21254744,E8,Sign_symptom,seizures,,,,,E8	Sign_symptom:T14
+21254744,E9,Sign_symptom,laughter,,,,,E9	Sign_symptom:T15
+21254744,E10,Sign_symptom,motor involvement,,,,,E10	Sign_symptom:T17
+21254744,E11,Sign_symptom,seizure,,,,,E11	Sign_symptom:T18
+21254744,E12,Sign_symptom,laughter,,,,,E12	Sign_symptom:T20
+21254744,E13,Sign_symptom,simple motor partial seizures,,,,,E13	Sign_symptom:T22
+21254744,E14,Sign_symptom,impairment of his consciousness state,,,,,E14	Sign_symptom:T24
+21254744,E15,Sign_symptom,seizures,,,,,E15	Sign_symptom:T30
+21254744,E16,Therapeutic_procedure,anti–epileptic treatment,,,,,E16	Therapeutic_procedure:T34
+21254744,E17,Clinical_event,admission,,,,,E17	Clinical_event:T36
+21254744,E18,Medication,Keppra,,,,,E18	Medication:T37
+21254744,E19,Medication,Levetiracetam,,,,,E19	Medication:T38
+21254744,E20,Medication,Phenytoin,,,,,E20	Medication:T40
+21254744,E21,Clinical_event,assistance,,,,,E21	Clinical_event:T43
+21254744,E22,Diagnostic_procedure,neurological examination,,,,,E22	Diagnostic_procedure:T44
+21254744,E23,Diagnostic_procedure,CT scan,,,,,E23	Diagnostic_procedure:T46
+21254744,E24,Sign_symptom,lesion,,,,,E24	Sign_symptom:T48
+21254744,E25,Diagnostic_procedure,MRI,,,,,E25	Diagnostic_procedure:T52
+21254744,E26,Sign_symptom,lesion,,,,,E26	Sign_symptom:T54
+21254744,E27,Sign_symptom,edema,,,,,E27	Sign_symptom:T61
+21254744,E28,Sign_symptom,mass effect,,,,,E28	Sign_symptom:T63
+21254744,E29,Sign_symptom,lesion,,,,,E29	Sign_symptom:T66
+21254744,E30,Diagnostic_procedure,EEG,,,,,E30	Diagnostic_procedure:T68
+21254744,E31,Diagnostic_procedure,video–EEG,,,,,E31	Diagnostic_procedure:T69
+21254744,E32,Sign_symptom,seizures,,,,,E32	Sign_symptom:T70
+21254744,E33,Therapeutic_procedure,microsurgical approach,,,,,E33	Therapeutic_procedure:T74
+21254744,E34,Sign_symptom,tumour,,,,,E34	Sign_symptom:T79
+21254744,E35,Therapeutic_procedure,removed,,,,,E35	Therapeutic_procedure:T84
+21254744,E36,Diagnostic_procedure,anatomo–pathological analysis,,,,,E36	Diagnostic_procedure:T85
+21254744,E37,Disease_disorder,astrocytoma,,,,,E37	Disease_disorder:T86
+21254744,E38,Sign_symptom,recovered,,,,,E38	Sign_symptom:T88
+21254744,E39,Sign_symptom,deficits,,,,,E39	Sign_symptom:T89
+21254744,E40,Disease_disorder,gelastic seizures,,,,,E40	Disease_disorder:T90
+21254744,E41,Sign_symptom,epileptic manifestations,,,,,E41	Sign_symptom:T91
+21254744,E42,Date,three months after operation,,,,,E42	Date:T92
+21254744,E43,Sign_symptom,seizures,,,,,E43	Sign_symptom:T93
+21254744,E44,Diagnostic_procedure,CT,,,,,E44	Diagnostic_procedure:T94
+21254744,E45,Sign_symptom,tumor,,,,,E45	Sign_symptom:T95
+21254744,E46,Clinical_event,admitted,,,,,E46	Clinical_event:T96
+21254744,E47,Sign_symptom,seizures,,,,,E47	Sign_symptom:T97
+21254744,E48,Diagnostic_procedure,Video–EEG,,,,,E48	Diagnostic_procedure:T98
+21505579,E1,Sign_symptom,dyspnea,,,,,E1	Sign_symptom:T4
+21505579,E2,Sign_symptom,orthopnea,,,,,E2	Sign_symptom:T5
+21505579,E3,Sign_symptom,palpitations,,,,,E3	Sign_symptom:T6
+21505579,E4,Sign_symptom,swelling,,,,,E4	Sign_symptom:T7
+21505579,E5,Duration,3 years,,,,,E5	Duration:T9
+21505579,E6,Sign_symptom,atrial fibrillation,,,,,E6	Sign_symptom:T10
+21505579,E7,Duration,one-year,,,,,E7	Duration:T12
+21505579,E8,Disease_disorder,cardiac failure,,,,,E8	Disease_disorder:T13
+21505579,E9,Diagnostic_procedure,Physical examination,,,,,E9	Diagnostic_procedure:T15
+21505579,E10,Sign_symptom,irregular pulse,,,,,E10	Sign_symptom:T17
+21505579,E11,Diagnostic_procedure,blood pressure,,,,,E11	Diagnostic_procedure:T18
+21505579,E12,Sign_symptom,bi–basal crackles,,,,,E12	Sign_symptom:T20
+21505579,E13,Diagnostic_procedure,auscultation,,,,,E13	Diagnostic_procedure:T21
+21505579,E14,Coreference,swelling,,,,,E14	Coreference:T24
+21505579,E15,Diagnostic_procedure,Heart sounds examination,,,,,E15	Diagnostic_procedure:T25
+21505579,E16,Sign_symptom,pansystolic murmur,,,,,E16	Sign_symptom:T26
+21505579,E17,Sign_symptom,dilated,,,,,E17	Sign_symptom:T29
+21505579,E18,Sign_symptom,pain,,,,,E18	Sign_symptom:T31
+21505579,E19,Diagnostic_procedure,EKG,,,,,E19	Diagnostic_procedure:T34
+21505579,E20,Sign_symptom,atrial fibrillation,,,,,E20	Sign_symptom:T35
+21505579,E21,Sign_symptom,right bundle branch block,,,,,E21	Sign_symptom:T37
+21505579,E22,Sign_symptom,ischemia,,,,,E22	Sign_symptom:T38
+21505579,E23,Diagnostic_procedure,ultrasound,,,,,E23	Diagnostic_procedure:T40
+21505579,E24,Sign_symptom,enlarged liver,,,,,E24	Sign_symptom:T42
+21505579,E25,Sign_symptom,dilated,,,,,E25	Sign_symptom:T44
+21505579,E26,Diagnostic_procedure,Transthoracic echocardiography,,,,,E26	Diagnostic_procedure:T48
+21505579,E27,Sign_symptom,dilated,,,,,E27	Sign_symptom:T49
+21505579,E29,Diagnostic_procedure,liver margin,,,,,E29	Diagnostic_procedure:T53
+21505579,E28,Diagnostic_procedure,liver surface,,,,,E28	Diagnostic_procedure:T57
+21505579,E30,Sign_symptom,dilated,,,,,E30	Sign_symptom:T58
+21505579,E31,Sign_symptom,dilated,,,,,E31	Sign_symptom:T61
+21505579,E32,Sign_symptom,dilated,,,,,E32	Sign_symptom:T64
+21505579,E33,Disease_disorder,mitral insufficiency,,,,,E33	Disease_disorder:T67
+21505579,E34,Disease_disorder,tricuspid insufficiency,,,,,E34	Disease_disorder:T68
+21505579,E35,Disease_disorder,Atrial septal defect,,,,,E35	Disease_disorder:T69
+21505579,E36,Sign_symptom,left–to–right shunt,,,,,E36	Sign_symptom:T71
+21505579,E37,Sign_symptom,hypertension,,,,,E37	Sign_symptom:T76
+21505579,E38,Diagnostic_procedure,ejection fraction,,,,,E38	Diagnostic_procedure:T80
+21505579,E39,Sign_symptom,Atrial fibrillation,,,,,E39	Sign_symptom:T82
+21505579,E40,Sign_symptom,Flattening,,,,,E40	Sign_symptom:T83
+21505579,E41,Disease_disorder,chronic heart failure,,,,,E41	Disease_disorder:T85
+21505579,E42,Other_event,Atrial septal defect ostium secundum type with left–to–right shunt. Severe tricuspid insufficiency. 4th degree mitral insufficiency. Severe pulmonary hypertension of 75 mm Hg. Chronic atrial fibrillation. Right bundle branch block,,,,,E42	Other_event:T87
+21505579,E43,Sign_symptom,paradoxical motion,,,,,E43	Sign_symptom:T88
+21505579,E44,Clinical_event,presented,,,,,E44	Clinical_event:T90
+21672201,E1,Sign_symptom,congestive heart failure,,,,,E1	Sign_symptom:T3
+21672201,E2,Clinical_event,presented,,,,,E2	Clinical_event:T7
+21672201,E3,Other_event,child delivery,,,,,E3	Other_event:T8
+21672201,E4,Clinical_event,admitted,,,,,E4	Clinical_event:T9
+21672201,E5,Disease_disorder,acute pulmonary oedema,,,,,E5	Disease_disorder:T10
+21672201,E6,Clinical_event,surgey,,,,,E6	Clinical_event:T11
+21672201,E7,Clinical_event,discharged,,,,,E7	Clinical_event:T12
+21672201,E8,Disease_disorder,Cor triatriatum,,,,,E8	Disease_disorder:T13
+21672201,E9,Sign_symptom,pulmonary hypertension,,,,,E9	Sign_symptom:T14
+21672201,E10,Clinical_event,diagnosed,,,,,E10	Clinical_event:T15
+21672201,E11,Disease_disorder,NYHA functional class III,,,,,E11	Disease_disorder:T18
+21672201,E12,Clinical_event,presented,,,,,E12	Clinical_event:T19
+21672201,E13,Sign_symptom,heart failure and palpittions,,,,,E13	Sign_symptom:T20
+21672201,E14,Sign_symptom,persistent atrial flutter,,,,,E14	Sign_symptom:T21
+21672201,E15,Diagnostic_procedure,physical examination,,,,,E15	Diagnostic_procedure:T22
+21672201,E16,Disease_disorder,heart failure,,,,,E16	Disease_disorder:T25
+21672201,E17,Therapeutic_procedure,therapy,,,,,E17	Therapeutic_procedure:T27
+21672201,E18,Diagnostic_procedure,transthoracic echocardiography,,,,,E18	Diagnostic_procedure:T31
+21672201,E19,Disease_disorder,hypokinetic,,,,,E19	Disease_disorder:T32
+21672201,E20,Disease_disorder,systolic function,,,,,E20	Disease_disorder:T35
+21672201,E21,Diagnostic_procedure,Transesophageal echocardiogram,,,,,E21	Diagnostic_procedure:T40
+21672201,E22,Diagnostic_procedure,TEE,,,,,E22	Diagnostic_procedure:T44
+21672201,E23,Disease_disorder,Patent foramen ovale,,,,,E23	Disease_disorder:T55
+21672201,E24,Disease_disorder,PFO,,,,,E24	Disease_disorder:T56
+21672201,E25,Disease_disorder,atrial septal defect,,,,,E25	Disease_disorder:T57
+21672201,E26,Disease_disorder,ASD,,,,,E26	Disease_disorder:T58
+21672201,E27,Disease_disorder,cor triatriatum,,,,,E27	Disease_disorder:T59
+21672201,E28,Clinical_event,reconfirmed,,,,,E28	Clinical_event:T60
+21672201,E29,Diagnostic_procedure,Magnetic resonance imaging,,,,,E29	Diagnostic_procedure:T61
+21672201,E30,Diagnostic_procedure,MRI,,,,,E30	Diagnostic_procedure:T62
+21672201,E31,Diagnostic_procedure,Coronary angiography,,,,,E31	Diagnostic_procedure:T73
+21672201,E32,Clinical_event,scheduled,,,,,E32	Clinical_event:T74
+21672201,E33,Clinical_event,administration,,,,,E33	Clinical_event:T75
+21672201,E34,Outcome,achieved,,,,,E34	Outcome:T76
+21672201,E35,Medication,sodium pentothal,,,,,E35	Medication:T77
+21672201,E36,Medication,sevofluorane,,,,,E36	Medication:T78
+21672201,E37,Medication,muscle relaxant,,,,,E37	Medication:T79
+21672201,E38,Medication,fentanyl,,,,,E38	Medication:T80
+21672201,E39,Diagnostic_procedure,Transesophageal echocardiography,,,,,E39	Diagnostic_procedure:T85
+21672201,E40,Diagnostic_procedure,TEE,,,,,E40	Diagnostic_procedure:T86
+21672201,E41,Clinical_event,instituted,,,,,E41	Clinical_event:T87
+21672201,E42,Therapeutic_procedure,median sternotomy,,,,,E42	Therapeutic_procedure:T88
+21672201,E43,Sign_symptom,hypothermic,,,,,E43	Sign_symptom:T90
+21672201,E44,Disease_disorder,atrial septal defect,,,,,E44	Disease_disorder:T91
+21672201,E45,Disease_disorder,patent foramen ovale,,,,,E45	Disease_disorder:T92
+21672201,E46,Disease_disorder,atrial septum,,,,,E46	Disease_disorder:T93
+21672201,E47,Therapeutic_procedure,mitral valve surgery,,,,,E47	Therapeutic_procedure:T99
+21672201,E48,Sign_symptom,thrombus formation,,,,,E48	Sign_symptom:T102
+21672201,E49,Therapeutic_procedure,atriotomy incisions,,,,,E49	Therapeutic_procedure:T103
+21672201,E50,Outcome,asymptomatic,,,,,E50	Outcome:T105
+21672201,E51,Clinical_event,discharged,,,,,E51	Clinical_event:T106
+21672201,E52,Diagnostic_procedure,MRI,,,,,E52	Diagnostic_procedure:T109
+21672201,E53,Diagnostic_procedure,TTE,,,,,E53	Diagnostic_procedure:T110
+22665582,E1,Clinical_event,presented,,,,,E1	Clinical_event:T4
+22665582,E2,Sign_symptom,epistaxis,,,,,E2	Sign_symptom:T6
+22665582,E3,Sign_symptom,bleeding,,,,,E3	Sign_symptom:T7
+22665582,E4,Sign_symptom,rash,,,,,E4	Sign_symptom:T8
+22665582,E5,Sign_symptom,chickenpox rash,,,,,E5	Sign_symptom:T11
+22665582,E6,Therapeutic_procedure,dental extraction,,,,,E6	Therapeutic_procedure:T13
+22665582,E7,Sign_symptom,thrombocytopenia,,,,,E7	Sign_symptom:T15
+22665582,E8,Date,Two days prior,,,,,E8	Date:T18
+22665582,E9,Diagnostic_procedure,heart rate,,,,,E9	Diagnostic_procedure:T19
+22665582,E10,Sign_symptom,haemo-dynamically stable,,,,,E10	Sign_symptom:T21
+22665582,E11,Diagnostic_procedure,blood pressure,,,,,E11	Diagnostic_procedure:T22
+22665582,E12,Diagnostic_procedure,oxygen saturations,,,,,E12	Diagnostic_procedure:T24
+22665582,E13,Sign_symptom,murmur,,,,,E13	Sign_symptom:T26
+22665582,E14,Disease_disorder,myocarditis,,,,,E14	Disease_disorder:T31
+22665582,E15,Disease_disorder,heart failure,,,,,E15	Disease_disorder:T32
+22665582,E16,Sign_symptom,petechiae,,,,,E16	Sign_symptom:T33
+22665582,E17,Sign_symptom,rash,,,,,E17	Sign_symptom:T34
+22665582,E18,Sign_symptom,thrombocytopenia,,,,,E18	Sign_symptom:T38
+22665582,E19,Disease_disorder,varicella infection,,,,,E19	Disease_disorder:T40
+22665582,E20,Sign_symptom,healthy,,,,,E20	Sign_symptom:T41
+22665582,E21,Diagnostic_procedure,ECG,,,,,E21	Diagnostic_procedure:T43
+22665582,E22,Disease_disorder,heart block,,,,,E22	Disease_disorder:T44
+22665582,E23,Clinical_event,admitted,,,,,E23	Clinical_event:T46
+22665582,E24,Therapeutic_procedure,monitoring,,,,,E24	Therapeutic_procedure:T48
+22665582,E25,Duration,overnight,,,,,E25	Duration:T49
+22665582,E26,Disease_disorder,heart block,,,,,E26	Disease_disorder:T51
+22665582,E27,Disease_disorder,varicella infection,,,,,E27	Disease_disorder:T52
+22665582,E28,Diagnostic_procedure,electrolytes,,,,,E28	Diagnostic_procedure:T53
+22665582,E29,Diagnostic_procedure,calcium,,,,,E29	Diagnostic_procedure:T54
+22665582,E30,Diagnostic_procedure,phosphate,,,,,E30	Diagnostic_procedure:T55
+22665582,E31,Diagnostic_procedure,glucose,,,,,E31	Diagnostic_procedure:T56
+22665582,E32,Diagnostic_procedure,magnesium,,,,,E32	Diagnostic_procedure:T57
+22665582,E33,Diagnostic_procedure,full blood count,,,,,E33	Diagnostic_procedure:T59
+22665582,E34,Diagnostic_procedure,haemoglobin,,,,,E34	Diagnostic_procedure:T60
+22665582,E35,Diagnostic_procedure,white cell count,,,,,E35	Diagnostic_procedure:T61
+22665582,E36,Diagnostic_procedure,platelet count,,,,,E36	Diagnostic_procedure:T63
+22665582,E37,Diagnostic_procedure,platelet count,,,,,E37	Diagnostic_procedure:T66
+22665582,E38,Date,within 10 days,,,,,E38	Date:T68
+22665582,E39,Therapeutic_procedure,intervention,,,,,E39	Therapeutic_procedure:T69
+22665582,E40,Diagnostic_procedure,antinuclear antibody,,,,,E40	Diagnostic_procedure:T70
+22665582,E41,Diagnostic_procedure,autoimmune screen,,,,,E41	Diagnostic_procedure:T71
+22665582,E42,Diagnostic_procedure,echocardiogram,,,,,E42	Diagnostic_procedure:T75
+22665582,E43,Sign_symptom,structurally normal,,,,,E43	Sign_symptom:T76
+22665582,E44,Clinical_event,follow-up,,,,,E44	Clinical_event:T78
+22665582,E45,Date,24 h,,,,,E45	Date:T79
+22665582,E46,Disease_disorder,heart block,,,,,E46	Disease_disorder:T80
+22665582,E47,Disease_disorder,heart block,,,,,E47	Disease_disorder:T82
+22665582,E48,Clinical_event,follow-up,,,,,E48	Clinical_event:T85
+22665582,E49,Date,after 6 months,,,,,E49	Date:T86
+22665582,E50,Diagnostic_procedure,heart rate,,,,,E50	Diagnostic_procedure:T87
+22665582,E51,Sign_symptom,asymptomatic,,,,,E51	Sign_symptom:T89
+22665582,E52,Therapeutic_procedure,intervention,,,,,E52	Therapeutic_procedure:T90
+22665582,E53,Therapeutic_procedure,pacemaker,,,,,E53	Therapeutic_procedure:T91
+22665582,E54,Clinical_event,follow-up,,,,,E54	Clinical_event:T92
+23864579,E1,Clinical_event,admitted,,,,,E1	Clinical_event:T4
+23864579,E2,Date,February 2012,,,,,E2	Date:T6
+23864579,E3,Sign_symptom,dyspnoea,,,,,E3	Sign_symptom:T7
+23864579,E4,Sign_symptom,syncopes,,,,,E4	Sign_symptom:T8
+23864579,E5,Diagnostic_procedure,Cardiological work-up,,,,,E5	Diagnostic_procedure:T11
+23864579,E6,Disease_disorder,aortic stenosis,,,,,E6	Disease_disorder:T12
+23864579,E7,Diagnostic_procedure,logistic EuroSCORE,,,,,E7	Diagnostic_procedure:T16
+23864579,E8,Therapeutic_procedure,TAVI,,,,,E8	Therapeutic_procedure:T18
+23864579,E9,Disease_disorder,arteriopathy,,,,,E9	Disease_disorder:T19
+23864579,E10,Coreference,implantation,,,,,E10	Coreference:T24
+23864579,E11,Clinical_event,discharge,,,,,E11	Clinical_event:T27
+23864579,E12,Clinical_event,referred,,,,,E12	Clinical_event:T28
+23864579,E13,Sign_symptom,dyspnoea,,,,,E13	Sign_symptom:T30
+23864579,E14,Disease_disorder,pleural effusions,,,,,E14	Disease_disorder:T31
+23864579,E15,Diagnostic_procedure,Transoesophageal echocardiography,,,,,E15	Diagnostic_procedure:T33
+23864579,E16,Diagnostic_procedure,TEE,,,,,E16	Diagnostic_procedure:T34
+23864579,E17,Sign_symptom,mitral regurgitation,,,,,E17	Sign_symptom:T35
+23864579,E18,Therapeutic_procedure,mitral valve repair,,,,,E18	Therapeutic_procedure:T37
+23864579,E19,Sign_symptom,MR,,,,,E19	Sign_symptom:T40
+23864579,E20,Therapeutic_procedure,atrial septal defect (ASD) closure,,,,,E20	Therapeutic_procedure:T43
+23864579,E21,Date,Two weeks after,,,,,E21	Date:T45
+23864579,E22,Clinical_event,discharge,,,,,E22	Clinical_event:T46
+23864579,E23,Disease_disorder,heart failure,,,,,E23	Disease_disorder:T48
+23864579,E24,Disease_disorder,renal failure,,,,,E24	Disease_disorder:T50
+23864579,E25,Diagnostic_procedure,echocardiography,,,,,E25	Diagnostic_procedure:T52
+23864579,E26,Sign_symptom,MR,,,,,E26	Sign_symptom:T54
+23864579,E27,Sign_symptom,aortic regurgitation,,,,,E27	Sign_symptom:T57
+23864579,E28,Sign_symptom,Valvular defects,,,,,E28	Sign_symptom:T59
+23864579,E29,Sign_symptom,aortic valve prosthesis migration,,,,,E29	Sign_symptom:T60
+23864579,E30,Sign_symptom,aortic paravalvular leakage,,,,,E30	Sign_symptom:T63
+23864579,E31,Sign_symptom,mitral leaflet detachment,,,,,E31	Sign_symptom:T64
+23864579,E32,Clinical_event,transferred,,,,,E32	Clinical_event:T67
+23864579,E33,Diagnostic_procedure,angiography,,,,,E33	Diagnostic_procedure:T69
+23864579,E34,Disease_disorder,coronary artery disease,,,,,E34	Disease_disorder:T71
+23864579,E35,Therapeutic_procedure,valve replacement,,,,,E35	Therapeutic_procedure:T72
+23864579,E36,Therapeutic_procedure,median sternotomy,,,,,E36	Therapeutic_procedure:T76
+23864579,E37,Therapeutic_procedure,coronary artery bypass surgery,,,,,E37	Therapeutic_procedure:T77
+23864579,E38,Clinical_event,follow-up,,,,,E38	Clinical_event:T78
+23864579,E39,Date,three months after,,,,,E39	Date:T79
+23864579,E40,Diagnostic_procedure,condition,,,,,E40	Diagnostic_procedure:T80
+23864579,E41,Therapeutic_procedure,physiotherapy,,,,,E41	Therapeutic_procedure:T81
+23864579,E42,Date,After a month,,,,,E42	Date:T82
+23864579,E43,Therapeutic_procedure,postoperative care,,,,,E43	Therapeutic_procedure:T83
+23864579,E44,Clinical_event,discharged,,,,,E44	Clinical_event:T84
+23864579,E45,Therapeutic_procedure,rehabilitation,,,,,E45	Therapeutic_procedure:T86
+23864579,E46,Diagnostic_procedure,condition,,,,,E46	Diagnostic_procedure:T87
+23864579,E47,Sign_symptom,signs for heart failure,,,,,E47	Sign_symptom:T90
+23864579,E48,Sign_symptom,recovered,,,,,E48	Sign_symptom:T91
+23864579,E49,Disease_disorder,renal failure,,,,,E49	Disease_disorder:T93
+23864579,E50,Disease_disorder,pleural effusions,,,,,E50	Disease_disorder:T94
+23864579,E51,Clinical_event,hospitalization was prolonged,,,,,E51	Clinical_event:T97
+23864579,E52,Diagnostic_procedure,echocardiography,,,,,E52	Diagnostic_procedure:T98
+23864579,E53,Therapeutic_procedure,atrial septal occluder was removed,,,,,E53	Therapeutic_procedure:T101
+23864579,E54,Therapeutic_procedure,closure,,,,,E54	Therapeutic_procedure:T102
+23864579,E55,Sign_symptom,septal defect,,,,,E55	Sign_symptom:T104
+23864579,E56,Therapeutic_procedure,implanted,,,,,E56	Therapeutic_procedure:T105
+23864579,E57,Therapeutic_procedure,vein-grafting,,,,,E57	Therapeutic_procedure:T109
+23864579,E58,Therapeutic_procedure,excised,,,,,E58	Therapeutic_procedure:T111
+23864579,E59,Therapeutic_procedure,removal,,,,,E59	Therapeutic_procedure:T115
+23864579,E60,Therapeutic_procedure,implanted,,,,,E60	Therapeutic_procedure:T117
+23864579,E61,Therapeutic_procedure,cardiopulmonary bypass,,,,,E61	Therapeutic_procedure:T121
+23864579,E62,Therapeutic_procedure,opened,,,,,E62	Therapeutic_procedure:T122
+24518095,E1,Clinical_event,referred,,,,,E1	Clinical_event:T5
+24518095,E2,Date,February 2013,,,,,E2	Date:T7
+24518095,E3,Sign_symptom,mass,,,,,E3	Sign_symptom:T8
+24518095,E4,Sign_symptom,metastases,,,,,E4	Sign_symptom:T11
+24518095,E5,Disease_disorder,pleural effusion,,,,,E5	Disease_disorder:T15
+24518095,E6,Disease_disorder,lymphadenopathy,,,,,E6	Disease_disorder:T17
+24518095,E7,Diagnostic_procedure,cytology,,,,,E7	Diagnostic_procedure:T19
+24518095,E8,Disease_disorder,adenocarcinoma,,,,,E8	Disease_disorder:T21
+24518095,E9,Diagnostic_procedure,Scorpion Amplification Refractory Mutation system,,,,,E9	Diagnostic_procedure:T22
+24518095,E10,Sign_symptom,epidermal growth factor receptor mutation,,,,,E10	Sign_symptom:T24
+24518095,E11,Medication,chemotherapy,,,,,E11	Medication:T25
+24518095,E12,Medication,gemcitabine,,,,,E12	Medication:T26
+24518095,E13,Medication,cisplatin,,,,,E13	Medication:T27
+24518095,E14,Sign_symptom,symptoms,,,,,E14	Sign_symptom:T28
+24518095,E15,Disease_disorder,disease,,,,,E15	Disease_disorder:T29
+24518095,E16,Clinical_event,second opinion was requested,,,,,E16	Clinical_event:T31
+24518095,E17,Diagnostic_procedure,biopsy,,,,,E17	Diagnostic_procedure:T33
+24518095,E18,Sign_symptom,lesion,,,,,E18	Sign_symptom:T35
+24518095,E19,Medication,pemetrexed,,,,,E19	Medication:T37
+24518095,E20,Medication,nedaplatin,,,,,E20	Medication:T38
+24518095,E21,Sign_symptom,shortness of breath,,,,,E21	Sign_symptom:T39
+24518095,E22,Diagnostic_procedure,scans,,,,,E22	Diagnostic_procedure:T40
+24518095,E23,Sign_symptom,further progression,,,,,E23	Sign_symptom:T41
+24518095,E24,Diagnostic_procedure,biopsy,,,,,E24	Diagnostic_procedure:T42
+24518095,E25,Diagnostic_procedure,PCR testing,,,,,E25	Diagnostic_procedure:T43
+24518095,E26,Sign_symptom,mutations,,,,,E26	Sign_symptom:T45
+24518095,E27,Diagnostic_procedure,FISH test,,,,,E27	Diagnostic_procedure:T46
+24518095,E28,Diagnostic_procedure,diagnostic assays,,,,,E28	Diagnostic_procedure:T49
+24518095,E29,Medication,crizotinib,,,,,E29	Medication:T50
+24518095,E30,Date,May 2013,,,,,E30	Date:T52
+24518095,E31,Sign_symptom,symptomatic improvement,,,,,E31	Sign_symptom:T53
+24518095,E32,Medication,crizotinib,,,,,E32	Medication:T54
+24518095,E33,Sign_symptom,progression,,,,,E33	Sign_symptom:T55
+24518095,E34,Date,September 2013,,,,,E34	Date:T56
+24518095,E35,Diagnostic_procedure,IHC,,,,,E35	Diagnostic_procedure:T60
+24518095,E36,Diagnostic_procedure,RT-PCR,,,,,E36	Diagnostic_procedure:T64
+24518095,E37,Date,after 1 month,,,,,E37	Date:T65
+24518095,E38,Activity,smoking,,,,,E38	Activity:T66
+24526194,E1,Clinical_event,presented,,,,,E1	Clinical_event:T3
+24526194,E2,Sign_symptom,fever,,,,,E2	Sign_symptom:T5
+24526194,E3,Duration,3 weeks,,,,,E3	Duration:T7
+24526194,E4,Sign_symptom,vomiting,,,,,E4	Sign_symptom:T8
+24526194,E5,Duration,1 week,,,,,E5	Duration:T9
+24526194,E6,Sign_symptom,anuria,,,,,E6	Sign_symptom:T10
+24526194,E7,Duration,3 days,,,,,E7	Duration:T11
+24526194,E8,Sign_symptom,dysuria,,,,,E8	Sign_symptom:T12
+24526194,E9,Sign_symptom,breathlessness,,,,,E9	Sign_symptom:T13
+24526194,E10,Duration,1 week,,,,,E10	Duration:T14
+24526194,E11,Sign_symptom,decreased urine output,,,,,E11	Sign_symptom:T16
+24526194,E12,Therapeutic_procedure,dialysis,,,,,E12	Therapeutic_procedure:T17
+24526194,E13,Sign_symptom,effort intolerance,,,,,E13	Sign_symptom:T18
+24526194,E14,Sign_symptom,pain,,,,,E14	Sign_symptom:T19
+24526194,E15,Sign_symptom,palpitation,,,,,E15	Sign_symptom:T21
+24526194,E16,Sign_symptom,dyspnoea,,,,,E16	Sign_symptom:T22
+24526194,E17,Sign_symptom,weight loss,,,,,E17	Sign_symptom:T23
+24526194,E18,Diagnostic_procedure,Menstrual history,,,,,E18	Diagnostic_procedure:T24
+24526194,E19,Sign_symptom,loss of appetite,,,,,E19	Sign_symptom:T26
+24526194,E20,Diagnostic_procedure,general survey,,,,,E20	Diagnostic_procedure:T32
+24526194,E21,Sign_symptom,febrile,,,,,E21	Sign_symptom:T33
+24526194,E22,Sign_symptom,dyspnoeic,,,,,E22	Sign_symptom:T34
+24526194,E23,Sign_symptom,conscious,,,,,E23	Sign_symptom:T35
+24526194,E24,Sign_symptom,alert,,,,,E24	Sign_symptom:T36
+24526194,E25,Sign_symptom,pallor,,,,,E25	Sign_symptom:T37
+24526194,E26,Sign_symptom,oedema,,,,,E26	Sign_symptom:T38
+24526194,E27,Diagnostic_procedure,Blood pressure,,,,,E27	Diagnostic_procedure:T42
+24526194,E28,Diagnostic_procedure,pulse rate,,,,,E28	Diagnostic_procedure:T44
+24526194,E29,Sign_symptom,jaundice,,,,,E29	Sign_symptom:T47
+24526194,E30,Sign_symptom,cyanosis,,,,,E30	Sign_symptom:T48
+24526194,E31,Disease_disorder,lymphadenopathy,,,,,E31	Disease_disorder:T50
+24526194,E32,Diagnostic_procedure,Physical examination,,,,,E32	Diagnostic_procedure:T51
+24526194,E33,Sign_symptom,crepitations,,,,,E33	Sign_symptom:T52
+24526194,E34,Sign_symptom,tenderness,,,,,E34	Sign_symptom:T57
+24526194,E35,Sign_symptom,ascites,,,,,E35	Sign_symptom:T58
+24526194,E36,Sign_symptom,hepatosplenomegaly,,,,,E36	Sign_symptom:T59
+24526194,E37,Diagnostic_procedure,Cardiac examination,,,,,E37	Diagnostic_procedure:T60
+24526194,E38,Sign_symptom,hearing loss,,,,,E38	Sign_symptom:T63
+24526194,E39,Sign_symptom,pale,,,,,E39	Sign_symptom:T65
+24526194,E40,Duration,5 years,,,,,E40	Duration:T69
+24526194,E41,Clinical_event,referred,,,,,E41	Clinical_event:T70
+24526194,E42,Diagnostic_procedure,eye examination,,,,,E42	Diagnostic_procedure:T72
+24526194,E43,Diagnostic_procedure,visual acuity,,,,,E43	Diagnostic_procedure:T73
+24526194,E44,Sign_symptom,lenticular opacity,,,,,E44	Sign_symptom:T76
+24526194,E45,Diagnostic_procedure,Slit-lamp examination,,,,,E45	Diagnostic_procedure:T77
+24526194,E46,Sign_symptom,anterior lentiglobus,,,,,E46	Sign_symptom:T79
+24526194,E47,Sign_symptom,posterior lenticonus,,,,,E47	Sign_symptom:T80
+24526194,E48,Diagnostic_procedure,ophthalmoscopy,,,,,E48	Diagnostic_procedure:T81
+24526194,E49,Sign_symptom,oil droplet sign,,,,,E49	Sign_symptom:T83
+24526194,E50,Sign_symptom,lenticonus,,,,,E50	Sign_symptom:T84
+24526194,E51,Sign_symptom,hypertensive changes,,,,,E51	Sign_symptom:T85
+24526194,E52,Sign_symptom,blot haemorrhages,,,,,E52	Sign_symptom:T86
+24526194,E53,Sign_symptom,lesion-like flecks,,,,,E53	Sign_symptom:T88
+24654246,E1,Clinical_event,presented,,,,,E1	Clinical_event:T5
+24654246,E2,Disease_disorder,HIV,,,,,E2	Disease_disorder:T6
+24654246,E3,Disease_disorder,HCV,,,,,E3	Disease_disorder:T7
+24654246,E4,Duration,4-month,,,,,E4	Duration:T9
+24654246,E5,Sign_symptom,swelling,,,,,E5	Sign_symptom:T10
+24654246,E6,Sign_symptom,pain,,,,,E6	Sign_symptom:T15
+24654246,E7,Sign_symptom,dyspnoea,,,,,E7	Sign_symptom:T17
+24654246,E8,Sign_symptom,dyspnoea,,,,,E8	Sign_symptom:T18
+24654246,E9,Sign_symptom,orthopnoea,,,,,E9	Sign_symptom:T19
+24654246,E10,Diagnostic_procedure,Vitals,,,,,E10	Diagnostic_procedure:T22
+24654246,E11,Lab_value,stable,,,,,E11	Lab_value:T23
+24654246,E12,Diagnostic_procedure,Cardiovascular examination,,,,,E12	Diagnostic_procedure:T24
+24654246,E13,Diagnostic_procedure,jugular venous pressure,,,,,E13	Diagnostic_procedure:T25
+24654246,E14,Diagnostic_procedure,JVP,,,,,E14	Diagnostic_procedure:T26
+24654246,E15,Lab_value,elevated,,,,,E15	Lab_value:T27
+24654246,E16,Lab_value,12 cm,,,,,E16	Lab_value:T28
+24654246,E17,Lab_value,pronounced ‘y’ descent,,,,,E17	Lab_value:T29
+24654246,E18,Sign_symptom,pericardial knock sound,,,,,E18	Sign_symptom:T30
+24654246,E19,Sign_symptom,pericardial rub,,,,,E19	Sign_symptom:T33
+24654246,E20,Sign_symptom,murmur,,,,,E20	Sign_symptom:T34
+24654246,E21,Diagnostic_procedure,auscultation,,,,,E21	Diagnostic_procedure:T35
+24654246,E22,Lab_value,clear,,,,,E22	Lab_value:T37
+24654246,E23,Sign_symptom,oedematous,,,,,E23	Sign_symptom:T38
+24654246,E24,Clinical_event,admitted,,,,,E24	Clinical_event:T41
+24654246,E25,Diagnostic_procedure,diagnostic work-up,,,,,E25	Diagnostic_procedure:T42
+24654246,E26,Therapeutic_procedure,management,,,,,E26	Therapeutic_procedure:T43
+24654246,E27,Disease_disorder,HIV,,,,,E27	Disease_disorder:T44
+24654246,E28,Date,May 2010,,,,,E28	Date:T46
+24654246,E29,Medication,antiretroviral therapy,,,,,E29	Medication:T47
+24654246,E30,Activity,illicit drugs,,,,,E30	Activity:T48
+24654246,E31,Duration,approximately 5–6 years,,,,,E31	Duration:T49
+24654246,E32,Disease_disorder,Renal and hepatic diseases,,,,,E32	Disease_disorder:T50
+24654246,E33,Diagnostic_procedure,blood tests,,,,,E33	Diagnostic_procedure:T51
+24654246,E34,Diagnostic_procedure,imaging,,,,,E34	Diagnostic_procedure:T52
+24654246,E35,Disease_disorder,malignancy,,,,,E35	Disease_disorder:T53
+24654246,E36,Diagnostic_procedure,Echocardiogram,,,,,E36	Diagnostic_procedure:T55
+24654246,E37,Lab_value,bright,,,,,E37	Lab_value:T58
+24654246,E38,Lab_value,thickened,,,,,E38	Lab_value:T59
+24654246,E39,Lab_value,septal bounce,,,,,E39	Lab_value:T60
+24654246,E40,Lab_value,pericardial slide,,,,,E40	Lab_value:T61
+24654246,E41,Lab_value,parallel separation between epicardial and pericardial echoes,,,,,E41	Lab_value:T62
+24654246,E42,Diagnostic_procedure,Doppler,,,,,E42	Diagnostic_procedure:T63
+24654246,E43,Sign_symptom,Annulus paradoxus,,,,,E43	Sign_symptom:T65
+24654246,E44,Diagnostic_procedure,Left ventricular ejection fraction,,,,,E44	Diagnostic_procedure:T66
+24654246,E45,Lab_value,64%,,,,,E45	Lab_value:T67
+24654246,E46,Diagnostic_procedure,size,,,,,E46	Diagnostic_procedure:T68
+24654246,E47,Diagnostic_procedure,function,,,,,E47	Diagnostic_procedure:T69
+24654246,E48,Lab_value,normal,,,,,E48	Lab_value:T71
+24654246,E49,Sign_symptom,tricuspid regurgitation,,,,,E49	Sign_symptom:T72
+24654246,E50,Sign_symptom,pericardial effusion,,,,,E50	Sign_symptom:T74
+24654246,E51,Sign_symptom,debris,,,,,E51	Sign_symptom:T75
+24654246,E52,Disease_disorder,Constrictive physiology,,,,,E52	Disease_disorder:T77
+24654246,E53,Diagnostic_procedure,Doppler,,,,,E53	Diagnostic_procedure:T78
+24654246,E54,Activity,inspiration,,,,,E54	Activity:T79
+24654246,E55,Activity,expiration,,,,,E55	Activity:T80
+24654246,E56,Sign_symptom,diastolic flow reversal,,,,,E56	Sign_symptom:T81
+24654246,E57,Activity,expiration,,,,,E57	Activity:T83
+24654246,E58,Other_event,tricuspid and mitral inflows,,,,,E58	Other_event:T84
+24654246,E59,Sign_symptom,dilatation,,,,,E59	Sign_symptom:T85
+24654246,E60,Activity,inspiration,,,,,E60	Activity:T87
+24654246,E61,Activity,expiration,,,,,E61	Activity:T88
+24654246,E62,Diagnostic_procedure,CT,,,,,E62	Diagnostic_procedure:T89
+24654246,E63,Sign_symptom,thickening,,,,,E63	Sign_symptom:T91
+24654246,E64,Sign_symptom,calcification,,,,,E64	Sign_symptom:T93
+24654246,E65,Sign_symptom,nodules,,,,,E65	Sign_symptom:T94
+24654246,E66,Disease_disorder,pleural effusions,,,,,E66	Disease_disorder:T96
+24654246,E67,Sign_symptom,thickening,,,,,E67	Sign_symptom:T98
+24654246,E68,Diagnostic_procedure,MRI,,,,,E68	Diagnostic_procedure:T101
+24654246,E69,Sign_symptom,thickened,,,,,E69	Sign_symptom:T104
+24654246,E70,Lab_value,5 mm,,,,,E70	Lab_value:T106
+24654246,E71,Sign_symptom,plethoric,,,,,E71	Sign_symptom:T107
+24654246,E72,Diagnostic_procedure,early diastolic filling,,,,,E72	Diagnostic_procedure:T110
+24654246,E73,Lab_value,rapid,,,,,E73	Lab_value:T111
+24654246,E74,Sign_symptom,diastolic septal bounce,,,,,E74	Sign_symptom:T112
+24654246,E75,Diagnostic_procedure,late diastolic filling,,,,,E75	Diagnostic_procedure:T113
+24654246,E76,Lab_value,hindered,,,,,E76	Lab_value:T114
+24654246,E77,Therapeutic_procedure,diuresis,,,,,E77	Therapeutic_procedure:T115
+24654246,E78,Diagnostic_procedure,response,,,,,E78	Diagnostic_procedure:T116
+24654246,E79,Lab_value,good,,,,,E79	Lab_value:T117
+24654246,E80,Therapeutic_procedure,catheterisation,,,,,E80	Therapeutic_procedure:T118
+24654246,E81,Disease_disorder,constrictive physiology,,,,,E81	Disease_disorder:T122
+24898994,E1,Outcome,died,,,,,E1	Outcome:T3
+24898994,E2,Date,several months later,,,,,E2	Date:T4
+24898994,E3,Therapeutic_procedure,chemotherapy,,,,,E3	Therapeutic_procedure:T5
+24898994,E4,Diagnostic_procedure,screen,,,,,E4	Diagnostic_procedure:T7
+24898994,E5,Disease_disorder,breast carcinoma,,,,,E5	Disease_disorder:T8
+24898994,E6,Disease_disorder,ductal carcinoma,,,,,E6	Disease_disorder:T12
+24898994,E7,Diagnostic_procedure,CT imaging,,,,,E7	Diagnostic_procedure:T16
+24898994,E8,Therapeutic_procedure,mastectomy,,,,,E8	Therapeutic_procedure:T17
+24898994,E9,Sign_symptom,mass,,,,,E9	Sign_symptom:T18
+24898994,E10,Sign_symptom,fibroid,,,,,E10	Sign_symptom:T21
+24898994,E11,Sign_symptom,bleeding,,,,,E11	Sign_symptom:T23
+24898994,E12,Diagnostic_procedure,biopsy,,,,,E12	Diagnostic_procedure:T25
+24898994,E13,Diagnostic_procedure,hysteroscopy,,,,,E13	Diagnostic_procedure:T26
+24898994,E14,Diagnostic_procedure,ultrasound,,,,,E14	Diagnostic_procedure:T27
+24898994,E15,Diagnostic_procedure,biopsy,,,,,E15	Diagnostic_procedure:T29
+24898994,E16,Disease_disorder,sarcoma,,,,,E16	Disease_disorder:T30
+24898994,E17,Diagnostic_procedure,immunohistochemistry,,,,,E17	Diagnostic_procedure:T32
+24898994,E18,Sign_symptom,tumour,,,,,E18	Sign_symptom:T34
+24898994,E19,Disease_disorder,metastasis,,,,,E19	Disease_disorder:T37
+24898994,E20,Therapeutic_procedure,Hysterectomy,,,,,E20	Therapeutic_procedure:T39
+24898994,E21,Therapeutic_procedure,salpingo-oophorectomy,,,,,E21	Therapeutic_procedure:T40
+24898994,E22,Diagnostic_procedure,Histological examination,,,,,E22	Diagnostic_procedure:T42
+24898994,E23,Sign_symptom,tumour,,,,,E23	Sign_symptom:T43
+24898994,E24,Coreference,tumour,,,,,E24	Coreference:T47
+24898994,E25,Sign_symptom,giant cells,,,,,E25	Sign_symptom:T51
+24898994,E26,Diagnostic_procedure,Mitoses,,,,,E26	Diagnostic_procedure:T54
+24898994,E27,Sign_symptom,structurally abnormal forms,,,,,E27	Sign_symptom:T56
+24898994,E28,Diagnostic_procedure,immunohistochemical,,,,,E28	Diagnostic_procedure:T57
+24898994,E29,Coreference,Neoplastic cells,,,,,E29	Coreference:T58
+24898994,E30,Coreference,Tumour cells,,,,,E30	Coreference:T59
+24898994,E31,Diagnostic_procedure,vimentin,,,,,E31	Diagnostic_procedure:T60
+24898994,E32,Diagnostic_procedure,smooth muscle actin,,,,,E32	Diagnostic_procedure:T61
+24898994,E33,Diagnostic_procedure,SMA,,,,,E33	Diagnostic_procedure:T62
+24898994,E34,Diagnostic_procedure,desmin,,,,,E34	Diagnostic_procedure:T63
+24898994,E36,Diagnostic_procedure,CD99,,,,,E36	Diagnostic_procedure:T65
+24898994,E37,Diagnostic_procedure,Epithelial markers,,,,,E37	Diagnostic_procedure:T66
+24898994,E35,Disease_disorder,osteosarcoma,,,,,E35	Disease_disorder:T69
+24898994,E38,Diagnostic_procedure,CT imaging,,,,,E38	Diagnostic_procedure:T71
+24898994,E39,Sign_symptom,deposits,,,,,E39	Sign_symptom:T72
+24898994,E40,Disease_disorder,osteosarcoma,,,,,E40	Disease_disorder:T76
+24898994,E41,Diagnostic_procedure,biopsy,,,,,E41	Diagnostic_procedure:T78
+24898994,E42,Therapeutic_procedure,adjuvant therapy,,,,,E42	Therapeutic_procedure:T79
+24898994,E43,Sign_symptom,neoplastic epithelial elements,,,,,E43	Sign_symptom:T80
+24898994,E44,Disease_disorder,malignant mixed Müllerian tumour,,,,,E44	Disease_disorder:T81
+25024632,E1,Sign_symptom,pain,,,,,E1	Sign_symptom:T3
+25024632,E2,Activity,physical exercise,,,,,E2	Activity:T10
+25024632,E3,Clinical_event,giving birth,,,,,E3	Clinical_event:T11
+25024632,E4,Date,one year earlier,,,,,E4	Date:T12
+25024632,E5,Coreference,complaints,,,,,E5	Coreference:T13
+25024632,E6,Clinical_event,pregnancy,,,,,E6	Clinical_event:T15
+25024632,E7,Disease_disorder,HELLP syndrome,,,,,E7	Disease_disorder:T16
+25024632,E8,Sign_symptom,hematoma,,,,,E8	Sign_symptom:T17
+25024632,E9,Diagnostic_procedure,liver function tests,,,,,E9	Diagnostic_procedure:T22
+25024632,E10,Disease_disorder,sexually transmitted diseases,,,,,E10	Disease_disorder:T24
+25024632,E11,Disease_disorder,pelvic inflammatory disease,,,,,E11	Disease_disorder:T25
+25024632,E12,Disease_disorder,(PID),,,,,E12	Disease_disorder:T26
+25024632,E13,Therapeutic_procedure,interventions,,,,,E13	Therapeutic_procedure:T27
+25024632,E14,Diagnostic_procedure,magnetic resonance imaging,,,,,E14	Diagnostic_procedure:T29
+25024632,E15,Sign_symptom,density,,,,,E15	Sign_symptom:T31
+25024632,E16,Sign_symptom,perihepatic adhesions,,,,,E16	Sign_symptom:T34
+25024632,E17,Clinical_event,referred,,,,,E17	Clinical_event:T35
+25024632,E18,Diagnostic_procedure,laparoscopy,,,,,E18	Diagnostic_procedure:T37
+25024632,E19,Sign_symptom,adhesion,,,,,E19	Sign_symptom:T38
+25024632,E20,Therapeutic_procedure,Adhesiolysis,,,,,E20	Therapeutic_procedure:T41
+25024632,E21,Therapeutic_procedure,monopolar diathermia,,,,,E21	Therapeutic_procedure:T42
+25024632,E22,Therapeutic_procedure,sharp dissection,,,,,E22	Therapeutic_procedure:T43
+25024632,E23,Medication,Adept,,,,,E23	Medication:T44
+25024632,E24,Medication,4% icodextrin solution,,,,,E24	Medication:T45
+25024632,E25,Clinical_event,follow-up,,,,,E25	Clinical_event:T49
+25024632,E26,Duration,until three years post-surgery,,,,,E26	Duration:T50
+25024632,E27,Sign_symptom,symptoms,,,,,E27	Sign_symptom:T51
+25024632,E28,Clinical_event,presented,,,,,E28	Clinical_event:T53
+25410034,E1,Medication,medication,,,,,E1	Medication:T3
+25410034,E2,Clinical_event,presented,,,,,E2	Clinical_event:T4
+25410034,E3,Sign_symptom,rash,,,,,E3	Sign_symptom:T6
+25410034,E4,Coreference,It,,,,,E4	Coreference:T9
+25410034,E5,Duration,over the course of 36 h,,,,,E5	Duration:T10
+25410034,E6,Sign_symptom,erythema,,,,,E6	Sign_symptom:T11
+25410034,E7,Sign_symptom,rash,,,,,E7	Sign_symptom:T12
+25410034,E8,Coreference,It,,,,,E8	Coreference:T16
+25410034,E9,Coreference,It,,,,,E9	Coreference:T20
+25410034,E10,Sign_symptom,rash,,,,,E10	Sign_symptom:T22
+25410034,E11,Diagnostic_procedure,feeling,,,,,E11	Diagnostic_procedure:T25
+25410034,E12,Diagnostic_procedure,Physiological observations,,,,,E12	Diagnostic_procedure:T31
+25410034,E13,Diagnostic_procedure,systemic examination,,,,,E13	Diagnostic_procedure:T33
+25410034,E14,Diagnostic_procedure,Blood tests,,,,,E14	Diagnostic_procedure:T35
+25410034,E15,Diagnostic_procedure,full blood count,,,,,E15	Diagnostic_procedure:T36
+25410034,E16,Diagnostic_procedure,urea,,,,,E16	Diagnostic_procedure:T37
+25410034,E17,Diagnostic_procedure,electrolytes,,,,,E17	Diagnostic_procedure:T38
+25410034,E18,Diagnostic_procedure,examination,,,,,E18	Diagnostic_procedure:T39
+25410034,E19,Sign_symptom,rash,,,,,E19	Sign_symptom:T40
+25410034,E20,Activity,exposed to the sun,,,,,E20	Activity:T42
+25410034,E21,Activity,wearing a short-sleeved shirt,,,,,E21	Activity:T43
+25410034,E22,Date,48 h prior,,,,,E22	Date:T45
+25410034,E23,Date,12 h prior,,,,,E23	Date:T46
+25410034,E24,Sign_symptom,rash,,,,,E24	Sign_symptom:T47
+25410034,E25,Activity,strimming the grass,,,,,E25	Activity:T48
+25410034,E26,Diagnostic_procedure,liver function test,,,,,E26	Diagnostic_procedure:T49
+25410034,E27,Diagnostic_procedure,C-reactive protein,,,,,E27	Diagnostic_procedure:T50
+25410034,E28,Disease_disorder,phytophotodermatitis,,,,,E28	Disease_disorder:T52
+25410034,E29,Medication,chlorphenamine,,,,,E29	Medication:T53
+25410034,E30,Clinical_event,discharged,,,,,E30	Clinical_event:T54
+25410034,E31,Medication,simple analgesia,,,,,E31	Medication:T55
+25410034,E32,Other_event,advice to wear a long-sleeved t-shirt and sunscreen,,,,,E32	Other_event:T56
+25410034,E33,Sign_symptom,rash,,,,,E33	Sign_symptom:T57
+25410034,E34,Duration,period of 3 weeks,,,,,E34	Duration:T58
+25410034,E35,Coreference,It,,,,,E35	Coreference:T59
+25410034,E36,Sign_symptom,pain,,,,,E36	Sign_symptom:T61
+25410034,E37,Duration,over a few days,,,,,E37	Duration:T62
+25410034,E38,Sign_symptom,scarring,,,,,E38	Sign_symptom:T63
+25410034,E39,Date,2 months after,,,,,E39	Date:T64
+26584481,E1,Clinical_event,admitted,,,,,E1	Clinical_event:T7
+26584481,E2,Sign_symptom,dyspnea,,,,,E2	Sign_symptom:T9
+26584481,E3,Sign_symptom,palpitations,,,,,E3	Sign_symptom:T10
+26584481,E4,Diagnostic_procedure,blood pressure,,,,,E4	Diagnostic_procedure:T12
+26584481,E5,Diagnostic_procedure,examination,,,,,E5	Diagnostic_procedure:T13
+26584481,E6,Diagnostic_procedure,pulse,,,,,E6	Diagnostic_procedure:T15
+26584481,E7,Diagnostic_procedure,Physical examination,,,,,E7	Diagnostic_procedure:T17
+26584481,E8,Sign_symptom,murmur,,,,,E8	Sign_symptom:T18
+26584481,E9,Sign_symptom,pulmonary rales,,,,,E9	Sign_symptom:T22
+26584481,E10,Diagnostic_procedure,Electrocardiography,,,,,E10	Diagnostic_procedure:T23
+26584481,E11,Sign_symptom,tachycardia,,,,,E11	Sign_symptom:T25
+26584481,E12,Diagnostic_procedure,Laboratory tests,,,,,E12	Diagnostic_procedure:T27
+26584481,E13,Diagnostic_procedure,pro-brain natriuretic peptide,,,,,E13	Diagnostic_procedure:T28
+26584481,E14,Diagnostic_procedure,X-ray,,,,,E14	Diagnostic_procedure:T31
+26584481,E15,Sign_symptom,pulmonary interstitial edema,,,,,E15	Sign_symptom:T33
+26584481,E16,Clinical_event,admitted,,,,,E16	Clinical_event:T34
+26584481,E17,Disease_disorder,heart failure,,,,,E17	Disease_disorder:T36
+26584481,E18,Diagnostic_procedure,echocardiography,,,,,E18	Diagnostic_procedure:T39
+26584481,E19,Sign_symptom,dilated,,,,,E19	Sign_symptom:T41
+26584481,E20,Diagnostic_procedure,ejection fraction,,,,,E20	Diagnostic_procedure:T42
+26584481,E21,Sign_symptom,hypokinesia,,,,,E21	Sign_symptom:T44
+26584481,E22,Sign_symptom,mitral regurgitation,,,,,E22	Sign_symptom:T45
+26584481,E23,Sign_symptom,dyspnea,,,,,E23	Sign_symptom:T48
+26584481,E24,Medication,β-blockers,,,,,E24	Medication:T51
+26584481,E25,Medication,diuretics,,,,,E25	Medication:T52
+26584481,E26,Disease_disorder,adrenal gland disease,,,,,E26	Disease_disorder:T53
+26584481,E27,Diagnostic_procedure,catecholamine,,,,,E27	Diagnostic_procedure:T54
+26584481,E28,Diagnostic_procedure,metanephrine test,,,,,E28	Diagnostic_procedure:T55
+26584481,E29,Diagnostic_procedure,MRI,,,,,E29	Diagnostic_procedure:T58
+26584481,E30,Diagnostic_procedure,cardiomyopathy study,,,,,E30	Diagnostic_procedure:T60
+26584481,E31,Sign_symptom,mass,,,,,E31	Sign_symptom:T61
+26584481,E32,Coreference,laboratory tests,,,,,E32	Coreference:T64
+26584481,E33,Diagnostic_procedure,norepinephrine,,,,,E33	Diagnostic_procedure:T65
+26584481,E34,Diagnostic_procedure,total catecholamines,,,,,E34	Diagnostic_procedure:T67
+26584481,E35,Diagnostic_procedure,normetanephrine,,,,,E35	Diagnostic_procedure:T68
+26584481,E36,Diagnostic_procedure,metanephrine,,,,,E36	Diagnostic_procedure:T69
+26584481,E37,Diagnostic_procedure,epinephrine,,,,,E37	Diagnostic_procedure:T70
+26584481,E38,Coreference,norepinephrine,,,,,E38	Coreference:T72
+26584481,E39,Coreference,epinephrine,,,,,E39	Coreference:T73
+26584481,E40,Coreference,total catecholamines,,,,,E40	Coreference:T74
+26584481,E41,Coreference,normetanephrine,,,,,E41	Coreference:T75
+26584481,E42,Coreference,total metanephrine,,,,,E42	Coreference:T76
+26584481,E43,Diagnostic_procedure,MRI,,,,,E43	Diagnostic_procedure:T81
+26584481,E44,Sign_symptom,masses,,,,,E44	Sign_symptom:T83
+26584481,E45,Therapeutic_procedure,resection,,,,,E45	Therapeutic_procedure:T87
+26584481,E46,Coreference,both masses,,,,,E46	Coreference:T88
+26584481,E47,Therapeutic_procedure,α-blockade,,,,,E47	Therapeutic_procedure:T90
+26584481,E48,Therapeutic_procedure,β-blockade,,,,,E48	Therapeutic_procedure:T91
+26584481,E49,Medication,phenoxybenzamine,,,,,E49	Medication:T92
+26584481,E50,Medication,propranolol,,,,,E50	Medication:T93
+26584481,E51,Therapeutic_procedure,laparoscopic approach,,,,,E51	Therapeutic_procedure:T94
+26584481,E52,Disease_disorder,pheochromocytoma,,,,,E52	Disease_disorder:T95
+26584481,E53,Diagnostic_procedure,histology,,,,,E53	Diagnostic_procedure:T96
+26584481,E54,Therapeutic_procedure,renal carcinoma,,,,,E54	Therapeutic_procedure:T97
+26584481,E55,Clinical_event,follow-up,,,,,E55	Clinical_event:T99
+26584481,E56,Diagnostic_procedure,blood pressure,,,,,E56	Diagnostic_procedure:T100
+26584481,E57,Diagnostic_procedure,heart rate,,,,,E57	Diagnostic_procedure:T101
+26584481,E58,Diagnostic_procedure,catecholamine,,,,,E58	Diagnostic_procedure:T105
+26584481,E59,Diagnostic_procedure,norepinephrine,,,,,E59	Diagnostic_procedure:T109
+26584481,E60,Diagnostic_procedure,total catecholamine,,,,,E60	Diagnostic_procedure:T111
+26584481,E61,Diagnostic_procedure,normetanephrine,,,,,E61	Diagnostic_procedure:T113
+26584481,E62,Diagnostic_procedure,total metanephrine,,,,,E62	Diagnostic_procedure:T115
+26584481,E63,Sign_symptom,palpitations,,,,,E63	Sign_symptom:T117
+26584481,E64,Sign_symptom,dyspnea,,,,,E64	Sign_symptom:T118
+26584481,E65,Date,Six months after,,,,,E65	Date:T119
+26584481,E66,Diagnostic_procedure,echocardiography,,,,,E66	Diagnostic_procedure:T120
+26584481,E67,Sign_symptom,normal diameters,,,,,E67	Sign_symptom:T121
+26584481,E68,Diagnostic_procedure,ejection fraction,,,,,E68	Diagnostic_procedure:T124
+26584481,E69,Diagnostic_procedure,Genetic analysis,,,,,E69	Diagnostic_procedure:T126
+26584481,E70,Sign_symptom,germline mutation,,,,,E70	Sign_symptom:T127
+26629302,E1,Clinical_event,presented,,,,,E1	Clinical_event:T3
+26629302,E2,Duration,1 month,,,,,E2	Duration:T5
+26629302,E3,Sign_symptom,epistaxis,,,,,E3	Sign_symptom:T6
+26629302,E4,Diagnostic_procedure,Physical examination,,,,,E4	Diagnostic_procedure:T9
+26629302,E5,Sign_symptom,mass,,,,,E5	Sign_symptom:T10
+26629302,E6,Diagnostic_procedure,nasoendoscopic examination,,,,,E6	Diagnostic_procedure:T14
+26629302,E7,Sign_symptom,swelling,,,,,E7	Sign_symptom:T15
+26629302,E8,Diagnostic_procedure,Computed Tomography,,,,,E8	Diagnostic_procedure:T20
+26629302,E9,Diagnostic_procedure,CT,,,,,E9	Diagnostic_procedure:T21
+26629302,E10,Sign_symptom,lesion,,,,,E10	Sign_symptom:T23
+26629302,E11,Coreference,lesion,,,,,E11	Coreference:T30
+26629302,E12,Sign_symptom,contrast enhancement,,,,,E12	Sign_symptom:T32
+26629302,E13,Coreference,lesion,,,,,E13	Coreference:T35
+26629302,E14,Coreference,lesion,,,,,E14	Coreference:T40
+26629302,E15,Sign_symptom,invasion,,,,,E15	Sign_symptom:T43
+26629302,E16,Diagnostic_procedure,18-FDG PET-CT study,,,,,E16	Diagnostic_procedure:T45
+26629302,E17,Disease_disorder,metastatic disease,,,,,E17	Disease_disorder:T46
+26629302,E18,Coreference,mass,,,,,E18	Coreference:T48
+26629302,E19,Diagnostic_procedure,incisional biopsy,,,,,E19	Diagnostic_procedure:T52
+26629302,E20,Sign_symptom,mass,,,,,E20	Sign_symptom:T54
+26629302,E21,Disease_disorder,mesenchymal chondrosarcoma,,,,,E21	Disease_disorder:T56
+26629302,E22,Therapeutic_procedure,maxillectomy,,,,,E22	Therapeutic_procedure:T61
+26629302,E23,Therapeutic_procedure,rhinotomy,,,,,E23	Therapeutic_procedure:T62
+26629302,E24,Diagnostic_procedure,histology,,,,,E24	Diagnostic_procedure:T66
+26629302,E25,Disease_disorder,mesenchymal chondrosarcoma,,,,,E25	Disease_disorder:T67
+26629302,E26,Sign_symptom,tumor involvement,,,,,E26	Sign_symptom:T71
+26629302,E27,Medication,chemotherapy,,,,,E27	Medication:T73
+26692730,E1,Clinical_event,presented,,,,,E1	Clinical_event:T4
+26692730,E2,Sign_symptom,blurred vision,,,,,E2	Sign_symptom:T5
+26692730,E3,Diagnostic_procedure,visual acuity,,,,,E3	Diagnostic_procedure:T11
+26692730,E4,Sign_symptom,characteristic features of achondroplasia,,,,,E4	Sign_symptom:T20
+26692730,E5,Diagnostic_procedure,Ocular motility,,,,,E5	Diagnostic_procedure:T21
+26692730,E6,Diagnostic_procedure,slit lamp examination,,,,,E6	Diagnostic_procedure:T24
+26692730,E7,Sign_symptom,reverse afferent pupillary defect,,,,,E7	Sign_symptom:T27
+26692730,E8,Diagnostic_procedure,intraocular pressure,,,,,E8	Diagnostic_procedure:T31
+26692730,E9,Diagnostic_procedure,Central corneal thickness values,,,,,E9	Diagnostic_procedure:T34
+26692730,E10,Diagnostic_procedure,Dilated fundus examination,,,,,E10	Diagnostic_procedure:T39
+26692730,E11,Sign_symptom,lesion,,,,,E11	Sign_symptom:T40
+26692730,E12,Sign_symptom,lesion,,,,,E12	Sign_symptom:T45
+26692730,E13,Sign_symptom,lesion,,,,,E13	Sign_symptom:T46
+26692730,E14,Sign_symptom,lesions,,,,,E14	Sign_symptom:T53
+26692730,E15,Sign_symptom,stalk of tissue,,,,,E15	Sign_symptom:T60
+26692730,E16,Diagnostic_procedure,angiography,,,,,E16	Diagnostic_procedure:T63
+26692730,E17,Diagnostic_procedure,optical coherence tomography,,,,,E17	Diagnostic_procedure:T66
+27793101,E1,Clinical_event,admitted,,,,,E1	Clinical_event:T3
+27793101,E2,Disease_disorder,aneurysm,,,,,E2	Disease_disorder:T4
+27793101,E3,Diagnostic_procedure,cardiac evaluation,,,,,E3	Diagnostic_procedure:T6
+27793101,E4,Date,4 years before,,,,,E4	Date:T7
+27793101,E5,Therapeutic_procedure,coronary artery bypass grafting,,,,,E5	Therapeutic_procedure:T8
+27793101,E6,Therapeutic_procedure,CABG,,,,,E6	Therapeutic_procedure:T9
+27793101,E7,Sign_symptom,stenosis,,,,,E7	Sign_symptom:T10
+27793101,E8,Therapeutic_procedure,saphenous vein graft,,,,,E8	Therapeutic_procedure:T18
+27793101,E9,Therapeutic_procedure,SVG,,,,,E9	Therapeutic_procedure:T19
+27793101,E10,Outcome,died,,,,,E10	Outcome:T22
+27793101,E11,Therapeutic_procedure,external cardiac massage,,,,,E11	Therapeutic_procedure:T23
+27793101,E12,Disease_disorder,aortic rupture,,,,,E12	Disease_disorder:T24
+27793101,E13,Disease_disorder,aneurysm,,,,,E13	Disease_disorder:T26
+27793101,E14,Therapeutic_procedure,surgery,,,,,E14	Therapeutic_procedure:T27
+27793101,E15,Diagnostic_procedure,angiogram,,,,,E15	Diagnostic_procedure:T31
+27793101,E16,Sign_symptom,stenosis,,,,,E16	Sign_symptom:T29
+27793101,E17,Lab_value,90 %,,,,,E17	Lab_value:T30
+27793101,E18,Sign_symptom,occlusion,,,,,E18	Sign_symptom:T34
+27793101,E19,Coreference,grafts,,,,,E19	Coreference:T36
+27793101,E20,Therapeutic_procedure,surgical repair,,,,,E20	Therapeutic_procedure:T39
+27793101,E21,Therapeutic_procedure,PCI,,,,,E21	Therapeutic_procedure:T40
+27793101,E22,Sign_symptom,stenosis,,,,,E22	Sign_symptom:T41
+27793101,E23,Therapeutic_procedure,sheath,,,,,E23	Therapeutic_procedure:T42
+27793101,E24,Therapeutic_procedure,catheter,,,,,E24	Therapeutic_procedure:T45
+27793101,E25,Therapeutic_procedure,guidewire,,,,,E25	Therapeutic_procedure:T51
+27793101,E26,Therapeutic_procedure,guidewire,,,,,E26	Therapeutic_procedure:T53
+27793101,E27,Diagnostic_procedure,Intravascular ultrasound,,,,,E27	Diagnostic_procedure:T55
+27793101,E28,Diagnostic_procedure,IVUS,,,,,E28	Diagnostic_procedure:T56
+27793101,E29,Sign_symptom,calcification,,,,,E29	Sign_symptom:T57
+27793101,E30,Sign_symptom,lesion,,,,,E30	Sign_symptom:T59
+27793101,E31,Therapeutic_procedure,catheter,,,,,E31	Therapeutic_procedure:T62
+27793101,E32,Sign_symptom,lesion,,,,,E32	Sign_symptom:T69
+27793101,E33,Diagnostic_procedure,angiogram,,,,,E33	Diagnostic_procedure:T71
+27793101,E34,Sign_symptom,dissection,,,,,E34	Sign_symptom:T72
+27793101,E35,Therapeutic_procedure,stent,,,,,E35	Therapeutic_procedure:T74
+27793101,E36,Diagnostic_procedure,vital signs,,,,,E36	Diagnostic_procedure:T77
+27793101,E37,Sign_symptom,cardiogenic shock,,,,,E37	Sign_symptom:T78
+27793101,E38,Clinical_event,admitted,,,,,E38	Clinical_event:T79
+27793101,E39,Sign_symptom,pain,,,,,E39	Sign_symptom:T81
+27793101,E40,Sign_symptom,dyspnoea,,,,,E40	Sign_symptom:T83
+27793101,E41,Date,next day after,,,,,E41	Date:T84
+27793101,E42,Clinical_event,discharge,,,,,E42	Clinical_event:T85
+27793101,E43,Diagnostic_procedure,Angiographic,,,,,E43	Diagnostic_procedure:T86
+27793101,E44,Sign_symptom,dissection,,,,,E44	Sign_symptom:T87
+27793101,E45,Therapeutic_procedure,stent,,,,,E45	Therapeutic_procedure:T88
+27793101,E46,Therapeutic_procedure,balloon catheter,,,,,E46	Therapeutic_procedure:T89
+27793101,E47,Diagnostic_procedure,angiography,,,,,E47	Diagnostic_procedure:T92
+27793101,E48,Therapeutic_procedure,stent,,,,,E48	Therapeutic_procedure:T93
+27793101,E49,Sign_symptom,dissection,,,,,E49	Sign_symptom:T94
+27793101,E50,Therapeutic_procedure,angioplasty,,,,,E50	Therapeutic_procedure:T97
+27793101,E51,Therapeutic_procedure,balloon,,,,,E51	Therapeutic_procedure:T101
+27793101,E52,Therapeutic_procedure,balloon,,,,,E52	Therapeutic_procedure:T102
+27793101,E53,Diagnostic_procedure,angiographic,,,,,E53	Diagnostic_procedure:T110
+27793101,E54,Diagnostic_procedure,results,,,,,E54	Diagnostic_procedure:T111
+27793101,E55,Lab_value,optimal,,,,,E55	Lab_value:T112
+27793101,E56,Diagnostic_procedure,IVUS,,,,,E56	Diagnostic_procedure:T113
+27793101,E57,Sign_symptom,lesion,,,,,E57	Sign_symptom:T114
+27793101,E58,Therapeutic_procedure,stent,,,,,E58	Therapeutic_procedure:T115
+27793101,E59,Diagnostic_procedure,sealing,,,,,E59	Diagnostic_procedure:T116
+27793101,E60,Lab_value,completely,,,,,E60	Lab_value:T117
+27793101,E61,Sign_symptom,hematoma,,,,,E61	Sign_symptom:T118
+27793101,E62,Sign_symptom,bleeding,,,,,E62	Sign_symptom:T120
+27793101,E63,Sign_symptom,hematoma,,,,,E63	Sign_symptom:T122
+27793101,E64,Clinical_event,discharged,,,,,E64	Clinical_event:T123
+27793101,E65,Date,fifth day after,,,,,E65	Date:T125
+27793101,E66,Therapeutic_procedure,PCI,,,,,E66	Therapeutic_procedure:T126
+27793101,E67,Therapeutic_procedure,femoral sheath,,,,,E67	Therapeutic_procedure:T127
+27793101,E68,Therapeutic_procedure,manual compression,,,,,E68	Therapeutic_procedure:T128
+27793101,E69,Therapeutic_procedure,haemostasis,,,,,E69	Therapeutic_procedure:T129
+27793101,E70,Diagnostic_procedure,Electrocardiogram,,,,,E70	Diagnostic_procedure:T131
+27793101,E71,Sign_symptom,ST elevation,,,,,E71	Sign_symptom:T132
+27793101,E72,Diagnostic_procedure,leads V1-V3,,,,,E72	Diagnostic_procedure:T133
+27793101,E73,Diagnostic_procedure,echocardiography,,,,,E73	Diagnostic_procedure:T134
+27793101,E74,Sign_symptom,mass,,,,,E74	Sign_symptom:T135
+27793101,E75,Therapeutic_procedure,surgery,,,,,E75	Therapeutic_procedure:T136
+27793101,E76,Therapeutic_procedure,surgery,,,,,E76	Therapeutic_procedure:T137
+27793101,E77,Sign_symptom,clots,,,,,E77	Sign_symptom:T138
+27793101,E78,Sign_symptom,asynergy,,,,,E78	Sign_symptom:T145
+27793101,E79,Diagnostic_procedure,computed tomography,,,,,E79	Diagnostic_procedure:T148
+27793101,E80,Sign_symptom,hematoma,,,,,E80	Sign_symptom:T151
+27793101,E81,Sign_symptom,compressing,,,,,E81	Sign_symptom:T154
+27793101,E82,Diagnostic_procedure,examination,,,,,E82	Diagnostic_procedure:T155
+27793101,E83,Disease_disorder,cardiopulmonary arrest,,,,,E83	Disease_disorder:T156
+27793101,E84,Therapeutic_procedure,cardiopulmonary resuscitation,,,,,E84	Therapeutic_procedure:T158
+27793101,E85,Therapeutic_procedure,cardiopulmonary support device,,,,,E85	Therapeutic_procedure:T160
+27793101,E86,Sign_symptom,spontaneous circulation,,,,,E86	Sign_symptom:T162
+27793101,E87,Sign_symptom,hematoma,,,,,E87	Sign_symptom:T164
+27793101,E88,Sign_symptom,hematoma,,,,,E88	Sign_symptom:T167
+27793101,E89,Sign_symptom,blood oozing,,,,,E89	Sign_symptom:T170
+27793101,E90,Date,the next day,,,,,E90	Date:T173
+27980272,E1,Sign_symptom,decreased appetite,,,,,E1	Sign_symptom:T4
+27980272,E2,Sign_symptom,nausea,,,,,E2	Sign_symptom:T5
+27980272,E3,Sign_symptom,distension,,,,,E3	Sign_symptom:T6
+27980272,E4,Date,since late February 2011,,,,,E4	Date:T8
+27980272,E5,Diagnostic_procedure,stools,,,,,E5	Diagnostic_procedure:T9
+27980272,E6,Diagnostic_procedure,blood tests,,,,,E6	Diagnostic_procedure:T14
+27980272,E7,Date,between April and June,,,,,E7	Date:T17
+27980272,E8,Diagnostic_procedure,gastrointestinal endoscopy,,,,,E8	Diagnostic_procedure:T19
+27980272,E9,Disease_disorder,gastritis,,,,,E9	Disease_disorder:T21
+27980272,E10,Diagnostic_procedure,Helicobacter pylori antibodies,,,,,E10	Diagnostic_procedure:T23
+27980272,E11,Diagnostic_procedure,rapid urease test,,,,,E11	Diagnostic_procedure:T24
+27980272,E12,Diagnostic_procedure,histopathological evaluation,,,,,E12	Diagnostic_procedure:T25
+27980272,E13,Medication,medication,,,,,E13	Medication:T27
+27980272,E14,Date,June,,,,,E14	Date:T28
+27980272,E15,Diagnostic_procedure,body weight,,,,,E15	Diagnostic_procedure:T30
+27980272,E16,Medication,medication,,,,,E16	Medication:T32
+27980272,E17,Clinical_event,referred,,,,,E17	Clinical_event:T33
+27980272,E18,Date,November,,,,,E18	Date:T35
+27980272,E19,Sign_symptom,symptoms,,,,,E19	Sign_symptom:T36
+27980272,E20,Medication,Amlodipine,,,,,E20	Medication:T38
+27980272,E21,Medication,olmesartan,,,,,E21	Medication:T40
+27980272,E22,Date,2005,,,,,E22	Date:T41
+27980272,E23,Coreference,olmesartan,,,,,E23	Coreference:T42
+27980272,E24,Date,May 2008,,,,,E24	Date:T44
+27980272,E25,Medication,new medications,,,,,E25	Medication:T45
+27980272,E26,Medication,nonsteroidal anti-inflammatory drugs,,,,,E26	Medication:T46
+27980272,E27,Diagnostic_procedure,Physical examination,,,,,E27	Diagnostic_procedure:T48
+27980272,E28,Diagnostic_procedure,body mass index,,,,,E28	Diagnostic_procedure:T51
+27980272,E29,Diagnostic_procedure,body temperature,,,,,E29	Diagnostic_procedure:T53
+27980272,E30,Diagnostic_procedure,pulse rate,,,,,E30	Diagnostic_procedure:T55
+27980272,E31,Diagnostic_procedure,blood pressure,,,,,E31	Diagnostic_procedure:T57
+27980272,E32,Diagnostic_procedure,respiratory rate,,,,,E32	Diagnostic_procedure:T59
+27980272,E33,Diagnostic_procedure,saturation from pulse oximetry,,,,,E33	Diagnostic_procedure:T61
+27980272,E34,Diagnostic_procedure,SpO2,,,,,E34	Diagnostic_procedure:T62
+27980272,E35,Sign_symptom,heart murmur,,,,,E35	Sign_symptom:T64
+27980272,E36,Sign_symptom,third heart sound,,,,,E36	Sign_symptom:T65
+27980272,E37,Sign_symptom,distension,,,,,E37	Sign_symptom:T66
+27980272,E38,Sign_symptom,edema,,,,,E38	Sign_symptom:T68
+27980272,E39,Sign_symptom,nystagmus,,,,,E39	Sign_symptom:T72
+27980272,E40,Sign_symptom,reduced tactile sensation,,,,,E40	Sign_symptom:T75
+27980272,E41,Sign_symptom,nociception,,,,,E41	Sign_symptom:T77
+27980272,E42,Diagnostic_procedure,finger-to-nose test,,,,,E42	Diagnostic_procedure:T81
+27980272,E43,Diagnostic_procedure,tandem gait,,,,,E43	Diagnostic_procedure:T82
+27980272,E44,Diagnostic_procedure,reflexes,,,,,E44	Diagnostic_procedure:T84
+27980272,E45,Sign_symptom,Confabulation,,,,,E45	Sign_symptom:T88
+27980272,E46,Diagnostic_procedure,Hasegawa Dementia Scale,,,,,E46	Diagnostic_procedure:T89
+27980272,E47,Diagnostic_procedure,HDS-R,,,,,E47	Diagnostic_procedure:T90
+27980272,E48,Diagnostic_procedure,hematologic findings,,,,,E48	Diagnostic_procedure:T92
+27980272,E49,Diagnostic_procedure,white blood cell count,,,,,E49	Diagnostic_procedure:T93
+27980272,E50,Diagnostic_procedure,hemoglobin level,,,,,E50	Diagnostic_procedure:T95
+27980272,E51,Diagnostic_procedure,mean corpuscular volume,,,,,E51	Diagnostic_procedure:T97
+27980272,E52,Diagnostic_procedure,platelet count,,,,,E52	Diagnostic_procedure:T99
+27980272,E53,Diagnostic_procedure,sodium level,,,,,E53	Diagnostic_procedure:T101
+27980272,E54,Diagnostic_procedure,potassium level,,,,,E54	Diagnostic_procedure:T103
+27980272,E55,Diagnostic_procedure,chlorine level,,,,,E55	Diagnostic_procedure:T105
+27980272,E56,Diagnostic_procedure,iron level,,,,,E56	Diagnostic_procedure:T107
+27980272,E57,Diagnostic_procedure,ferritin level,,,,,E57	Diagnostic_procedure:T109
+27980272,E58,Diagnostic_procedure,B-type natriuretic peptide,,,,,E58	Diagnostic_procedure:T111
+27980272,E59,Diagnostic_procedure,BNP,,,,,E59	Diagnostic_procedure:T112
+27980272,E60,Diagnostic_procedure,vitamin B1 level,,,,,E60	Diagnostic_procedure:T114
+27980272,E61,Diagnostic_procedure,electrocardiogram,,,,,E61	Diagnostic_procedure:T116
+27980272,E62,Diagnostic_procedure,X-rays,,,,,E62	Diagnostic_procedure:T118
+27980272,E63,Diagnostic_procedure,cardiothoracic ratio,,,,,E63	Diagnostic_procedure:T120
+27980272,E64,Sign_symptom,pulmonary congestion,,,,,E64	Sign_symptom:T123
+27980272,E65,Disease_disorder,pleural effusion,,,,,E65	Disease_disorder:T124
+27980272,E66,Diagnostic_procedure,magnetic resonance imaging,,,,,E66	Diagnostic_procedure:T125
+27980272,E67,Sign_symptom,hyperintensities,,,,,E67	Sign_symptom:T128
+27980272,E68,Disease_disorder,Wernicke encephalopathy,,,,,E68	Disease_disorder:T130
+27980272,E69,Sign_symptom,tachycardia,,,,,E69	Sign_symptom:T131
+27980272,E70,Sign_symptom,hypotension,,,,,E70	Sign_symptom:T133
+27980272,E71,Disease_disorder,heart failure,,,,,E71	Disease_disorder:T134
+27980272,E72,Sign_symptom,dehydration,,,,,E72	Sign_symptom:T135
+27980272,E73,Disease_disorder,vitamin B1 deficiency,,,,,E73	Disease_disorder:T136
+27980272,E74,Medication,antihypertensive agents,,,,,E74	Medication:T137
+27980272,E75,Date,10 days after,,,,,E75	Date:T138
+27980272,E76,Medication,vitamin B1,,,,,E76	Medication:T139
+27980272,E77,Sign_symptom,loss of appetite,,,,,E77	Sign_symptom:T141
+27980272,E78,Sign_symptom,nausea,,,,,E78	Sign_symptom:T142
+27980272,E79,Sign_symptom,gait disturbance,,,,,E79	Sign_symptom:T143
+27980272,E80,Diagnostic_procedure,body weight,,,,,E80	Diagnostic_procedure:T144
+27980272,E81,Sign_symptom,Nystagmus,,,,,E81	Sign_symptom:T146
+27980272,E82,Diagnostic_procedure,physical examination,,,,,E82	Diagnostic_procedure:T147
+27980272,E83,Sign_symptom,confabulations,,,,,E83	Sign_symptom:T148
+27980272,E84,Diagnostic_procedure,HDS-R score,,,,,E84	Diagnostic_procedure:T149
+27980272,E85,Diagnostic_procedure,reflexes,,,,,E85	Diagnostic_procedure:T151
+27980272,E86,Sign_symptom,gastrointestinal symptoms,,,,,E86	Sign_symptom:T154
+27980272,E87,Diagnostic_procedure,blood pressure,,,,,E87	Diagnostic_procedure:T155
+27980272,E88,Medication,olmesartan,,,,,E88	Medication:T158
+27980272,E89,Date,"late December, 2011",,,,,E89	Date:T159
+27980272,E90,Date,One week later,,,,,E90	Date:T161
+27980272,E91,Sign_symptom,decreased appetite,,,,,E91	Sign_symptom:T162
+27980272,E92,Sign_symptom,nausea,,,,,E92	Sign_symptom:T163
+27980272,E93,Sign_symptom,diarrhea,,,,,E93	Sign_symptom:T164
+27980272,E94,Diagnostic_procedure,stools,,,,,E94	Diagnostic_procedure:T166
+27980272,E95,Diagnostic_procedure,body weight,,,,,E95	Diagnostic_procedure:T169
+27980272,E96,Clinical_event,came,,,,,E96	Clinical_event:T172
+27980272,E97,Date,3 weeks after,,,,,E97	Date:T174
+27980272,E98,Medication,olmesartan,,,,,E98	Medication:T175
+27980272,E99,Diagnostic_procedure,vital signs,,,,,E99	Diagnostic_procedure:T176
+27980272,E100,Diagnostic_procedure,body temperature,,,,,E100	Diagnostic_procedure:T177
+27980272,E101,Diagnostic_procedure,pulse rate,,,,,E101	Diagnostic_procedure:T179
+27980272,E102,Diagnostic_procedure,blood pressure,,,,,E102	Diagnostic_procedure:T181
+27980272,E103,Diagnostic_procedure,neurologic findings,,,,,E103	Diagnostic_procedure:T183
+27980272,E104,Diagnostic_procedure,laboratory findings,,,,,E104	Diagnostic_procedure:T185
+27980272,E105,Diagnostic_procedure,sodium level,,,,,E105	Diagnostic_procedure:T186
+27980272,E106,Diagnostic_procedure,potassium level,,,,,E106	Diagnostic_procedure:T187
+27980272,E107,Diagnostic_procedure,chlorine level,,,,,E107	Diagnostic_procedure:T188
+27980272,E108,Sign_symptom,Hyperchloremia,,,,,E108	Sign_symptom:T192
+27980272,E109,Diagnostic_procedure,arterial blood gas findings,,,,,E109	Diagnostic_procedure:T194
+27980272,E110,Diagnostic_procedure,pH,,,,,E110	Diagnostic_procedure:T195
+27980272,E111,Diagnostic_procedure,PCO2,,,,,E111	Diagnostic_procedure:T197
+27980272,E112,Diagnostic_procedure,HCO3,,,,,E112	Diagnostic_procedure:T199
+27980272,E113,Diagnostic_procedure,urinalysis,,,,,E113	Diagnostic_procedure:T201
+27980272,E114,Diagnostic_procedure,sodium level,,,,,E114	Diagnostic_procedure:T202
+27980272,E115,Diagnostic_procedure,potassium level,,,,,E115	Diagnostic_procedure:T204
+27980272,E116,Diagnostic_procedure,chlorine level,,,,,E116	Diagnostic_procedure:T206
+27980272,E117,Diagnostic_procedure,urine anion gap,,,,,E117	Diagnostic_procedure:T208
+27980272,E118,Diagnostic_procedure,bowel movements,,,,,E118	Diagnostic_procedure:T210
+27980272,E119,Sign_symptom,absence of HCO3-,,,,,E119	Sign_symptom:T212
+27980272,E120,Diagnostic_procedure,radiography,,,,,E120	Diagnostic_procedure:T214
+27980272,E121,Diagnostic_procedure,computed tomography,,,,,E121	Diagnostic_procedure:T216
+27980272,E122,Disease_disorder,intestinal pseudo-obstruction,,,,,E122	Disease_disorder:T218
+27980272,E123,Sign_symptom,dilation,,,,,E123	Sign_symptom:T219
+27980272,E124,Medication,olmesartan,,,,,E124	Medication:T222
+27980272,E125,Sign_symptom,nausea,,,,,E125	Sign_symptom:T223
+27980272,E126,Sign_symptom,body weight decreases,,,,,E126	Sign_symptom:T224
+27980272,E127,Diagnostic_procedure,biopsy,,,,,E127	Diagnostic_procedure:T225
+27980272,E128,Medication,olmesartan,,,,,E128	Medication:T227
+27980272,E129,Sign_symptom,inflammation,,,,,E129	Sign_symptom:T228
+27980272,E130,Sign_symptom,fold structure,,,,,E130	Sign_symptom:T229
+28057913,E1,Clinical_event,presented,,,,,E1	Clinical_event:T3
+28057913,E2,Sign_symptom,distention,,,,,E2	Sign_symptom:T5
+28057913,E3,Sign_symptom,bleeding,,,,,E3	Sign_symptom:T8
+28057913,E4,Duration,several weeks,,,,,E4	Duration:T11
+28057913,E5,Sign_symptom,mass,,,,,E5	Sign_symptom:T12
+28057913,E6,Diagnostic_procedure,CT,,,,,E6	Diagnostic_procedure:T13
+28057913,E7,Sign_symptom,masses,,,,,E7	Sign_symptom:T21
+28057913,E8,Sign_symptom,enlarged,,,,,E8	Sign_symptom:T25
+28057913,E9,Sign_symptom,ascites,,,,,E9	Sign_symptom:T29
+28057913,E10,Diagnostic_procedure,CBC,,,,,E10	Diagnostic_procedure:T31
+28057913,E11,Diagnostic_procedure,hemoglobin,,,,,E11	Diagnostic_procedure:T32
+28057913,E12,Sign_symptom,leukocytosis,,,,,E12	Sign_symptom:T34
+28057913,E13,Sign_symptom,thrombocytosis,,,,,E13	Sign_symptom:T36
+28057913,E14,Diagnostic_procedure,calcium,,,,,E14	Diagnostic_procedure:T38
+28057913,E15,Diagnostic_procedure,BUN,,,,,E15	Diagnostic_procedure:T42
+28057913,E16,Diagnostic_procedure,creatinine,,,,,E16	Diagnostic_procedure:T43
+28057913,E17,Diagnostic_procedure,Hepatic function,,,,,E17	Diagnostic_procedure:T45
+28057913,E18,Diagnostic_procedure,pelvic exam,,,,,E18	Diagnostic_procedure:T47
+28057913,E19,Sign_symptom,mass,,,,,E19	Sign_symptom:T48
+28057913,E20,Diagnostic_procedure,biopsies,,,,,E20	Diagnostic_procedure:T51
+28057913,E21,Coreference,mass,,,,,E21	Coreference:T53
+28057913,E22,Sign_symptom,tumor,,,,,E22	Sign_symptom:T55
+28057913,E23,Diagnostic_procedure,Immunohistochemical staining,,,,,E23	Diagnostic_procedure:T58
+28057913,E24,Diagnostic_procedure,vimentin,,,,,E24	Diagnostic_procedure:T59
+28057913,E25,Diagnostic_procedure,CD10,,,,,E25	Diagnostic_procedure:T60
+28057913,E26,Diagnostic_procedure,cyclin D1,,,,,E26	Diagnostic_procedure:T61
+28057913,E27,Disease_disorder,endometrial stromal sarcoma,,,,,E27	Disease_disorder:T63
+28057913,E28,Coreference,tumor,,,,,E28	Coreference:T65
+28057913,E30,Diagnostic_procedure,ER,,,,,E30	Diagnostic_procedure:T67
+28057913,E29,Diagnostic_procedure,PR,,,,,E29	Diagnostic_procedure:T68
+28057913,E31,Diagnostic_procedure,immunohistochemical staining,,,,,E31	Diagnostic_procedure:T71
+28057913,E32,Diagnostic_procedure,cytokeratins,,,,,E32	Diagnostic_procedure:T72
+28057913,E33,Sign_symptom,biphasic component,,,,,E33	Sign_symptom:T74
+28057913,E34,Diagnostic_procedure,Ca125,,,,,E34	Diagnostic_procedure:T75
+28057913,E35,Diagnostic_procedure,CT,,,,,E35	Diagnostic_procedure:T78
+28057913,E36,Disease_disorder,pleural effusion,,,,,E36	Disease_disorder:T81
+28057913,E37,Sign_symptom,nodules,,,,,E37	Sign_symptom:T83
+28057913,E38,Disease_disorder,lymphadenopathy,,,,,E38	Disease_disorder:T84
+28057913,E39,Disease_disorder,operable disease,,,,,E39	Disease_disorder:T86
+28057913,E40,Therapeutic_procedure,debulking surgery,,,,,E40	Therapeutic_procedure:T87
+28057913,E41,Diagnostic_procedure,laboratory studies,,,,,E41	Diagnostic_procedure:T88
+28057913,E42,Diagnostic_procedure,calcium,,,,,E42	Diagnostic_procedure:T89
+28057913,E43,Disease_disorder,injury,,,,,E43	Disease_disorder:T93
+28057913,E44,Diagnostic_procedure,BUN,,,,,E44	Diagnostic_procedure:T96
+28057913,E45,Diagnostic_procedure,creatinine,,,,,E45	Diagnostic_procedure:T99
+28057913,E46,Diagnostic_procedure,physical exam,,,,,E46	Diagnostic_procedure:T101
+28057913,E47,Sign_symptom,lethargic,,,,,E47	Sign_symptom:T102
+28057913,E49,Therapeutic_procedure,surgery,,,,,E49	Therapeutic_procedure:T104
+28057913,E50,Clinical_event,cancelled,,,,,E50	Clinical_event:T105
+28057913,E51,Disease_disorder,medical instability,,,,,E51	Disease_disorder:T106
+28057913,E52,Diagnostic_procedure,PTHrP,,,,,E52	Diagnostic_procedure:T107
+28057913,E53,Diagnostic_procedure,PTH,,,,,E53	Diagnostic_procedure:T111
+28057913,E54,Diagnostic_procedure,25-OH vitamin D,,,,,E54	Diagnostic_procedure:T114
+28057913,E55,Disease_disorder,humoral hypercalcemia of malignancy,,,,,E55	Disease_disorder:T116
+28057913,E56,Medication,pamidronate,,,,,E56	Medication:T117
+28057913,E57,Medication,calcitonin,,,,,E57	Medication:T118
+28057913,E58,Medication,fluids,,,,,E58	Medication:T119
+28057913,E59,Therapeutic_procedure,hemodialysis,,,,,E59	Therapeutic_procedure:T121
+28057913,E60,Medication,denosumab,,,,,E60	Medication:T123
+28057913,E61,Sign_symptom,hypercalcemia,,,,,E61	Sign_symptom:T124
+28057913,E62,Coreference,electrolyte abnormalities,,,,,E62	Coreference:T126
+28057913,E63,Medication,chemotherapy,,,,,E63	Medication:T127
+28057913,E64,Therapeutic_procedure,surgery,,,,,E64	Therapeutic_procedure:T128
+28057913,E65,Medication,carboplatin,,,,,E65	Medication:T129
+28057913,E66,Medication,paclitaxel,,,,,E66	Medication:T130
+28057913,E67,Therapeutic_procedure,radiation,,,,,E67	Therapeutic_procedure:T132
+28057913,E68,Sign_symptom,bleeding,,,,,E68	Sign_symptom:T134
+28057913,E69,Outcome,died,,,,,E69	Outcome:T135
+28057913,E70,Disease_disorder,complications of malignancy,,,,,E70	Disease_disorder:T136
+28057913,E48,Sign_symptom,dry,,,,,E48	Sign_symptom:T103
+28121940,E1,Disease_disorder,NSCLC,,,,,E1	Disease_disorder:T1
+28121940,E2,Therapeutic_procedure,chemoradiotherapy,,,,,E2	Therapeutic_procedure:T10
+28121940,E3,Medication,cisplatin,,,,,E3	Medication:T12
+28121940,E4,Medication,vinorelbine,,,,,E4	Medication:T13
+28121940,E5,Date,until September 2014,,,,,E5	Date:T14
+28121940,E6,Date,In October 2014,,,,,E6	Date:T15
+28121940,E7,Diagnostic_procedure,positron emission tomography–computed tomography,,,,,E7	Diagnostic_procedure:T16
+28121940,E8,Diagnostic_procedure,(PET-CT),,,,,E8	Diagnostic_procedure:T17
+28121940,E9,Sign_symptom,metastases,,,,,E9	Sign_symptom:T20
+28121940,E10,Therapeutic_procedure,irradiated,,,,,E10	Therapeutic_procedure:T23
+28121940,E11,Date,in November 2014,,,,,E11	Date:T24
+28121940,E12,Sign_symptom,metastases,,,,,E12	Sign_symptom:T25
+28121940,E13,Date,A month later,,,,,E13	Date:T26
+28121940,E14,Sign_symptom,dyspnea,,,,,E14	Sign_symptom:T30
+28121940,E15,Therapeutic_procedure,oxygen-dependent,,,,,E15	Therapeutic_procedure:T31
+28121940,E16,Medication,carboplatin,,,,,E16	Medication:T34
+28121940,E17,Medication,gemcitabine,,,,,E17	Medication:T35
+28121940,E18,Sign_symptom,pancytopenia,,,,,E18	Sign_symptom:T37
+28121940,E19,Medication,nivolumab,,,,,E19	Medication:T38
+28121940,E20,Date,in January 2015,,,,,E20	Date:T40
+28121940,E21,Date,One week after the first cycle of nivolumab,,,,,E21	Date:T41
+28121940,E22,Medication,nivolumab,,,,,E22	Medication:T42
+28121940,E23,Sign_symptom,lesion,,,,,E23	Sign_symptom:T43
+28121940,E24,Sign_symptom,pain,,,,,E24	Sign_symptom:T47
+28121940,E25,Sign_symptom,inflammatory reaction,,,,,E25	Sign_symptom:T48
+28121940,E26,Sign_symptom,metastases,,,,,E26	Sign_symptom:T51
+28121940,E27,Sign_symptom,symptomatic improvement,,,,,E27	Sign_symptom:T54
+28121940,E28,Sign_symptom,improvement in general appearance,,,,,E28	Sign_symptom:T55
+28121940,E29,Sign_symptom,dyspnea,,,,,E29	Sign_symptom:T56
+28121940,E30,Sign_symptom,pain,,,,,E30	Sign_symptom:T57
+28121940,E31,Therapeutic_procedure,oxygen supplementation,,,,,E31	Therapeutic_procedure:T59
+28121940,E32,Sign_symptom,lesions,,,,,E32	Sign_symptom:T60
+28121940,E33,Sign_symptom,lesions,,,,,E33	Sign_symptom:T62
+28121940,E34,Date,by the 12th week,,,,,E34	Date:T64
+28121940,E35,Medication,nivolumab,,,,,E35	Medication:T66
+28121940,E36,Date,until June 2015,,,,,E36	Date:T67
+28121940,E37,Sign_symptom,pneumonia,,,,,E37	Sign_symptom:T68
+28121940,E38,Outcome,passed away,,,,,E38	Outcome:T70
+28121940,E39,Date,June 2015,,,,,E39	Date:T71
+28151916,E1,Clinical_event,presented,,,,,E1	Clinical_event:T3
+28151916,E2,Sign_symptom,lump,,,,,E2	Sign_symptom:T4
+28151916,E3,Sign_symptom,weight reduction,,,,,E3	Sign_symptom:T7
+28151916,E4,Diagnostic_procedure,physical examination,,,,,E4	Diagnostic_procedure:T9
+28151916,E5,Coreference,lesion,,,,,E5	Coreference:T10
+28151916,E6,Sign_symptom,mass,,,,,E6	Sign_symptom:T11
+28151916,E7,Sign_symptom,tenderness,,,,,E7	Sign_symptom:T14
+28151916,E8,Sign_symptom,skin changes,,,,,E8	Sign_symptom:T15
+28151916,E9,Sign_symptom,fistulous opening,,,,,E9	Sign_symptom:T18
+28151916,E10,Sign_symptom,discharge,,,,,E10	Sign_symptom:T19
+28151916,E11,Coreference,lesion,,,,,E11	Coreference:T20
+28151916,E12,Diagnostic_procedure,ultrasonography,,,,,E12	Diagnostic_procedure:T21
+28151916,E13,Sign_symptom,mass,,,,,E13	Sign_symptom:T22
+28151916,E14,Sign_symptom,lesion,,,,,E14	Sign_symptom:T30
+28151916,E15,Coreference,mass,,,,,E15	Coreference:T37
+28151916,E16,Therapeutic_procedure,linear transducer,,,,,E16	Therapeutic_procedure:T39
+28151916,E17,Diagnostic_procedure,Doppler study,,,,,E17	Diagnostic_procedure:T40
+28151916,E18,Sign_symptom,vascularity,,,,,E18	Sign_symptom:T42
+28151916,E19,Disease_disorder,bronchogenic cyst,,,,,E19	Disease_disorder:T43
+28151916,E20,Disease_disorder,epidermal inclusion cyst,,,,,E20	Disease_disorder:T44
+28151916,E21,Disease_disorder,thyroglossal duct cyst,,,,,E21	Disease_disorder:T45
+28151916,E22,Disease_disorder,branchial cleft cyst,,,,,E22	Disease_disorder:T46
+28151916,E23,Disease_disorder,dermoid cyst,,,,,E23	Disease_disorder:T47
+28151916,E24,Coreference,mass,,,,,E24	Coreference:T48
+28151916,E25,Coreference,cystic mass,,,,,E25	Coreference:T50
+28151916,E26,Coreference,lesion,,,,,E26	Coreference:T51
+28151916,E27,Therapeutic_procedure,Surgical excision,,,,,E27	Therapeutic_procedure:T54
+28151916,E28,Sign_symptom,mass,,,,,E28	Sign_symptom:T55
+28151916,E29,Disease_disorder,postoperative complications,,,,,E29	Disease_disorder:T56
+28151916,E30,Coreference,mass,,,,,E30	Coreference:T57
+28151916,E31,Coreference,it,,,,,E31	Coreference:T62
+28151916,E32,Sign_symptom,cyst,,,,,E32	Sign_symptom:T63
+28151916,E33,Sign_symptom,mucous material,,,,,E33	Sign_symptom:T65
+28151916,E34,Sign_symptom,fibrosis,,,,,E34	Sign_symptom:T67
+28151916,E35,Sign_symptom,histological evidence,,,,,E35	Sign_symptom:T70
+28151916,E36,Coreference,mass,,,,,E36	Coreference:T75
+28202862,E1,Clinical_event,visited,,,,,E1	Clinical_event:T3
+28202862,E2,Sign_symptom,dyspnea,,,,,E2	Sign_symptom:T6
+28202862,E3,Disease_disorder,endometriosis,,,,,E3	Disease_disorder:T10
+28202862,E4,Medication,contraceptive,,,,,E4	Medication:T11
+28202862,E5,Medication,ethinylestradiol betadex,,,,,E5	Medication:T15
+28202862,E6,Medication,drospirenone,,,,,E6	Medication:T16
+28202862,E7,Date,April 2016,,,,,E7	Date:T19
+28202862,E8,Duration,7 nights,,,,,E8	Duration:T21
+28202862,E9,Activity,spent,,,,,E9	Activity:T22
+28202862,E10,Sign_symptom,dyspnea,,,,,E10	Sign_symptom:T23
+28202862,E11,Other_event,Kumamoto Earthquakes,,,,,E11	Other_event:T26
+28202862,E12,Other_event,aftershocks,,,,,E12	Other_event:T27
+28202862,E13,Clinical_event,walked,,,,,E13	Clinical_event:T28
+28202862,E14,Date,8th morning after,,,,,E14	Date:T30
+28202862,E15,Other_event,first earthquake,,,,,E15	Other_event:T31
+28202862,E16,Activity,walked around,,,,,E16	Activity:T32
+28202862,E17,Disease_disorder,Deep vein thrombosis,,,,,E17	Disease_disorder:T33
+28202862,E18,Disease_disorder,DVT,,,,,E18	Disease_disorder:T34
+28202862,E19,Sign_symptom,swelling,,,,,E19	Sign_symptom:T35
+28202862,E20,Sign_symptom,pain,,,,,E20	Sign_symptom:T36
+28202862,E21,Diagnostic_procedure,serum D-dimer,,,,,E21	Diagnostic_procedure:T38
+28202862,E22,Diagnostic_procedure,computed tomography,,,,,E22	Diagnostic_procedure:T40
+28202862,E23,Diagnostic_procedure,CT,,,,,E23	Diagnostic_procedure:T41
+28202862,E24,Activity,spent nights,,,,,E24	Activity:T42
+28202862,E25,Diagnostic_procedure,body mass index,,,,,E25	Diagnostic_procedure:T46
+28202862,E26,Diagnostic_procedure,oxygen saturation,,,,,E26	Diagnostic_procedure:T48
+28202862,E27,Diagnostic_procedure,SaO2,,,,,E27	Diagnostic_procedure:T49
+28202862,E28,Clinical_event,admission,,,,,E28	Clinical_event:T52
+28202862,E29,Diagnostic_procedure,blood pressure,,,,,E29	Diagnostic_procedure:T53
+28202862,E30,Diagnostic_procedure,heart rate,,,,,E30	Diagnostic_procedure:T55
+28202862,E31,Disease_disorder,PTE,,,,,E31	Disease_disorder:T57
+28202862,E32,Sign_symptom,contrast deficit,,,,,E32	Sign_symptom:T58
+28202862,E33,Diagnostic_procedure,right ventricular function,,,,,E33	Diagnostic_procedure:T63
+28202862,E34,Diagnostic_procedure,pulmonary artery pressure,,,,,E34	Diagnostic_procedure:T65
+28202862,E35,Diagnostic_procedure,ultrasound,,,,,E35	Diagnostic_procedure:T67
+28202862,E36,Diagnostic_procedure,brain natriuretic peptide,,,,,E36	Diagnostic_procedure:T69
+28202862,E37,Diagnostic_procedure,troponin T concentration,,,,,E37	Diagnostic_procedure:T71
+28202862,E38,Clinical_event,admitted,,,,,E38	Clinical_event:T75
+28202862,E39,Diagnostic_procedure,Electrocardiography,,,,,E39	Diagnostic_procedure:T77
+28202862,E40,Diagnostic_procedure,ultrasound,,,,,E40	Diagnostic_procedure:T78
+28202862,E41,Disease_disorder,heart failure,,,,,E41	Disease_disorder:T80
+28202862,E42,Diagnostic_procedure,factors related to thrombus formation,,,,,E42	Diagnostic_procedure:T81
+28202862,E43,Diagnostic_procedure,protein C,,,,,E43	Diagnostic_procedure:T82
+28202862,E44,Diagnostic_procedure,protein S,,,,,E44	Diagnostic_procedure:T83
+28202862,E45,Diagnostic_procedure,antithrombin,,,,,E45	Diagnostic_procedure:T84
+28202862,E46,Diagnostic_procedure,antiphospholipid antibodies,,,,,E46	Diagnostic_procedure:T85
+28202862,E47,Medication,contraceptive,,,,,E47	Medication:T87
+28202862,E48,Medication,rivaroxaban,,,,,E48	Medication:T89
+28202862,E49,Medication,anticoagulant,,,,,E49	Medication:T91
+28202862,E50,Date,After 7 days,,,,,E50	Date:T97
+28202862,E51,Clinical_event,follow-up,,,,,E51	Clinical_event:T98
+28202862,E52,Diagnostic_procedure,CT,,,,,E52	Diagnostic_procedure:T99
+28202862,E53,Disease_disorder,thrombosis,,,,,E53	Disease_disorder:T101
+28202862,E54,Clinical_event,followed up,,,,,E54	Clinical_event:T102
+28202862,E55,Medication,rivaroxaban,,,,,E55	Medication:T103
+28207542,E1,Disease_disorder,pulmonary tuberculosis,,,,,E1	Disease_disorder:T5
+28207542,E2,Disease_disorder,PTB,,,,,E2	Disease_disorder:T6
+28207542,E3,Diagnostic_procedure,examination,,,,,E3	Diagnostic_procedure:T7
+28207542,E4,Medication,anti-TB therapy,,,,,E4	Medication:T9
+28207542,E5,Medication,isoniazid,,,,,E5	Medication:T10
+28207542,E6,Medication,RMP,,,,,E6	Medication:T11
+28207542,E7,Medication,ethambutol,,,,,E7	Medication:T12
+28207542,E8,Medication,pyrazinamide,,,,,E8	Medication:T13
+28207542,E9,Medication,INH,,,,,E9	Medication:T14
+28207542,E10,Medication,EMB,,,,,E10	Medication:T17
+28207542,E11,Medication,PZA,,,,,E11	Medication:T18
+28207542,E12,Duration,1 week,,,,,E12	Duration:T21
+28207542,E13,Coreference,therapy,,,,,E13	Coreference:T22
+28207542,E14,Clinical_event,admitted,,,,,E14	Clinical_event:T23
+28207542,E15,Sign_symptom,hemorrhage,,,,,E15	Sign_symptom:T25
+28207542,E16,Diagnostic_procedure,platelet,,,,,E16	Diagnostic_procedure:T27
+28207542,E17,Diagnostic_procedure,PLT,,,,,E17	Diagnostic_procedure:T28
+28207542,E18,Lab_value,0.4 × 109/L,,,,,E18	Lab_value:T29
+28207542,E19,Sign_symptom,Epistaxis,,,,,E19	Sign_symptom:T30
+28207542,E20,Therapeutic_procedure,symptomatic treatment,,,,,E20	Therapeutic_procedure:T31
+28207542,E21,Date,Two days later,,,,,E21	Date:T32
+28207542,E22,Sign_symptom,hematochezia,,,,,E22	Sign_symptom:T33
+28207542,E23,Sign_symptom,hematuria,,,,,E23	Sign_symptom:T34
+28207542,E24,Sign_symptom,purpura,,,,,E24	Sign_symptom:T35
+28207542,E25,Therapeutic_procedure,transfusion,,,,,E25	Therapeutic_procedure:T36
+28207542,E26,Medication,fresh-frozen plasma,,,,,E26	Medication:T37
+28207542,E27,Medication,platelets,,,,,E27	Medication:T39
+28207542,E28,Date,Four days later,,,,,E28	Date:T40
+28207542,E29,Date,"November 18, 2015",,,,,E29	Date:T41
+28207542,E30,Clinical_event,transferred,,,,,E30	Clinical_event:T42
+28207542,E31,Therapeutic_procedure,treatment,,,,,E31	Therapeutic_procedure:T44
+28207542,E32,Diagnostic_procedure,physical examination,,,,,E32	Diagnostic_procedure:T46
+28207542,E33,Sign_symptom,pallor,,,,,E33	Sign_symptom:T47
+28207542,E34,Sign_symptom,jaundice,,,,,E34	Sign_symptom:T48
+28207542,E35,Sign_symptom,purpura,,,,,E35	Sign_symptom:T51
+28207542,E36,Sign_symptom,tachycardia,,,,,E36	Sign_symptom:T52
+28207542,E37,Diagnostic_procedure,heart rate,,,,,E37	Diagnostic_procedure:T53
+28207542,E38,Lab_value,132/min,,,,,E38	Lab_value:T54
+28207542,E39,Sign_symptom,weak breath sounds,,,,,E39	Sign_symptom:T55
+28207542,E40,Diagnostic_procedure,Laboratory results,,,,,E40	Diagnostic_procedure:T57
+28207542,E41,Clinical_event,admission,,,,,E41	Clinical_event:T58
+28207542,E42,Disease_disorder,DIC,,,,,E42	Disease_disorder:T59
+28207542,E43,Diagnostic_procedure,prothrombin time,,,,,E43	Diagnostic_procedure:T60
+28207542,E44,Diagnostic_procedure,international normalized ratio,,,,,E44	Diagnostic_procedure:T61
+28207542,E45,Diagnostic_procedure,fibrinogen,,,,,E45	Diagnostic_procedure:T62
+28207542,E46,Diagnostic_procedure,D-dimers,,,,,E46	Diagnostic_procedure:T63
+28207542,E47,Diagnostic_procedure,fibrin degradation product,,,,,E47	Diagnostic_procedure:T64
+28207542,E48,Diagnostic_procedure,PLT,,,,,E48	Diagnostic_procedure:T65
+28207542,E49,Lab_value,17.8 seconds,,,,,E49	Lab_value:T66
+28207542,E50,Lab_value,1.53,,,,,E50	Lab_value:T67
+28207542,E51,Lab_value,1.13 g/L,,,,,E51	Lab_value:T68
+28207542,E52,Lab_value,23.45 mg/L,,,,,E52	Lab_value:T69
+28207542,E53,Lab_value,60.4 mg/L,,,,,E53	Lab_value:T70
+28207542,E54,Lab_value,2 × 109/L,,,,,E54	Lab_value:T71
+28207542,E55,Diagnostic_procedure,white blood cell,,,,,E55	Diagnostic_procedure:T72
+28207542,E56,Diagnostic_procedure,hemoglobin,,,,,E56	Diagnostic_procedure:T73
+28207542,E57,Diagnostic_procedure,total bilirubin,,,,,E57	Diagnostic_procedure:T74
+28207542,E58,Diagnostic_procedure,direct bilirubin,,,,,E58	Diagnostic_procedure:T75
+28207542,E59,Diagnostic_procedure,aspartate aminotransferase,,,,,E59	Diagnostic_procedure:T76
+28207542,E60,Diagnostic_procedure,alanine aminotransferase,,,,,E60	Diagnostic_procedure:T77
+28207542,E61,Diagnostic_procedure,lactate dehydrogenase,,,,,E61	Diagnostic_procedure:T78
+28207542,E62,Diagnostic_procedure,serum urea nitrogen,,,,,E62	Diagnostic_procedure:T79
+28207542,E63,Diagnostic_procedure,C-reactive protein,,,,,E63	Diagnostic_procedure:T80
+28207542,E64,Diagnostic_procedure,complement 3,,,,,E64	Diagnostic_procedure:T81
+28207542,E65,Diagnostic_procedure,complement 4,,,,,E65	Diagnostic_procedure:T82
+28207542,E66,Diagnostic_procedure,WBC,,,,,E66	Diagnostic_procedure:T83
+28207542,E67,Lab_value,48.38 × 109/L,,,,,E67	Lab_value:T84
+28207542,E68,Lab_value,65 g/L,,,,,E68	Lab_value:T85
+28207542,E69,Lab_value,30.8 umol/L,,,,,E69	Lab_value:T86
+28207542,E70,Lab_value,16.6 umol/L,,,,,E70	Lab_value:T87
+28207542,E71,Lab_value,75 U/L,,,,,E71	Lab_value:T88
+28207542,E72,Lab_value,293 U/L,,,,,E72	Lab_value:T89
+28207542,E73,Lab_value,380 U/L,,,,,E73	Lab_value:T90
+28207542,E74,Lab_value,13.01 mmol/L,,,,,E74	Lab_value:T91
+28207542,E75,Lab_value,16.70 mg/L,,,,,E75	Lab_value:T92
+28207542,E76,Lab_value,0.41 g/L,,,,,E76	Lab_value:T93
+28207542,E77,Lab_value,0.0797 g/L,,,,,E77	Lab_value:T94
+28207542,E78,Diagnostic_procedure,urine test,,,,,E78	Diagnostic_procedure:T95
+28207542,E79,Diagnostic_procedure,blood cell,,,,,E79	Diagnostic_procedure:T96
+28207542,E80,Lab_value,>330 Cell/uL,,,,,E80	Lab_value:T97
+28207542,E81,Diagnostic_procedure,leukocyte,,,,,E81	Diagnostic_procedure:T98
+28207542,E82,Diagnostic_procedure,protein,,,,,E82	Diagnostic_procedure:T99
+28207542,E83,Diagnostic_procedure,urobilinogen,,,,,E83	Diagnostic_procedure:T100
+28207542,E84,Lab_value,250 Cell/uL,,,,,E84	Lab_value:T101
+28207542,E85,Lab_value,2 g/L,,,,,E85	Lab_value:T102
+28207542,E86,Lab_value,70 umol/L,,,,,E86	Lab_value:T103
+28207542,E87,Diagnostic_procedure,stool test,,,,,E87	Diagnostic_procedure:T104
+28207542,E88,Diagnostic_procedure,red blood cell,,,,,E88	Diagnostic_procedure:T105
+28207542,E89,Diagnostic_procedure,white blood cell,,,,,E89	Diagnostic_procedure:T106
+28207542,E90,Diagnostic_procedure,occult blood test,,,,,E90	Diagnostic_procedure:T107
+28207542,E91,Lab_value,+,,,,,E91	Lab_value:T108
+28207542,E92,Lab_value,1+/HP,,,,,E92	Lab_value:T109
+28207542,E93,Lab_value,4+/HP,,,,,E93	Lab_value:T110
+28207542,E94,Diagnostic_procedure,T-SPOT,,,,,E94	Diagnostic_procedure:T111
+28207542,E95,Lab_value,positive,,,,,E95	Lab_value:T112
+28207542,E96,Diagnostic_procedure,analysis for mycobacterium TB,,,,,E96	Diagnostic_procedure:T113
+28207542,E97,Lab_value,positive,,,,,E97	Lab_value:T116
+28207542,E98,Diagnostic_procedure,Acid fast stain test,,,,,E98	Diagnostic_procedure:T117
+28207542,E99,Lab_value,negative,,,,,E99	Lab_value:T119
+28207542,E100,Diagnostic_procedure,computed tomography,,,,,E100	Diagnostic_procedure:T120
+28207542,E101,Diagnostic_procedure,CT,,,,,E101	Diagnostic_procedure:T122
+28207542,E102,Clinical_event,admission,,,,,E102	Clinical_event:T123
+28207542,E103,Date,"November 18, 2015",,,,,E103	Date:T124
+28207542,E104,Sign_symptom,infiltrates,,,,,E104	Sign_symptom:T125
+28207542,E105,Disease_disorder,pleural effusion,,,,,E105	Disease_disorder:T127
+28207542,E106,Disease_disorder,pericardial effusion,,,,,E106	Disease_disorder:T128
+28207542,E107,Sign_symptom,enlargement,,,,,E107	Sign_symptom:T130
+28207542,E108,Diagnostic_procedure,ultrasound,,,,,E108	Diagnostic_procedure:T132
+28207542,E109,Sign_symptom,fluid,,,,,E109	Sign_symptom:T134
+28207542,E110,Diagnostic_procedure,Serologic markers,,,,,E110	Diagnostic_procedure:T138
+28207542,E111,Disease_disorder,viral hepatitis,,,,,E111	Disease_disorder:T139
+28207542,E112,Lab_value,negative,,,,,E112	Lab_value:T142
+28207542,E113,Disease_disorder,HIV,,,,,E113	Disease_disorder:T143
+28207542,E114,Diagnostic_procedure,direct Coomb test,,,,,E114	Diagnostic_procedure:T144
+28207542,E115,Disease_disorder,autoimmune hepatitis,,,,,E115	Disease_disorder:T145
+28207542,E116,Diagnostic_procedure,film and culture,,,,,E116	Diagnostic_procedure:T146
+28207542,E117,Lab_value,negative,,,,,E117	Lab_value:T148
+28207542,E118,Diagnostic_procedure,smear and medulloculture,,,,,E118	Diagnostic_procedure:T149
+28207542,E119,Lab_value,negative,,,,,E119	Lab_value:T151
+28207542,E120,Medication,antituberculosis drugs,,,,,E120	Medication:T152
+28207542,E121,Clinical_event,admission,,,,,E121	Clinical_event:T153
+28207542,E122,Therapeutic_procedure,fasting,,,,,E122	Therapeutic_procedure:T154
+28207542,E124,Therapeutic_procedure,nutrition supportive treatment,,,,,E124	Therapeutic_procedure:T156
+28207542,E123,Medication,plasma,,,,,E123	Medication:T157
+28207542,E125,Medication,platelet,,,,,E125	Medication:T159
+28207542,E126,Medication,packed red blood cells,,,,,E126	Medication:T160
+28207542,E127,Medication,immune globulin,,,,,E127	Medication:T162
+28207542,E128,Medication,human thrombopoietin,,,,,E128	Medication:T163
+28207542,E129,Medication,omeprazole,,,,,E129	Medication:T165
+28207542,E130,Medication,polyene phosphatidylcholine,,,,,E130	Medication:T166
+28207542,E131,Date,Five days after,,,,,E131	Date:T167
+28207542,E132,Therapeutic_procedure,fasting,,,,,E132	Therapeutic_procedure:T168
+28207542,E133,Date,"November 23, 2015",,,,,E133	Date:T169
+28207542,E134,Medication,EMB,,,,,E134	Medication:T170
+28207542,E135,Medication,moxifloxacin,,,,,E135	Medication:T171
+28207542,E136,Medication,amikacin,,,,,E136	Medication:T172
+28207542,E137,Sign_symptom,hemorrhage,,,,,E137	Sign_symptom:T173
+28207542,E138,Date,Eight days after,,,,,E138	Date:T174
+28207542,E139,Clinical_event,admission,,,,,E139	Clinical_event:T175
+28207542,E140,Date,"November 26, 2015",,,,,E140	Date:T176
+28207542,E141,Diagnostic_procedure,platelet,,,,,E141	Diagnostic_procedure:T177
+28207542,E142,Lab_value,risen,,,,,E142	Lab_value:T178
+28207542,E143,Medication,INH,,,,,E143	Medication:T179
+28207542,E144,Date,24 days after,,,,,E144	Date:T182
+28207542,E145,Clinical_event,admission,,,,,E145	Clinical_event:T183
+28207542,E146,Date,"December 11, 2015",,,,,E146	Date:T184
+28207542,E147,Diagnostic_procedure,liver function tests,,,,,E147	Diagnostic_procedure:T185
+28207542,E148,Diagnostic_procedure,platelet,,,,,E148	Diagnostic_procedure:T186
+28207542,E149,Lab_value,normal,,,,,E149	Lab_value:T187
+28207542,E150,Diagnostic_procedure,laboratory features,,,,,E150	Diagnostic_procedure:T188
+28207542,E151,Date,One month later,,,,,E151	Date:T189
+28207542,E152,Date,"December 17, 2015",,,,,E152	Date:T190
+28207542,E153,Diagnostic_procedure,CT,,,,,E153	Diagnostic_procedure:T191
+28207542,E154,Sign_symptom,infiltration,,,,,E154	Sign_symptom:T193
+28207542,E155,Sign_symptom,hydrothorax,,,,,E155	Sign_symptom:T194
+28207542,E156,Disease_disorder,pericardial effusion,,,,,E156	Disease_disorder:T195
+28207542,E157,Date,about 4 weeks after,,,,,E157	Date:T196
+28207542,E158,Clinical_event,admission,,,,,E158	Clinical_event:T197
+28207542,E159,Outcome,recovered,,,,,E159	Outcome:T198
+28207542,E160,Clinical_event,left hospital,,,,,E160	Clinical_event:T199
+28207542,E161,Medication,INH,,,,,E161	Medication:T200
+28207542,E162,Medication,EMB,,,,,E162	Medication:T202
+28207542,E163,Medication,levofloxacin,,,,,E163	Medication:T204
+28207542,E164,Medication,streptomycin,,,,,E164	Medication:T205
+28207542,E165,Disease_disorder,DIC,,,,,E165	Disease_disorder:T209
+28207542,E166,Sign_symptom,hemorrhage,,,,,E166	Sign_symptom:T210
+28207542,E167,Duration,8 months,,,,,E167	Duration:T211
+28207542,E168,Clinical_event,follow-up,,,,,E168	Clinical_event:T212
+28207542,E169,Diagnostic_procedure,CT,,,,,E169	Diagnostic_procedure:T213
+28207542,E170,Clinical_event,discharge,,,,,E170	Clinical_event:T215
+28265107,E1,Sign_symptom,constipation,,,,,E1	Sign_symptom:T7
+28265107,E2,Sign_symptom,FI,,,,,E2	Sign_symptom:T8
+28265107,E4,Therapeutic_procedure,manual disimpaction,,,,,E4	Therapeutic_procedure:T12
+28265107,E5,Sign_symptom,fecal seepage,,,,,E5	Sign_symptom:T14
+28265107,E6,Therapeutic_procedure,continence pads,,,,,E6	Therapeutic_procedure:T16
+28265107,E3,Activity,stool,,,,,E3	Activity:T9
+28265107,E7,Diagnostic_procedure,Bristol Type,,,,,E7	Diagnostic_procedure:T11
+28265107,E8,Medication,psyllium,,,,,E8	Medication:T20
+28265107,E9,Medication,bisacodyl,,,,,E9	Medication:T21
+28265107,E10,Diagnostic_procedure,defecography,,,,,E10	Diagnostic_procedure:T23
+28265107,E11,Sign_symptom,atrophy,,,,,E11	Sign_symptom:T24
+28265107,E12,Sign_symptom,poor squeeze,,,,,E12	Sign_symptom:T26
+28265107,E13,Sign_symptom,atrophy,,,,,E13	Sign_symptom:T27
+28265107,E14,Diagnostic_procedure,Anorectal manometry,,,,,E14	Diagnostic_procedure:T29
+28265107,E15,Diagnostic_procedure,ARM,,,,,E15	Diagnostic_procedure:T30
+28265107,E16,Date,One year later,,,,,E16	Date:T31
+28265107,E17,Sign_symptom,constipation,,,,,E17	Sign_symptom:T32
+28265107,E18,Sign_symptom,FI,,,,,E18	Sign_symptom:T33
+28265107,E19,Therapeutic_procedure,biofeedback therapy,,,,,E19	Therapeutic_procedure:T34
+28265107,E20,Sign_symptom,management,,,,,E20	Sign_symptom:T37
+28265107,E21,Therapeutic_procedure,SNS,,,,,E21	Therapeutic_procedure:T38
+28265107,E22,Therapeutic_procedure,SNS,,,,,E22	Therapeutic_procedure:T40
+28265107,E23,Sign_symptom,FI,,,,,E23	Sign_symptom:T42
+28265107,E24,Diagnostic_procedure,resting pressure,,,,,E24	Diagnostic_procedure:T44
+28265107,E25,Disease_disorder,weak EAS,,,,,E25	Disease_disorder:T46
+28265107,E26,Sign_symptom,augmentation of squeeze pressure,,,,,E26	Sign_symptom:T47
+28265107,E27,Sign_symptom,fixed perineal descent,,,,,E27	Sign_symptom:T48
+28265107,E28,Disease_disorder,DD,,,,,E28	Disease_disorder:T49
+28265107,E29,Activity,bearing down,,,,,E29	Activity:T50
+28265107,E30,Activity,pushing,,,,,E30	Activity:T51
+28265107,E31,Diagnostic_procedure,posterior anorectal angle,,,,,E31	Diagnostic_procedure:T52
+28265107,E32,Diagnostic_procedure,evacuation of contrast,,,,,E32	Diagnostic_procedure:T54
+28265107,E33,Sign_symptom,straining,,,,,E33	Sign_symptom:T56
+28265107,E34,Diagnostic_procedure,ARM,,,,,E34	Diagnostic_procedure:T57
+28265107,E35,Disease_disorder,DD,,,,,E35	Disease_disorder:T58
+28265107,E36,Diagnostic_procedure,Reflex and sensory testing,,,,,E36	Diagnostic_procedure:T60
+28265107,E37,Diagnostic_procedure,rectoanal inhibitory reflex,,,,,E37	Diagnostic_procedure:T61
+28265107,E38,Sign_symptom,hypersensitivity,,,,,E38	Sign_symptom:T63
+28265107,E39,Clinical_event,referred,,,,,E39	Clinical_event:T65
+28353596,E1,Clinical_event,presented,,,,,E1	Clinical_event:T3
+28353596,E2,Sign_symptom,pain,,,,,E2	Sign_symptom:T4
+28353596,E3,Sign_symptom,muscle weakness,,,,,E3	Sign_symptom:T7
+28353596,E4,Diagnostic_procedure,Physical examination,,,,,E4	Diagnostic_procedure:T11
+28353596,E5,Diagnostic_procedure,scintigraphy,,,,,E5	Diagnostic_procedure:T14
+28353596,E6,Sign_symptom,uptake,,,,,E6	Sign_symptom:T17
+28353596,E7,Diagnostic_procedure,radiographs,,,,,E7	Diagnostic_procedure:T24
+28353596,E8,Disease_disorder,osteoporosis,,,,,E8	Disease_disorder:T26
+28353596,E9,Sign_symptom,compression,,,,,E9	Sign_symptom:T28
+28353596,E10,Diagnostic_procedure,magnetic resonance imaging,,,,,E10	Diagnostic_procedure:T30
+28353596,E11,Diagnostic_procedure,computed tomography,,,,,E11	Diagnostic_procedure:T31
+28353596,E12,Diagnostic_procedure,CT,,,,,E12	Diagnostic_procedure:T32
+28353596,E13,Diagnostic_procedure,bone mass,,,,,E13	Diagnostic_procedure:T33
+28353596,E14,Sign_symptom,hypophosphatemia,,,,,E14	Sign_symptom:T41
+28353596,E15,Sign_symptom,hypokalemia,,,,,E15	Sign_symptom:T42
+28353596,E16,Sign_symptom,hypouricemia,,,,,E16	Sign_symptom:T43
+28353596,E17,Diagnostic_procedure,ALP,,,,,E17	Diagnostic_procedure:T44
+28353596,E18,Diagnostic_procedure,C-telopeptides,,,,,E18	Diagnostic_procedure:T45
+28353596,E19,Diagnostic_procedure,chloride,,,,,E19	Diagnostic_procedure:T46
+28353596,E20,Diagnostic_procedure,carbon dioxide combining power,,,,,E20	Diagnostic_procedure:T48
+28353596,E21,Diagnostic_procedure,urinalysis,,,,,E21	Diagnostic_procedure:T50
+28353596,E22,Diagnostic_procedure,pH,,,,,E22	Diagnostic_procedure:T51
+28353596,E23,Diagnostic_procedure,potassium,,,,,E23	Diagnostic_procedure:T53
+28353596,E24,Diagnostic_procedure,specific gravity,,,,,E24	Diagnostic_procedure:T54
+28353596,E25,Diagnostic_procedure,chlorine,,,,,E25	Diagnostic_procedure:T55
+28353596,E26,Diagnostic_procedure,phosphate,,,,,E26	Diagnostic_procedure:T56
+28353596,E27,Sign_symptom,glycosuria,,,,,E27	Sign_symptom:T59
+28353596,E28,Sign_symptom,proteinuria,,,,,E28	Sign_symptom:T60
+28353596,E29,Diagnostic_procedure,HbA1c,,,,,E29	Diagnostic_procedure:T62
+28353596,E30,Diagnostic_procedure,plasma glucose,,,,,E30	Diagnostic_procedure:T64
+28353596,E31,Diagnostic_procedure,laboratory test,,,,,E31	Diagnostic_procedure:T65
+28353596,E32,Diagnostic_procedure,thyroid function,,,,,E32	Diagnostic_procedure:T66
+28353596,E33,Diagnostic_procedure,serum parathyroid hormone,,,,,E33	Diagnostic_procedure:T67
+28353596,E34,Diagnostic_procedure,25-hydroxyvitamin D,,,,,E34	Diagnostic_procedure:T68
+28353596,E35,Diagnostic_procedure,protein electrophoresis,,,,,E35	Diagnostic_procedure:T69
+28353596,E36,Diagnostic_procedure,serum tumor markers,,,,,E36	Diagnostic_procedure:T71
+28353596,E37,Diagnostic_procedure,serum fibroblast growth factor 23,,,,,E37	Diagnostic_procedure:T73
+28353596,E38,Disease_disorder,HO,,,,,E38	Disease_disorder:T74
+28353596,E39,Diagnostic_procedure,computed tomography,,,,,E39	Diagnostic_procedure:T75
+28353596,E40,Diagnostic_procedure,fluorodeoxyglucose positron emission tomography,,,,,E40	Diagnostic_procedure:T76
+28353596,E41,Diagnostic_procedure,18F-FDG PET,,,,,E41	Diagnostic_procedure:T77
+28353596,E42,Diagnostic_procedure,CT,,,,,E42	Diagnostic_procedure:T78
+28353596,E43,Diagnostic_procedure,scintigraphy,,,,,E43	Diagnostic_procedure:T79
+28353596,E44,Sign_symptom,tumor,,,,,E44	Sign_symptom:T82
+28353596,E45,Coreference,these 2 tests,,,,,E45	Coreference:T85
+28353596,E46,Sign_symptom,uptake,,,,,E46	Sign_symptom:T87
+28353596,E47,Diagnostic_procedure,PET,,,,,E47	Diagnostic_procedure:T90
+28353596,E48,Diagnostic_procedure,CT,,,,,E48	Diagnostic_procedure:T91
+28353596,E49,Sign_symptom,lesion,,,,,E49	Sign_symptom:T92
+28353596,E50,Diagnostic_procedure,immunological examination,,,,,E50	Diagnostic_procedure:T94
+28353596,E51,Diagnostic_procedure,serum IgG,,,,,E51	Diagnostic_procedure:T95
+28353596,E52,Diagnostic_procedure,IgM,,,,,E52	Diagnostic_procedure:T96
+28353596,E53,Diagnostic_procedure,IgA,,,,,E53	Diagnostic_procedure:T97
+28353596,E54,Diagnostic_procedure,antinuclear antibody,,,,,E54	Diagnostic_procedure:T98
+28353596,E55,Diagnostic_procedure,anti-SSA antibody,,,,,E55	Diagnostic_procedure:T100
+28353596,E56,Diagnostic_procedure,rheumatic factor,,,,,E56	Diagnostic_procedure:T101
+28353596,E57,Diagnostic_procedure,Schirmer test,,,,,E57	Diagnostic_procedure:T103
+28353596,E58,Diagnostic_procedure,biopsy,,,,,E58	Diagnostic_procedure:T105
+28353596,E59,Disease_disorder,SS,,,,,E59	Disease_disorder:T107
+28353596,E60,Disease_disorder,HO,,,,,E60	Disease_disorder:T108
+28353596,E61,Disease_disorder,SS,,,,,E61	Disease_disorder:T109
+28353596,E62,Therapeutic_procedure,alkalinization,,,,,E62	Therapeutic_procedure:T110
+28353596,E63,Medication,citrate,,,,,E63	Medication:T111
+28353596,E64,Medication,potassium citrate,,,,,E64	Medication:T113
+28353596,E65,Duration,2 weeks,,,,,E65	Duration:T115
+28353596,E66,Medication,steroids,,,,,E66	Medication:T116
+28353596,E67,Medication,prednisone,,,,,E67	Medication:T117
+28353596,E68,Duration,1 month,,,,,E68	Duration:T119
+28353596,E69,Duration,4 months,,,,,E69	Duration:T121
+28353596,E70,Medication,neutral phosphate,,,,,E70	Medication:T122
+28353596,E71,Duration,5 months,,,,,E71	Duration:T124
+28353596,E72,Medication,calcium supplements,,,,,E72	Medication:T125
+28353596,E73,Duration,5 months,,,,,E73	Duration:T127
+28353596,E74,Medication,activated vitamin D,,,,,E74	Medication:T128
+28353596,E75,Duration,5 months,,,,,E75	Duration:T130
+28353596,E76,Sign_symptom,recovered,,,,,E76	Sign_symptom:T131
+28353596,E77,Sign_symptom,pain,,,,,E77	Sign_symptom:T132
+28353596,E78,Diagnostic_procedure,serum phosphorus,,,,,E78	Diagnostic_procedure:T133
+28353604,E1,Sign_symptom,dyspnea,,,,,E1	Sign_symptom:T1
+28353604,E2,Date,July 2010,,,,,E2	Date:T3
+28353604,E3,Sign_symptom,dyspnea,,,,,E3	Sign_symptom:T10
+28353604,E4,Clinical_event,admitted,,,,,E4	Clinical_event:T12
+28353604,E5,Diagnostic_procedure,echocardiography,,,,,E5	Diagnostic_procedure:T14
+28353604,E6,Diagnostic_procedure,computed tomography pulmonary angiography,,,,,E6	Diagnostic_procedure:T15
+28353604,E7,Diagnostic_procedure,CTPA,,,,,E7	Diagnostic_procedure:T16
+28353604,E8,Diagnostic_procedure,Echocardiography,,,,,E8	Diagnostic_procedure:T17
+28353604,E9,Disease_disorder,PAH,,,,,E9	Disease_disorder:T18
+28353604,E10,Diagnostic_procedure,pulmonary arterial pressure,,,,,E10	Diagnostic_procedure:T20
+28353604,E11,Diagnostic_procedure,PAP,,,,,E11	Diagnostic_procedure:T21
+28353604,E12,Sign_symptom,enlarged,,,,,E12	Sign_symptom:T23
+28353604,E13,Diagnostic_procedure,right ventricle diameter,,,,,E13	Diagnostic_procedure:T25
+28353604,E14,Diagnostic_procedure,CTPA,,,,,E14	Diagnostic_procedure:T27
+28353604,E15,Disease_disorder,PAH,,,,,E15	Disease_disorder:T28
+28353604,E16,Disease_disorder,thrombus,,,,,E16	Disease_disorder:T29
+28353604,E17,Coreference,PE,,,,,E17	Coreference:T31
+28353604,E18,Disease_disorder,IPAH,,,,,E18	Disease_disorder:T34
+28353604,E19,Disease_disorder,PE,,,,,E19	Disease_disorder:T35
+28353604,E20,Medication,warfarin,,,,,E20	Medication:T36
+28353604,E21,Diagnostic_procedure,international normalized ratio,,,,,E21	Diagnostic_procedure:T38
+28353604,E22,Diagnostic_procedure,INR,,,,,E22	Diagnostic_procedure:T39
+28353604,E23,Medication,slidenafil,,,,,E23	Medication:T41
+28353604,E24,Sign_symptom,dyspnea,,,,,E24	Sign_symptom:T43
+28353604,E25,Medication,medications,,,,,E25	Medication:T44
+28353604,E26,Duration,1 month,,,,,E26	Duration:T45
+28353604,E27,Diagnostic_procedure,PAP,,,,,E27	Diagnostic_procedure:T46
+28353604,E29,Sign_symptom,other symptoms and signs,,,,,E29	Sign_symptom:T50
+28353604,E30,Medication,medications,,,,,E30	Medication:T52
+28353604,E31,Duration,6 months,,,,,E31	Duration:T53
+28353604,E32,Date,March 2011,,,,,E32	Date:T54
+28353604,E33,Clinical_event,went,,,,,E33	Clinical_event:T55
+28353604,E34,Diagnostic_procedure,catheterization,,,,,E34	Diagnostic_procedure:T58
+28353604,E35,Diagnostic_procedure,PAP,,,,,E35	Diagnostic_procedure:T60
+28353604,E36,Diagnostic_procedure,pulmonary capillary wedge pressure,,,,,E36	Diagnostic_procedure:T62
+28353604,E37,Diagnostic_procedure,PCWP,,,,,E37	Diagnostic_procedure:T63
+28353604,E38,Diagnostic_procedure,cardiac output,,,,,E38	Diagnostic_procedure:T65
+28353604,E39,Diagnostic_procedure,cardiac ejection index,,,,,E39	Diagnostic_procedure:T67
+28353604,E40,Diagnostic_procedure,pulmonary vascular resistance,,,,,E40	Diagnostic_procedure:T69
+28353604,E41,Diagnostic_procedure,CTPA,,,,,E41	Diagnostic_procedure:T70
+28353604,E42,Disease_disorder,thrombus,,,,,E42	Disease_disorder:T71
+28353604,E43,Disease_disorder,IPAH,,,,,E43	Disease_disorder:T73
+28353604,E44,Medication,sildenafil,,,,,E44	Medication:T74
+28353604,E45,Medication,sorafenib,,,,,E45	Medication:T76
+28353604,E46,Therapeutic_procedure,PAH therapy,,,,,E46	Therapeutic_procedure:T78
+28353604,E47,Medication,warfarin,,,,,E47	Medication:T79
+28353604,E48,Therapeutic_procedure,anticoagulation therapy,,,,,E48	Therapeutic_procedure:T80
+28353604,E49,Diagnostic_procedure,INR,,,,,E49	Diagnostic_procedure:T83
+28353604,E50,Sign_symptom,dyspnea,,,,,E50	Sign_symptom:T85
+28353604,E51,Diagnostic_procedure,PAP,,,,,E51	Diagnostic_procedure:T86
+28353604,E28,Date,September 2011,,,,,E28	Date:T89
+28353604,E52,Clinical_event,visited,,,,,E52	Clinical_event:T90
+28353604,E53,Sign_symptom,dyspnea,,,,,E53	Sign_symptom:T93
+28353604,E54,Diagnostic_procedure,Arterial blood gas analysis,,,,,E54	Diagnostic_procedure:T94
+28353604,E55,Diagnostic_procedure,PaO2,,,,,E55	Diagnostic_procedure:T95
+28353604,E56,Diagnostic_procedure,oxygen saturation,,,,,E56	Diagnostic_procedure:T97
+28353604,E57,Diagnostic_procedure,lung function test,,,,,E57	Diagnostic_procedure:T99
+28353604,E58,Disease_disorder,obstructive dysfunction,,,,,E58	Disease_disorder:T100
+28353604,E59,Diagnostic_procedure,FEV1/FVC,,,,,E59	Diagnostic_procedure:T103
+28353604,E60,Diagnostic_procedure,FEV1%,,,,,E60	Diagnostic_procedure:T105
+28353604,E61,Diagnostic_procedure,DLCO,,,,,E61	Diagnostic_procedure:T108
+28353604,E62,Diagnostic_procedure,diffusing capacity of the lungs for carbon monoxide,,,,,E62	Diagnostic_procedure:T109
+28353604,E63,Diagnostic_procedure,walk test,,,,,E63	Diagnostic_procedure:T112
+28353604,E64,Diagnostic_procedure,HRCT,,,,,E64	Diagnostic_procedure:T115
+28353604,E65,Diagnostic_procedure,high-resolution computed tomography,,,,,E65	Diagnostic_procedure:T116
+28353604,E66,Sign_symptom,nodules,,,,,E66	Sign_symptom:T120
+28353604,E67,Sign_symptom,enlargement,,,,,E67	Sign_symptom:T121
+28353604,E68,Sign_symptom,thickening,,,,,E68	Sign_symptom:T118
+28353604,E69,Diagnostic_procedure,catheterization,,,,,E69	Diagnostic_procedure:T126
+28353604,E70,Diagnostic_procedure,PAP,,,,,E70	Diagnostic_procedure:T128
+28353604,E71,Diagnostic_procedure,PCWP,,,,,E71	Diagnostic_procedure:T130
+28353604,E72,Diagnostic_procedure,Acute vasodilator testing,,,,,E72	Diagnostic_procedure:T132
+28353604,E73,Diagnostic_procedure,Coronary angiography,,,,,E73	Diagnostic_procedure:T134
+28353604,E74,Diagnostic_procedure,CTPA,,,,,E74	Diagnostic_procedure:T135
+28353604,E75,Diagnostic_procedure,ventilation/perfusion,,,,,E75	Diagnostic_procedure:T137
+28353604,E76,Diagnostic_procedure,V’/Q’,,,,,E76	Diagnostic_procedure:T138
+28353604,E77,Sign_symptom,matched ventilation and perfusion defects,,,,,E77	Sign_symptom:T141
+28353604,E78,Diagnostic_procedure,Bronchoalveolar lavage,,,,,E78	Diagnostic_procedure:T142
+28353604,E79,Diagnostic_procedure,Golde score,,,,,E79	Diagnostic_procedure:T146
+28353604,E80,Disease_disorder,IPAH,,,,,E80	Disease_disorder:T148
+28353604,E81,Disease_disorder,PVOD,,,,,E81	Disease_disorder:T149
+28353604,E82,Therapeutic_procedure,PAH therapy,,,,,E82	Therapeutic_procedure:T150
+28353604,E83,Therapeutic_procedure,anticoagulation treatment,,,,,E83	Therapeutic_procedure:T151
+28353604,E84,Medication,warfarin,,,,,E84	Medication:T152
+28353604,E85,Date,sometime in 2014,,,,,E85	Date:T154
+28353604,E86,Diagnostic_procedure,monitor D-Dimer,,,,,E86	Diagnostic_procedure:T155
+28353604,E87,Sign_symptom,dyspnea,,,,,E87	Sign_symptom:T156
+28353604,E88,Disease_disorder,pulmonary edema,,,,,E88	Disease_disorder:T157
+28353604,E89,Date,January 2015,,,,,E89	Date:T160
+28353604,E90,Clinical_event,rushed,,,,,E90	Clinical_event:T161
+28353604,E91,Sign_symptom,dyspnea,,,,,E91	Sign_symptom:T163
+28353604,E92,Diagnostic_procedure,CTPA,,,,,E92	Diagnostic_procedure:T166
+28353604,E93,Disease_disorder,thrombus,,,,,E93	Disease_disorder:T167
+28353604,E94,Medication,Rivaroxaban,,,,,E94	Medication:T169
+28353604,E95,Therapeutic_procedure,anticoagulation treatment,,,,,E95	Therapeutic_procedure:T170
+28353604,E96,Sign_symptom,dyspnea,,,,,E96	Sign_symptom:T171
+28353604,E97,Sign_symptom,too ill to walk,,,,,E97	Sign_symptom:T172
+28353604,E98,Duration,half a year,,,,,E98	Duration:T173
+28353604,E99,Activity,bound to his wheelchair,,,,,E99	Activity:T174
+28353604,E100,Disease_disorder,PAH,,,,,E100	Disease_disorder:T175
+28353604,E101,Disease_disorder,PVOD,,,,,E101	Disease_disorder:T176
+28353604,E102,Disease_disorder,PE,,,,,E102	Disease_disorder:T177
+28353604,E103,Therapeutic_procedure,lung transplantation,,,,,E103	Therapeutic_procedure:T179
+28353604,E104,Date,Six months later,,,,,E104	Date:T180
+28353604,E105,Therapeutic_procedure,lung transplantation,,,,,E105	Therapeutic_procedure:T181
+28353604,E106,Therapeutic_procedure,veno-arterial extra-corporeal membrane oxygenation,,,,,E106	Therapeutic_procedure:T185
+28353604,E107,Therapeutic_procedure,VA-ECMO,,,,,E107	Therapeutic_procedure:T186
+28353604,E108,Date,"July 29, 2015",,,,,E108	Date:T187
+28353604,E109,Diagnostic_procedure,Histology,,,,,E109	Diagnostic_procedure:T188
+28353604,E110,Disease_disorder,PVOD,,,,,E110	Disease_disorder:T191
+28353604,E111,Disease_disorder,PE,,,,,E111	Disease_disorder:T192
+28353604,E112,Disease_disorder,IPAH,,,,,E112	Disease_disorder:T193
+28353604,E113,Sign_symptom,well,,,,,E113	Sign_symptom:T198
+28353604,E114,Sign_symptom,dyspnea,,,,,E114	Sign_symptom:T199
+28353604,E115,Duration,more than 1 year,,,,,E115	Duration:T200
+28353604,E116,Diagnostic_procedure,echocardiography,,,,,E116	Diagnostic_procedure:T201
+28353604,E117,Diagnostic_procedure,PAP,,,,,E117	Diagnostic_procedure:T202
+28353604,E118,Sign_symptom,enlarged,,,,,E118	Sign_symptom:T204
+28383413,E1,Date,March 2015,,,,,E1	Date:T1
+28383413,E2,Clinical_event,admitted,,,,,E2	Clinical_event:T4
+28383413,E3,Sign_symptom,visual disturbance,,,,,E3	Sign_symptom:T6
+28383413,E4,Date,4 years ago,,,,,E4	Date:T8
+28383413,E5,Disease_disorder,cataract,,,,,E5	Disease_disorder:T9
+28383413,E6,Sign_symptom,relief,,,,,E6	Sign_symptom:T11
+28383413,E7,Date,half a year ago,,,,,E7	Date:T12
+28383413,E8,Sign_symptom,symptoms,,,,,E8	Sign_symptom:T13
+28383413,E9,Sign_symptom,headache,,,,,E9	Sign_symptom:T14
+28383413,E10,Sign_symptom,pain,,,,,E10	Sign_symptom:T15
+28383413,E11,Sign_symptom,tearing,,,,,E11	Sign_symptom:T17
+28383413,E12,Sign_symptom,secretions,,,,,E12	Sign_symptom:T18
+28383413,E13,Diagnostic_procedure,computed tomography,,,,,E13	Diagnostic_procedure:T19
+28383413,E14,Diagnostic_procedure,CT,,,,,E14	Diagnostic_procedure:T20
+28383413,E15,Sign_symptom,lesion,,,,,E15	Sign_symptom:T23
+28383413,E16,Date,2 years earlier,,,,,E16	Date:T25
+28383413,E17,Therapeutic_procedure,resection,,,,,E17	Therapeutic_procedure:T26
+28383413,E18,Disease_disorder,melanoma,,,,,E18	Disease_disorder:T27
+28383413,E19,Therapeutic_procedure,resection,,,,,E19	Therapeutic_procedure:T32
+28383413,E20,Disease_disorder,melanoma,,,,,E20	Disease_disorder:T33
+28383413,E21,Date,15 months later,,,,,E21	Date:T36
+28383413,E22,Therapeutic_procedure,lymphadenectomy,,,,,E22	Therapeutic_procedure:T39
+28383413,E23,Diagnostic_procedure,physical examination,,,,,E23	Diagnostic_procedure:T41
+28383413,E24,Sign_symptom,hemianopsia,,,,,E24	Sign_symptom:T42
+28383413,E25,Diagnostic_procedure,right finger counting,,,,,E25	Diagnostic_procedure:T45
+28383413,E26,Diagnostic_procedure,left finger counting,,,,,E26	Diagnostic_procedure:T47
+28383413,E27,Sign_symptom,Enlarged,,,,,E27	Sign_symptom:T49
+28383413,E28,Diagnostic_procedure,ophthalmologic examination,,,,,E28	Diagnostic_procedure:T52
+28383413,E29,Diagnostic_procedure,right vision,,,,,E29	Diagnostic_procedure:T53
+28383413,E30,Diagnostic_procedure,left vision,,,,,E30	Diagnostic_procedure:T55
+28383413,E31,Diagnostic_procedure,intraocular pressure,,,,,E31	Diagnostic_procedure:T57
+28383413,E32,Diagnostic_procedure,optometry,,,,,E32	Diagnostic_procedure:T60
+28383413,E33,Disease_disorder,maculopathy,,,,,E33	Disease_disorder:T65
+28383413,E34,Disease_disorder,optic atrophy,,,,,E34	Disease_disorder:T67
+28383413,E35,Diagnostic_procedure,Light reflex,,,,,E35	Diagnostic_procedure:T69
+28383413,E36,Diagnostic_procedure,eye movement,,,,,E36	Diagnostic_procedure:T70
+28383413,E37,Diagnostic_procedure,CT,,,,,E37	Diagnostic_procedure:T73
+28383413,E38,Diagnostic_procedure,CT,,,,,E38	Diagnostic_procedure:T78
+28383413,E39,Diagnostic_procedure,ultrasound,,,,,E39	Diagnostic_procedure:T79
+28383413,E40,Date,"late January, 2017",,,,,E40	Date:T81
+28383413,E41,Sign_symptom,alive,,,,,E41	Sign_symptom:T82
+28383413,E42,Sign_symptom,symptoms,,,,,E42	Sign_symptom:T83
+28383413,E43,Sign_symptom,sensory deficits,,,,,E43	Sign_symptom:T84
+28383413,E44,Sign_symptom,could not move,,,,,E44	Sign_symptom:T86
+28383413,E45,Sign_symptom,hyperalgesia,,,,,E45	Sign_symptom:T87
+28383413,E46,Sign_symptom,impaired intelligence,,,,,E46	Sign_symptom:T90
+28383413,E47,Clinical_event,nursing,,,,,E47	Clinical_event:T91
+28383413,E48,Sign_symptom,lymphadenectasis,,,,,E48	Sign_symptom:T93
+28383413,E49,Sign_symptom,enlarged,,,,,E49	Sign_symptom:T96
+28383413,E50,Sign_symptom,lesions,,,,,E50	Sign_symptom:T98
+28383413,E51,Diagnostic_procedure,Ultrasound,,,,,E51	Diagnostic_procedure:T101
+28383413,E52,Sign_symptom,low echo light groups,,,,,E52	Sign_symptom:T104
+28383413,E53,Sign_symptom,thickening,,,,,E53	Sign_symptom:T108
+28383413,E54,Diagnostic_procedure,CT,,,,,E54	Diagnostic_procedure:T111
+28383413,E55,Sign_symptom,mass,,,,,E55	Sign_symptom:T113
+28383413,E56,Diagnostic_procedure,CT value,,,,,E56	Diagnostic_procedure:T118
+28383413,E57,Sign_symptom,mass,,,,,E57	Sign_symptom:T119
+28383413,E58,Diagnostic_procedure,MRI,,,,,E58	Diagnostic_procedure:T122
+28383413,E59,Diagnostic_procedure,magnetic resonance imaging,,,,,E59	Diagnostic_procedure:T123
+28383413,E60,Sign_symptom,mass,,,,,E60	Sign_symptom:T125
+28383413,E61,Coreference,mass,,,,,E61	Coreference:T129
+28383413,E62,Sign_symptom,isointense,,,,,E62	Sign_symptom:T130
+28383413,E63,Diagnostic_procedure,T1-weighted images,,,,,E63	Diagnostic_procedure:T131
+28383413,E64,Diagnostic_procedure,T1-WI,,,,,E64	Diagnostic_procedure:T132
+28383413,E65,Diagnostic_procedure,T2-weighted images,,,,,E65	Diagnostic_procedure:T133
+28383413,E66,Diagnostic_procedure,T2-WI,,,,,E66	Diagnostic_procedure:T134
+28383413,E67,Sign_symptom,enhancement,,,,,E67	Sign_symptom:T135
+28383413,E68,Coreference,tumor,,,,,E68	Coreference:T139
+28383413,E69,Sign_symptom,hyperintense signals,,,,,E69	Sign_symptom:T140
+28383413,E70,Diagnostic_procedure,T1-WI,,,,,E70	Diagnostic_procedure:T141
+28383413,E71,Diagnostic_procedure,T2-WI,,,,,E71	Diagnostic_procedure:T142
+28383413,E72,Sign_symptom,hypointense signals,,,,,E72	Sign_symptom:T144
+28383413,E73,Coreference,mass,,,,,E73	Coreference:T145
+28383413,E74,Sign_symptom,shorter,,,,,E74	Sign_symptom:T149
+28383413,E75,Diagnostic_procedure,Laboratory findings,,,,,E75	Diagnostic_procedure:T152
+28383413,E76,Diagnostic_procedure,prolactin,,,,,E76	Diagnostic_procedure:T153
+28383413,E77,Diagnostic_procedure,cortisol,,,,,E77	Diagnostic_procedure:T155
+28383413,E78,Diagnostic_procedure,free thyroxine,,,,,E78	Diagnostic_procedure:T159
+28383413,E79,Diagnostic_procedure,FT4,,,,,E79	Diagnostic_procedure:T160
+28383413,E80,Diagnostic_procedure,free triiodothyronine,,,,,E80	Diagnostic_procedure:T162
+28383413,E81,Diagnostic_procedure,FT3,,,,,E81	Diagnostic_procedure:T163
+28383413,E82,Disease_disorder,prolactinoma,,,,,E82	Disease_disorder:T165
+28383413,E83,Therapeutic_procedure,surgery,,,,,E83	Therapeutic_procedure:T167
+28383413,E84,Sign_symptom,tumor,,,,,E84	Sign_symptom:T170
+28383413,E85,Sign_symptom,destroyed,,,,,E85	Sign_symptom:T174
+28383413,E86,Sign_symptom,absorbed,,,,,E86	Sign_symptom:T175
+28383413,E87,Coreference,tumor,,,,,E87	Coreference:T177
+28383413,E88,Coreference,tumor,,,,,E88	Coreference:T179
+28383413,E89,Coreference,tumor,,,,,E89	Coreference:T183
+28383413,E90,Diagnostic_procedure,frozen-section examination,,,,,E90	Diagnostic_procedure:T186
+28383413,E91,Sign_symptom,melanin granules,,,,,E91	Sign_symptom:T188
+28383413,E92,Disease_disorder,malignant melanoma,,,,,E92	Disease_disorder:T189
+28383413,E93,Disease_disorder,meningioma,,,,,E93	Disease_disorder:T190
+28383413,E94,Activity,walk,,,,,E94	Activity:T191
+28383413,E95,Disease_disorder,depressed,,,,,E95	Disease_disorder:T192
+28383413,E96,Clinical_event,follow-up,,,,,E96	Clinical_event:T193
+28383413,E97,Date,late January 2016,,,,,E97	Date:T194
+28383413,E98,Activity,live by herself,,,,,E98	Activity:T195
+28383413,E99,Sign_symptom,metastatic sites,,,,,E99	Sign_symptom:T196
+28383413,E100,Disease_disorder,melanoma,,,,,E100	Disease_disorder:T197
+28383413,E101,Clinical_event,discharged,,,,,E101	Clinical_event:T203
+28383413,E102,Date,2 months after,,,,,E102	Date:T205
+28383413,E103,Disease_disorder,disease,,,,,E103	Disease_disorder:T206
+28383413,E104,Coreference,tumor cells,,,,,E104	Coreference:T208
+28383413,E105,Diagnostic_procedure,cell nuclei,,,,,E105	Diagnostic_procedure:T209
+28383413,E106,Sign_symptom,necrosis,,,,,E106	Sign_symptom:T210
+28383413,E107,Diagnostic_procedure,melanoma-specific markers,,,,,E107	Diagnostic_procedure:T211
+28383413,E108,Diagnostic_procedure,nuclear fission,,,,,E108	Diagnostic_procedure:T215
+28383413,E109,Diagnostic_procedure,nucleoli,,,,,E109	Diagnostic_procedure:T216
+28383413,E110,Diagnostic_procedure,S-100,,,,,E110	Diagnostic_procedure:T221
+28383413,E111,Diagnostic_procedure,HMB45,,,,,E111	Diagnostic_procedure:T222
+28383413,E112,Diagnostic_procedure,Vimentin,,,,,E112	Diagnostic_procedure:T223
+28383413,E113,Diagnostic_procedure,neuroendocrine tumor markers,,,,,E113	Diagnostic_procedure:T224
+28383413,E114,Diagnostic_procedure,CgA,,,,,E114	Diagnostic_procedure:T226
+28383413,E115,Diagnostic_procedure,Syn,,,,,E115	Diagnostic_procedure:T227
+28383413,E116,Diagnostic_procedure,Ki67 index,,,,,E116	Diagnostic_procedure:T228
+28383413,E117,Disease_disorder,MMPA,,,,,E117	Disease_disorder:T232
+28383413,E119,Diagnostic_procedure,visual field,,,,,E119	Diagnostic_procedure:T235
+28383413,E118,Sign_symptom,headache,,,,,E118	Sign_symptom:T233
+28383413,E120,Diagnostic_procedure,prolactin,,,,,E120	Diagnostic_procedure:T236
+28383413,E121,Diagnostic_procedure,cortisol,,,,,E121	Diagnostic_procedure:T237
+28383413,E122,Diagnostic_procedure,FT4,,,,,E122	Diagnostic_procedure:T238
+28383413,E123,Medication,hormone replacement therapy,,,,,E123	Medication:T240
+28383413,E124,Therapeutic_procedure,surgical intervention,,,,,E124	Therapeutic_procedure:T241
+28383413,E125,Sign_symptom,discomfort,,,,,E125	Sign_symptom:T242
+28383413,E126,Coreference,tumor,,,,,E126	Coreference:T243
+28383413,E127,Clinical_event,follow-up,,,,,E127	Clinical_event:T244
+28559815,E1,Clinical_event,presented,,,,,E1	Clinical_event:T5
+28559815,E2,Sign_symptom,rash,,,,,E2	Sign_symptom:T6
+28559815,E3,Clinical_event,delivery of her child,,,,,E3	Clinical_event:T10
+28559815,E4,Sign_symptom,rash,,,,,E4	Sign_symptom:T11
+28559815,E5,Date,Two days after,,,,,E5	Date:T14
+28559815,E6,Clinical_event,discharge,,,,,E6	Clinical_event:T15
+28559815,E7,Sign_symptom,eruption,,,,,E7	Sign_symptom:T18
+28559815,E8,Sign_symptom,itching,,,,,E8	Sign_symptom:T22
+28559815,E9,Sign_symptom,prenatal course,,,,,E9	Sign_symptom:T23
+28559815,E10,Sign_symptom,gained,,,,,E10	Sign_symptom:T25
+28559815,E11,Therapeutic_procedure,caesarean section,,,,,E11	Therapeutic_procedure:T31
+28559815,E12,Sign_symptom,complication,,,,,E12	Sign_symptom:T33
+28559815,E13,Medication,medications,,,,,E13	Medication:T35
+28559815,E14,Sign_symptom,drug allergies,,,,,E14	Sign_symptom:T36
+28559815,E15,Diagnostic_procedure,physical examination,,,,,E15	Diagnostic_procedure:T37
+28559815,E16,Sign_symptom,b,,,,,E16	Sign_symptom:T38
+28559815,E17,Diagnostic_procedure,blood pressure,,,,,E17	Diagnostic_procedure:T39
+28559815,E18,Diagnostic_procedure,Examination of the skin,,,,,E18	Diagnostic_procedure:T41
+28559815,E19,Sign_symptom,papules,,,,,E19	Sign_symptom:T42
+28559815,E20,Sign_symptom,plaques,,,,,E20	Sign_symptom:T44
+28559815,E21,Sign_symptom,lesions,,,,,E21	Sign_symptom:T48
+28559815,E22,Sign_symptom,vesicles,,,,,E22	Sign_symptom:T55
+28559815,E23,Sign_symptom,pustules,,,,,E23	Sign_symptom:T56
+28559815,E24,Disease_disorder,PUPPP,,,,,E24	Disease_disorder:T57
+28559815,E25,Therapeutic_procedure,AWB injection,,,,,E25	Therapeutic_procedure:T58
+28559815,E26,Medication,medications,,,,,E26	Medication:T59
+28559815,E27,Date,after 12 days,,,,,E27	Date:T62
+28559815,E28,Sign_symptom,hyperpigmentation,,,,,E28	Sign_symptom:T63
+28559815,E29,Sign_symptom,infection,,,,,E29	Sign_symptom:T65
+28559815,E30,Sign_symptom,abscess,,,,,E30	Sign_symptom:T66
+28559815,E31,Sign_symptom,hematoma,,,,,E31	Sign_symptom:T67
+28559815,E32,Sign_symptom,symptoms,,,,,E32	Sign_symptom:T69
+28559815,E33,Date,Seven days later,,,,,E33	Date:T71
+28559815,E34,Sign_symptom,symptoms,,,,,E34	Sign_symptom:T72
+28559815,E35,Therapeutic_procedure,AWB injection,,,,,E35	Therapeutic_procedure:T74
+28559815,E36,Therapeutic_procedure,drawn,,,,,E36	Therapeutic_procedure:T77
+28559815,E37,Therapeutic_procedure,injection,,,,,E37	Therapeutic_procedure:T80
+28559815,E38,Sign_symptom,uninvolved,,,,,E38	Sign_symptom:T54

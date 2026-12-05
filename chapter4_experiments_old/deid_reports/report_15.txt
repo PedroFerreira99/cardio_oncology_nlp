@@ -1,0 +1,11 @@
+Patient: Caroline Evans
+Age: 66 years
+Record: MRN 72905418
+Telephone: 503-555-4681
+Email: caroline.evans@example.org
+
+On 10/04/2027, Caroline Evans, a 66-year-old patient, was reviewed by Dr. Adrian Flores at Cascade Oncology Heart Centre in Portland.
+
+The patient has multiple myeloma with suspected cardiac amyloidosis. Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain. Troponin and NT-proBNP were elevated.
+
+A follow-up appointment was arranged for 08/05/2027 at Cascade Oncology Heart Centre.

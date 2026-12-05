@@ -1,0 +1,68 @@
+{
+  "dataset": "E3C English Layer 1 official test split",
+  "documents": 48,
+  "continuous_gold_entities": 561,
+  "discontinuous_gold_excluded": 0,
+  "gliner_checkpoint": "models\\gliner-cardio-oncology-final\\final",
+  "thresholds": {
+    "gliner": 0.4,
+    "d4data": 0.7,
+    "ensemble": 0.4
+  },
+  "results": {
+    "d4data": {
+      "exact": {
+        "tp": 83,
+        "fp": 263,
+        "fn": 478,
+        "precision": 0.2398843930635838,
+        "recall": 0.14795008912655971,
+        "f1": 0.18302094818081588
+      },
+      "overlap": {
+        "tp": 175,
+        "fp": 171,
+        "fn": 386,
+        "precision": 0.5057803468208093,
+        "recall": 0.31194295900178254,
+        "f1": 0.38588754134509373
+      }
+    },
+    "gliner": {
+      "exact": {
+        "tp": 228,
+        "fp": 462,
+        "fn": 333,
+        "precision": 0.33043478260869563,
+        "recall": 0.40641711229946526,
+        "f1": 0.3645083932853717
+      },
+      "overlap": {
+        "tp": 397,
+        "fp": 293,
+        "fn": 164,
+        "precision": 0.5753623188405798,
+        "recall": 0.7076648841354723,
+        "f1": 0.6346922462030377
+      }
+    },
+    "ensemble": {
+      "exact": {
+        "tp": 252,
+        "fp": 562,
+        "fn": 309,
+        "precision": 0.3095823095823096,
+        "recall": 0.44919786096256686,
+        "f1": 0.36654545454545456
+      },
+      "overlap": {
+        "tp": 438,
+        "fp": 376,
+        "fn": 123,
+        "precision": 0.538083538083538,
+        "recall": 0.7807486631016043,
+        "f1": 0.637090909090909
+      }
+    }
+  }
+}

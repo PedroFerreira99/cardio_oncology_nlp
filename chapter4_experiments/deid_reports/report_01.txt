@@ -1,0 +1,11 @@
+Patient: Alice Morgan
+Age: 71 years
+Record: MRN 60421873
+Telephone: 617-555-9041
+Email: alice.morgan@example.org
+
+On 14/01/2026, Alice Morgan, a 71-year-old patient, was reviewed by Dr. Nathan Brooks at Cambridge Cardio-Oncology Centre in Cambridge.
+
+The patient has diffuse large B-cell lymphoma and previously received doxorubicin. Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%. Mild exertional dyspnoea was reported, and carvedilol was initiated.
+
+A follow-up appointment was arranged for 11/02/2026 at Cambridge Cardio-Oncology Centre.

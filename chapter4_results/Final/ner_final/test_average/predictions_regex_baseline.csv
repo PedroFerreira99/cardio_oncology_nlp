@@ -1,0 +1,26 @@
+report_id,start,end,label,text,confidence,source
+18561524,1920,1934,cardiotoxicidade,cardiomyopathy,0.9,regex
+18787726,620,637,exame,electrocardiogram,0.9,regex
+21505579,1726,1739,cardiotoxicidade,heart failure,0.9,regex
+21672201,1139,1153,exame,echocardiogram,0.9,regex
+21672201,96,109,cardiotoxicidade,heart failure,0.9,regex
+22665582,852,855,exame,ECG,0.9,regex
+22665582,1491,1505,exame,echocardiogram,0.9,regex
+22665582,596,609,cardiotoxicidade,heart failure,0.9,regex
+23864579,1182,1195,cardiotoxicidade,heart failure,0.9,regex
+24518095,295,309,tipo_cancro,adenocarcinoma,0.9,regex
+24654246,968,982,exame,Echocardiogram,0.9,regex
+24898994,77,86,tipo_cancro,carcinoma,0.9,regex
+24898994,426,433,tipo_cancro,sarcoma,0.9,regex
+26584481,801,814,cardiotoxicidade,heart failure,0.9,regex
+26584481,1292,1306,cardiotoxicidade,cardiomyopathy,0.9,regex
+26584481,2237,2246,tipo_cancro,carcinoma,0.9,regex
+27793101,2475,2492,exame,Electrocardiogram,0.9,regex
+27980272,2507,2524,exame,electrocardiogram,0.9,regex
+27980272,2934,2947,cardiotoxicidade,heart failure,0.9,regex
+28057913,2541,2551,medicamento,paclitaxel,0.9,regex
+28057913,997,1004,tipo_cancro,sarcoma,0.9,regex
+28202862,1637,1650,cardiotoxicidade,heart failure,0.9,regex
+28353604,1005,1013,medicamento,warfarin,0.9,regex
+28383413,1667,1671,exame,echo,0.9,regex
+28383413,507,515,tipo_cancro,melanoma,0.9,regex

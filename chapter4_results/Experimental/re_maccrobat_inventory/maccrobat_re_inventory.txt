@@ -1,0 +1,34 @@
+MACCROBAT RELATION INVENTORY — FROZEN TEST SPLIT
+
+Test documents: 30
+Documents with R-relations: 30
+Documents with events: 30
+Binary R-relations: 2151
+Event argument rows: 1914
+
+BINARY RELATION TYPES (R-lines)
+MODIFY: 1525
+BEFORE: 268
+SUB_PROCEDURE: 164
+IDENTICAL: 123
+AFTER: 54
+CAUSE: 17
+
+EVENT TRIGGER TYPES (E-lines)
+Diagnostic_procedure: 599
+Sign_symptom: 486
+Disease_disorder: 168
+Therapeutic_procedure: 143
+Medication: 125
+Clinical_event: 102
+Date: 92
+Coreference: 64
+Lab_value: 61
+Duration: 35
+Activity: 21
+Outcome: 9
+Other_event: 7
+Time: 2
+
+EVENT ARGUMENT ROLES
+(none)

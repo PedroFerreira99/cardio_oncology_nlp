@@ -1,0 +1,19 @@
+=== FINAL RE ORACLE — CHALLENGE ===
+
+Cases: 96
+Reviewed directed pairs: 192
+Frozen threshold: 0.20
+
+Positive relations — micro:
+P=0.243
+R=0.406
+F1=0.304
+
+Positive relations — macro:
+P=0.220
+R=0.406
+F1=0.270
+
+Accuracy including NONE=0.427
+Micro-F1 95% CI=[0.225, 0.385]
+Macro-F1 95% CI=[0.187, 0.325]

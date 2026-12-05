@@ -1,0 +1,39 @@
+case_id,report_id,gold_label,pred_label,head_text,tail_text,text
+R01_A,report_01,treats,NONE,doxorubicin,diffuse large B-cell lymphoma,The patient has diffuse large B-cell lymphoma and previously received doxorubicin.
+R01_B,report_01,reveals,reduces,Surveillance echocardiography,a decline in left ventricular ejection fraction from 61% to 49%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_C,report_01,NONE,treats,Mild exertional dyspnoea,carvedilol,"Mild exertional dyspnoea was reported, and carvedilol was initiated."
+R01_C,report_01,NONE,treats,carvedilol,Mild exertional dyspnoea,"Mild exertional dyspnoea was reported, and carvedilol was initiated."
+R02_A,report_02,treats,NONE,trastuzumab,HER2-positive gastric cancer,The patient is receiving trastuzumab for HER2-positive gastric cancer.
+R02_B,report_02,reveals,NONE,echocardiography,an LVEF of 54%,"Cardiac biomarkers remained normal, while echocardiography demonstrated an LVEF of 54%."
+R03_A,report_03,treats,NONE,capecitabine,colorectal cancer,The patient is being treated with capecitabine for colorectal cancer.
+R03_B,report_03,reveals,NONE,ECG,temporary ST-segment depression,"The ECG showed temporary ST-segment depression, and treatment-related coronary vasospasm was considered."
+R04_A,report_04,treats,NONE,VEGF-pathway inhibitor,metastatic renal cell carcinoma,The patient has metastatic renal cell carcinoma and is receiving a VEGF-pathway inhibitor.
+R05_A,report_05,NONE,treats,multiple myeloma,carfilzomib,The patient has multiple myeloma and is receiving carfilzomib.
+R05_B,report_05,reveals,NONE,echocardiography,preserved systolic function,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R05_B,report_05,reveals,NONE,echocardiography,impaired relaxation,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R06_A,report_06,treats,NONE,androgen-deprivation therapy,prostate cancer,The patient has prostate cancer treated with androgen-deprivation therapy.
+R07_A,report_07,treats,NONE,immune checkpoint inhibitor therapy,melanoma,The patient is receiving immune checkpoint inhibitor therapy for melanoma.
+R08_A,report_08,NONE,treats,chronic myeloid leukaemia,ponatinib,The patient has chronic myeloid leukaemia and is receiving ponatinib.
+R08_A,report_08,treats,NONE,ponatinib,chronic myeloid leukaemia,The patient has chronic myeloid leukaemia and is receiving ponatinib.
+R09_A,report_09,treats,NONE,mediastinal radiotherapy,lymphoma,The patient previously received mediastinal radiotherapy for lymphoma.
+R10_A,report_10,NONE,causes,soft-tissue sarcoma,anthracycline,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R10_A,report_10,NONE,causes,anthracycline,soft-tissue sarcoma,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R11_A,report_11,treats,NONE,osimertinib,lung cancer,The patient is receiving osimertinib for lung cancer.
+R11_B,report_11,reveals,NONE,ECG monitoring,QT prolongation,ECG monitoring demonstrated QT prolongation without ventricular arrhythmia.
+R12_A,report_12,treats,NONE,CAR-T-cell therapy,relapsed lymphoma,The patient underwent CAR-T-cell therapy for relapsed lymphoma.
+R12_B,report_12,associated with,NONE,transient hypotension,cytokine release syndrome,"During admission, transient hypotension and sinus tachycardia occurred in association with cytokine release syndrome."
+R12_B,report_12,associated with,NONE,sinus tachycardia,cytokine release syndrome,"During admission, transient hypotension and sinus tachycardia occurred in association with cytokine release syndrome."
+R13_B,report_13,reveals,NONE,Echocardiography,mild diastolic dysfunction,Echocardiography showed mild diastolic dysfunction.
+R15_B,report_15,reveals,causes,Echocardiography,increased ventricular wall thickness,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,reveals,causes,Echocardiography,abnormal longitudinal strain,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R16_A,report_16,treats,NONE,abiraterone,metastatic prostate cancer,The patient has metastatic prostate cancer treated with abiraterone.
+R16_B,report_16,reveals,NONE,Follow-up laboratory tests,hypokalaemia,Follow-up laboratory tests showed hypokalaemia and worsening hypertension.
+R16_B,report_16,reveals,NONE,Follow-up laboratory tests,worsening hypertension,Follow-up laboratory tests showed hypokalaemia and worsening hypertension.
+R17_A,report_17,treats,NONE,fluoropyrimidine-based chemotherapy,gastric cancer,The patient is receiving fluoropyrimidine-based chemotherapy for gastric cancer.
+R18_A,report_18,treats,NONE,trastuzumab,HER2-positive breast cancer,The patient is receiving trastuzumab and pertuzumab for HER2-positive breast cancer.
+R18_A,report_18,treats,NONE,pertuzumab,HER2-positive breast cancer,The patient is receiving trastuzumab and pertuzumab for HER2-positive breast cancer.
+R18_B,report_18,reveals,reduces,surveillance echocardiography,a small reduction in LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,NONE,reduces,a small reduction in LVEF,surveillance echocardiography,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R19_A,report_19,treats,NONE,anthracycline-based chemotherapy,acute myeloid leukaemia,The patient has acute myeloid leukaemia and has received anthracycline-based chemotherapy.
+R19_B,report_19,reveals,NONE,echocardiography,preserved left ventricular systolic function,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R20_A,report_20,treats,NONE,immune checkpoint inhibitor therapy,metastatic melanoma,The patient has metastatic melanoma and is receiving immune checkpoint inhibitor therapy.

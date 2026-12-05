@@ -1,0 +1,7156 @@
+{
+  "predictions": [
+    {
+      "doc_id": "report_001",
+      "head_text": "doxorubicin",
+      "head_type": "medicamento",
+      "head_start": 165,
+      "head_end": 176,
+      "tail_text": "Heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 119,
+      "tail_end": 132,
+      "relation": "CAUSES",
+      "confidence": 0.461,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_001",
+      "head_text": "Metoprolol",
+      "head_type": "medicamento",
+      "head_start": 178,
+      "head_end": 188,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 213,
+      "tail_end": 226,
+      "relation": "TREATS",
+      "confidence": 0.496,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_002",
+      "head_text": "Doxorubicin",
+      "head_type": "medicamento",
+      "head_start": 137,
+      "head_end": 148,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 167,
+      "tail_end": 181,
+      "relation": "CAUSES",
+      "confidence": 0.483,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_002",
+      "head_text": "Enalapril",
+      "head_type": "medicamento",
+      "head_start": 183,
+      "head_end": 192,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 214,
+      "tail_end": 237,
+      "relation": "TREATS",
+      "confidence": 0.589,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_004",
+      "head_text": "arrhythmias",
+      "head_type": "diagnóstico",
+      "head_start": 142,
+      "head_end": 153,
+      "tail_text": "Paclitaxel",
+      "tail_type": "medicamento",
+      "tail_start": 104,
+      "tail_end": 114,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.459,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_004",
+      "head_text": "Amiodarone",
+      "head_type": "medicamento",
+      "head_start": 155,
+      "head_end": 165,
+      "tail_text": "arrhythmia",
+      "tail_type": "diagnóstico",
+      "tail_start": 190,
+      "tail_end": 200,
+      "relation": "TREATS",
+      "confidence": 0.602,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_005",
+      "head_text": "Nitroglycerin",
+      "head_type": "medicamento",
+      "head_start": 147,
+      "head_end": 160,
+      "tail_text": "vasospasm",
+      "tail_type": "achado_clinico",
+      "tail_start": 187,
+      "tail_end": 196,
+      "relation": "TREATS",
+      "confidence": 0.506,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_006",
+      "head_text": "Ipilimumab",
+      "head_type": "medicamento",
+      "head_start": 96,
+      "head_end": 106,
+      "tail_text": "myocarditis",
+      "tail_type": "diagnóstico",
+      "tail_start": 130,
+      "tail_end": 141,
+      "relation": "CAUSES",
+      "confidence": 0.586,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_006",
+      "head_text": "Ipilimumab",
+      "head_type": "medicamento",
+      "head_start": 96,
+      "head_end": 106,
+      "tail_text": "immune",
+      "tail_type": "achado_clinico",
+      "tail_start": 114,
+      "tail_end": 120,
+      "relation": "CAUSES",
+      "confidence": 0.479,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_006",
+      "head_text": "Corticosteroids",
+      "head_type": "medicamento",
+      "head_start": 143,
+      "head_end": 158,
+      "tail_text": "myocarditis",
+      "tail_type": "diagnóstico",
+      "tail_start": 179,
+      "tail_end": 190,
+      "relation": "TREATS",
+      "confidence": 0.471,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_007",
+      "head_text": "hypertension",
+      "head_type": "diagnóstico",
+      "head_start": 144,
+      "head_end": 156,
+      "tail_text": "Carfilzomib",
+      "tail_type": "medicamento",
+      "tail_start": 114,
+      "tail_end": 125,
+      "relation": "INCREASES",
+      "confidence": 0.441,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_007",
+      "head_text": "Amlodipine",
+      "head_type": "medicamento",
+      "head_start": 158,
+      "head_end": 168,
+      "tail_text": "hypertension",
+      "tail_type": "diagnóstico",
+      "tail_start": 193,
+      "tail_end": 205,
+      "relation": "TREATS",
+      "confidence": 0.6,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_008",
+      "head_text": "effusion",
+      "head_type": "achado_clinico",
+      "head_start": 135,
+      "head_end": 143,
+      "tail_text": "Dasatinib",
+      "tail_type": "medicamento",
+      "tail_start": 98,
+      "tail_end": 107,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.471,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_008",
+      "head_text": "fluid retention",
+      "head_type": "achado_clinico",
+      "head_start": 174,
+      "head_end": 189,
+      "tail_text": "Furosemide",
+      "tail_type": "medicamento",
+      "tail_start": 145,
+      "tail_end": 155,
+      "relation": "TREATS",
+      "confidence": 0.541,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_009",
+      "head_text": "Trastuzumab",
+      "head_type": "medicamento",
+      "head_start": 118,
+      "head_end": 129,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 137,
+      "tail_end": 151,
+      "relation": "CAUSES",
+      "confidence": 0.55,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_009",
+      "head_text": "dysfunction",
+      "head_type": "diagnóstico",
+      "head_start": 202,
+      "head_end": 213,
+      "tail_text": "Carvedilol",
+      "tail_type": "medicamento",
+      "tail_start": 153,
+      "tail_end": 163,
+      "relation": "TREATS",
+      "confidence": 0.529,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_009",
+      "head_text": "left ventricular",
+      "head_type": "achado_clinico",
+      "head_start": 185,
+      "head_end": 201,
+      "tail_text": "Carvedilol",
+      "tail_type": "medicamento",
+      "tail_start": 153,
+      "tail_end": 163,
+      "relation": "TREATS",
+      "confidence": 0.478,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_010",
+      "head_text": "Echocardiogram",
+      "head_type": "exame",
+      "head_start": 48,
+      "head_end": 62,
+      "tail_text": "40%",
+      "tail_type": "exame",
+      "tail_start": 100,
+      "tail_end": 103,
+      "relation": "REDUCES",
+      "confidence": 0.43,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_010",
+      "head_text": "Echocardiogram",
+      "head_type": "exame",
+      "head_start": 48,
+      "head_end": 62,
+      "tail_text": "ejection fraction",
+      "tail_type": "exame",
+      "tail_start": 79,
+      "tail_end": 96,
+      "relation": "REDUCES",
+      "confidence": 0.411,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_010",
+      "head_text": "Sunitinib",
+      "head_type": "medicamento",
+      "head_start": 105,
+      "head_end": 114,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 133,
+      "tail_end": 146,
+      "relation": "INCREASES",
+      "confidence": 0.401,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_011",
+      "head_text": "Bleomycin",
+      "head_type": "medicamento",
+      "head_start": 109,
+      "head_end": 118,
+      "tail_text": "pulmonary toxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 126,
+      "tail_end": 144,
+      "relation": "CAUSES",
+      "confidence": 0.42,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_011",
+      "head_text": "Prednisolone",
+      "head_type": "medicamento",
+      "head_start": 146,
+      "head_end": 158,
+      "tail_text": "inflammation",
+      "tail_type": "achado_clinico",
+      "tail_start": 183,
+      "tail_end": 195,
+      "relation": "TREATS",
+      "confidence": 0.537,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_012",
+      "head_text": "cardiac",
+      "head_type": "achado_clinico",
+      "head_start": 119,
+      "head_end": 126,
+      "tail_text": "Docetaxel",
+      "tail_type": "medicamento",
+      "tail_start": 90,
+      "tail_end": 99,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.434,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_012",
+      "head_text": "Bisoprolol",
+      "head_type": "medicamento",
+      "head_start": 153,
+      "head_end": 163,
+      "tail_text": "tachycardia",
+      "tail_type": "diagnóstico",
+      "tail_start": 185,
+      "tail_end": 196,
+      "relation": "TREATS",
+      "confidence": 0.604,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_013",
+      "head_text": "Capecitabine",
+      "head_type": "medicamento",
+      "head_start": 98,
+      "head_end": 110,
+      "tail_text": "angina",
+      "tail_type": "achado_clinico",
+      "tail_start": 118,
+      "tail_end": 124,
+      "relation": "CAUSES",
+      "confidence": 0.618,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_013",
+      "head_text": "Isosorbide dinitrate",
+      "head_type": "medicamento",
+      "head_start": 135,
+      "head_end": 155,
+      "tail_text": "angina",
+      "tail_type": "achado_clinico",
+      "tail_start": 174,
+      "tail_end": 180,
+      "relation": "TREATS",
+      "confidence": 0.442,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_014",
+      "head_text": "edema",
+      "head_type": "achado_clinico",
+      "head_start": 160,
+      "head_end": 165,
+      "tail_text": "Imatinib",
+      "tail_type": "medicamento",
+      "tail_start": 121,
+      "tail_end": 129,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.496,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_014",
+      "head_text": "Spironolactone",
+      "head_type": "medicamento",
+      "head_start": 167,
+      "head_end": 181,
+      "tail_text": "edema",
+      "tail_type": "achado_clinico",
+      "tail_start": 206,
+      "tail_end": 211,
+      "relation": "TREATS",
+      "confidence": 0.549,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_015",
+      "head_text": "Lidocaine",
+      "head_type": "medicamento",
+      "head_start": 149,
+      "head_end": 158,
+      "tail_text": "ectopy",
+      "tail_type": "diagnóstico",
+      "tail_start": 197,
+      "tail_end": 203,
+      "relation": "TREATS",
+      "confidence": 0.46,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_016",
+      "head_text": "Enoxaparin",
+      "head_type": "medicamento",
+      "head_start": 158,
+      "head_end": 168,
+      "tail_text": "pulmonary",
+      "tail_type": "achado_clinico",
+      "tail_start": 190,
+      "tail_end": 199,
+      "relation": "TREATS",
+      "confidence": 0.459,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_017",
+      "head_text": "Lenvatinib",
+      "head_type": "medicamento",
+      "head_start": 100,
+      "head_end": 110,
+      "tail_text": "hypertension",
+      "tail_type": "diagnóstico",
+      "tail_start": 118,
+      "tail_end": 130,
+      "relation": "CAUSES",
+      "confidence": 0.52,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_017",
+      "head_text": "Nifedipine",
+      "head_type": "medicamento",
+      "head_start": 132,
+      "head_end": 142,
+      "tail_text": "hypertension",
+      "tail_type": "diagnóstico",
+      "tail_start": 167,
+      "tail_end": 179,
+      "relation": "TREATS",
+      "confidence": 0.619,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_019",
+      "head_text": "ischemia",
+      "head_type": "achado_clinico",
+      "head_start": 148,
+      "head_end": 156,
+      "tail_text": "Sorafenib",
+      "tail_type": "medicamento",
+      "tail_start": 111,
+      "tail_end": 120,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.488,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_021",
+      "head_text": "Doxorubicin",
+      "head_type": "medicamento",
+      "head_start": 69,
+      "head_end": 80,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 88,
+      "tail_end": 102,
+      "relation": "CAUSES",
+      "confidence": 0.528,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_021",
+      "head_text": "heart failure",
+      "head_type": "diagnóstico",
+      "head_start": 134,
+      "head_end": 147,
+      "tail_text": "Trastuzumab",
+      "tail_type": "medicamento",
+      "tail_start": 104,
+      "tail_end": 115,
+      "relation": "INCREASES",
+      "confidence": 0.443,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_021",
+      "head_text": "Carvedilol",
+      "head_type": "medicamento",
+      "head_start": 199,
+      "head_end": 209,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 234,
+      "tail_end": 247,
+      "relation": "TREATS",
+      "confidence": 0.474,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_022",
+      "head_text": "Oxaliplatin",
+      "head_type": "medicamento",
+      "head_start": 117,
+      "head_end": 128,
+      "tail_text": "neuropathy",
+      "tail_type": "achado_clinico",
+      "tail_start": 147,
+      "tail_end": 157,
+      "relation": "CAUSES",
+      "confidence": 0.6,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_022",
+      "head_text": "pain",
+      "head_type": "achado_clinico",
+      "head_start": 200,
+      "head_end": 204,
+      "tail_text": "Gabapentin",
+      "tail_type": "medicamento",
+      "tail_start": 159,
+      "tail_end": 169,
+      "relation": "TREATS",
+      "confidence": 0.464,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_023",
+      "head_text": "Ramucirumab",
+      "head_type": "medicamento",
+      "head_start": 54,
+      "head_end": 65,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 73,
+      "tail_end": 85,
+      "relation": "CAUSES",
+      "confidence": 0.5,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_023",
+      "head_text": "Losartan",
+      "head_type": "medicamento",
+      "head_start": 146,
+      "head_end": 154,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 179,
+      "tail_end": 191,
+      "relation": "TREATS",
+      "confidence": 0.555,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_023",
+      "head_text": "hemorrhage",
+      "head_type": "achado_clinico",
+      "head_start": 223,
+      "head_end": 233,
+      "tail_text": "Ramucirumab",
+      "tail_type": "medicamento",
+      "tail_start": 193,
+      "tail_end": 204,
+      "relation": "INCREASES",
+      "confidence": 0.434,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_024",
+      "head_text": "Ifosfamide",
+      "head_type": "medicamento",
+      "head_start": 90,
+      "head_end": 100,
+      "tail_text": "cystitis",
+      "tail_type": "achado_clinico",
+      "tail_start": 120,
+      "tail_end": 128,
+      "relation": "CAUSES",
+      "confidence": 0.568,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_024",
+      "head_text": "hemorrhagic",
+      "head_type": "achado_clinico",
+      "head_start": 108,
+      "head_end": 119,
+      "tail_text": "Ifosfamide",
+      "tail_type": "medicamento",
+      "tail_start": 90,
+      "tail_end": 100,
+      "relation": "CAUSES",
+      "confidence": 0.514,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_024",
+      "head_text": "Mesna",
+      "head_type": "medicamento",
+      "head_start": 130,
+      "head_end": 135,
+      "tail_text": "toxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 164,
+      "tail_end": 172,
+      "relation": "REDUCES",
+      "confidence": 0.477,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_024",
+      "head_text": "Mesna",
+      "head_type": "medicamento",
+      "head_start": 130,
+      "head_end": 135,
+      "tail_text": "bladder",
+      "tail_type": "achado_clinico",
+      "tail_start": 156,
+      "tail_end": 163,
+      "relation": "REDUCES",
+      "confidence": 0.476,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_025",
+      "head_text": "Carboplatin",
+      "head_type": "medicamento",
+      "head_start": 97,
+      "head_end": 108,
+      "tail_text": "myelosuppression",
+      "tail_type": "achado_clinico",
+      "tail_start": 116,
+      "tail_end": 132,
+      "relation": "CAUSES",
+      "confidence": 0.578,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_025",
+      "head_text": "neutropenia",
+      "head_type": "achado_clinico",
+      "head_start": 171,
+      "head_end": 182,
+      "tail_text": "Filgrastim",
+      "tail_type": "medicamento",
+      "tail_start": 134,
+      "tail_end": 144,
+      "relation": "TREATS",
+      "confidence": 0.45,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_026",
+      "head_text": "Doxorubicin",
+      "head_type": "medicamento",
+      "head_start": 116,
+      "head_end": 127,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 135,
+      "tail_end": 149,
+      "relation": "CAUSES",
+      "confidence": 0.587,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_026",
+      "head_text": "Lisinopril",
+      "head_type": "medicamento",
+      "head_start": 151,
+      "head_end": 161,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 183,
+      "tail_end": 197,
+      "relation": "TREATS",
+      "confidence": 0.618,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_027",
+      "head_text": "Pembrolizumab",
+      "head_type": "medicamento",
+      "head_start": 97,
+      "head_end": 110,
+      "tail_text": "myocarditis",
+      "tail_type": "diagnóstico",
+      "tail_start": 133,
+      "tail_end": 144,
+      "relation": "CAUSES",
+      "confidence": 0.599,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_027",
+      "head_text": "Pembrolizumab",
+      "head_type": "medicamento",
+      "head_start": 97,
+      "head_end": 110,
+      "tail_text": "immune-related",
+      "tail_type": "achado_clinico",
+      "tail_start": 118,
+      "tail_end": 132,
+      "relation": "CAUSES",
+      "confidence": 0.445,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_028",
+      "head_text": "Cisplatin",
+      "head_type": "medicamento",
+      "head_start": 105,
+      "head_end": 114,
+      "tail_text": "ototoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 122,
+      "tail_end": 133,
+      "relation": "CAUSES",
+      "confidence": 0.543,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_028",
+      "head_text": "Cisplatin",
+      "head_type": "medicamento",
+      "head_start": 135,
+      "head_end": 144,
+      "tail_text": "nephrotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 164,
+      "tail_end": 178,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.439,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_029",
+      "head_text": "Ibrutinib",
+      "head_type": "medicamento",
+      "head_start": 89,
+      "head_end": 98,
+      "tail_text": "atrial fibrillation",
+      "tail_type": "diagnóstico",
+      "tail_start": 117,
+      "tail_end": 136,
+      "relation": "INCREASES",
+      "confidence": 0.436,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_029",
+      "head_text": "atrial fibrillation",
+      "head_type": "diagnóstico",
+      "head_start": 220,
+      "head_end": 239,
+      "tail_text": "Metoprolol",
+      "tail_type": "medicamento",
+      "tail_start": 188,
+      "tail_end": 198,
+      "relation": "TREATS",
+      "confidence": 0.53,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_030",
+      "head_text": "Doxorubicin",
+      "head_type": "medicamento",
+      "head_start": 147,
+      "head_end": 158,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 181,
+      "tail_end": 195,
+      "relation": "CAUSES",
+      "confidence": 0.52,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_030",
+      "head_text": "Doxorubicin",
+      "head_type": "medicamento",
+      "head_start": 147,
+      "head_end": 158,
+      "tail_text": "dose-dependent",
+      "tail_type": "achado_clinico",
+      "tail_start": 166,
+      "tail_end": 180,
+      "relation": "CAUSES",
+      "confidence": 0.416,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_030",
+      "head_text": "Dexrazoxane",
+      "head_type": "medicamento",
+      "head_start": 197,
+      "head_end": 208,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 229,
+      "tail_end": 243,
+      "relation": "REDUCES",
+      "confidence": 0.439,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_031",
+      "head_text": "Temozolomide",
+      "head_type": "medicamento",
+      "head_start": 96,
+      "head_end": 108,
+      "tail_text": "bone",
+      "tail_type": "achado_clinico",
+      "tail_start": 116,
+      "tail_end": 120,
+      "relation": "CAUSES",
+      "confidence": 0.577,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_031",
+      "head_text": "Temozolomide",
+      "head_type": "medicamento",
+      "head_start": 96,
+      "head_end": 108,
+      "tail_text": "suppression",
+      "tail_type": "achado_clinico",
+      "tail_start": 128,
+      "tail_end": 139,
+      "relation": "CAUSES",
+      "confidence": 0.566,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_032",
+      "head_text": "breast cancer",
+      "head_type": "tipo_cancro",
+      "head_start": 161,
+      "head_end": 174,
+      "tail_text": "Tamoxifen",
+      "tail_type": "medicamento",
+      "tail_start": 144,
+      "tail_end": 153,
+      "relation": "TREATS",
+      "confidence": 0.729,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_034",
+      "head_text": "hypertension",
+      "head_type": "achado_clinico",
+      "head_start": 192,
+      "head_end": 204,
+      "tail_text": "Lisinopril",
+      "tail_type": "medicamento",
+      "tail_start": 174,
+      "tail_end": 184,
+      "relation": "TREATS",
+      "confidence": 0.746,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_035",
+      "head_text": "hypertension",
+      "head_type": "achado_clinico",
+      "head_start": 139,
+      "head_end": 151,
+      "tail_text": "Regorafenib",
+      "tail_type": "medicamento",
+      "tail_start": 109,
+      "tail_end": 120,
+      "relation": "INCREASES",
+      "confidence": 0.406,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_037",
+      "head_text": "Cetuximab",
+      "head_type": "medicamento",
+      "head_start": 99,
+      "head_end": 108,
+      "tail_text": "dermatologic toxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 116,
+      "tail_end": 137,
+      "relation": "CAUSES",
+      "confidence": 0.475,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_038",
+      "head_text": "Axitinib",
+      "head_type": "medicamento",
+      "head_start": 100,
+      "head_end": 108,
+      "tail_text": "thyroid",
+      "tail_type": "achado_clinico",
+      "tail_start": 116,
+      "tail_end": 123,
+      "relation": "CAUSES",
+      "confidence": 0.418,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_038",
+      "head_text": "Levothyroxine",
+      "head_type": "medicamento",
+      "head_start": 137,
+      "head_end": 150,
+      "tail_text": "hypothyroidism",
+      "tail_type": "achado_clinico",
+      "tail_start": 172,
+      "tail_end": 186,
+      "relation": "TREATS",
+      "confidence": 0.622,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_039",
+      "head_text": "Clopidogrel",
+      "head_type": "medicamento",
+      "head_start": 171,
+      "head_end": 182,
+      "tail_text": "thrombotic events",
+      "tail_type": "achado_clinico",
+      "tail_start": 208,
+      "tail_end": 225,
+      "relation": "REDUCES",
+      "confidence": 0.451,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_040",
+      "head_text": "Lapatinib",
+      "head_type": "medicamento",
+      "head_start": 130,
+      "head_end": 139,
+      "tail_text": "cardiac dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 147,
+      "tail_end": 166,
+      "relation": "CAUSES",
+      "confidence": 0.403,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_040",
+      "head_text": "ventricular dysfunction",
+      "head_type": "diagnóstico",
+      "head_start": 185,
+      "head_end": 208,
+      "tail_text": "Enalapril",
+      "tail_type": "medicamento",
+      "tail_start": 168,
+      "tail_end": 177,
+      "relation": "TREATS",
+      "confidence": 0.735,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_041",
+      "head_text": "Vincristine",
+      "head_type": "medicamento",
+      "head_start": 99,
+      "head_end": 110,
+      "tail_text": "neurotoxicity",
+      "tail_type": "achado_clinico",
+      "tail_start": 129,
+      "tail_end": 142,
+      "relation": "CAUSES",
+      "confidence": 0.549,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_042",
+      "head_text": "Nivolumab",
+      "head_type": "medicamento",
+      "head_start": 102,
+      "head_end": 111,
+      "tail_text": "immune",
+      "tail_type": "achado_clinico",
+      "tail_start": 119,
+      "tail_end": 125,
+      "relation": "CAUSES",
+      "confidence": 0.526,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_042",
+      "head_text": "Budesonide",
+      "head_type": "medicamento",
+      "head_start": 146,
+      "head_end": 156,
+      "tail_text": "hepatitis",
+      "tail_type": "achado_clinico",
+      "tail_start": 176,
+      "tail_end": 185,
+      "relation": "TREATS",
+      "confidence": 0.56,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_043",
+      "head_text": "Topotecan",
+      "head_type": "medicamento",
+      "head_start": 100,
+      "head_end": 109,
+      "tail_text": "myelosuppression",
+      "tail_type": "achado_clinico",
+      "tail_start": 117,
+      "tail_end": 133,
+      "relation": "CAUSES",
+      "confidence": 0.542,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_043",
+      "head_text": "neutropenia",
+      "head_type": "achado_clinico",
+      "head_start": 175,
+      "head_end": 186,
+      "tail_text": "Pegfilgrastim",
+      "tail_type": "medicamento",
+      "tail_start": 135,
+      "tail_end": 148,
+      "relation": "TREATS",
+      "confidence": 0.473,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_044",
+      "head_text": "anemia",
+      "head_type": "achado_clinico",
+      "head_start": 113,
+      "head_end": 119,
+      "tail_text": "Olaparib",
+      "tail_type": "medicamento",
+      "tail_start": 85,
+      "tail_end": 93,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.524,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_044",
+      "head_text": "Iron",
+      "head_type": "exame",
+      "head_start": 121,
+      "head_end": 125,
+      "tail_text": "Iron supplementation",
+      "tail_type": "medicamento",
+      "tail_start": 121,
+      "tail_end": 141,
+      "relation": "TREATS",
+      "confidence": 0.412,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_045",
+      "head_text": "nephritis",
+      "head_type": "achado_clinico",
+      "head_start": 109,
+      "head_end": 118,
+      "tail_text": "Atezolizumab",
+      "tail_type": "medicamento",
+      "tail_start": 77,
+      "tail_end": 89,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.566,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_046",
+      "head_text": "diarrhea",
+      "head_type": "achado_clinico",
+      "head_start": 128,
+      "head_end": 136,
+      "tail_text": "Irinotecan",
+      "tail_type": "medicamento",
+      "tail_start": 103,
+      "tail_end": 113,
+      "relation": "CAUSES",
+      "confidence": 0.463,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_046",
+      "head_text": "severe",
+      "head_type": "achado_clinico",
+      "head_start": 121,
+      "head_end": 127,
+      "tail_text": "Irinotecan",
+      "tail_type": "medicamento",
+      "tail_start": 103,
+      "tail_end": 113,
+      "relation": "CAUSES",
+      "confidence": 0.413,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_046",
+      "head_text": "diarrhea",
+      "head_type": "achado_clinico",
+      "head_start": 167,
+      "head_end": 175,
+      "tail_text": "Loperamide",
+      "tail_type": "medicamento",
+      "tail_start": 138,
+      "tail_end": 148,
+      "relation": "TREATS",
+      "confidence": 0.454,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_047",
+      "head_text": "Vemurafenib",
+      "head_type": "medicamento",
+      "head_start": 109,
+      "head_end": 120,
+      "tail_text": "cutaneous",
+      "tail_type": "achado_clinico",
+      "tail_start": 128,
+      "tail_end": 137,
+      "relation": "CAUSES",
+      "confidence": 0.637,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_047",
+      "head_text": "cell",
+      "head_type": "diagnóstico",
+      "head_start": 147,
+      "head_end": 151,
+      "tail_text": "Vemurafenib",
+      "tail_type": "medicamento",
+      "tail_start": 109,
+      "tail_end": 120,
+      "relation": "CAUSES",
+      "confidence": 0.595,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_048",
+      "head_text": "visual disturbances",
+      "head_type": "diagnóstico",
+      "head_start": 146,
+      "head_end": 165,
+      "tail_text": "Crizotinib",
+      "tail_type": "medicamento",
+      "tail_start": 116,
+      "tail_end": 126,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.418,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_048",
+      "head_text": "Atropine",
+      "head_type": "medicamento",
+      "head_start": 167,
+      "head_end": 175,
+      "tail_text": "bradycardia",
+      "tail_type": "diagnóstico",
+      "tail_start": 195,
+      "tail_end": 206,
+      "relation": "TREATS",
+      "confidence": 0.548,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_049",
+      "head_text": "Amlodipine",
+      "head_type": "medicamento",
+      "head_start": 138,
+      "head_end": 148,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 173,
+      "tail_end": 185,
+      "relation": "TREATS",
+      "confidence": 0.6,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_051",
+      "head_text": "cabozantinib",
+      "head_type": "medicamento",
+      "head_start": 115,
+      "head_end": 127,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 135,
+      "tail_end": 148,
+      "relation": "CAUSES",
+      "confidence": 0.577,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_051",
+      "head_text": "Lisinopril",
+      "head_type": "medicamento",
+      "head_start": 150,
+      "head_end": 160,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 185,
+      "tail_end": 197,
+      "relation": "TREATS",
+      "confidence": 0.58,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_052",
+      "head_text": "paclitaxel",
+      "head_type": "medicamento",
+      "head_start": 116,
+      "head_end": 126,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 134,
+      "tail_end": 147,
+      "relation": "CAUSES",
+      "confidence": 0.511,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_053",
+      "head_text": "cisplatin",
+      "head_type": "medicamento",
+      "head_start": 94,
+      "head_end": 103,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 111,
+      "tail_end": 125,
+      "relation": "CAUSES",
+      "confidence": 0.583,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_053",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 127,
+      "head_end": 135,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 160,
+      "tail_end": 174,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_054",
+      "head_text": "arrhythmia",
+      "head_type": "diagnóstico",
+      "head_start": 149,
+      "head_end": 159,
+      "tail_text": "vemurafenib",
+      "tail_type": "medicamento",
+      "tail_start": 111,
+      "tail_end": 122,
+      "relation": "INCREASES",
+      "confidence": 0.455,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_054",
+      "head_text": "Bisoprolol",
+      "head_type": "medicamento",
+      "head_start": 161,
+      "head_end": 171,
+      "tail_text": "tachycardia",
+      "tail_type": "achado_clinico",
+      "tail_start": 196,
+      "tail_end": 207,
+      "relation": "TREATS",
+      "confidence": 0.606,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_055",
+      "head_text": "osimertinib",
+      "head_type": "medicamento",
+      "head_start": 128,
+      "head_end": 139,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 147,
+      "tail_end": 170,
+      "relation": "CAUSES",
+      "confidence": 0.588,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_055",
+      "head_text": "Enalapril",
+      "head_type": "medicamento",
+      "head_start": 172,
+      "head_end": 181,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 206,
+      "tail_end": 229,
+      "relation": "TREATS",
+      "confidence": 0.538,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_056",
+      "head_text": "sorafenib",
+      "head_type": "medicamento",
+      "head_start": 115,
+      "head_end": 124,
+      "tail_text": "hypertension",
+      "tail_type": "diagnóstico",
+      "tail_start": 132,
+      "tail_end": 144,
+      "relation": "CAUSES",
+      "confidence": 0.559,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_056",
+      "head_text": "Amlodipine",
+      "head_type": "medicamento",
+      "head_start": 146,
+      "head_end": 156,
+      "tail_text": "hypertension",
+      "tail_type": "diagnóstico",
+      "tail_start": 181,
+      "tail_end": 193,
+      "relation": "TREATS",
+      "confidence": 0.6,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_057",
+      "head_text": "carfilzomib",
+      "head_type": "medicamento",
+      "head_start": 120,
+      "head_end": 131,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 139,
+      "tail_end": 152,
+      "relation": "CAUSES",
+      "confidence": 0.645,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_057",
+      "head_text": "Amlodipine",
+      "head_type": "medicamento",
+      "head_start": 154,
+      "head_end": 164,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 189,
+      "tail_end": 201,
+      "relation": "TREATS",
+      "confidence": 0.6,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_058",
+      "head_text": "cisplatin",
+      "head_type": "medicamento",
+      "head_start": 113,
+      "head_end": 122,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 130,
+      "tail_end": 144,
+      "relation": "CAUSES",
+      "confidence": 0.592,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_059",
+      "head_text": "vemurafenib",
+      "head_type": "medicamento",
+      "head_start": 100,
+      "head_end": 111,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 119,
+      "tail_end": 142,
+      "relation": "CAUSES",
+      "confidence": 0.627,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_059",
+      "head_text": "vemurafenib",
+      "head_type": "medicamento",
+      "head_start": 100,
+      "head_end": 111,
+      "tail_text": "ventricular",
+      "tail_type": "achado_clinico",
+      "tail_start": 119,
+      "tail_end": 130,
+      "relation": "CAUSES",
+      "confidence": 0.623,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_059",
+      "head_text": "Amlodipine",
+      "head_type": "medicamento",
+      "head_start": 144,
+      "head_end": 154,
+      "tail_text": "hypertension",
+      "tail_type": "diagnóstico",
+      "tail_start": 179,
+      "tail_end": 191,
+      "relation": "TREATS",
+      "confidence": 0.6,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_060",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 151,
+      "head_end": 159,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 184,
+      "tail_end": 198,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_061",
+      "head_text": "imatinib",
+      "head_type": "medicamento",
+      "head_start": 117,
+      "head_end": 125,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 133,
+      "tail_end": 146,
+      "relation": "CAUSES",
+      "confidence": 0.529,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_061",
+      "head_text": "Lisinopril",
+      "head_type": "medicamento",
+      "head_start": 148,
+      "head_end": 158,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 183,
+      "tail_end": 195,
+      "relation": "TREATS",
+      "confidence": 0.58,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_062",
+      "head_text": "sunitinib",
+      "head_type": "medicamento",
+      "head_start": 120,
+      "head_end": 129,
+      "tail_text": "myocarditis",
+      "tail_type": "diagnóstico",
+      "tail_start": 137,
+      "tail_end": 148,
+      "relation": "CAUSES",
+      "confidence": 0.673,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_062",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 150,
+      "head_end": 158,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 183,
+      "tail_end": 197,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_063",
+      "head_text": "palbociclib",
+      "head_type": "medicamento",
+      "head_start": 116,
+      "head_end": 127,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 135,
+      "tail_end": 147,
+      "relation": "CAUSES",
+      "confidence": 0.627,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_063",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 149,
+      "head_end": 157,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 182,
+      "tail_end": 196,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_064",
+      "head_text": "carfilzomib",
+      "head_type": "medicamento",
+      "head_start": 117,
+      "head_end": 128,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 136,
+      "tail_end": 159,
+      "relation": "CAUSES",
+      "confidence": 0.622,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_064",
+      "head_text": "carfilzomib",
+      "head_type": "medicamento",
+      "head_start": 117,
+      "head_end": 128,
+      "tail_text": "ventricular",
+      "tail_type": "achado_clinico",
+      "tail_start": 136,
+      "tail_end": 147,
+      "relation": "CAUSES",
+      "confidence": 0.618,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_064",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 161,
+      "head_end": 169,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 194,
+      "tail_end": 208,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_065",
+      "head_text": "imatinib",
+      "head_type": "medicamento",
+      "head_start": 129,
+      "head_end": 137,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 145,
+      "tail_end": 159,
+      "relation": "CAUSES",
+      "confidence": 0.522,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_065",
+      "head_text": "Bisoprolol",
+      "head_type": "medicamento",
+      "head_start": 161,
+      "head_end": 171,
+      "tail_text": "tachycardia",
+      "tail_type": "diagnóstico",
+      "tail_start": 196,
+      "tail_end": 207,
+      "relation": "TREATS",
+      "confidence": 0.606,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_066",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 157,
+      "head_end": 165,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 190,
+      "tail_end": 204,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_067",
+      "head_text": "cabozantinib",
+      "head_type": "medicamento",
+      "head_start": 103,
+      "head_end": 115,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 123,
+      "tail_end": 137,
+      "relation": "CAUSES",
+      "confidence": 0.629,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_067",
+      "head_text": "Lisinopril",
+      "head_type": "medicamento",
+      "head_start": 139,
+      "head_end": 149,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 174,
+      "tail_end": 186,
+      "relation": "TREATS",
+      "confidence": 0.58,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_068",
+      "head_text": "neuropathy",
+      "head_type": "achado_clinico",
+      "head_start": 153,
+      "head_end": 163,
+      "tail_text": "olaparib",
+      "tail_type": "medicamento",
+      "tail_start": 114,
+      "tail_end": 122,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.523,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_068",
+      "head_text": "Lisinopril",
+      "head_type": "medicamento",
+      "head_start": 165,
+      "head_end": 175,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 200,
+      "tail_end": 212,
+      "relation": "TREATS",
+      "confidence": 0.58,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_069",
+      "head_text": "thromboembolism",
+      "head_type": "achado_clinico",
+      "head_start": 160,
+      "head_end": 175,
+      "tail_text": "osimertinib",
+      "tail_type": "medicamento",
+      "tail_start": 130,
+      "tail_end": 141,
+      "relation": "INCREASES",
+      "confidence": 0.447,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_069",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 177,
+      "head_end": 185,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 210,
+      "tail_end": 224,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_070",
+      "head_text": "trastuzumab",
+      "head_type": "medicamento",
+      "head_start": 109,
+      "head_end": 120,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 128,
+      "tail_end": 142,
+      "relation": "CAUSES",
+      "confidence": 0.618,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_070",
+      "head_text": "Enalapril",
+      "head_type": "medicamento",
+      "head_start": 144,
+      "head_end": 153,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 178,
+      "tail_end": 201,
+      "relation": "TREATS",
+      "confidence": 0.538,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_071",
+      "head_text": "abiraterone",
+      "head_type": "medicamento",
+      "head_start": 109,
+      "head_end": 120,
+      "tail_text": "thromboembolism",
+      "tail_type": "achado_clinico",
+      "tail_start": 139,
+      "tail_end": 154,
+      "relation": "INCREASES",
+      "confidence": 0.437,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_072",
+      "head_text": "palbociclib",
+      "head_type": "medicamento",
+      "head_start": 114,
+      "head_end": 125,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 133,
+      "tail_end": 147,
+      "relation": "CAUSES",
+      "confidence": 0.687,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_072",
+      "head_text": "Lisinopril",
+      "head_type": "medicamento",
+      "head_start": 149,
+      "head_end": 159,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 184,
+      "tail_end": 196,
+      "relation": "TREATS",
+      "confidence": 0.58,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_073",
+      "head_text": "abiraterone",
+      "head_type": "medicamento",
+      "head_start": 116,
+      "head_end": 127,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 135,
+      "tail_end": 148,
+      "relation": "CAUSES",
+      "confidence": 0.646,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_073",
+      "head_text": "Lisinopril",
+      "head_type": "medicamento",
+      "head_start": 150,
+      "head_end": 160,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 185,
+      "tail_end": 197,
+      "relation": "TREATS",
+      "confidence": 0.58,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_075",
+      "head_text": "ponatinib",
+      "head_type": "medicamento",
+      "head_start": 125,
+      "head_end": 134,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 142,
+      "tail_end": 154,
+      "relation": "CAUSES",
+      "confidence": 0.554,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_076",
+      "head_text": "neuropathy",
+      "head_type": "achado_clinico",
+      "head_start": 152,
+      "head_end": 162,
+      "tail_text": "cabozantinib",
+      "tail_type": "medicamento",
+      "tail_start": 109,
+      "tail_end": 121,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.543,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_076",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 164,
+      "head_end": 172,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 197,
+      "tail_end": 211,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_077",
+      "head_text": "rucaparib",
+      "head_type": "medicamento",
+      "head_start": 115,
+      "head_end": 124,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 132,
+      "tail_end": 144,
+      "relation": "CAUSES",
+      "confidence": 0.616,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_077",
+      "head_text": "Losartan",
+      "head_type": "medicamento",
+      "head_start": 146,
+      "head_end": 154,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 179,
+      "tail_end": 191,
+      "relation": "TREATS",
+      "confidence": 0.555,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_078",
+      "head_text": "dasatinib",
+      "head_type": "medicamento",
+      "head_start": 104,
+      "head_end": 113,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 121,
+      "tail_end": 135,
+      "relation": "CAUSES",
+      "confidence": 0.532,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_078",
+      "head_text": "Amlodipine",
+      "head_type": "medicamento",
+      "head_start": 137,
+      "head_end": 147,
+      "tail_text": "hypertension",
+      "tail_type": "diagnóstico",
+      "tail_start": 172,
+      "tail_end": 184,
+      "relation": "TREATS",
+      "confidence": 0.6,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_080",
+      "head_text": "neuropathy",
+      "head_type": "diagnóstico",
+      "head_start": 157,
+      "head_end": 167,
+      "tail_text": "trastuzumab",
+      "tail_type": "medicamento",
+      "tail_start": 115,
+      "tail_end": 126,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.471,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_080",
+      "head_text": "peripheral",
+      "head_type": "achado_clinico",
+      "head_start": 146,
+      "head_end": 156,
+      "tail_text": "trastuzumab",
+      "tail_type": "medicamento",
+      "tail_start": 115,
+      "tail_end": 126,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.437,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_080",
+      "head_text": "Enalapril",
+      "head_type": "medicamento",
+      "head_start": 169,
+      "head_end": 178,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 203,
+      "tail_end": 226,
+      "relation": "TREATS",
+      "confidence": 0.538,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_081",
+      "head_text": "neuropathy",
+      "head_type": "diagnóstico",
+      "head_start": 154,
+      "head_end": 164,
+      "tail_text": "sorafenib",
+      "tail_type": "medicamento",
+      "tail_start": 114,
+      "tail_end": 123,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.506,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_081",
+      "head_text": "Bisoprolol",
+      "head_type": "medicamento",
+      "head_start": 166,
+      "head_end": 176,
+      "tail_text": "tachycardia",
+      "tail_type": "achado_clinico",
+      "tail_start": 201,
+      "tail_end": 212,
+      "relation": "TREATS",
+      "confidence": 0.606,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_082",
+      "head_text": "enzalutamide",
+      "head_type": "medicamento",
+      "head_start": 106,
+      "head_end": 118,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 126,
+      "tail_end": 149,
+      "relation": "CAUSES",
+      "confidence": 0.644,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_082",
+      "head_text": "enzalutamide",
+      "head_type": "medicamento",
+      "head_start": 106,
+      "head_end": 118,
+      "tail_text": "ventricular",
+      "tail_type": "achado_clinico",
+      "tail_start": 126,
+      "tail_end": 137,
+      "relation": "CAUSES",
+      "confidence": 0.638,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_082",
+      "head_text": "Amlodipine",
+      "head_type": "medicamento",
+      "head_start": 151,
+      "head_end": 161,
+      "tail_text": "hypertension",
+      "tail_type": "diagnóstico",
+      "tail_start": 186,
+      "tail_end": 198,
+      "relation": "TREATS",
+      "confidence": 0.6,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_084",
+      "head_text": "neuropathy",
+      "head_type": "achado_clinico",
+      "head_start": 161,
+      "head_end": 171,
+      "tail_text": "osimertinib",
+      "tail_type": "medicamento",
+      "tail_start": 119,
+      "tail_end": 130,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.54,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_085",
+      "head_text": "trastuzumab",
+      "head_type": "medicamento",
+      "head_start": 122,
+      "head_end": 133,
+      "tail_text": "cardiotoxicity",
+      "tail_type": "cardiotoxicidade",
+      "tail_start": 141,
+      "tail_end": 155,
+      "relation": "CAUSES",
+      "confidence": 0.618,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_086",
+      "head_text": "neuropathy",
+      "head_type": "achado_clinico",
+      "head_start": 162,
+      "head_end": 172,
+      "tail_text": "trastuzumab",
+      "tail_type": "medicamento",
+      "tail_start": 120,
+      "tail_end": 131,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.471,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_086",
+      "head_text": "peripheral",
+      "head_type": "achado_clinico",
+      "head_start": 151,
+      "head_end": 161,
+      "tail_text": "trastuzumab",
+      "tail_type": "medicamento",
+      "tail_start": 120,
+      "tail_end": 131,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.437,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_086",
+      "head_text": "Lisinopril",
+      "head_type": "medicamento",
+      "head_start": 174,
+      "head_end": 184,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 209,
+      "tail_end": 221,
+      "relation": "TREATS",
+      "confidence": 0.58,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_087",
+      "head_text": "vemurafenib",
+      "head_type": "medicamento",
+      "head_start": 100,
+      "head_end": 111,
+      "tail_text": "hypertension",
+      "tail_type": "achado_clinico",
+      "tail_start": 119,
+      "tail_end": 131,
+      "relation": "CAUSES",
+      "confidence": 0.59,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_089",
+      "head_text": "thromboembolism",
+      "head_type": "diagnóstico",
+      "head_start": 125,
+      "head_end": 140,
+      "tail_text": "nivolumab",
+      "tail_type": "medicamento",
+      "tail_start": 97,
+      "tail_end": 106,
+      "relation": "INCREASES",
+      "confidence": 0.43,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_091",
+      "head_text": "neuropathy",
+      "head_type": "diagnóstico",
+      "head_start": 171,
+      "head_end": 181,
+      "tail_text": "bevacizumab",
+      "tail_type": "medicamento",
+      "tail_start": 129,
+      "tail_end": 140,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.451,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_091",
+      "head_text": "Enalapril",
+      "head_type": "medicamento",
+      "head_start": 183,
+      "head_end": 192,
+      "tail_text": "ventricular dysfunction",
+      "tail_type": "diagnóstico",
+      "tail_start": 217,
+      "tail_end": 240,
+      "relation": "TREATS",
+      "confidence": 0.538,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_092",
+      "head_text": "sorafenib",
+      "head_type": "medicamento",
+      "head_start": 115,
+      "head_end": 124,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 132,
+      "tail_end": 146,
+      "relation": "CAUSES",
+      "confidence": 0.639,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_093",
+      "head_text": "neuropathy",
+      "head_type": "diagnóstico",
+      "head_start": 152,
+      "head_end": 162,
+      "tail_text": "cisplatin",
+      "tail_type": "medicamento",
+      "tail_start": 112,
+      "tail_end": 121,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.431,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_094",
+      "head_text": "ibrutinib",
+      "head_type": "medicamento",
+      "head_start": 138,
+      "head_end": 147,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 155,
+      "tail_end": 169,
+      "relation": "CAUSES",
+      "confidence": 0.644,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_094",
+      "head_text": "Ramipril",
+      "head_type": "medicamento",
+      "head_start": 171,
+      "head_end": 179,
+      "tail_text": "cardiomyopathy",
+      "tail_type": "diagnóstico",
+      "tail_start": 204,
+      "tail_end": 218,
+      "relation": "TREATS",
+      "confidence": 0.576,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_095",
+      "head_text": "Bisoprolol",
+      "head_type": "medicamento",
+      "head_start": 165,
+      "head_end": 175,
+      "tail_text": "tachycardia",
+      "tail_type": "diagnóstico",
+      "tail_start": 200,
+      "tail_end": 211,
+      "relation": "TREATS",
+      "confidence": 0.606,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_098",
+      "head_text": "olaparib",
+      "head_type": "medicamento",
+      "head_start": 113,
+      "head_end": 121,
+      "tail_text": "myocarditis",
+      "tail_type": "achado_clinico",
+      "tail_start": 129,
+      "tail_end": 140,
+      "relation": "CAUSES",
+      "confidence": 0.668,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_099",
+      "head_text": "neuropathy",
+      "head_type": "achado_clinico",
+      "head_start": 150,
+      "head_end": 160,
+      "tail_text": "ponatinib",
+      "tail_type": "medicamento",
+      "tail_start": 110,
+      "tail_end": 119,
+      "relation": "ASSOCIATED_WITH",
+      "confidence": 0.496,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_099",
+      "head_text": "Carvedilol",
+      "head_type": "medicamento",
+      "head_start": 162,
+      "head_end": 172,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 197,
+      "tail_end": 210,
+      "relation": "TREATS",
+      "confidence": 0.474,
+      "source": "glirel"
+    },
+    {
+      "doc_id": "report_100",
+      "head_text": "sunitinib",
+      "head_type": "medicamento",
+      "head_start": 112,
+      "head_end": 121,
+      "tail_text": "heart failure",
+      "tail_type": "diagnóstico",
+      "tail_start": 129,
+      "tail_end": 142,
+      "relation": "CAUSES",
+      "confidence": 0.556,
+      "source": "glirel"
+    }
+  ],
+  "gold": [
+    {
+      "head": {
+        "text": "doxorubicin",
+        "type": "MEDICATION",
+        "start": 40,
+        "end": 51
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 213,
+        "end": 226
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_001"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 53,
+        "end": 67
+      },
+      "tail": {
+        "text": "left ventricular ejection fraction",
+        "type": "FINDING",
+        "start": 76,
+        "end": 110
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_001"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 178,
+        "end": 188
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 213,
+        "end": 226
+      },
+      "relation": "TREATS",
+      "doc_id": "report_001"
+    },
+    {
+      "head": {
+        "text": "doxorubicin",
+        "type": "MEDICATION",
+        "start": 63,
+        "end": 74
+      },
+      "tail": {
+        "text": "cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 167,
+        "end": 181
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_002"
+    },
+    {
+      "head": {
+        "text": "echocardiography",
+        "type": "EXAM",
+        "start": 86,
+        "end": 102
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 110,
+        "end": 135
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_002"
+    },
+    {
+      "head": {
+        "text": "Enalapril",
+        "type": "MEDICATION",
+        "start": 183,
+        "end": 192
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 214,
+        "end": 237
+      },
+      "relation": "TREATS",
+      "doc_id": "report_002"
+    },
+    {
+      "head": {
+        "text": "Cardiac MRI",
+        "type": "EXAM",
+        "start": 79,
+        "end": 90
+      },
+      "tail": {
+        "text": "mild pericardial effusion",
+        "type": "FINDING",
+        "start": 99,
+        "end": 124
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_003"
+    },
+    {
+      "head": {
+        "text": "cyclophosphamide",
+        "type": "MEDICATION",
+        "start": 61,
+        "end": 77
+      },
+      "tail": {
+        "text": "cardiac complications",
+        "type": "DIAGNOSIS",
+        "start": 161,
+        "end": 182
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_003"
+    },
+    {
+      "head": {
+        "text": "Troponin I",
+        "type": "EXAM",
+        "start": 184,
+        "end": 194
+      },
+      "tail": {
+        "text": "elevated",
+        "type": "FINDING",
+        "start": 202,
+        "end": 210
+      },
+      "relation": "INDICATES",
+      "doc_id": "report_003"
+    },
+    {
+      "head": {
+        "text": "Electrocardiogram",
+        "type": "EXAM",
+        "start": 61,
+        "end": 78
+      },
+      "tail": {
+        "text": "QT prolongation",
+        "type": "FINDING",
+        "start": 87,
+        "end": 102
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_004"
+    },
+    {
+      "head": {
+        "text": "paclitaxel",
+        "type": "MEDICATION",
+        "start": 49,
+        "end": 59
+      },
+      "tail": {
+        "text": "cardiac arrhythmias",
+        "type": "DIAGNOSIS",
+        "start": 134,
+        "end": 153
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_004"
+    },
+    {
+      "head": {
+        "text": "Amiodarone",
+        "type": "MEDICATION",
+        "start": 155,
+        "end": 165
+      },
+      "tail": {
+        "text": "arrhythmia",
+        "type": "DIAGNOSIS",
+        "start": 142,
+        "end": 152
+      },
+      "relation": "TREATS",
+      "doc_id": "report_004"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 62,
+        "end": 76
+      },
+      "tail": {
+        "text": "coronary vasospasm",
+        "type": "FINDING",
+        "start": 85,
+        "end": 103
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_005"
+    },
+    {
+      "head": {
+        "text": "5-fluorouracil",
+        "type": "MEDICATION",
+        "start": 105,
+        "end": 119
+      },
+      "tail": {
+        "text": "coronary vasospasm",
+        "type": "DIAGNOSIS",
+        "start": 127,
+        "end": 145
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_005"
+    },
+    {
+      "head": {
+        "text": "Nitroglycerin",
+        "type": "MEDICATION",
+        "start": 147,
+        "end": 160
+      },
+      "tail": {
+        "text": "vasospasm",
+        "type": "DIAGNOSIS",
+        "start": 94,
+        "end": 103
+      },
+      "relation": "TREATS",
+      "doc_id": "report_005"
+    },
+    {
+      "head": {
+        "text": "Troponin",
+        "type": "EXAM",
+        "start": 58,
+        "end": 66
+      },
+      "tail": {
+        "text": "myocarditis",
+        "type": "DIAGNOSIS",
+        "start": 83,
+        "end": 94
+      },
+      "relation": "INDICATES",
+      "doc_id": "report_006"
+    },
+    {
+      "head": {
+        "text": "ipilimumab",
+        "type": "MEDICATION",
+        "start": 46,
+        "end": 56
+      },
+      "tail": {
+        "text": "immune-mediated myocarditis",
+        "type": "DIAGNOSIS",
+        "start": 114,
+        "end": 141
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_006"
+    },
+    {
+      "head": {
+        "text": "Corticosteroids",
+        "type": "MEDICATION",
+        "start": 143,
+        "end": 158
+      },
+      "tail": {
+        "text": "myocarditis",
+        "type": "DIAGNOSIS",
+        "start": 179,
+        "end": 190
+      },
+      "relation": "TREATS",
+      "doc_id": "report_006"
+    },
+    {
+      "head": {
+        "text": "Blood pressure monitoring",
+        "type": "EXAM",
+        "start": 66,
+        "end": 91
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 100,
+        "end": 112
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_007"
+    },
+    {
+      "head": {
+        "text": "carfilzomib",
+        "type": "MEDICATION",
+        "start": 53,
+        "end": 64
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 144,
+        "end": 156
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_007"
+    },
+    {
+      "head": {
+        "text": "Amlodipine",
+        "type": "MEDICATION",
+        "start": 158,
+        "end": 168
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 193,
+        "end": 205
+      },
+      "relation": "TREATS",
+      "doc_id": "report_007"
+    },
+    {
+      "head": {
+        "text": "Chest X-ray",
+        "type": "EXAM",
+        "start": 60,
+        "end": 71
+      },
+      "tail": {
+        "text": "pleural effusion",
+        "type": "FINDING",
+        "start": 80,
+        "end": 96
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_008"
+    },
+    {
+      "head": {
+        "text": "dasatinib",
+        "type": "MEDICATION",
+        "start": 41,
+        "end": 50
+      },
+      "tail": {
+        "text": "pleural effusion",
+        "type": "DIAGNOSIS",
+        "start": 127,
+        "end": 143
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_008"
+    },
+    {
+      "head": {
+        "text": "Furosemide",
+        "type": "MEDICATION",
+        "start": 145,
+        "end": 155
+      },
+      "tail": {
+        "text": "fluid retention",
+        "type": "DIAGNOSIS",
+        "start": 174,
+        "end": 189
+      },
+      "relation": "TREATS",
+      "doc_id": "report_008"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 65,
+        "end": 79
+      },
+      "tail": {
+        "text": "left ventricular dysfunction",
+        "type": "FINDING",
+        "start": 88,
+        "end": 116
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_009"
+    },
+    {
+      "head": {
+        "text": "trastuzumab",
+        "type": "MEDICATION",
+        "start": 52,
+        "end": 63
+      },
+      "tail": {
+        "text": "cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 137,
+        "end": 151
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_009"
+    },
+    {
+      "head": {
+        "text": "Carvedilol",
+        "type": "MEDICATION",
+        "start": 153,
+        "end": 163
+      },
+      "tail": {
+        "text": "left ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 88,
+        "end": 116
+      },
+      "relation": "TREATS",
+      "doc_id": "report_009"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 48,
+        "end": 62
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 71,
+        "end": 96
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_010"
+    },
+    {
+      "head": {
+        "text": "sunitinib",
+        "type": "MEDICATION",
+        "start": 37,
+        "end": 46
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 133,
+        "end": 146
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_010"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 148,
+        "end": 156
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 181,
+        "end": 200
+      },
+      "relation": "TREATS",
+      "doc_id": "report_010"
+    },
+    {
+      "head": {
+        "text": "Pulmonary function test",
+        "type": "EXAM",
+        "start": 54,
+        "end": 77
+      },
+      "tail": {
+        "text": "reduced lung capacity",
+        "type": "FINDING",
+        "start": 86,
+        "end": 107
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_011"
+    },
+    {
+      "head": {
+        "text": "bleomycin",
+        "type": "MEDICATION",
+        "start": 43,
+        "end": 52
+      },
+      "tail": {
+        "text": "pulmonary toxicity",
+        "type": "DIAGNOSIS",
+        "start": 126,
+        "end": 144
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_011"
+    },
+    {
+      "head": {
+        "text": "Prednisolone",
+        "type": "MEDICATION",
+        "start": 146,
+        "end": 158
+      },
+      "tail": {
+        "text": "inflammation",
+        "type": "DIAGNOSIS",
+        "start": 183,
+        "end": 195
+      },
+      "relation": "TREATS",
+      "doc_id": "report_011"
+    },
+    {
+      "head": {
+        "text": "ECG",
+        "type": "EXAM",
+        "start": 59,
+        "end": 62
+      },
+      "tail": {
+        "text": "sinus tachycardia",
+        "type": "FINDING",
+        "start": 71,
+        "end": 88
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_012"
+    },
+    {
+      "head": {
+        "text": "docetaxel",
+        "type": "MEDICATION",
+        "start": 48,
+        "end": 57
+      },
+      "tail": {
+        "text": "cardiac conduction abnormalities",
+        "type": "DIAGNOSIS",
+        "start": 119,
+        "end": 151
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_012"
+    },
+    {
+      "head": {
+        "text": "Bisoprolol",
+        "type": "MEDICATION",
+        "start": 153,
+        "end": 163
+      },
+      "tail": {
+        "text": "tachycardia",
+        "type": "DIAGNOSIS",
+        "start": 77,
+        "end": 88
+      },
+      "relation": "TREATS",
+      "doc_id": "report_012"
+    },
+    {
+      "head": {
+        "text": "Angiography",
+        "type": "EXAM",
+        "start": 55,
+        "end": 66
+      },
+      "tail": {
+        "text": "coronary artery spasm",
+        "type": "FINDING",
+        "start": 75,
+        "end": 96
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_013"
+    },
+    {
+      "head": {
+        "text": "capecitabine",
+        "type": "MEDICATION",
+        "start": 41,
+        "end": 53
+      },
+      "tail": {
+        "text": "angina pectoris",
+        "type": "DIAGNOSIS",
+        "start": 118,
+        "end": 133
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_013"
+    },
+    {
+      "head": {
+        "text": "Isosorbide dinitrate",
+        "type": "MEDICATION",
+        "start": 135,
+        "end": 155
+      },
+      "tail": {
+        "text": "angina",
+        "type": "DIAGNOSIS",
+        "start": 118,
+        "end": 124
+      },
+      "relation": "TREATS",
+      "doc_id": "report_013"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 73,
+        "end": 87
+      },
+      "tail": {
+        "text": "normal cardiac function",
+        "type": "FINDING",
+        "start": 96,
+        "end": 119
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_014"
+    },
+    {
+      "head": {
+        "text": "imatinib",
+        "type": "MEDICATION",
+        "start": 63,
+        "end": 71
+      },
+      "tail": {
+        "text": "peripheral edema",
+        "type": "DIAGNOSIS",
+        "start": 149,
+        "end": 165
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_014"
+    },
+    {
+      "head": {
+        "text": "Spironolactone",
+        "type": "MEDICATION",
+        "start": 167,
+        "end": 181
+      },
+      "tail": {
+        "text": "edema",
+        "type": "DIAGNOSIS",
+        "start": 160,
+        "end": 165
+      },
+      "relation": "TREATS",
+      "doc_id": "report_014"
+    },
+    {
+      "head": {
+        "text": "Holter monitoring",
+        "type": "EXAM",
+        "start": 55,
+        "end": 72
+      },
+      "tail": {
+        "text": "ventricular ectopy",
+        "type": "FINDING",
+        "start": 81,
+        "end": 99
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_015"
+    },
+    {
+      "head": {
+        "text": "etoposide",
+        "type": "MEDICATION",
+        "start": 44,
+        "end": 53
+      },
+      "tail": {
+        "text": "cardiac arrhythmia",
+        "type": "DIAGNOSIS",
+        "start": 129,
+        "end": 147
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_015"
+    },
+    {
+      "head": {
+        "text": "Lidocaine",
+        "type": "MEDICATION",
+        "start": 149,
+        "end": 158
+      },
+      "tail": {
+        "text": "ventricular ectopy",
+        "type": "DIAGNOSIS",
+        "start": 185,
+        "end": 203
+      },
+      "relation": "TREATS",
+      "doc_id": "report_015"
+    },
+    {
+      "head": {
+        "text": "Chest CT",
+        "type": "EXAM",
+        "start": 67,
+        "end": 75
+      },
+      "tail": {
+        "text": "pulmonary embolism",
+        "type": "FINDING",
+        "start": 84,
+        "end": 102
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_016"
+    },
+    {
+      "head": {
+        "text": "gemcitabine",
+        "type": "MEDICATION",
+        "start": 54,
+        "end": 65
+      },
+      "tail": {
+        "text": "thromboembolic events",
+        "type": "DIAGNOSIS",
+        "start": 135,
+        "end": 156
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_016"
+    },
+    {
+      "head": {
+        "text": "Enoxaparin",
+        "type": "MEDICATION",
+        "start": 158,
+        "end": 168
+      },
+      "tail": {
+        "text": "pulmonary embolism",
+        "type": "DIAGNOSIS",
+        "start": 190,
+        "end": 208
+      },
+      "relation": "TREATS",
+      "doc_id": "report_016"
+    },
+    {
+      "head": {
+        "text": "Blood pressure measurement",
+        "type": "EXAM",
+        "start": 43,
+        "end": 69
+      },
+      "tail": {
+        "text": "grade 3 hypertension",
+        "type": "FINDING",
+        "start": 78,
+        "end": 98
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_017"
+    },
+    {
+      "head": {
+        "text": "lenvatinib",
+        "type": "MEDICATION",
+        "start": 31,
+        "end": 41
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 167,
+        "end": 179
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_017"
+    },
+    {
+      "head": {
+        "text": "Nifedipine",
+        "type": "MEDICATION",
+        "start": 132,
+        "end": 142
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 167,
+        "end": 179
+      },
+      "relation": "TREATS",
+      "doc_id": "report_017"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 64,
+        "end": 78
+      },
+      "tail": {
+        "text": "preserved ejection fraction",
+        "type": "FINDING",
+        "start": 87,
+        "end": 114
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_018"
+    },
+    {
+      "head": {
+        "text": "bevacizumab",
+        "type": "MEDICATION",
+        "start": 51,
+        "end": 62
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 146,
+        "end": 161
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_018"
+    },
+    {
+      "head": {
+        "text": "Aspirin",
+        "type": "MEDICATION",
+        "start": 163,
+        "end": 170
+      },
+      "tail": {
+        "text": "thrombotic risk",
+        "type": "DIAGNOSIS",
+        "start": 193,
+        "end": 208
+      },
+      "relation": "REDUCES",
+      "doc_id": "report_018"
+    },
+    {
+      "head": {
+        "text": "ECG monitoring",
+        "type": "EXAM",
+        "start": 62,
+        "end": 76
+      },
+      "tail": {
+        "text": "QT interval prolongation",
+        "type": "FINDING",
+        "start": 85,
+        "end": 109
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_019"
+    },
+    {
+      "head": {
+        "text": "sorafenib",
+        "type": "MEDICATION",
+        "start": 51,
+        "end": 60
+      },
+      "tail": {
+        "text": "cardiac ischemia",
+        "type": "DIAGNOSIS",
+        "start": 140,
+        "end": 156
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_019"
+    },
+    {
+      "head": {
+        "text": "Atenolol",
+        "type": "MEDICATION",
+        "start": 158,
+        "end": 166
+      },
+      "tail": {
+        "text": "cardiac symptoms",
+        "type": "DIAGNOSIS",
+        "start": 185,
+        "end": 201
+      },
+      "relation": "TREATS",
+      "doc_id": "report_019"
+    },
+    {
+      "head": {
+        "text": "Cardiac MRI",
+        "type": "EXAM",
+        "start": 60,
+        "end": 71
+      },
+      "tail": {
+        "text": "myocardial fibrosis",
+        "type": "FINDING",
+        "start": 80,
+        "end": 99
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_020"
+    },
+    {
+      "head": {
+        "text": "pertuzumab",
+        "type": "MEDICATION",
+        "start": 48,
+        "end": 58
+      },
+      "tail": {
+        "text": "left ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 119,
+        "end": 147
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_020"
+    },
+    {
+      "head": {
+        "text": "Sacubitril",
+        "type": "MEDICATION",
+        "start": 149,
+        "end": 159
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 184,
+        "end": 197
+      },
+      "relation": "TREATS",
+      "doc_id": "report_020"
+    },
+    {
+      "head": {
+        "text": "doxorubicin",
+        "type": "MEDICATION",
+        "start": 40,
+        "end": 51
+      },
+      "tail": {
+        "text": "cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 88,
+        "end": 102
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_021"
+    },
+    {
+      "head": {
+        "text": "trastuzumab",
+        "type": "MEDICATION",
+        "start": 56,
+        "end": 67
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 134,
+        "end": 147
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_021"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 149,
+        "end": 163
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 172,
+        "end": 197
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_021"
+    },
+    {
+      "head": {
+        "text": "Carvedilol",
+        "type": "MEDICATION",
+        "start": 199,
+        "end": 209
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 234,
+        "end": 247
+      },
+      "relation": "TREATS",
+      "doc_id": "report_021"
+    },
+    {
+      "head": {
+        "text": "Nerve conduction study",
+        "type": "EXAM",
+        "start": 63,
+        "end": 85
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "FINDING",
+        "start": 94,
+        "end": 115
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_022"
+    },
+    {
+      "head": {
+        "text": "oxaliplatin",
+        "type": "MEDICATION",
+        "start": 50,
+        "end": 61
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 136,
+        "end": 157
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_022"
+    },
+    {
+      "head": {
+        "text": "Gabapentin",
+        "type": "MEDICATION",
+        "start": 159,
+        "end": 169
+      },
+      "tail": {
+        "text": "neuropathic pain",
+        "type": "DIAGNOSIS",
+        "start": 188,
+        "end": 204
+      },
+      "relation": "TREATS",
+      "doc_id": "report_022"
+    },
+    {
+      "head": {
+        "text": "BNP levels",
+        "type": "EXAM",
+        "start": 206,
+        "end": 216
+      },
+      "tail": {
+        "text": "cardiac stress",
+        "type": "FINDING",
+        "start": 226,
+        "end": 240
+      },
+      "relation": "INDICATES",
+      "doc_id": "report_022"
+    },
+    {
+      "head": {
+        "text": "ramucirumab",
+        "type": "MEDICATION",
+        "start": 41,
+        "end": 52
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 73,
+        "end": 85
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_023"
+    },
+    {
+      "head": {
+        "text": "Blood pressure monitoring",
+        "type": "EXAM",
+        "start": 87,
+        "end": 112
+      },
+      "tail": {
+        "text": "elevated blood pressure",
+        "type": "FINDING",
+        "start": 121,
+        "end": 144
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_023"
+    },
+    {
+      "head": {
+        "text": "Losartan",
+        "type": "MEDICATION",
+        "start": 146,
+        "end": 154
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 179,
+        "end": 191
+      },
+      "relation": "TREATS",
+      "doc_id": "report_023"
+    },
+    {
+      "head": {
+        "text": "ramucirumab",
+        "type": "MEDICATION",
+        "start": 41,
+        "end": 52
+      },
+      "tail": {
+        "text": "hemorrhage",
+        "type": "DIAGNOSIS",
+        "start": 223,
+        "end": 233
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_023"
+    },
+    {
+      "head": {
+        "text": "Urinalysis",
+        "type": "EXAM",
+        "start": 60,
+        "end": 70
+      },
+      "tail": {
+        "text": "hematuria",
+        "type": "FINDING",
+        "start": 79,
+        "end": 88
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_024"
+    },
+    {
+      "head": {
+        "text": "ifosfamide",
+        "type": "MEDICATION",
+        "start": 48,
+        "end": 58
+      },
+      "tail": {
+        "text": "hemorrhagic cystitis",
+        "type": "DIAGNOSIS",
+        "start": 108,
+        "end": 128
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_024"
+    },
+    {
+      "head": {
+        "text": "Mesna",
+        "type": "MEDICATION",
+        "start": 130,
+        "end": 135
+      },
+      "tail": {
+        "text": "bladder toxicity",
+        "type": "DIAGNOSIS",
+        "start": 156,
+        "end": 172
+      },
+      "relation": "REDUCES",
+      "doc_id": "report_024"
+    },
+    {
+      "head": {
+        "text": "Complete blood count",
+        "type": "EXAM",
+        "start": 50,
+        "end": 70
+      },
+      "tail": {
+        "text": "thrombocytopenia",
+        "type": "FINDING",
+        "start": 79,
+        "end": 95
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_025"
+    },
+    {
+      "head": {
+        "text": "carboplatin",
+        "type": "MEDICATION",
+        "start": 37,
+        "end": 48
+      },
+      "tail": {
+        "text": "myelosuppression",
+        "type": "DIAGNOSIS",
+        "start": 116,
+        "end": 132
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_025"
+    },
+    {
+      "head": {
+        "text": "Filgrastim",
+        "type": "MEDICATION",
+        "start": 134,
+        "end": 144
+      },
+      "tail": {
+        "text": "neutropenia",
+        "type": "DIAGNOSIS",
+        "start": 171,
+        "end": 182
+      },
+      "relation": "TREATS",
+      "doc_id": "report_025"
+    },
+    {
+      "head": {
+        "text": "Troponin T",
+        "type": "EXAM",
+        "start": 70,
+        "end": 80
+      },
+      "tail": {
+        "text": "myocardial injury",
+        "type": "FINDING",
+        "start": 97,
+        "end": 114
+      },
+      "relation": "INDICATES",
+      "doc_id": "report_026"
+    },
+    {
+      "head": {
+        "text": "doxorubicin",
+        "type": "MEDICATION",
+        "start": 57,
+        "end": 68
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 135,
+        "end": 149
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_026"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 151,
+        "end": 161
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 183,
+        "end": 197
+      },
+      "relation": "TREATS",
+      "doc_id": "report_026"
+    },
+    {
+      "head": {
+        "text": "NT-proBNP",
+        "type": "EXAM",
+        "start": 199,
+        "end": 208
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 219,
+        "end": 232
+      },
+      "relation": "INDICATES",
+      "doc_id": "report_026"
+    },
+    {
+      "head": {
+        "text": "Cardiac MRI",
+        "type": "EXAM",
+        "start": 58,
+        "end": 69
+      },
+      "tail": {
+        "text": "acute myocarditis",
+        "type": "FINDING",
+        "start": 78,
+        "end": 95
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_027"
+    },
+    {
+      "head": {
+        "text": "pembrolizumab",
+        "type": "MEDICATION",
+        "start": 43,
+        "end": 56
+      },
+      "tail": {
+        "text": "immune-related myocarditis",
+        "type": "DIAGNOSIS",
+        "start": 118,
+        "end": 144
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_027"
+    },
+    {
+      "head": {
+        "text": "methylprednisolone",
+        "type": "MEDICATION",
+        "start": 156,
+        "end": 174
+      },
+      "tail": {
+        "text": "myocarditis",
+        "type": "DIAGNOSIS",
+        "start": 194,
+        "end": 205
+      },
+      "relation": "TREATS",
+      "doc_id": "report_027"
+    },
+    {
+      "head": {
+        "text": "Audiometry",
+        "type": "EXAM",
+        "start": 58,
+        "end": 68
+      },
+      "tail": {
+        "text": "sensorineural hearing loss",
+        "type": "FINDING",
+        "start": 77,
+        "end": 103
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_028"
+    },
+    {
+      "head": {
+        "text": "cisplatin",
+        "type": "MEDICATION",
+        "start": 47,
+        "end": 56
+      },
+      "tail": {
+        "text": "ototoxicity",
+        "type": "DIAGNOSIS",
+        "start": 122,
+        "end": 133
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_028"
+    },
+    {
+      "head": {
+        "text": "cisplatin",
+        "type": "MEDICATION",
+        "start": 47,
+        "end": 56
+      },
+      "tail": {
+        "text": "nephrotoxicity",
+        "type": "DIAGNOSIS",
+        "start": 164,
+        "end": 178
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_028"
+    },
+    {
+      "head": {
+        "text": "Mannitol",
+        "type": "MEDICATION",
+        "start": 180,
+        "end": 188
+      },
+      "tail": {
+        "text": "renal toxicity",
+        "type": "DIAGNOSIS",
+        "start": 208,
+        "end": 222
+      },
+      "relation": "REDUCES",
+      "doc_id": "report_028"
+    },
+    {
+      "head": {
+        "text": "ECG",
+        "type": "EXAM",
+        "start": 56,
+        "end": 59
+      },
+      "tail": {
+        "text": "atrial fibrillation",
+        "type": "FINDING",
+        "start": 68,
+        "end": 87
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_029"
+    },
+    {
+      "head": {
+        "text": "ibrutinib",
+        "type": "MEDICATION",
+        "start": 45,
+        "end": 54
+      },
+      "tail": {
+        "text": "atrial fibrillation",
+        "type": "DIAGNOSIS",
+        "start": 117,
+        "end": 136
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_029"
+    },
+    {
+      "head": {
+        "text": "Rivaroxaban",
+        "type": "MEDICATION",
+        "start": 138,
+        "end": 149
+      },
+      "tail": {
+        "text": "stroke risk",
+        "type": "DIAGNOSIS",
+        "start": 175,
+        "end": 186
+      },
+      "relation": "REDUCES",
+      "doc_id": "report_029"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 188,
+        "end": 198
+      },
+      "tail": {
+        "text": "atrial fibrillation",
+        "type": "DIAGNOSIS",
+        "start": 220,
+        "end": 239
+      },
+      "relation": "TREATS",
+      "doc_id": "report_029"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 87,
+        "end": 101
+      },
+      "tail": {
+        "text": "preserved left ventricular function",
+        "type": "FINDING",
+        "start": 110,
+        "end": 145
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_030"
+    },
+    {
+      "head": {
+        "text": "Doxorubicin",
+        "type": "MEDICATION",
+        "start": 147,
+        "end": 158
+      },
+      "tail": {
+        "text": "dose-dependent cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 166,
+        "end": 195
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_030"
+    },
+    {
+      "head": {
+        "text": "Dexrazoxane",
+        "type": "MEDICATION",
+        "start": 197,
+        "end": 208
+      },
+      "tail": {
+        "text": "cardiotoxicity risk",
+        "type": "CARDIOTOXICITY",
+        "start": 229,
+        "end": 248
+      },
+      "relation": "REDUCES",
+      "doc_id": "report_030"
+    },
+    {
+      "head": {
+        "text": "Complete blood count",
+        "type": "EXAM",
+        "start": 53,
+        "end": 73
+      },
+      "tail": {
+        "text": "pancytopenia",
+        "type": "FINDING",
+        "start": 82,
+        "end": 94
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_031"
+    },
+    {
+      "head": {
+        "text": "temozolomide",
+        "type": "MEDICATION",
+        "start": 39,
+        "end": 51
+      },
+      "tail": {
+        "text": "bone marrow suppression",
+        "type": "DIAGNOSIS",
+        "start": 116,
+        "end": 139
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_031"
+    },
+    {
+      "head": {
+        "text": "Ultrasound",
+        "type": "EXAM",
+        "start": 53,
+        "end": 63
+      },
+      "tail": {
+        "text": "endometrial thickening",
+        "type": "FINDING",
+        "start": 72,
+        "end": 94
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_032"
+    },
+    {
+      "head": {
+        "text": "tamoxifen",
+        "type": "MEDICATION",
+        "start": 42,
+        "end": 51
+      },
+      "tail": {
+        "text": "endometrial cancer",
+        "type": "DIAGNOSIS",
+        "start": 124,
+        "end": 142
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_032"
+    },
+    {
+      "head": {
+        "text": "Tamoxifen",
+        "type": "MEDICATION",
+        "start": 96,
+        "end": 105
+      },
+      "tail": {
+        "text": "breast cancer",
+        "type": "DIAGNOSIS",
+        "start": 25,
+        "end": 38
+      },
+      "relation": "TREATS",
+      "doc_id": "report_032"
+    },
+    {
+      "head": {
+        "text": "ECG",
+        "type": "EXAM",
+        "start": 63,
+        "end": 66
+      },
+      "tail": {
+        "text": "QT prolongation",
+        "type": "FINDING",
+        "start": 75,
+        "end": 90
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_033"
+    },
+    {
+      "head": {
+        "text": "arsenic trioxide",
+        "type": "MEDICATION",
+        "start": 45,
+        "end": 61
+      },
+      "tail": {
+        "text": "QT prolongation",
+        "type": "DIAGNOSIS",
+        "start": 116,
+        "end": 131
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_033"
+    },
+    {
+      "head": {
+        "text": "Magnesium supplementation",
+        "type": "MEDICATION",
+        "start": 133,
+        "end": 158
+      },
+      "tail": {
+        "text": "arrhythmia risk",
+        "type": "DIAGNOSIS",
+        "start": 179,
+        "end": 194
+      },
+      "relation": "REDUCES",
+      "doc_id": "report_033"
+    },
+    {
+      "head": {
+        "text": "Blood pressure monitoring",
+        "type": "EXAM",
+        "start": 62,
+        "end": 87
+      },
+      "tail": {
+        "text": "systolic hypertension",
+        "type": "FINDING",
+        "start": 96,
+        "end": 117
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_034"
+    },
+    {
+      "head": {
+        "text": "enzalutamide",
+        "type": "MEDICATION",
+        "start": 48,
+        "end": 60
+      },
+      "tail": {
+        "text": "cardiovascular events",
+        "type": "DIAGNOSIS",
+        "start": 151,
+        "end": 172
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_034"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 174,
+        "end": 184
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 105,
+        "end": 117
+      },
+      "relation": "TREATS",
+      "doc_id": "report_034"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 60,
+        "end": 74
+      },
+      "tail": {
+        "text": "normal systolic function",
+        "type": "FINDING",
+        "start": 83,
+        "end": 107
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_035"
+    },
+    {
+      "head": {
+        "text": "regorafenib",
+        "type": "MEDICATION",
+        "start": 47,
+        "end": 58
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 139,
+        "end": 151
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_035"
+    },
+    {
+      "head": {
+        "text": "Valsartan",
+        "type": "MEDICATION",
+        "start": 153,
+        "end": 162
+      },
+      "tail": {
+        "text": "elevated blood pressure",
+        "type": "DIAGNOSIS",
+        "start": 187,
+        "end": 210
+      },
+      "relation": "TREATS",
+      "doc_id": "report_035"
+    },
+    {
+      "head": {
+        "text": "Echocardiography",
+        "type": "EXAM",
+        "start": 67,
+        "end": 83
+      },
+      "tail": {
+        "text": "diastolic dysfunction",
+        "type": "FINDING",
+        "start": 92,
+        "end": 113
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_036"
+    },
+    {
+      "head": {
+        "text": "bortezomib",
+        "type": "MEDICATION",
+        "start": 55,
+        "end": 65
+      },
+      "tail": {
+        "text": "cardiac failure",
+        "type": "DIAGNOSIS",
+        "start": 145,
+        "end": 160
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_036"
+    },
+    {
+      "head": {
+        "text": "Diuretics",
+        "type": "MEDICATION",
+        "start": 162,
+        "end": 171
+      },
+      "tail": {
+        "text": "fluid overload",
+        "type": "DIAGNOSIS",
+        "start": 197,
+        "end": 211
+      },
+      "relation": "TREATS",
+      "doc_id": "report_036"
+    },
+    {
+      "head": {
+        "text": "Skin examination",
+        "type": "EXAM",
+        "start": 58,
+        "end": 74
+      },
+      "tail": {
+        "text": "acneiform rash",
+        "type": "FINDING",
+        "start": 83,
+        "end": 97
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_037"
+    },
+    {
+      "head": {
+        "text": "cetuximab",
+        "type": "MEDICATION",
+        "start": 47,
+        "end": 56
+      },
+      "tail": {
+        "text": "dermatologic toxicity",
+        "type": "DIAGNOSIS",
+        "start": 116,
+        "end": 137
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_037"
+    },
+    {
+      "head": {
+        "text": "Doxycycline",
+        "type": "MEDICATION",
+        "start": 139,
+        "end": 150
+      },
+      "tail": {
+        "text": "skin reaction",
+        "type": "DIAGNOSIS",
+        "start": 169,
+        "end": 182
+      },
+      "relation": "TREATS",
+      "doc_id": "report_037"
+    },
+    {
+      "head": {
+        "text": "Thyroid function test",
+        "type": "EXAM",
+        "start": 54,
+        "end": 75
+      },
+      "tail": {
+        "text": "hypothyroidism",
+        "type": "FINDING",
+        "start": 84,
+        "end": 98
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_038"
+    },
+    {
+      "head": {
+        "text": "axitinib",
+        "type": "MEDICATION",
+        "start": 44,
+        "end": 52
+      },
+      "tail": {
+        "text": "thyroid dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 116,
+        "end": 135
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_038"
+    },
+    {
+      "head": {
+        "text": "Levothyroxine",
+        "type": "MEDICATION",
+        "start": 137,
+        "end": 150
+      },
+      "tail": {
+        "text": "hypothyroidism",
+        "type": "DIAGNOSIS",
+        "start": 172,
+        "end": 186
+      },
+      "relation": "TREATS",
+      "doc_id": "report_038"
+    },
+    {
+      "head": {
+        "text": "Ankle-brachial index",
+        "type": "EXAM",
+        "start": 62,
+        "end": 82
+      },
+      "tail": {
+        "text": "peripheral arterial occlusion",
+        "type": "FINDING",
+        "start": 91,
+        "end": 120
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_039"
+    },
+    {
+      "head": {
+        "text": "ponatinib",
+        "type": "MEDICATION",
+        "start": 51,
+        "end": 60
+      },
+      "tail": {
+        "text": "arterial thrombosis",
+        "type": "DIAGNOSIS",
+        "start": 150,
+        "end": 169
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_039"
+    },
+    {
+      "head": {
+        "text": "Clopidogrel",
+        "type": "MEDICATION",
+        "start": 171,
+        "end": 182
+      },
+      "tail": {
+        "text": "thrombotic events",
+        "type": "DIAGNOSIS",
+        "start": 208,
+        "end": 225
+      },
+      "relation": "REDUCES",
+      "doc_id": "report_039"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 73,
+        "end": 87
+      },
+      "tail": {
+        "text": "mildly reduced ejection fraction",
+        "type": "FINDING",
+        "start": 96,
+        "end": 128
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_040"
+    },
+    {
+      "head": {
+        "text": "lapatinib",
+        "type": "MEDICATION",
+        "start": 62,
+        "end": 71
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 147,
+        "end": 166
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_040"
+    },
+    {
+      "head": {
+        "text": "Enalapril",
+        "type": "MEDICATION",
+        "start": 168,
+        "end": 177
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 185,
+        "end": 208
+      },
+      "relation": "TREATS",
+      "doc_id": "report_040"
+    },
+    {
+      "head": {
+        "text": "Neurological exam",
+        "type": "EXAM",
+        "start": 53,
+        "end": 70
+      },
+      "tail": {
+        "text": "sensory neuropathy",
+        "type": "FINDING",
+        "start": 79,
+        "end": 97
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_041"
+    },
+    {
+      "head": {
+        "text": "vincristine",
+        "type": "MEDICATION",
+        "start": 40,
+        "end": 51
+      },
+      "tail": {
+        "text": "peripheral neurotoxicity",
+        "type": "DIAGNOSIS",
+        "start": 118,
+        "end": 142
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_041"
+    },
+    {
+      "head": {
+        "text": "Duloxetine",
+        "type": "MEDICATION",
+        "start": 144,
+        "end": 154
+      },
+      "tail": {
+        "text": "neuropathic symptoms",
+        "type": "DIAGNOSIS",
+        "start": 173,
+        "end": 193
+      },
+      "relation": "TREATS",
+      "doc_id": "report_041"
+    },
+    {
+      "head": {
+        "text": "Liver function test",
+        "type": "EXAM",
+        "start": 50,
+        "end": 69
+      },
+      "tail": {
+        "text": "elevated transaminases",
+        "type": "FINDING",
+        "start": 78,
+        "end": 100
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_042"
+    },
+    {
+      "head": {
+        "text": "nivolumab",
+        "type": "MEDICATION",
+        "start": 39,
+        "end": 48
+      },
+      "tail": {
+        "text": "immune-mediated hepatitis",
+        "type": "DIAGNOSIS",
+        "start": 119,
+        "end": 144
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_042"
+    },
+    {
+      "head": {
+        "text": "Budesonide",
+        "type": "MEDICATION",
+        "start": 146,
+        "end": 156
+      },
+      "tail": {
+        "text": "hepatitis",
+        "type": "DIAGNOSIS",
+        "start": 135,
+        "end": 144
+      },
+      "relation": "TREATS",
+      "doc_id": "report_042"
+    },
+    {
+      "head": {
+        "text": "Blood count",
+        "type": "EXAM",
+        "start": 60,
+        "end": 71
+      },
+      "tail": {
+        "text": "severe neutropenia",
+        "type": "FINDING",
+        "start": 80,
+        "end": 98
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_043"
+    },
+    {
+      "head": {
+        "text": "topotecan",
+        "type": "MEDICATION",
+        "start": 49,
+        "end": 58
+      },
+      "tail": {
+        "text": "myelosuppression",
+        "type": "DIAGNOSIS",
+        "start": 117,
+        "end": 133
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_043"
+    },
+    {
+      "head": {
+        "text": "Pegfilgrastim",
+        "type": "MEDICATION",
+        "start": 135,
+        "end": 148
+      },
+      "tail": {
+        "text": "neutropenia",
+        "type": "DIAGNOSIS",
+        "start": 87,
+        "end": 98
+      },
+      "relation": "TREATS",
+      "doc_id": "report_043"
+    },
+    {
+      "head": {
+        "text": "olaparib",
+        "type": "MEDICATION",
+        "start": 49,
+        "end": 57
+      },
+      "tail": {
+        "text": "anemia",
+        "type": "DIAGNOSIS",
+        "start": 113,
+        "end": 119
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_044"
+    },
+    {
+      "head": {
+        "text": "Iron supplementation",
+        "type": "MEDICATION",
+        "start": 121,
+        "end": 141
+      },
+      "tail": {
+        "text": "anemia",
+        "type": "DIAGNOSIS",
+        "start": 113,
+        "end": 119
+      },
+      "relation": "TREATS",
+      "doc_id": "report_044"
+    },
+    {
+      "head": {
+        "text": "Urinalysis",
+        "type": "EXAM",
+        "start": 45,
+        "end": 55
+      },
+      "tail": {
+        "text": "proteinuria",
+        "type": "FINDING",
+        "start": 64,
+        "end": 75
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_045"
+    },
+    {
+      "head": {
+        "text": "atezolizumab",
+        "type": "MEDICATION",
+        "start": 31,
+        "end": 43
+      },
+      "tail": {
+        "text": "nephritis",
+        "type": "DIAGNOSIS",
+        "start": 109,
+        "end": 118
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_045"
+    },
+    {
+      "head": {
+        "text": "Prednisone",
+        "type": "MEDICATION",
+        "start": 120,
+        "end": 130
+      },
+      "tail": {
+        "text": "nephritis",
+        "type": "DIAGNOSIS",
+        "start": 155,
+        "end": 164
+      },
+      "relation": "TREATS",
+      "doc_id": "report_045"
+    },
+    {
+      "head": {
+        "text": "Stool test",
+        "type": "EXAM",
+        "start": 74,
+        "end": 84
+      },
+      "tail": {
+        "text": "diarrhea",
+        "type": "FINDING",
+        "start": 93,
+        "end": 101
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_046"
+    },
+    {
+      "head": {
+        "text": "irinotecan",
+        "type": "MEDICATION",
+        "start": 62,
+        "end": 72
+      },
+      "tail": {
+        "text": "severe diarrhea",
+        "type": "DIAGNOSIS",
+        "start": 121,
+        "end": 136
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_046"
+    },
+    {
+      "head": {
+        "text": "Loperamide",
+        "type": "MEDICATION",
+        "start": 138,
+        "end": 148
+      },
+      "tail": {
+        "text": "diarrhea",
+        "type": "DIAGNOSIS",
+        "start": 167,
+        "end": 175
+      },
+      "relation": "TREATS",
+      "doc_id": "report_046"
+    },
+    {
+      "head": {
+        "text": "Dermatological assessment",
+        "type": "EXAM",
+        "start": 57,
+        "end": 82
+      },
+      "tail": {
+        "text": "photosensitivity",
+        "type": "FINDING",
+        "start": 91,
+        "end": 107
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_047"
+    },
+    {
+      "head": {
+        "text": "vemurafenib",
+        "type": "MEDICATION",
+        "start": 44,
+        "end": 55
+      },
+      "tail": {
+        "text": "cutaneous squamous cell carcinoma",
+        "type": "DIAGNOSIS",
+        "start": 128,
+        "end": 161
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_047"
+    },
+    {
+      "head": {
+        "text": "Sunscreen",
+        "type": "MEDICATION",
+        "start": 163,
+        "end": 172
+      },
+      "tail": {
+        "text": "skin damage",
+        "type": "DIAGNOSIS",
+        "start": 199,
+        "end": 210
+      },
+      "relation": "REDUCES",
+      "doc_id": "report_047"
+    },
+    {
+      "head": {
+        "text": "ECG",
+        "type": "EXAM",
+        "start": 56,
+        "end": 59
+      },
+      "tail": {
+        "text": "bradycardia",
+        "type": "FINDING",
+        "start": 68,
+        "end": 79
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_048"
+    },
+    {
+      "head": {
+        "text": "crizotinib",
+        "type": "MEDICATION",
+        "start": 44,
+        "end": 54
+      },
+      "tail": {
+        "text": "QT prolongation",
+        "type": "DIAGNOSIS",
+        "start": 99,
+        "end": 114
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_048"
+    },
+    {
+      "head": {
+        "text": "crizotinib",
+        "type": "MEDICATION",
+        "start": 44,
+        "end": 54
+      },
+      "tail": {
+        "text": "visual disturbances",
+        "type": "DIAGNOSIS",
+        "start": 146,
+        "end": 165
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_048"
+    },
+    {
+      "head": {
+        "text": "Atropine",
+        "type": "MEDICATION",
+        "start": 167,
+        "end": 175
+      },
+      "tail": {
+        "text": "bradycardia",
+        "type": "DIAGNOSIS",
+        "start": 195,
+        "end": 206
+      },
+      "relation": "TREATS",
+      "doc_id": "report_048"
+    },
+    {
+      "head": {
+        "text": "Blood pressure check",
+        "type": "EXAM",
+        "start": 53,
+        "end": 73
+      },
+      "tail": {
+        "text": "severe hypertension",
+        "type": "FINDING",
+        "start": 82,
+        "end": 101
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_049"
+    },
+    {
+      "head": {
+        "text": "vandetanib",
+        "type": "MEDICATION",
+        "start": 41,
+        "end": 51
+      },
+      "tail": {
+        "text": "QT prolongation",
+        "type": "DIAGNOSIS",
+        "start": 121,
+        "end": 136
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_049"
+    },
+    {
+      "head": {
+        "text": "Amlodipine",
+        "type": "MEDICATION",
+        "start": 138,
+        "end": 148
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 89,
+        "end": 101
+      },
+      "relation": "TREATS",
+      "doc_id": "report_049"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 60,
+        "end": 74
+      },
+      "tail": {
+        "text": "decreased contractility",
+        "type": "FINDING",
+        "start": 83,
+        "end": 106
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_050"
+    },
+    {
+      "head": {
+        "text": "epirubicin",
+        "type": "MEDICATION",
+        "start": 48,
+        "end": 58
+      },
+      "tail": {
+        "text": "myocardial damage",
+        "type": "DIAGNOSIS",
+        "start": 126,
+        "end": 143
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_050"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 145,
+        "end": 153
+      },
+      "tail": {
+        "text": "ventricular impairment",
+        "type": "DIAGNOSIS",
+        "start": 175,
+        "end": 197
+      },
+      "relation": "TREATS",
+      "doc_id": "report_050"
+    },
+    {
+      "head": {
+        "text": "Troponin",
+        "type": "EXAM",
+        "start": 199,
+        "end": 207
+      },
+      "tail": {
+        "text": "cardiac injury",
+        "type": "FINDING",
+        "start": 218,
+        "end": 232
+      },
+      "relation": "INDICATES",
+      "doc_id": "report_050"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 65,
+        "end": 79
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 88,
+        "end": 113
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_051"
+    },
+    {
+      "head": {
+        "text": "cabozantinib",
+        "type": "MEDICATION",
+        "start": 115,
+        "end": 127
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 135,
+        "end": 148
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_051"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 150,
+        "end": 160
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 185,
+        "end": 197
+      },
+      "relation": "TREATS",
+      "doc_id": "report_051"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 65,
+        "end": 83
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 92,
+        "end": 114
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_052"
+    },
+    {
+      "head": {
+        "text": "paclitaxel",
+        "type": "MEDICATION",
+        "start": 116,
+        "end": 126
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 134,
+        "end": 147
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_052"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 149,
+        "end": 159
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 184,
+        "end": 203
+      },
+      "relation": "TREATS",
+      "doc_id": "report_052"
+    },
+    {
+      "head": {
+        "text": "ECG",
+        "type": "EXAM",
+        "start": 62,
+        "end": 65
+      },
+      "tail": {
+        "text": "ST-segment changes",
+        "type": "FINDING",
+        "start": 74,
+        "end": 92
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_053"
+    },
+    {
+      "head": {
+        "text": "cisplatin",
+        "type": "MEDICATION",
+        "start": 94,
+        "end": 103
+      },
+      "tail": {
+        "text": "cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 111,
+        "end": 125
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_053"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 127,
+        "end": 135
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 160,
+        "end": 174
+      },
+      "relation": "TREATS",
+      "doc_id": "report_053"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 60,
+        "end": 78
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 87,
+        "end": 109
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_054"
+    },
+    {
+      "head": {
+        "text": "vemurafenib",
+        "type": "MEDICATION",
+        "start": 111,
+        "end": 122
+      },
+      "tail": {
+        "text": "cardiac arrhythmia",
+        "type": "DIAGNOSIS",
+        "start": 141,
+        "end": 159
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_054"
+    },
+    {
+      "head": {
+        "text": "Bisoprolol",
+        "type": "MEDICATION",
+        "start": 161,
+        "end": 171
+      },
+      "tail": {
+        "text": "tachycardia",
+        "type": "DIAGNOSIS",
+        "start": 196,
+        "end": 207
+      },
+      "relation": "TREATS",
+      "doc_id": "report_054"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 78,
+        "end": 92
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 101,
+        "end": 126
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_055"
+    },
+    {
+      "head": {
+        "text": "osimertinib",
+        "type": "MEDICATION",
+        "start": 128,
+        "end": 139
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 147,
+        "end": 170
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_055"
+    },
+    {
+      "head": {
+        "text": "Enalapril",
+        "type": "MEDICATION",
+        "start": 172,
+        "end": 181
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 147,
+        "end": 170
+      },
+      "relation": "TREATS",
+      "doc_id": "report_055"
+    },
+    {
+      "head": {
+        "text": "Troponin levels",
+        "type": "EXAM",
+        "start": 72,
+        "end": 87
+      },
+      "tail": {
+        "text": "elevated troponin",
+        "type": "FINDING",
+        "start": 96,
+        "end": 113
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_056"
+    },
+    {
+      "head": {
+        "text": "sorafenib",
+        "type": "MEDICATION",
+        "start": 115,
+        "end": 124
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 132,
+        "end": 144
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_056"
+    },
+    {
+      "head": {
+        "text": "Amlodipine",
+        "type": "MEDICATION",
+        "start": 146,
+        "end": 156
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 132,
+        "end": 144
+      },
+      "relation": "TREATS",
+      "doc_id": "report_056"
+    },
+    {
+      "head": {
+        "text": "Echocardiography",
+        "type": "EXAM",
+        "start": 68,
+        "end": 84
+      },
+      "tail": {
+        "text": "wall motion abnormalities",
+        "type": "FINDING",
+        "start": 93,
+        "end": 118
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_057"
+    },
+    {
+      "head": {
+        "text": "carfilzomib",
+        "type": "MEDICATION",
+        "start": 120,
+        "end": 131
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 139,
+        "end": 152
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_057"
+    },
+    {
+      "head": {
+        "text": "Amlodipine",
+        "type": "MEDICATION",
+        "start": 154,
+        "end": 164
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 189,
+        "end": 201
+      },
+      "relation": "TREATS",
+      "doc_id": "report_057"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 62,
+        "end": 80
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 89,
+        "end": 111
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_058"
+    },
+    {
+      "head": {
+        "text": "cisplatin",
+        "type": "MEDICATION",
+        "start": 113,
+        "end": 122
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 130,
+        "end": 144
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_058"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 146,
+        "end": 156
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 181,
+        "end": 200
+      },
+      "relation": "TREATS",
+      "doc_id": "report_058"
+    },
+    {
+      "head": {
+        "text": "CT angiography",
+        "type": "EXAM",
+        "start": 58,
+        "end": 72
+      },
+      "tail": {
+        "text": "coronary stenosis",
+        "type": "FINDING",
+        "start": 81,
+        "end": 98
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_059"
+    },
+    {
+      "head": {
+        "text": "vemurafenib",
+        "type": "MEDICATION",
+        "start": 100,
+        "end": 111
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 119,
+        "end": 142
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_059"
+    },
+    {
+      "head": {
+        "text": "Amlodipine",
+        "type": "MEDICATION",
+        "start": 144,
+        "end": 154
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 179,
+        "end": 191
+      },
+      "relation": "TREATS",
+      "doc_id": "report_059"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 66,
+        "end": 80
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 89,
+        "end": 114
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_060"
+    },
+    {
+      "head": {
+        "text": "enzalutamide",
+        "type": "MEDICATION",
+        "start": 116,
+        "end": 128
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 136,
+        "end": 149
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_060"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 151,
+        "end": 159
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 184,
+        "end": 198
+      },
+      "relation": "TREATS",
+      "doc_id": "report_060"
+    },
+    {
+      "head": {
+        "text": "BNP measurement",
+        "type": "EXAM",
+        "start": 79,
+        "end": 94
+      },
+      "tail": {
+        "text": "elevated BNP",
+        "type": "FINDING",
+        "start": 103,
+        "end": 115
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_061"
+    },
+    {
+      "head": {
+        "text": "imatinib",
+        "type": "MEDICATION",
+        "start": 117,
+        "end": 125
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 133,
+        "end": 146
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_061"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 148,
+        "end": 158
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 183,
+        "end": 195
+      },
+      "relation": "TREATS",
+      "doc_id": "report_061"
+    },
+    {
+      "head": {
+        "text": "Echocardiography",
+        "type": "EXAM",
+        "start": 68,
+        "end": 84
+      },
+      "tail": {
+        "text": "wall motion abnormalities",
+        "type": "FINDING",
+        "start": 93,
+        "end": 118
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_062"
+    },
+    {
+      "head": {
+        "text": "sunitinib",
+        "type": "MEDICATION",
+        "start": 120,
+        "end": 129
+      },
+      "tail": {
+        "text": "myocarditis",
+        "type": "DIAGNOSIS",
+        "start": 137,
+        "end": 148
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_062"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 150,
+        "end": 158
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 183,
+        "end": 197
+      },
+      "relation": "TREATS",
+      "doc_id": "report_062"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 65,
+        "end": 83
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 92,
+        "end": 114
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_063"
+    },
+    {
+      "head": {
+        "text": "palbociclib",
+        "type": "MEDICATION",
+        "start": 116,
+        "end": 127
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 135,
+        "end": 147
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_063"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 149,
+        "end": 157
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 182,
+        "end": 196
+      },
+      "relation": "TREATS",
+      "doc_id": "report_063"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 66,
+        "end": 84
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 93,
+        "end": 115
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_064"
+    },
+    {
+      "head": {
+        "text": "carfilzomib",
+        "type": "MEDICATION",
+        "start": 117,
+        "end": 128
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 136,
+        "end": 159
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_064"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 161,
+        "end": 169
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 194,
+        "end": 208
+      },
+      "relation": "TREATS",
+      "doc_id": "report_064"
+    },
+    {
+      "head": {
+        "text": "Echocardiography",
+        "type": "EXAM",
+        "start": 77,
+        "end": 93
+      },
+      "tail": {
+        "text": "wall motion abnormalities",
+        "type": "FINDING",
+        "start": 102,
+        "end": 127
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_065"
+    },
+    {
+      "head": {
+        "text": "imatinib",
+        "type": "MEDICATION",
+        "start": 129,
+        "end": 137
+      },
+      "tail": {
+        "text": "cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 145,
+        "end": 159
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_065"
+    },
+    {
+      "head": {
+        "text": "Bisoprolol",
+        "type": "MEDICATION",
+        "start": 161,
+        "end": 171
+      },
+      "tail": {
+        "text": "tachycardia",
+        "type": "DIAGNOSIS",
+        "start": 196,
+        "end": 207
+      },
+      "relation": "TREATS",
+      "doc_id": "report_065"
+    },
+    {
+      "head": {
+        "text": "Echocardiography",
+        "type": "EXAM",
+        "start": 69,
+        "end": 85
+      },
+      "tail": {
+        "text": "wall motion abnormalities",
+        "type": "FINDING",
+        "start": 94,
+        "end": 119
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_066"
+    },
+    {
+      "head": {
+        "text": "bevacizumab",
+        "type": "MEDICATION",
+        "start": 121,
+        "end": 132
+      },
+      "tail": {
+        "text": "QT prolongation",
+        "type": "DIAGNOSIS",
+        "start": 140,
+        "end": 155
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_066"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 157,
+        "end": 165
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 190,
+        "end": 204
+      },
+      "relation": "TREATS",
+      "doc_id": "report_066"
+    },
+    {
+      "head": {
+        "text": "Cardiac MRI",
+        "type": "EXAM",
+        "start": 65,
+        "end": 76
+      },
+      "tail": {
+        "text": "myocardial edema",
+        "type": "FINDING",
+        "start": 85,
+        "end": 101
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_067"
+    },
+    {
+      "head": {
+        "text": "cabozantinib",
+        "type": "MEDICATION",
+        "start": 103,
+        "end": 115
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 123,
+        "end": 137
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_067"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 139,
+        "end": 149
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 174,
+        "end": 186
+      },
+      "relation": "TREATS",
+      "doc_id": "report_067"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 63,
+        "end": 81
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 90,
+        "end": 112
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_068"
+    },
+    {
+      "head": {
+        "text": "olaparib",
+        "type": "MEDICATION",
+        "start": 114,
+        "end": 122
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 142,
+        "end": 163
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_068"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 165,
+        "end": 175
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 200,
+        "end": 212
+      },
+      "relation": "TREATS",
+      "doc_id": "report_068"
+    },
+    {
+      "head": {
+        "text": "Echocardiography",
+        "type": "EXAM",
+        "start": 78,
+        "end": 94
+      },
+      "tail": {
+        "text": "wall motion abnormalities",
+        "type": "FINDING",
+        "start": 103,
+        "end": 128
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_069"
+    },
+    {
+      "head": {
+        "text": "osimertinib",
+        "type": "MEDICATION",
+        "start": 130,
+        "end": 141
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 160,
+        "end": 175
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_069"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 177,
+        "end": 185
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 210,
+        "end": 224
+      },
+      "relation": "TREATS",
+      "doc_id": "report_069"
+    },
+    {
+      "head": {
+        "text": "ECG",
+        "type": "EXAM",
+        "start": 77,
+        "end": 80
+      },
+      "tail": {
+        "text": "ST-segment changes",
+        "type": "FINDING",
+        "start": 89,
+        "end": 107
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_070"
+    },
+    {
+      "head": {
+        "text": "trastuzumab",
+        "type": "MEDICATION",
+        "start": 109,
+        "end": 120
+      },
+      "tail": {
+        "text": "cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 128,
+        "end": 142
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_070"
+    },
+    {
+      "head": {
+        "text": "Enalapril",
+        "type": "MEDICATION",
+        "start": 144,
+        "end": 153
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 178,
+        "end": 201
+      },
+      "relation": "TREATS",
+      "doc_id": "report_070"
+    },
+    {
+      "head": {
+        "text": "CT angiography",
+        "type": "EXAM",
+        "start": 67,
+        "end": 81
+      },
+      "tail": {
+        "text": "coronary stenosis",
+        "type": "FINDING",
+        "start": 90,
+        "end": 107
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_071"
+    },
+    {
+      "head": {
+        "text": "abiraterone",
+        "type": "MEDICATION",
+        "start": 109,
+        "end": 120
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 139,
+        "end": 154
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_071"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 156,
+        "end": 166
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 191,
+        "end": 210
+      },
+      "relation": "TREATS",
+      "doc_id": "report_071"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 63,
+        "end": 81
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 90,
+        "end": 112
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_072"
+    },
+    {
+      "head": {
+        "text": "palbociclib",
+        "type": "MEDICATION",
+        "start": 114,
+        "end": 125
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 133,
+        "end": 147
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_072"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 149,
+        "end": 159
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 184,
+        "end": 196
+      },
+      "relation": "TREATS",
+      "doc_id": "report_072"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 65,
+        "end": 83
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 92,
+        "end": 114
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_073"
+    },
+    {
+      "head": {
+        "text": "abiraterone",
+        "type": "MEDICATION",
+        "start": 116,
+        "end": 127
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 135,
+        "end": 148
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_073"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 150,
+        "end": 160
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 185,
+        "end": 197
+      },
+      "relation": "TREATS",
+      "doc_id": "report_073"
+    },
+    {
+      "head": {
+        "text": "Cardiac MRI",
+        "type": "EXAM",
+        "start": 70,
+        "end": 81
+      },
+      "tail": {
+        "text": "myocardial edema",
+        "type": "FINDING",
+        "start": 90,
+        "end": 106
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_074"
+    },
+    {
+      "head": {
+        "text": "rituximab",
+        "type": "MEDICATION",
+        "start": 108,
+        "end": 117
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 136,
+        "end": 151
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_074"
+    },
+    {
+      "head": {
+        "text": "Furosemide",
+        "type": "MEDICATION",
+        "start": 153,
+        "end": 163
+      },
+      "tail": {
+        "text": "fluid overload",
+        "type": "DIAGNOSIS",
+        "start": 188,
+        "end": 202
+      },
+      "relation": "TREATS",
+      "doc_id": "report_074"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 74,
+        "end": 92
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 101,
+        "end": 123
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_075"
+    },
+    {
+      "head": {
+        "text": "ponatinib",
+        "type": "MEDICATION",
+        "start": 125,
+        "end": 134
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 142,
+        "end": 154
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_075"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 156,
+        "end": 166
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 191,
+        "end": 210
+      },
+      "relation": "TREATS",
+      "doc_id": "report_075"
+    },
+    {
+      "head": {
+        "text": "CT angiography",
+        "type": "EXAM",
+        "start": 67,
+        "end": 81
+      },
+      "tail": {
+        "text": "coronary stenosis",
+        "type": "FINDING",
+        "start": 90,
+        "end": 107
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_076"
+    },
+    {
+      "head": {
+        "text": "cabozantinib",
+        "type": "MEDICATION",
+        "start": 109,
+        "end": 121
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 141,
+        "end": 162
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_076"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 164,
+        "end": 172
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 197,
+        "end": 211
+      },
+      "relation": "TREATS",
+      "doc_id": "report_076"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 64,
+        "end": 82
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 91,
+        "end": 113
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_077"
+    },
+    {
+      "head": {
+        "text": "rucaparib",
+        "type": "MEDICATION",
+        "start": 115,
+        "end": 124
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 132,
+        "end": 144
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_077"
+    },
+    {
+      "head": {
+        "text": "Losartan",
+        "type": "MEDICATION",
+        "start": 146,
+        "end": 154
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 132,
+        "end": 144
+      },
+      "relation": "TREATS",
+      "doc_id": "report_077"
+    },
+    {
+      "head": {
+        "text": "ECG",
+        "type": "EXAM",
+        "start": 72,
+        "end": 75
+      },
+      "tail": {
+        "text": "ST-segment changes",
+        "type": "FINDING",
+        "start": 84,
+        "end": 102
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_078"
+    },
+    {
+      "head": {
+        "text": "dasatinib",
+        "type": "MEDICATION",
+        "start": 104,
+        "end": 113
+      },
+      "tail": {
+        "text": "cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 121,
+        "end": 135
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_078"
+    },
+    {
+      "head": {
+        "text": "Amlodipine",
+        "type": "MEDICATION",
+        "start": 137,
+        "end": 147
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 172,
+        "end": 184
+      },
+      "relation": "TREATS",
+      "doc_id": "report_078"
+    },
+    {
+      "head": {
+        "text": "CT angiography",
+        "type": "EXAM",
+        "start": 64,
+        "end": 78
+      },
+      "tail": {
+        "text": "coronary stenosis",
+        "type": "FINDING",
+        "start": 87,
+        "end": 104
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_079"
+    },
+    {
+      "head": {
+        "text": "cisplatin",
+        "type": "MEDICATION",
+        "start": 106,
+        "end": 115
+      },
+      "tail": {
+        "text": "cardiac arrhythmia",
+        "type": "DIAGNOSIS",
+        "start": 134,
+        "end": 152
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_079"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 154,
+        "end": 164
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 189,
+        "end": 208
+      },
+      "relation": "TREATS",
+      "doc_id": "report_079"
+    },
+    {
+      "head": {
+        "text": "Cardiac MRI",
+        "type": "EXAM",
+        "start": 77,
+        "end": 88
+      },
+      "tail": {
+        "text": "myocardial edema",
+        "type": "FINDING",
+        "start": 97,
+        "end": 113
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_080"
+    },
+    {
+      "head": {
+        "text": "trastuzumab",
+        "type": "MEDICATION",
+        "start": 115,
+        "end": 126
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 146,
+        "end": 167
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_080"
+    },
+    {
+      "head": {
+        "text": "Enalapril",
+        "type": "MEDICATION",
+        "start": 169,
+        "end": 178
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 203,
+        "end": 226
+      },
+      "relation": "TREATS",
+      "doc_id": "report_080"
+    },
+    {
+      "head": {
+        "text": "CT angiography",
+        "type": "EXAM",
+        "start": 72,
+        "end": 86
+      },
+      "tail": {
+        "text": "coronary stenosis",
+        "type": "FINDING",
+        "start": 95,
+        "end": 112
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_081"
+    },
+    {
+      "head": {
+        "text": "sorafenib",
+        "type": "MEDICATION",
+        "start": 114,
+        "end": 123
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 143,
+        "end": 164
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_081"
+    },
+    {
+      "head": {
+        "text": "Bisoprolol",
+        "type": "MEDICATION",
+        "start": 166,
+        "end": 176
+      },
+      "tail": {
+        "text": "tachycardia",
+        "type": "DIAGNOSIS",
+        "start": 201,
+        "end": 212
+      },
+      "relation": "TREATS",
+      "doc_id": "report_081"
+    },
+    {
+      "head": {
+        "text": "BNP measurement",
+        "type": "EXAM",
+        "start": 68,
+        "end": 83
+      },
+      "tail": {
+        "text": "elevated BNP",
+        "type": "FINDING",
+        "start": 92,
+        "end": 104
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_082"
+    },
+    {
+      "head": {
+        "text": "enzalutamide",
+        "type": "MEDICATION",
+        "start": 106,
+        "end": 118
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 126,
+        "end": 149
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_082"
+    },
+    {
+      "head": {
+        "text": "Amlodipine",
+        "type": "MEDICATION",
+        "start": 151,
+        "end": 161
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 186,
+        "end": 198
+      },
+      "relation": "TREATS",
+      "doc_id": "report_082"
+    },
+    {
+      "head": {
+        "text": "Troponin levels",
+        "type": "EXAM",
+        "start": 63,
+        "end": 78
+      },
+      "tail": {
+        "text": "elevated troponin",
+        "type": "FINDING",
+        "start": 87,
+        "end": 104
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_083"
+    },
+    {
+      "head": {
+        "text": "cyclophosphamide",
+        "type": "MEDICATION",
+        "start": 106,
+        "end": 122
+      },
+      "tail": {
+        "text": "cardiac arrhythmia",
+        "type": "DIAGNOSIS",
+        "start": 141,
+        "end": 159
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_083"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 161,
+        "end": 171
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 196,
+        "end": 215
+      },
+      "relation": "TREATS",
+      "doc_id": "report_083"
+    },
+    {
+      "head": {
+        "text": "Troponin levels",
+        "type": "EXAM",
+        "start": 76,
+        "end": 91
+      },
+      "tail": {
+        "text": "elevated troponin",
+        "type": "FINDING",
+        "start": 100,
+        "end": 117
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_084"
+    },
+    {
+      "head": {
+        "text": "osimertinib",
+        "type": "MEDICATION",
+        "start": 119,
+        "end": 130
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 150,
+        "end": 171
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_084"
+    },
+    {
+      "head": {
+        "text": "Sacubitril",
+        "type": "MEDICATION",
+        "start": 173,
+        "end": 183
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 208,
+        "end": 221
+      },
+      "relation": "TREATS",
+      "doc_id": "report_084"
+    },
+    {
+      "head": {
+        "text": "Troponin levels",
+        "type": "EXAM",
+        "start": 79,
+        "end": 94
+      },
+      "tail": {
+        "text": "elevated troponin",
+        "type": "FINDING",
+        "start": 103,
+        "end": 120
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_085"
+    },
+    {
+      "head": {
+        "text": "trastuzumab",
+        "type": "MEDICATION",
+        "start": 122,
+        "end": 133
+      },
+      "tail": {
+        "text": "cardiotoxicity",
+        "type": "CARDIOTOXICITY",
+        "start": 141,
+        "end": 155
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_085"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 157,
+        "end": 167
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 192,
+        "end": 211
+      },
+      "relation": "TREATS",
+      "doc_id": "report_085"
+    },
+    {
+      "head": {
+        "text": "Troponin levels",
+        "type": "EXAM",
+        "start": 77,
+        "end": 92
+      },
+      "tail": {
+        "text": "elevated troponin",
+        "type": "FINDING",
+        "start": 101,
+        "end": 118
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_086"
+    },
+    {
+      "head": {
+        "text": "trastuzumab",
+        "type": "MEDICATION",
+        "start": 120,
+        "end": 131
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 151,
+        "end": 172
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_086"
+    },
+    {
+      "head": {
+        "text": "Lisinopril",
+        "type": "MEDICATION",
+        "start": 174,
+        "end": 184
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 209,
+        "end": 221
+      },
+      "relation": "TREATS",
+      "doc_id": "report_086"
+    },
+    {
+      "head": {
+        "text": "CT angiography",
+        "type": "EXAM",
+        "start": 58,
+        "end": 72
+      },
+      "tail": {
+        "text": "coronary stenosis",
+        "type": "FINDING",
+        "start": 81,
+        "end": 98
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_087"
+    },
+    {
+      "head": {
+        "text": "vemurafenib",
+        "type": "MEDICATION",
+        "start": 100,
+        "end": 111
+      },
+      "tail": {
+        "text": "hypertension",
+        "type": "DIAGNOSIS",
+        "start": 119,
+        "end": 131
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_087"
+    },
+    {
+      "head": {
+        "text": "Sacubitril",
+        "type": "MEDICATION",
+        "start": 133,
+        "end": 143
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 168,
+        "end": 181
+      },
+      "relation": "TREATS",
+      "doc_id": "report_087"
+    },
+    {
+      "head": {
+        "text": "Troponin levels",
+        "type": "EXAM",
+        "start": 74,
+        "end": 89
+      },
+      "tail": {
+        "text": "elevated troponin",
+        "type": "FINDING",
+        "start": 98,
+        "end": 115
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_088"
+    },
+    {
+      "head": {
+        "text": "dasatinib",
+        "type": "MEDICATION",
+        "start": 117,
+        "end": 126
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 145,
+        "end": 160
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_088"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 162,
+        "end": 172
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 197,
+        "end": 216
+      },
+      "relation": "TREATS",
+      "doc_id": "report_088"
+    },
+    {
+      "head": {
+        "text": "BNP measurement",
+        "type": "EXAM",
+        "start": 59,
+        "end": 74
+      },
+      "tail": {
+        "text": "elevated BNP",
+        "type": "FINDING",
+        "start": 83,
+        "end": 95
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_089"
+    },
+    {
+      "head": {
+        "text": "nivolumab",
+        "type": "MEDICATION",
+        "start": 97,
+        "end": 106
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 125,
+        "end": 140
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_089"
+    },
+    {
+      "head": {
+        "text": "Furosemide",
+        "type": "MEDICATION",
+        "start": 142,
+        "end": 152
+      },
+      "tail": {
+        "text": "fluid overload",
+        "type": "DIAGNOSIS",
+        "start": 177,
+        "end": 191
+      },
+      "relation": "TREATS",
+      "doc_id": "report_089"
+    },
+    {
+      "head": {
+        "text": "Echocardiography",
+        "type": "EXAM",
+        "start": 62,
+        "end": 78
+      },
+      "tail": {
+        "text": "wall motion abnormalities",
+        "type": "FINDING",
+        "start": 87,
+        "end": 112
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_090"
+    },
+    {
+      "head": {
+        "text": "cisplatin",
+        "type": "MEDICATION",
+        "start": 114,
+        "end": 123
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 142,
+        "end": 157
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_090"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 159,
+        "end": 169
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 194,
+        "end": 213
+      },
+      "relation": "TREATS",
+      "doc_id": "report_090"
+    },
+    {
+      "head": {
+        "text": "Holter monitoring",
+        "type": "EXAM",
+        "start": 67,
+        "end": 84
+      },
+      "tail": {
+        "text": "premature ventricular contractions",
+        "type": "FINDING",
+        "start": 93,
+        "end": 127
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_091"
+    },
+    {
+      "head": {
+        "text": "bevacizumab",
+        "type": "MEDICATION",
+        "start": 129,
+        "end": 140
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 160,
+        "end": 181
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_091"
+    },
+    {
+      "head": {
+        "text": "Enalapril",
+        "type": "MEDICATION",
+        "start": 183,
+        "end": 192
+      },
+      "tail": {
+        "text": "ventricular dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 217,
+        "end": 240
+      },
+      "relation": "TREATS",
+      "doc_id": "report_091"
+    },
+    {
+      "head": {
+        "text": "Troponin levels",
+        "type": "EXAM",
+        "start": 72,
+        "end": 87
+      },
+      "tail": {
+        "text": "elevated troponin",
+        "type": "FINDING",
+        "start": 96,
+        "end": 113
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_092"
+    },
+    {
+      "head": {
+        "text": "sorafenib",
+        "type": "MEDICATION",
+        "start": 115,
+        "end": 124
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 132,
+        "end": 146
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_092"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 148,
+        "end": 158
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 183,
+        "end": 202
+      },
+      "relation": "TREATS",
+      "doc_id": "report_092"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 62,
+        "end": 76
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 85,
+        "end": 110
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_093"
+    },
+    {
+      "head": {
+        "text": "cisplatin",
+        "type": "MEDICATION",
+        "start": 112,
+        "end": 121
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 141,
+        "end": 162
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_093"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 164,
+        "end": 174
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 199,
+        "end": 218
+      },
+      "relation": "TREATS",
+      "doc_id": "report_093"
+    },
+    {
+      "head": {
+        "text": "Holter monitoring",
+        "type": "EXAM",
+        "start": 76,
+        "end": 93
+      },
+      "tail": {
+        "text": "premature ventricular contractions",
+        "type": "FINDING",
+        "start": 102,
+        "end": 136
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_094"
+    },
+    {
+      "head": {
+        "text": "ibrutinib",
+        "type": "MEDICATION",
+        "start": 138,
+        "end": 147
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 155,
+        "end": 169
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_094"
+    },
+    {
+      "head": {
+        "text": "Ramipril",
+        "type": "MEDICATION",
+        "start": 171,
+        "end": 179
+      },
+      "tail": {
+        "text": "cardiomyopathy",
+        "type": "DIAGNOSIS",
+        "start": 155,
+        "end": 169
+      },
+      "relation": "TREATS",
+      "doc_id": "report_094"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 70,
+        "end": 84
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 93,
+        "end": 118
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_095"
+    },
+    {
+      "head": {
+        "text": "sunitinib",
+        "type": "MEDICATION",
+        "start": 120,
+        "end": 129
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 148,
+        "end": 163
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_095"
+    },
+    {
+      "head": {
+        "text": "Bisoprolol",
+        "type": "MEDICATION",
+        "start": 165,
+        "end": 175
+      },
+      "tail": {
+        "text": "tachycardia",
+        "type": "DIAGNOSIS",
+        "start": 200,
+        "end": 211
+      },
+      "relation": "TREATS",
+      "doc_id": "report_095"
+    },
+    {
+      "head": {
+        "text": "Doppler ultrasound",
+        "type": "EXAM",
+        "start": 68,
+        "end": 86
+      },
+      "tail": {
+        "text": "valvular regurgitation",
+        "type": "FINDING",
+        "start": 95,
+        "end": 117
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_096"
+    },
+    {
+      "head": {
+        "text": "rituximab",
+        "type": "MEDICATION",
+        "start": 119,
+        "end": 128
+      },
+      "tail": {
+        "text": "thromboembolism",
+        "type": "DIAGNOSIS",
+        "start": 147,
+        "end": 162
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_096"
+    },
+    {
+      "head": {
+        "text": "Furosemide",
+        "type": "MEDICATION",
+        "start": 164,
+        "end": 174
+      },
+      "tail": {
+        "text": "fluid overload",
+        "type": "DIAGNOSIS",
+        "start": 199,
+        "end": 213
+      },
+      "relation": "TREATS",
+      "doc_id": "report_096"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 68,
+        "end": 82
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 91,
+        "end": 116
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_097"
+    },
+    {
+      "head": {
+        "text": "rituximab",
+        "type": "MEDICATION",
+        "start": 118,
+        "end": 127
+      },
+      "tail": {
+        "text": "cardiac arrhythmia",
+        "type": "DIAGNOSIS",
+        "start": 146,
+        "end": 164
+      },
+      "relation": "INCREASES",
+      "doc_id": "report_097"
+    },
+    {
+      "head": {
+        "text": "Sacubitril",
+        "type": "MEDICATION",
+        "start": 166,
+        "end": 176
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 201,
+        "end": 214
+      },
+      "relation": "TREATS",
+      "doc_id": "report_097"
+    },
+    {
+      "head": {
+        "text": "Echocardiogram",
+        "type": "EXAM",
+        "start": 63,
+        "end": 77
+      },
+      "tail": {
+        "text": "reduced ejection fraction",
+        "type": "FINDING",
+        "start": 86,
+        "end": 111
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_098"
+    },
+    {
+      "head": {
+        "text": "olaparib",
+        "type": "MEDICATION",
+        "start": 113,
+        "end": 121
+      },
+      "tail": {
+        "text": "myocarditis",
+        "type": "DIAGNOSIS",
+        "start": 129,
+        "end": 140
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_098"
+    },
+    {
+      "head": {
+        "text": "Carvedilol",
+        "type": "MEDICATION",
+        "start": 142,
+        "end": 152
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 177,
+        "end": 190
+      },
+      "relation": "TREATS",
+      "doc_id": "report_098"
+    },
+    {
+      "head": {
+        "text": "Cardiac MRI",
+        "type": "EXAM",
+        "start": 72,
+        "end": 83
+      },
+      "tail": {
+        "text": "myocardial edema",
+        "type": "FINDING",
+        "start": 92,
+        "end": 108
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_099"
+    },
+    {
+      "head": {
+        "text": "ponatinib",
+        "type": "MEDICATION",
+        "start": 110,
+        "end": 119
+      },
+      "tail": {
+        "text": "peripheral neuropathy",
+        "type": "DIAGNOSIS",
+        "start": 139,
+        "end": 160
+      },
+      "relation": "ASSOCIATED_WITH",
+      "doc_id": "report_099"
+    },
+    {
+      "head": {
+        "text": "Carvedilol",
+        "type": "MEDICATION",
+        "start": 162,
+        "end": 172
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 197,
+        "end": 210
+      },
+      "relation": "TREATS",
+      "doc_id": "report_099"
+    },
+    {
+      "head": {
+        "text": "CT angiography",
+        "type": "EXAM",
+        "start": 70,
+        "end": 84
+      },
+      "tail": {
+        "text": "coronary stenosis",
+        "type": "FINDING",
+        "start": 93,
+        "end": 110
+      },
+      "relation": "REVEALS",
+      "doc_id": "report_100"
+    },
+    {
+      "head": {
+        "text": "sunitinib",
+        "type": "MEDICATION",
+        "start": 112,
+        "end": 121
+      },
+      "tail": {
+        "text": "heart failure",
+        "type": "DIAGNOSIS",
+        "start": 129,
+        "end": 142
+      },
+      "relation": "CAUSES",
+      "doc_id": "report_100"
+    },
+    {
+      "head": {
+        "text": "Metoprolol",
+        "type": "MEDICATION",
+        "start": 144,
+        "end": 154
+      },
+      "tail": {
+        "text": "cardiac dysfunction",
+        "type": "DIAGNOSIS",
+        "start": 179,
+        "end": 198
+      },
+      "relation": "TREATS",
+      "doc_id": "report_100"
+    }
+  ]
+}

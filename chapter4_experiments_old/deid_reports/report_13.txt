@@ -1,0 +1,11 @@
+Patient: Sophie Bennett
+Age: 58 years
+Record: MRN 68423197
+Telephone: 404-555-3802
+Email: sophie.bennett@example.org
+
+On 15/01/2027, Sophie Bennett, a 58-year-old patient, was reviewed by Dr. Victor Ramirez at Peachtree Cancer Cardiology Centre in Atlanta.
+
+The patient has breast cancer and a history of thoracic radiotherapy. Echocardiography showed mild diastolic dysfunction. She remained free of heart-failure symptoms and cardiovascular risk factors were reviewed.
+
+A follow-up appointment was arranged for 12/02/2027 at Peachtree Cancer Cardiology Centre.

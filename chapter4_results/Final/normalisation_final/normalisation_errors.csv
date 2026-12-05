@@ -1,0 +1,1 @@
+id,input_text,category,expected_status,expected_normalized_term,expected_umls_cui,expected_snomed_id,expected_code,notes,observed_match_type,mapped,observed_normalized_term,observed_umls_cui,observed_snomed_id,observed_code,correct

@@ -1,0 +1,32 @@
+{
+  "total_cases": 50,
+  "positive_cases": 35,
+  "negative_cases": 15,
+  "positive_coverage": 0.8,
+  "mapping_accuracy_among_mapped": 0.9285714285714286,
+  "end_to_end_positive_accuracy": 0.7428571428571429,
+  "correct_rejection_rate": 1.0,
+  "false_mapping_rate": 0.0,
+  "groups": {
+    "supported_variant": {
+      "n": 25,
+      "mapped": 25,
+      "correct": 25,
+      "coverage": 1.0,
+      "end_to_end_accuracy": 1.0
+    },
+    "unseen_alias": {
+      "n": 10,
+      "mapped": 3,
+      "correct": 1,
+      "coverage": 0.3,
+      "end_to_end_accuracy": 0.1
+    },
+    "negative": {
+      "n": 15,
+      "mapped": 0,
+      "correct": 15,
+      "correct_rejection_rate": 1.0
+    }
+  }
+}

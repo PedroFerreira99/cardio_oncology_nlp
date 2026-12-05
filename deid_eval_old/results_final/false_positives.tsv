@@ -1,0 +1,49 @@
+report	predicted_label	text	source
+report_01	HOSP	CSMC	roberta
+report_02	PATIENT	Kevin	roberta
+report_02	ID	Age:	roberta
+report_02	ID	66
+	roberta
+report_03	HOSP	DU	roberta
+report_04	ID	Patient Identification	regex
+report_04	PHONE	24-7232	roberta
+report_04	HOSP	CSMC	roberta
+report_04	DATE	2014	roberta
+report_05	STAFF	Signed,	roberta
+report_05	ID	Age:	roberta
+report_05	ID	78
+	roberta
+report_06	HOSP	MGH	roberta
+report_07	ID	Age:	roberta
+report_07	ID	79
+	roberta
+report_08	HOSP	DU	roberta
+report_09	ID	Patient Identification	regex
+report_09	DATE	2014	roberta
+report_09	HOSP	DUH	roberta
+report_10	STAFF	Signed,	roberta
+report_10	ID	Age:	roberta
+report_10	ID	82
+	roberta
+report_12	ID	Age:	roberta
+report_12	ID	38
+	roberta
+report_13	ID	NY	roberta
+report_14	ID	Patient Identification	regex
+report_14	ID	Age:	roberta
+report_14	DATE	2014	roberta
+report_14	HOSP	MGH	roberta
+report_15	STAFF	Signed,	roberta
+report_15	HOSP	CSMC	roberta
+report_15	ID	Age:	roberta
+report_15	ID	76
+	roberta
+report_15	DATE	20	roberta
+report_17	PATIENT	Kevin	roberta
+report_17	ID	Age:	roberta
+report_17	ID	68
+	roberta
+report_19	ID	Patient Identification	regex
+report_19	DATE	2014	roberta
+report_20	STAFF	Signed,	roberta
+report_20	ID	Age:	roberta

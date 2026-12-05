@@ -1,0 +1,179 @@
+case_id,report_id,criterion,error_type,gold_label,pred_label,head_text,tail_text,text
+R01_A,report_01,exact,FN,treats,,doxorubicin,diffuse large B-cell lymphoma,The patient has diffuse large B-cell lymphoma and previously received doxorubicin.
+R01_B,report_01,exact,FN,reveals,,Surveillance echocardiography,a decline in left ventricular ejection fraction from 61% to 49%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,Surveillance,49%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,Surveillance,61%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,Surveillance,left ventricular ejection fraction,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,Surveillance,decline,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,echocardiography,left ventricular ejection fraction,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,echocardiography,61%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,echocardiography,49%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,49%,Surveillance,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,61%,Surveillance,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,reduces,echocardiography,decline,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,exact,FP,,indicates,Surveillance,echocardiography,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_C,report_01,exact,FP,,treats,Mild,carvedilol,"Mild exertional dyspnoea was reported, and carvedilol was initiated."
+R01_C,report_01,exact,FP,,treats,carvedilol,Mild,"Mild exertional dyspnoea was reported, and carvedilol was initiated."
+R02_A,report_02,exact,FN,treats,,trastuzumab,HER2-positive gastric cancer,The patient is receiving trastuzumab for HER2-positive gastric cancer.
+R02_B,report_02,exact,FN,reveals,,echocardiography,an LVEF of 54%,"Cardiac biomarkers remained normal, while echocardiography demonstrated an LVEF of 54%."
+R02_B,report_02,exact,FP,,associated with,Cardiac,biomarkers,"Cardiac biomarkers remained normal, while echocardiography demonstrated an LVEF of 54%."
+R02_B,report_02,exact,FP,,associated with,biomarkers,Cardiac,"Cardiac biomarkers remained normal, while echocardiography demonstrated an LVEF of 54%."
+R03_A,report_03,exact,FN,treats,,capecitabine,colorectal cancer,The patient is being treated with capecitabine for colorectal cancer.
+R03_B,report_03,exact,FN,reveals,,ECG,temporary ST-segment depression,"The ECG showed temporary ST-segment depression, and treatment-related coronary vasospasm was considered."
+R03_B,report_03,exact,FP,,causes,vasospasm,segment,"The ECG showed temporary ST-segment depression, and treatment-related coronary vasospasm was considered."
+R04_A,report_04,exact,FN,treats,,VEGF-pathway inhibitor,metastatic renal cell carcinoma,The patient has metastatic renal cell carcinoma and is receiving a VEGF-pathway inhibitor.
+R05_A,report_05,exact,FN,treats,,carfilzomib,multiple myeloma,The patient has multiple myeloma and is receiving carfilzomib.
+R05_B,report_05,exact,FN,reveals,,echocardiography,preserved systolic function,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R05_B,report_05,exact,FN,reveals,,echocardiography,impaired relaxation,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R05_B,report_05,exact,FP,,causes,NT-proBNP,elevated,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R05_B,report_05,exact,FP,,causes,elevated,NT-proBNP,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R06_A,report_06,exact,FN,treats,,androgen-deprivation therapy,prostate cancer,The patient has prostate cancer treated with androgen-deprivation therapy.
+R07_A,report_07,exact,FN,treats,,immune checkpoint inhibitor therapy,melanoma,The patient is receiving immune checkpoint inhibitor therapy for melanoma.
+R07_B,report_07,exact,FP,,indicates,Cardiac,magnetic resonance imaging,Cardiac magnetic resonance imaging was requested to investigate possible myocarditis.
+R08_A,report_08,exact,FN,treats,,ponatinib,chronic myeloid leukaemia,The patient has chronic myeloid leukaemia and is receiving ponatinib.
+R09_A,report_09,exact,FN,treats,,mediastinal radiotherapy,lymphoma,The patient previously received mediastinal radiotherapy for lymphoma.
+R10_A,report_10,exact,FP,,causes,anthracycline,tissue sarcoma,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R10_A,report_10,exact,FP,,causes,tissue sarcoma,anthracycline,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R10_A,report_10,exact,FP,,causes,anthracycline,soft,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R10_A,report_10,exact,FP,,causes,soft,anthracycline,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R11_A,report_11,exact,FN,treats,,osimertinib,lung cancer,The patient is receiving osimertinib for lung cancer.
+R11_B,report_11,exact,FN,reveals,,ECG monitoring,QT prolongation,ECG monitoring demonstrated QT prolongation without ventricular arrhythmia.
+R12_A,report_12,exact,FN,treats,,CAR-T-cell therapy,relapsed lymphoma,The patient underwent CAR-T-cell therapy for relapsed lymphoma.
+R12_B,report_12,exact,FN,associated with,,transient hypotension,cytokine release syndrome,"During admission, transient hypotension and sinus tachycardia occurred in association with cytokine release syndrome."
+R12_B,report_12,exact,FN,associated with,,sinus tachycardia,cytokine release syndrome,"During admission, transient hypotension and sinus tachycardia occurred in association with cytokine release syndrome."
+R13_B,report_13,exact,FN,reveals,,Echocardiography,mild diastolic dysfunction,Echocardiography showed mild diastolic dysfunction.
+R15_B,report_15,exact,FN,reveals,,Echocardiography,increased ventricular wall thickness,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,exact,FN,reveals,,Echocardiography,abnormal longitudinal strain,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,exact,FP,,causes,Echocardiography,increased,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,exact,FP,,causes,Echocardiography,abnormal,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,exact,FP,,causes,Echocardiography,ventricular wall,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R16_A,report_16,exact,FN,treats,,abiraterone,metastatic prostate cancer,The patient has metastatic prostate cancer treated with abiraterone.
+R16_B,report_16,exact,FN,reveals,,Follow-up laboratory tests,hypokalaemia,Follow-up laboratory tests showed hypokalaemia and worsening hypertension.
+R16_B,report_16,exact,FN,reveals,,Follow-up laboratory tests,worsening hypertension,Follow-up laboratory tests showed hypokalaemia and worsening hypertension.
+R17_A,report_17,exact,FN,treats,,fluoropyrimidine-based chemotherapy,gastric cancer,The patient is receiving fluoropyrimidine-based chemotherapy for gastric cancer.
+R17_B,report_17,exact,FP,,associated with,ECG,Transient,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,Transient,ECG,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,ischaemic,Transient,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,vasospasm,Transient,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,Transient,ischaemic,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,ECG,ischaemic,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,vasospasm,ECG,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,ischaemic,ECG,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,Transient,vasospasm,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,vasospasm,ischaemic,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,exact,FP,,associated with,ECG,vasospasm,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R18_A,report_18,exact,FN,treats,,trastuzumab,HER2-positive breast cancer,The patient is receiving trastuzumab and pertuzumab for HER2-positive breast cancer.
+R18_A,report_18,exact,FN,treats,,pertuzumab,HER2-positive breast cancer,The patient is receiving trastuzumab and pertuzumab for HER2-positive breast cancer.
+R18_B,report_18,exact,FN,reveals,,surveillance echocardiography,a small reduction in LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,surveillance,LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,asymptomatic,LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,echocardiography,LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,reduction,LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,surveillance,reduction,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,LVEF,asymptomatic,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,LVEF,reduction,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,LVEF,surveillance,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,LVEF,echocardiography,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,echocardiography,reduction,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,reduction,surveillance,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,reduces,reduction,echocardiography,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,indicates,surveillance,echocardiography,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,indicates,echocardiography,surveillance,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,indicates,echocardiography,asymptomatic,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,exact,FP,,indicates,surveillance,asymptomatic,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R19_A,report_19,exact,FN,treats,,anthracycline-based chemotherapy,acute myeloid leukaemia,The patient has acute myeloid leukaemia and has received anthracycline-based chemotherapy.
+R19_B,report_19,exact,FN,reveals,,echocardiography,preserved left ventricular systolic function,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R19_B,report_19,exact,FP,,causes,troponin,High,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R19_B,report_19,exact,FP,,causes,troponin,treatment,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R19_B,report_19,exact,FP,,causes,treatment,troponin,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R19_B,report_19,exact,FP,,causes,High,troponin,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R20_A,report_20,exact,FN,treats,,immune checkpoint inhibitor therapy,metastatic melanoma,The patient has metastatic melanoma and is receiving immune checkpoint inhibitor therapy.
+R01_A,report_01,overlap,FN,treats,,doxorubicin,diffuse large B-cell lymphoma,The patient has diffuse large B-cell lymphoma and previously received doxorubicin.
+R01_B,report_01,overlap,FN,reveals,,Surveillance echocardiography,a decline in left ventricular ejection fraction from 61% to 49%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,Surveillance,49%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,Surveillance,61%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,Surveillance,left ventricular ejection fraction,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,Surveillance,decline,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,echocardiography,left ventricular ejection fraction,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,echocardiography,61%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,echocardiography,49%,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,49%,Surveillance,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,61%,Surveillance,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,reduces,echocardiography,decline,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_B,report_01,overlap,FP,,indicates,Surveillance,echocardiography,Surveillance echocardiography showed a decline in left ventricular ejection fraction from 61% to 49%.
+R01_C,report_01,overlap,FP,,treats,Mild,carvedilol,"Mild exertional dyspnoea was reported, and carvedilol was initiated."
+R01_C,report_01,overlap,FP,,treats,carvedilol,Mild,"Mild exertional dyspnoea was reported, and carvedilol was initiated."
+R02_A,report_02,overlap,FN,treats,,trastuzumab,HER2-positive gastric cancer,The patient is receiving trastuzumab for HER2-positive gastric cancer.
+R02_B,report_02,overlap,FN,reveals,,echocardiography,an LVEF of 54%,"Cardiac biomarkers remained normal, while echocardiography demonstrated an LVEF of 54%."
+R02_B,report_02,overlap,FP,,associated with,Cardiac,biomarkers,"Cardiac biomarkers remained normal, while echocardiography demonstrated an LVEF of 54%."
+R02_B,report_02,overlap,FP,,associated with,biomarkers,Cardiac,"Cardiac biomarkers remained normal, while echocardiography demonstrated an LVEF of 54%."
+R03_A,report_03,overlap,FN,treats,,capecitabine,colorectal cancer,The patient is being treated with capecitabine for colorectal cancer.
+R03_B,report_03,overlap,FN,reveals,,ECG,temporary ST-segment depression,"The ECG showed temporary ST-segment depression, and treatment-related coronary vasospasm was considered."
+R03_B,report_03,overlap,FP,,causes,vasospasm,segment,"The ECG showed temporary ST-segment depression, and treatment-related coronary vasospasm was considered."
+R04_A,report_04,overlap,FN,treats,,VEGF-pathway inhibitor,metastatic renal cell carcinoma,The patient has metastatic renal cell carcinoma and is receiving a VEGF-pathway inhibitor.
+R05_A,report_05,overlap,FN,treats,,carfilzomib,multiple myeloma,The patient has multiple myeloma and is receiving carfilzomib.
+R05_B,report_05,overlap,FN,reveals,,echocardiography,preserved systolic function,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R05_B,report_05,overlap,FN,reveals,,echocardiography,impaired relaxation,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R05_B,report_05,overlap,FP,,causes,NT-proBNP,elevated,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R05_B,report_05,overlap,FP,,causes,elevated,NT-proBNP,NT-proBNP was elevated and echocardiography showed preserved systolic function with impaired relaxation.
+R06_A,report_06,overlap,FN,treats,,androgen-deprivation therapy,prostate cancer,The patient has prostate cancer treated with androgen-deprivation therapy.
+R07_A,report_07,overlap,FN,treats,,immune checkpoint inhibitor therapy,melanoma,The patient is receiving immune checkpoint inhibitor therapy for melanoma.
+R07_B,report_07,overlap,FP,,indicates,Cardiac,magnetic resonance imaging,Cardiac magnetic resonance imaging was requested to investigate possible myocarditis.
+R08_A,report_08,overlap,FN,treats,,ponatinib,chronic myeloid leukaemia,The patient has chronic myeloid leukaemia and is receiving ponatinib.
+R09_A,report_09,overlap,FN,treats,,mediastinal radiotherapy,lymphoma,The patient previously received mediastinal radiotherapy for lymphoma.
+R10_A,report_10,overlap,FP,,causes,anthracycline,tissue sarcoma,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R10_A,report_10,overlap,FP,,causes,tissue sarcoma,anthracycline,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R10_A,report_10,overlap,FP,,causes,anthracycline,soft,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R10_A,report_10,overlap,FP,,causes,soft,anthracycline,The patient has soft-tissue sarcoma and cumulative anthracycline exposure.
+R11_A,report_11,overlap,FN,treats,,osimertinib,lung cancer,The patient is receiving osimertinib for lung cancer.
+R11_B,report_11,overlap,FN,reveals,,ECG monitoring,QT prolongation,ECG monitoring demonstrated QT prolongation without ventricular arrhythmia.
+R12_A,report_12,overlap,FN,treats,,CAR-T-cell therapy,relapsed lymphoma,The patient underwent CAR-T-cell therapy for relapsed lymphoma.
+R12_B,report_12,overlap,FN,associated with,,transient hypotension,cytokine release syndrome,"During admission, transient hypotension and sinus tachycardia occurred in association with cytokine release syndrome."
+R12_B,report_12,overlap,FN,associated with,,sinus tachycardia,cytokine release syndrome,"During admission, transient hypotension and sinus tachycardia occurred in association with cytokine release syndrome."
+R13_B,report_13,overlap,FN,reveals,,Echocardiography,mild diastolic dysfunction,Echocardiography showed mild diastolic dysfunction.
+R15_B,report_15,overlap,FN,reveals,,Echocardiography,increased ventricular wall thickness,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,overlap,FN,reveals,,Echocardiography,abnormal longitudinal strain,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,overlap,FP,,causes,Echocardiography,increased,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,overlap,FP,,causes,Echocardiography,abnormal,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R15_B,report_15,overlap,FP,,causes,Echocardiography,ventricular wall,Echocardiography showed increased ventricular wall thickness and abnormal longitudinal strain.
+R16_A,report_16,overlap,FN,treats,,abiraterone,metastatic prostate cancer,The patient has metastatic prostate cancer treated with abiraterone.
+R16_B,report_16,overlap,FN,reveals,,Follow-up laboratory tests,hypokalaemia,Follow-up laboratory tests showed hypokalaemia and worsening hypertension.
+R16_B,report_16,overlap,FN,reveals,,Follow-up laboratory tests,worsening hypertension,Follow-up laboratory tests showed hypokalaemia and worsening hypertension.
+R17_A,report_17,overlap,FN,treats,,fluoropyrimidine-based chemotherapy,gastric cancer,The patient is receiving fluoropyrimidine-based chemotherapy for gastric cancer.
+R17_B,report_17,overlap,FP,,associated with,ECG,Transient,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,Transient,ECG,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,ischaemic,Transient,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,vasospasm,Transient,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,Transient,ischaemic,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,ECG,ischaemic,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,vasospasm,ECG,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,ischaemic,ECG,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,Transient,vasospasm,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,vasospasm,ischaemic,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R17_B,report_17,overlap,FP,,associated with,ECG,vasospasm,Transient ischaemic ECG changes were documented and treatment-associated coronary vasospasm was suspected.
+R18_A,report_18,overlap,FN,treats,,trastuzumab,HER2-positive breast cancer,The patient is receiving trastuzumab and pertuzumab for HER2-positive breast cancer.
+R18_A,report_18,overlap,FN,treats,,pertuzumab,HER2-positive breast cancer,The patient is receiving trastuzumab and pertuzumab for HER2-positive breast cancer.
+R18_B,report_18,overlap,FN,reveals,,surveillance echocardiography,a small reduction in LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,surveillance,LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,asymptomatic,LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,echocardiography,LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,reduction,LVEF,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,surveillance,reduction,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,LVEF,asymptomatic,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,LVEF,reduction,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,LVEF,surveillance,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,LVEF,echocardiography,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,echocardiography,reduction,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,reduction,surveillance,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,reduces,reduction,echocardiography,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,indicates,surveillance,echocardiography,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,indicates,echocardiography,surveillance,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,indicates,echocardiography,asymptomatic,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R18_B,report_18,overlap,FP,,indicates,surveillance,asymptomatic,"He remained asymptomatic, while surveillance echocardiography demonstrated a small reduction in LVEF."
+R19_A,report_19,overlap,FN,treats,,anthracycline-based chemotherapy,acute myeloid leukaemia,The patient has acute myeloid leukaemia and has received anthracycline-based chemotherapy.
+R19_B,report_19,overlap,FN,reveals,,echocardiography,preserved left ventricular systolic function,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R19_B,report_19,overlap,FP,,causes,troponin,High,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R19_B,report_19,overlap,FP,,causes,troponin,treatment,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R19_B,report_19,overlap,FP,,causes,treatment,troponin,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R19_B,report_19,overlap,FP,,causes,High,troponin,"High-sensitivity troponin increased mildly after treatment, while echocardiography showed preserved left ventricular systolic function."
+R20_A,report_20,overlap,FN,treats,,immune checkpoint inhibitor therapy,metastatic melanoma,The patient has metastatic melanoma and is receiving immune checkpoint inhibitor therapy.

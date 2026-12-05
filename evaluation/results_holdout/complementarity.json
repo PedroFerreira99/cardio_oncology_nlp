@@ -1,0 +1,66 @@
+{
+  "total_gold_in_schema": 3998,
+  "total_gold_by_label": {
+    "achado_clinico": 2018,
+    "diagnóstico": 212,
+    "exame": 1375,
+    "procedimento": 206,
+    "medicamento": 187
+  },
+  "tp_finetuned": 1875,
+  "tp_transformer": 1833,
+  "tp_both": 807,
+  "tp_finetuned_only": 1068,
+  "tp_transformer_only": 1026,
+  "tp_union": 2901,
+  "jaccard": 0.2781799379524302,
+  "union_coverage": 0.7256128064032016,
+  "per_label": {
+    "diagnóstico": {
+      "gold": 212,
+      "finetuned": 31,
+      "transformer": 110,
+      "both": 21,
+      "finetuned_only": 10,
+      "transformer_only": 89,
+      "union": 120
+    },
+    "medicamento": {
+      "gold": 187,
+      "finetuned": 105,
+      "transformer": 126,
+      "both": 93,
+      "finetuned_only": 12,
+      "transformer_only": 33,
+      "union": 138
+    },
+    "procedimento": {
+      "gold": 206,
+      "finetuned": 96,
+      "transformer": 135,
+      "both": 71,
+      "finetuned_only": 25,
+      "transformer_only": 64,
+      "union": 160
+    },
+    "exame": {
+      "gold": 1375,
+      "finetuned": 953,
+      "transformer": 167,
+      "both": 93,
+      "finetuned_only": 860,
+      "transformer_only": 74,
+      "union": 1027
+    },
+    "achado_clinico": {
+      "gold": 2018,
+      "finetuned": 690,
+      "transformer": 1295,
+      "both": 529,
+      "finetuned_only": 161,
+      "transformer_only": 766,
+      "union": 1456
+    }
+  },
+  "reference_ensemble_tp": 2887
+}

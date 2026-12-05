@@ -1,0 +1,11 @@
+Patient: Olivia Foster
+Age: 62 years
+Record: MRN 41785209
+Telephone: 213-555-3468
+Email: olivia.foster@example.org
+
+On 24/09/2026, Olivia Foster, a 62-year-old patient, was reviewed by Dr. Henry Coleman at Pacific Cardiac Cancer Hospital in Los Angeles.
+
+The patient previously received mediastinal radiotherapy for lymphoma. Long-term follow-up identified mild aortic valve thickening without significant stenosis. Left ventricular systolic function remained normal.
+
+A follow-up appointment was arranged for 22/10/2026 at Pacific Cardiac Cancer Hospital.

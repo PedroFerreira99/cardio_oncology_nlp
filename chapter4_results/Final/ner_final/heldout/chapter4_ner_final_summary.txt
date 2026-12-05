@@ -1,0 +1,27 @@
+FINAL HELD-OUT NER EVALUATION
+
+Documents: 30
+Mapped reference entities: 2930
+
+ENSEMBLE — EXACT
+TP=872 FP=2178 FN=2058
+Precision=0.286
+Recall=0.298
+F1=0.292
+
+ENSEMBLE — OVERLAP
+TP=1747 FP=1303 FN=1183
+Precision=0.573
+Recall=0.596
+F1=0.584
+
+COMPLEMENTARITY — OVERLAP
+Adapted correct=1298
+Transformer correct=918
+Both=393
+Adapted only=905
+Transformer only=525
+Union=1823
+Missed by both=1107
+Ensemble correct=1747
+Jaccard=0.216

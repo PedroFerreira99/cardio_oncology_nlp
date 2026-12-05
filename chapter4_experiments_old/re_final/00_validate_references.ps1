@@ -1,0 +1,14 @@
+$ErrorActionPreference = "Stop"
+Set-StrictMode -Version Latest
+
+$ProjectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
+Push-Location $ProjectRoot
+try {
+    python "chapter4_experiments/re_final/01_validate_reference_sets.py"
+    if ($LASTEXITCODE -ne 0) {
+        throw "Python step failed with exit code $LASTEXITCODE."
+    }
+}
+finally {
+    Pop-Location
+}

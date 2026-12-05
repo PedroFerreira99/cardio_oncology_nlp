@@ -1,0 +1,1273 @@
+report_id,start,end,label,text,source_label
+18561524,103,113,achado_clinico,overweight,Sign_symptom
+18561524,168,187,medicamento,quetiapine fumarate,Medication
+18561524,188,199,medicamento,(Seroquel®),Medication
+18561524,247,258,medicamento,(Concerta®),Medication
+18561524,382,391,achado_clinico,tachypnea,Sign_symptom
+18561524,410,418,achado_clinico,cyanosis,Sign_symptom
+18561524,423,432,achado_clinico,admission,Clinical_event
+18561524,601,613,exame,not elevated,Lab_value
+18561524,641,655,achado_clinico,enlarged heart,Sign_symptom
+18561524,670,680,achado_clinico,hemoptysis,Sign_symptom
+18561524,702,716,achado_clinico,unfractionated,Detailed_description
+18561524,751,759,achado_clinico,embolism,Sign_symptom
+18561524,826,842,medicamento,vasoactive drugs,Medication
+18561524,897,910,exame,liver enzymes,Diagnostic_procedure
+18561524,1035,1043,medicamento,infusion,Administration
+18561524,1129,1137,achado_clinico,thoracic,Biological_structure
+18561524,1163,1194,achado_clinico,did not show pulmonary embolism,Sign_symptom
+18561524,1248,1287,exame,left ventricular end diastolic diameter,Diagnostic_procedure
+18561524,1330,1341,exame,hypokinetic,Lab_value
+18561524,1477,1497,achado_clinico,mitral regurgitation,Sign_symptom
+18561524,1568,1576,achado_clinico,slightly,Severity
+18561524,1647,1664,exame,creatinine values,Diagnostic_procedure
+18561524,1703,1712,exame,worsening,Lab_value
+18561524,1803,1825,achado_clinico,pulmonary hypertension,Sign_symptom
+18561524,1831,1858,exame,systolic pulmonary pressure,Diagnostic_procedure
+18561524,1920,1934,diagnóstico,cardiomyopathy,Disease_disorder
+18561524,1912,1919,achado_clinico,dilated,Detailed_description
+18561524,1940,1958,achado_clinico,low output failure,Sign_symptom
+18561524,1983,1990,achado_clinico,failure,Sign_symptom
+18561524,2005,2017,achado_clinico,drug-induced,Detailed_description
+18561524,2037,2052,medicamento,methylphenidate,Medication
+18561524,2057,2076,medicamento,quetiapine fumarate,Medication
+18561524,2096,2130,exame,Screening for infectious pathogens,Diagnostic_procedure
+18561524,2167,2185,exame,amyloid deposition,Diagnostic_procedure
+18561524,2302,2315,medicamento,noradrenaline,Medication
+18561524,2331,2340,medicamento,infusions,Administration
+18561524,2496,2510,achado_clinico,Endomyocardial,Biological_structure
+18561524,2571,2591,diagnóstico,myocardial pathology,Disease_disorder
+18561524,2696,2710,exame,liver function,Diagnostic_procedure
+18561524,2780,2788,achado_clinico,diuresis,Sign_symptom
+18561524,2793,2803,exame,creatinine,Diagnostic_procedure
+18561524,2821,2830,exame,98 μmol/l,Lab_value
+18561524,2908,2923,achado_clinico,adipose stature,Sign_symptom
+18561524,2941,2957,procedimento,heart transplant,Therapeutic_procedure
+18561524,2932,2938,achado_clinico,denied,Clinical_event
+18561524,3073,3098,exame,liver and renal functions,Diagnostic_procedure
+18561524,3135,3180,medicamento,angiotensin-converting enzyme (ACE)-inhibitor,Medication
+18561524,3184,3196,medicamento,beta-blocker,Medication
+18561524,3364,3371,exame,dilated,Lab_value
+18561524,3480,3482,exame,II,Lab_value
+18561524,3484,3510,achado_clinico,New York Heart Association,Detailed_description
+18561524,2636,2644,procedimento,dialysis,Therapeutic_procedure
+18666334,83,106,achado_clinico,high pressure container,Detailed_description
+18666334,135,141,achado_clinico,rectum,Biological_structure
+18666334,255,266,diagnóstico,perforation,Disease_disorder
+18666334,194,203,achado_clinico,container,Sign_symptom
+18666334,211,230,achado_clinico,rectosigmoid region,Biological_structure
+18666334,279,292,exame,sigmoidoscopy,Diagnostic_procedure
+18666334,313,331,medicamento,conscious sedation,Medication
+18666334,337,343,achado_clinico,object,Sign_symptom
+18666334,361,392,achado_clinico,above the rectosigmoid junction,Biological_structure
+18666334,434,455,procedimento,bimanual manipulation,Therapeutic_procedure
+18666334,494,529,achado_clinico,conventional endoscopic instruments,Detailed_description
+18666334,539,557,achado_clinico,polypectomy snares,Detailed_description
+18666334,563,575,exame,unsuccessful,Lab_value
+18666334,742,770,exame,pneumatic dilatation balloon,Diagnostic_procedure
+18666334,948,961,exame,sigmoidoscope,Diagnostic_procedure
+18666334,1094,1100,achado_clinico,rectum,Biological_structure
+18666334,1204,1239,achado_clinico,fluoroscopic and endoscopic control,Detailed_description
+18787726,83,90,achado_clinico,dyspnea,Sign_symptom
+18787726,204,216,achado_clinico,palpitations,Sign_symptom
+18787726,229,238,diagnóstico,infection,Disease_disorder
+18787726,256,264,achado_clinico,afebrile,Sign_symptom
+18787726,269,281,achado_clinico,normotensive,Sign_symptom
+18787726,296,307,achado_clinico,tachycardia,Sign_symptom
+18787726,290,295,achado_clinico,sinus,Detailed_description
+18787726,391,414,exame,jugular venous pressure,Diagnostic_procedure
+18787726,422,438,achado_clinico,angle of the jaw,Biological_structure
+18787726,442,452,achado_clinico,left-sided,Detailed_description
+18787726,475,484,achado_clinico,bibasilar,Detailed_description
+18787726,664,678,exame,leads V2 to V6,Diagnostic_procedure
+18787726,822,837,diagnóstico,pulmonary edema,Disease_disorder
+18787726,899,917,exame,cardiac dimensions,Diagnostic_procedure
+18787726,947,968,diagnóstico,diastolic dysfunction,Disease_disorder
+18787726,1055,1072,exame,deceleration time,Diagnostic_procedure
+18787726,1136,1164,achado_clinico,lateral mitral valve annulus,Biological_structure
+18787726,1187,1195,achado_clinico,diuresis,Sign_symptom
+18787726,1218,1237,procedimento,ventilatory support,Therapeutic_procedure
+18787726,1187,1195,procedimento,diuresis,Therapeutic_procedure
+18787726,1367,1382,diagnóstico,pulmonary edema,Disease_disorder
+18787726,1357,1366,achado_clinico,recurrent,Detailed_description
+18787726,1398,1414,exame,radiographically,Diagnostic_procedure
+18787726,1508,1525,achado_clinico,coronary arteries,Biological_structure
+18787726,1675,1687,achado_clinico,multinodular,Detailed_description
+18787726,1751,1759,achado_clinico,tracheal,Biological_structure
+18787726,1831,1837,diagnóstico,goiter,Disease_disorder
+18787726,1822,1830,achado_clinico,enlarged,Severity
+18787726,1889,1902,procedimento,thyroidectomy,Therapeutic_procedure
+18787726,1904,1918,achado_clinico,Intraoperative,Detailed_description
+18787726,1962,1978,exame,greater than 50%,Lab_value
+18787726,1032,1043,exame,less than 1,Lab_value
+18787726,587,607,exame,within normal limits,Lab_value
+21129213,66,76,exame,Pap smears,Diagnostic_procedure
+21129213,122,125,diagnóstico,SCC,Disease_disorder
+21129213,133,139,achado_clinico,cervix,Biological_structure
+21129213,105,121,achado_clinico,non-keratinizing,Detailed_description
+21129213,165,177,procedimento,hysterectomy,Therapeutic_procedure
+21129213,183,204,procedimento,salpingo-oophorectomy,Therapeutic_procedure
+21129213,274,285,achado_clinico,parametrium,Biological_structure
+21129213,224,239,achado_clinico,positive spread,Sign_symptom
+21129213,367,388,achado_clinico,lower uterine segment,Biological_structure
+21129213,287,311,exame,Pathological examination,Diagnostic_procedure
+21129213,484,497,procedimento,brachytherapy,Therapeutic_procedure
+21129213,588,607,achado_clinico,shortness of breath,Sign_symptom
+21129213,647,657,achado_clinico,exertional,Detailed_description
+21129213,989,1001,exame,bronchoscopy,Diagnostic_procedure
+21129213,1040,1049,achado_clinico,left lung,Biological_structure
+21129213,1816,1821,medicamento,Carbo,Medication
+21129213,1834,1849,medicamento,corticosteroids,Medication
+21129213,1090,1099,achado_clinico,left lung,Biological_structure
+21129213,1184,1208,achado_clinico,along the septal vessels,Biological_structure
+21129213,1210,1222,achado_clinico,perivascular,Biological_structure
+21129213,1224,1237,achado_clinico,peribronchial,Biological_structure
+21129213,1254,1264,achado_clinico,lymphatics,Biological_structure
+21129213,1243,1253,achado_clinico,subpleural,Biological_structure
+21129213,914,926,achado_clinico,interstitial,Detailed_description
+21129213,960,965,achado_clinico,edema,Sign_symptom
+21129213,944,959,achado_clinico,non-cardiogenic,Detailed_description
+21129213,807,815,achado_clinico,scarring,Sign_symptom
+21129213,836,848,achado_clinico,subsegmental,Detailed_description
+21129213,868,878,achado_clinico,both lungs,Biological_structure
+21129213,1266,1276,achado_clinico,Subpleural,Biological_structure
+21129213,1392,1394,diagnóstico,LC,Disease_disorder
+21129213,1359,1380,achado_clinico,subpleural lymphatics,Biological_structure
+21129213,1607,1618,exame,pan keratin,Diagnostic_procedure
+21129213,1748,1758,achado_clinico,metastatic,Sign_symptom
+21129213,1764,1767,diagnóstico,SCC,Disease_disorder
+21129213,1775,1781,achado_clinico,cervix,Biological_structure
+21129213,2073,2096,achado_clinico,interstitial thickening,Sign_symptom
+21254744,88,105,diagnóstico,gelastic seizures,Disease_disorder
+21254744,129,147,achado_clinico,aura–like symptoms,Sign_symptom
+21254744,191,200,achado_clinico,dizziness,Sign_symptom
+21254744,245,266,achado_clinico,affective connotation,Sign_symptom
+21254744,346,363,achado_clinico,motor involvement,Sign_symptom
+21254744,435,464,achado_clinico,simple motor partial seizures,Sign_symptom
+21254744,509,517,achado_clinico,left arm,Biological_structure
+21254744,527,564,achado_clinico,impairment of his consciousness state,Sign_symptom
+21254744,468,477,achado_clinico,both arms,Biological_structure
+21254744,579,597,achado_clinico,less than 1 minute,Detailed_description
+21254744,736,745,achado_clinico,initially,Detailed_description
+21254744,900,913,medicamento,Levetiracetam,Medication
+21254744,1154,1161,exame,CT scan,Diagnostic_procedure
+21254744,1147,1153,achado_clinico,native,Detailed_description
+21254744,1206,1212,achado_clinico,lesion,Sign_symptom
+21254744,1299,1305,achado_clinico,lesion,Sign_symptom
+21254744,1269,1286,achado_clinico,right parenchymal,Detailed_description
+21254744,1318,1332,achado_clinico,well delimited,Detailed_description
+21254744,1344,1357,achado_clinico,gyrus cinguli,Biological_structure
+21254744,1367,1379,achado_clinico,perilesional,Detailed_description
+21254744,1390,1401,achado_clinico,mass effect,Sign_symptom
+21254744,1448,1478,achado_clinico,non–enhancing after Gadolinium,Detailed_description
+21254744,1403,1446,achado_clinico,hyperintense both on T1 and T2 MR sequences,Detailed_description
+21254744,1493,1499,achado_clinico,lesion,Sign_symptom
+21254744,1531,1540,exame,video–EEG,Diagnostic_procedure
+21254744,1553,1554,exame,3,Lab_value
+21254744,1684,1706,procedimento,microsurgical approach,Therapeutic_procedure
+21254744,1667,1683,achado_clinico,interhemispheric,Biological_structure
+21254744,1742,1767,achado_clinico,right pericallosal artery,Biological_structure
+21254744,1785,1798,achado_clinico,gyrus cinguli,Biological_structure
+21254744,1828,1834,achado_clinico,tumour,Sign_symptom
+21254744,1902,1909,procedimento,removed,Therapeutic_procedure
+21254744,1915,1944,exame,anatomo–pathological analysis,Diagnostic_procedure
+21254744,1964,1975,diagnóstico,astrocytoma,Disease_disorder
+21254744,2018,2026,achado_clinico,deficits,Sign_symptom
+21254744,2031,2048,diagnóstico,gelastic seizures,Disease_disorder
+21254744,2052,2076,achado_clinico,epileptic manifestations,Sign_symptom
+21254744,1074,1083,exame,Video–EEG,Diagnostic_procedure
+21505579,294,335,exame,NYHA (New York Heart Association) class Ⅱ,Lab_value
+21505579,458,470,exame,auscultation,Diagnostic_procedure
+21505579,548,566,achado_clinico,pansystolic murmur,Sign_symptom
+21505579,574,598,achado_clinico,left border of the stern,Biological_structure
+21505579,670,698,achado_clinico,upper right abdominal region,Biological_structure
+21505579,700,721,achado_clinico,enhanced by palpation,Detailed_description
+21505579,884,909,achado_clinico,right bundle branch block,Sign_symptom
+21505579,926,934,achado_clinico,ischemia,Sign_symptom
+21505579,911,925,achado_clinico,infero-lateral,Biological_structure
+21505579,983,997,achado_clinico,enlarged liver,Sign_symptom
+21505579,971,981,achado_clinico,homogenous,Detailed_description
+21505579,1071,1076,exame,30 mm,Lab_value
+21505579,1153,1160,achado_clinico,dilated,Sign_symptom
+21505579,727,739,exame,liver margin,Diagnostic_procedure
+21505579,803,816,exame,liver surface,Diagnostic_procedure
+21505579,1197,1204,achado_clinico,dilated,Sign_symptom
+21505579,1229,1236,achado_clinico,dilated,Sign_symptom
+21505579,1255,1265,exame,"64/72,3 mm",Lab_value
+21505579,1267,1274,achado_clinico,dilated,Sign_symptom
+21505579,1471,1491,diagnóstico,mitral insufficiency,Disease_disorder
+21505579,1399,1422,diagnóstico,tricuspid insufficiency,Disease_disorder
+21505579,1324,1344,achado_clinico,ostium secundum type,Detailed_description
+21505579,1371,1390,achado_clinico,left–to–right shunt,Sign_symptom
+21505579,1460,1470,exame,4th degree,Lab_value
+21505579,1510,1522,achado_clinico,hypertension,Sign_symptom
+21505579,1540,1557,exame,ejection fraction,Diagnostic_procedure
+21505579,1566,1585,achado_clinico,Atrial fibrillation,Sign_symptom
+21505579,1614,1632,achado_clinico,paradoxical motion,Sign_symptom
+21672201,85,109,achado_clinico,congestive heart failure,Sign_symptom
+21672201,135,147,achado_clinico,unremarkable,Detailed_description
+21672201,482,488,achado_clinico,surgey,Clinical_event
+21672201,372,381,achado_clinico,diagnosed,Clinical_event
+21672201,412,448,achado_clinico,structurally and functionally intact,Detailed_description
+21672201,581,606,diagnóstico,NYHA functional class III,Disease_disorder
+21672201,620,649,achado_clinico,heart failure and palpittions,Sign_symptom
+21672201,665,690,achado_clinico,persistent atrial flutter,Sign_symptom
+21672201,806,817,achado_clinico,mitral area,Biological_structure
+21672201,828,839,achado_clinico,right-sided,Detailed_description
+21672201,524,531,procedimento,therapy,Therapeutic_procedure
+21672201,516,523,achado_clinico,medical,Detailed_description
+21672201,911,929,achado_clinico,moderately dilated,Detailed_description
+21672201,960,971,diagnóstico,hypokinetic,Disease_disorder
+21672201,1029,1032,exame,30%,Lab_value
+21672201,978,995,achado_clinico,severely impaired,Detailed_description
+21672201,1048,1050,achado_clinico,LA,Biological_structure
+21672201,1072,1093,achado_clinico,"mobile, membrane-like",Detailed_description
+21672201,946,948,achado_clinico,LV,Biological_structure
+21672201,1173,1195,achado_clinico,fibromuscular membrane,Biological_structure
+21672201,1207,1209,achado_clinico,LA,Biological_structure
+21672201,1352,1355,achado_clinico,LAA,Biological_structure
+21672201,1410,1417,achado_clinico,orifice,Biological_structure
+21672201,1583,1586,diagnóstico,PFO,Disease_disorder
+21672201,1705,1716,achado_clinico,reconfirmed,Clinical_event
+21672201,1783,1803,achado_clinico,fibromuscular septum,Biological_structure
+21672201,1842,1871,exame,ventricular ejection fraction,Lab_value
+21672201,1899,1911,exame,"1,6 L/min/m2",Lab_value
+21672201,1928,1937,exame,"2,7 L/min",Lab_value
+21672201,1987,2004,achado_clinico,coronary arteries,Biological_structure
+21672201,2151,2167,medicamento,sodium pentothal,Medication
+21672201,2196,2211,medicamento,muscle relaxant,Medication
+21672201,2475,2485,achado_clinico,instituted,Clinical_event
+21672201,2519,2536,procedimento,median sternotomy,Therapeutic_procedure
+21672201,2667,2671,exame,32°C,Lab_value
+21672201,2654,2665,achado_clinico,hypothermic,Sign_symptom
+21672201,3549,3569,diagnóstico,patent foramen ovale,Disease_disorder
+21672201,3499,3510,achado_clinico,left atrium,Biological_structure
+21672201,3094,3103,achado_clinico,diaphragm,Biological_structure
+21672201,2998,3018,procedimento,mitral valve surgery,Therapeutic_procedure
+21672201,3575,3584,achado_clinico,diaphragm,Biological_structure
+21672201,3783,3801,achado_clinico,thrombus formation,Sign_symptom
+21672201,3807,3826,procedimento,atriotomy incisions,Therapeutic_procedure
+21672201,4341,4353,achado_clinico,asymptomatic,Outcome
+22665582,82,91,achado_clinico,epistaxis,Sign_symptom
+22665582,151,159,achado_clinico,purpuric,Detailed_description
+22665582,265,280,achado_clinico,chickenpox rash,Sign_symptom
+22665582,253,264,achado_clinico,generalised,Detailed_description
+22665582,196,212,achado_clinico,thrombocytopenia,Sign_symptom
+22665582,346,377,exame,between 50 and 60 beats per min,Lab_value
+22665582,454,472,exame,oxygen saturations,Diagnostic_procedure
+22665582,476,479,achado_clinico,air,Detailed_description
+22665582,496,504,achado_clinico,systolic,Detailed_description
+22665582,529,548,achado_clinico,left sternal border,Biological_structure
+22665582,640,649,achado_clinico,petechiae,Sign_symptom
+22665582,628,639,achado_clinico,generalised,Detailed_description
+22665582,698,714,achado_clinico,thrombocytopenia,Sign_symptom
+22665582,737,756,diagnóstico,varicella infection,Disease_disorder
+22665582,892,903,diagnóstico,heart block,Disease_disorder
+22665582,980,990,procedimento,monitoring,Therapeutic_procedure
+22665582,1028,1039,diagnóstico,heart block,Disease_disorder
+22665582,1053,1072,diagnóstico,varicella infection,Disease_disorder
+22665582,1218,1229,exame,haemoglobin,Diagnostic_procedure
+22665582,1234,1250,exame,white cell count,Diagnostic_procedure
+22665582,1321,1331,exame,normalised,Lab_value
+22665582,1359,1371,procedimento,intervention,Therapeutic_procedure
+22665582,1413,1430,exame,autoimmune screen,Diagnostic_procedure
+22665582,1455,1485,achado_clinico,autoimmune screen was negative,Detailed_description
+22665582,1491,1505,exame,echocardiogram,Diagnostic_procedure
+22665582,1515,1534,achado_clinico,structurally normal,Sign_symptom
+22665582,1596,1607,diagnóstico,heart block,Disease_disorder
+22665582,1675,1686,diagnóstico,heart block,Disease_disorder
+22665582,1748,1779,exame,between 50 and 60 beats per min,Lab_value
+22665582,1796,1808,achado_clinico,asymptomatic,Sign_symptom
+22665582,1821,1833,procedimento,intervention,Therapeutic_procedure
+23864579,191,199,achado_clinico,dyspnoea,Sign_symptom
+23864579,214,222,achado_clinico,syncopes,Sign_symptom
+23864579,286,301,diagnóstico,aortic stenosis,Disease_disorder
+23864579,274,285,achado_clinico,symptomatic,Detailed_description
+23864579,334,352,exame,logistic EuroSCORE,Diagnostic_procedure
+23864579,378,385,achado_clinico,femoral,Biological_structure
+23864579,421,437,achado_clinico,trans-subclavian,Detailed_description
+23864579,501,510,achado_clinico,Medtronic,Detailed_description
+23864579,590,604,achado_clinico,diameter 31 mm,Detailed_description
+23864579,657,665,achado_clinico,hospital,Biological_structure
+23864579,677,685,achado_clinico,dyspnoea,Sign_symptom
+23864579,703,720,diagnóstico,pleural effusions,Disease_disorder
+23864579,722,755,exame,Transoesophageal echocardiography,Diagnostic_procedure
+23864579,778,798,achado_clinico,mitral regurgitation,Sign_symptom
+23864579,854,873,procedimento,mitral valve repair,Therapeutic_procedure
+23864579,884,893,achado_clinico,MitraClip,Biological_structure
+23864579,839,853,achado_clinico,interventional,Detailed_description
+23864579,800,802,achado_clinico,MR,Sign_symptom
+23864579,895,962,achado_clinico,"Abbott Vascular, Abbott Laboratories, Abbott Park, Illinois, U.S.A.",Detailed_description
+23864579,513,587,achado_clinico,"Medtronic World Headquarters Medtronic Parkway Minneapolis, Minnesota, USA",Detailed_description
+23864579,991,1025,procedimento,atrial septal defect (ASD) closure,Therapeutic_procedure
+23864579,1026,1049,achado_clinico,AMPLATZER™ PFO Occluder,Detailed_description
+23864579,1127,1136,achado_clinico,secondary,Detailed_description
+23864579,1336,1338,achado_clinico,MR,Sign_symptom
+23864579,1294,1314,achado_clinico,aortic regurgitation,Sign_symptom
+23864579,1340,1356,achado_clinico,Valvular defects,Sign_symptom
+23864579,1396,1429,achado_clinico,aortic valve prosthesis migration,Sign_symptom
+23864579,1373,1395,achado_clinico,slight but significant,Severity
+23864579,1442,1472,achado_clinico,left ventricular outflow tract,Biological_structure
+23864579,1491,1518,achado_clinico,aortic paravalvular leakage,Sign_symptom
+23864579,1541,1566,achado_clinico,mitral leaflet detachment,Sign_symptom
+23864579,1697,1708,exame,angiography,Diagnostic_procedure
+23864579,1688,1696,achado_clinico,coronary,Biological_structure
+23864579,1739,1762,diagnóstico,coronary artery disease,Disease_disorder
+23864579,1838,1855,procedimento,valve replacement,Therapeutic_procedure
+23864579,1831,1837,achado_clinico,mitral,Biological_structure
+23864579,1820,1826,achado_clinico,aortic,Biological_structure
+23864579,1932,1949,procedimento,median sternotomy,Therapeutic_procedure
+23864579,1868,1898,procedimento,coronary artery bypass surgery,Therapeutic_procedure
+23864579,3031,3040,achado_clinico,follow-up,Clinical_event
+23864579,3119,3128,exame,condition,Diagnostic_procedure
+23864579,3152,3165,procedimento,physiotherapy,Therapeutic_procedure
+23864579,2895,2913,procedimento,postoperative care,Therapeutic_procedure
+23864579,2984,2993,exame,condition,Diagnostic_procedure
+23864579,2979,2983,exame,good,Lab_value
+23864579,3096,3118,exame,cardiopulmonary stable,Lab_value
+23864579,3003,3026,achado_clinico,signs for heart failure,Sign_symptom
+23864579,2859,2876,diagnóstico,pleural effusions,Disease_disorder
+23864579,2788,2817,achado_clinico,hospitalization was prolonged,Clinical_event
+23864579,2591,2607,exame,echocardiography,Diagnostic_procedure
+23864579,2576,2590,achado_clinico,Intraoperative,Detailed_description
+23864579,2450,2484,procedimento,atrial septal occluder was removed,Therapeutic_procedure
+23864579,2547,2565,achado_clinico,single-suture line,Detailed_description
+23864579,2526,2539,achado_clinico,septal defect,Sign_symptom
+23864579,2420,2429,procedimento,implanted,Therapeutic_procedure
+23864579,2375,2398,achado_clinico,mitral valve prosthesis,Detailed_description
+23864579,2400,2414,achado_clinico,diameter 31 mm,Detailed_description
+23864579,2228,2254,achado_clinico,circumflex coronary artery,Biological_structure
+23864579,2310,2317,procedimento,excised,Therapeutic_procedure
+23864579,2327,2340,achado_clinico,attached clip,Detailed_description
+23864579,2260,2272,achado_clinico,mitral valve,Biological_structure
+23864579,2087,2094,procedimento,removal,Therapeutic_procedure
+23864579,2102,2122,achado_clinico,CoreValve prosthesis,Detailed_description
+23864579,2190,2199,procedimento,implanted,Therapeutic_procedure
+23864579,2145,2168,achado_clinico,aortic valve prosthesis,Detailed_description
+23864579,2170,2184,achado_clinico,diameter 25 mm,Detailed_description
+23864579,1972,1994,procedimento,cardiopulmonary bypass,Therapeutic_procedure
+23864579,2020,2026,procedimento,opened,Therapeutic_procedure
+23864579,2000,2015,achado_clinico,ascending aorta,Biological_structure
+23864579,2031,2062,achado_clinico,exploration of the aortic valve,Detailed_description
+24518095,193,203,achado_clinico,metastases,Sign_symptom
+24518095,178,192,achado_clinico,intrapulmonary,Biological_structure
+24518095,210,226,diagnóstico,pleural effusion,Disease_disorder
+24518095,246,261,diagnóstico,lymphadenopathy,Disease_disorder
+24518095,232,245,exame,2R/4R/10L/11L,Lab_value
+24518095,263,276,achado_clinico,Pleural fluid,Biological_structure
+24518095,295,309,diagnóstico,adenocarcinoma,Disease_disorder
+24518095,314,363,exame,Scorpion Amplification Refractory Mutation system,Diagnostic_procedure
+24518095,365,390,achado_clinico,"AmoyDx Co., Xiamen, China",Detailed_description
+24518095,414,455,achado_clinico,epidermal growth factor receptor mutation,Sign_symptom
+24518095,488,499,medicamento,gemcitabine,Medication
+24518095,504,513,medicamento,cisplatin,Medication
+24518095,602,609,diagnóstico,disease,Disease_disorder
+24518095,737,743,achado_clinico,lesion,Sign_symptom
+24518095,836,846,medicamento,pemetrexed,Medication
+24518095,851,861,medicamento,nedaplatin,Medication
+24518095,946,965,achado_clinico,further progression,Sign_symptom
+24518095,1021,1027,exame,biopsy,Diagnostic_procedure
+24518095,1062,1080,achado_clinico,SNaPshot multiplex,Detailed_description
+24518095,1208,1233,exame,atypical negative pattern,Lab_value
+24518095,1433,1450,exame,diagnostic assays,Diagnostic_procedure
+24518095,1823,1846,achado_clinico,symptomatic improvement,Sign_symptom
+24518095,1927,1937,medicamento,crizotinib,Medication
+24518095,1249,1309,exame,68% of cells demonstrated single copies of the 5′ ALK signal,Lab_value
+24518095,1314,1395,exame,numerous cells with doublets of the 5′ ALK signal combined with one 3′ ALK signal,Lab_value
+24518095,1464,1486,exame,ALK protein expression,Lab_value
+24518095,1504,1517,achado_clinico,D5F3 antibody,Detailed_description
+24518095,1519,1562,achado_clinico,"Cell Signaling Technology Inc., Danvers, MA",Detailed_description
+24518095,1595,1680,exame,presence of an echinoderm microtubule-associated protein-like 4 (EML4)-ALK transcript,Lab_value
+24526194,71,80,achado_clinico,low-grade,Severity
+24526194,124,130,achado_clinico,anuria,Sign_symptom
+24526194,224,246,achado_clinico,decreased urine output,Sign_symptom
+24526194,248,256,procedimento,dialysis,Therapeutic_procedure
+24526194,258,276,achado_clinico,effort intolerance,Sign_symptom
+24526194,412,428,achado_clinico,loss of appetite,Sign_symptom
+24526194,511,530,achado_clinico,died in an accident,Detailed_description
+24526194,454,465,achado_clinico,smoky urine,Detailed_description
+24526194,581,586,achado_clinico,alert,Sign_symptom
+24526194,752,760,achado_clinico,jaundice,Sign_symptom
+24526194,783,798,diagnóstico,lymphadenopathy,Disease_disorder
+24526194,850,865,achado_clinico,end-inspiratory,Detailed_description
+24526194,840,849,achado_clinico,bibasilar,Biological_structure
+24526194,892,902,achado_clinico,suprapubic,Biological_structure
+24526194,950,957,achado_clinico,ascites,Sign_symptom
+24526194,928,946,achado_clinico,hepatosplenomegaly,Sign_symptom
+24526194,1030,1042,achado_clinico,hearing loss,Sign_symptom
+24526194,1104,1115,achado_clinico,bilaterally,Detailed_description
+24526194,1289,1307,achado_clinico,lenticular opacity,Sign_symptom
+24526194,1385,1405,achado_clinico,posterior lenticonus,Sign_symptom
+24526194,1433,1447,exame,ophthalmoscopy,Diagnostic_procedure
+24526194,1520,1530,achado_clinico,lenticonus,Sign_symptom
+24526194,1638,1655,achado_clinico,blot haemorrhages,Sign_symptom
+24526194,1589,1607,achado_clinico,lesion-like flecks,Sign_symptom
+24526194,1615,1628,achado_clinico,mid-periphery,Biological_structure
+24654246,38,41,diagnóstico,HIV,Disease_disorder
+24654246,170,177,achado_clinico,abdomen,Biological_structure
+24654246,237,245,achado_clinico,dyspnoea,Sign_symptom
+24654246,216,226,achado_clinico,paroxysmal,Detailed_description
+24654246,391,413,exame,pronounced ‘y’ descent,Lab_value
+24654246,476,487,achado_clinico,praecordium,Biological_structure
+24654246,502,517,achado_clinico,pericardial rub,Sign_symptom
+24654246,592,602,achado_clinico,oedematous,Sign_symptom
+24654246,612,619,achado_clinico,abdomen,Biological_structure
+24654246,627,638,achado_clinico,lower limbs,Biological_structure
+24654246,669,687,exame,diagnostic work-up,Diagnostic_procedure
+24654246,763,785,medicamento,antiretroviral therapy,Medication
+24654246,956,966,diagnóstico,malignancy,Disease_disorder
+24654246,922,938,achado_clinico,Peritoneal fluid,Biological_structure
+24654246,1002,1008,exame,bright,Lab_value
+24654246,992,1001,exame,thickened,Lab_value
+24654246,1183,1200,exame,pericardial slide,Lab_value
+24654246,1345,1349,exame,size,Diagnostic_procedure
+24654246,1354,1362,exame,function,Diagnostic_procedure
+24654246,1383,1406,achado_clinico,tricuspid regurgitation,Sign_symptom
+24654246,1421,1441,achado_clinico,pericardial effusion,Sign_symptom
+24654246,1451,1468,achado_clinico,pericardial space,Biological_structure
+24654246,1685,1698,achado_clinico,hepatic veins,Biological_structure
+24654246,1846,1856,achado_clinico,thickening,Sign_symptom
+24654246,1896,1909,achado_clinico,calcification,Sign_symptom
+24654246,1949,1966,diagnóstico,pleural effusions,Disease_disorder
+24654246,2015,2025,achado_clinico,lung bases,Biological_structure
+24654246,2077,2086,achado_clinico,thickened,Sign_symptom
+24654246,2067,2076,achado_clinico,diffusely,Detailed_description
+24654246,2102,2106,exame,5 mm,Lab_value
+24654246,2135,2148,achado_clinico,hepatic veins,Biological_structure
+24654246,2226,2249,achado_clinico,diastolic septal bounce,Sign_symptom
+24654246,2345,2353,procedimento,diuresis,Therapeutic_procedure
+24654246,2390,2405,procedimento,catheterisation,Therapeutic_procedure
+24654246,2417,2440,diagnóstico,constrictive physiology,Disease_disorder
+24898994,2020,2030,achado_clinico,palliative,Detailed_description
+24898994,70,86,diagnóstico,breast carcinoma,Disease_disorder
+24898994,62,69,achado_clinico,lobular,Detailed_description
+24898994,94,106,achado_clinico,right breast,Biological_structure
+24898994,138,153,achado_clinico,no special type,Detailed_description
+24898994,162,173,achado_clinico,left breast,Biological_structure
+24898994,203,213,procedimento,mastectomy,Therapeutic_procedure
+24898994,229,235,achado_clinico,pelvic,Biological_structure
+24898994,289,296,achado_clinico,fibroid,Sign_symptom
+24898994,297,303,achado_clinico,uterus,Biological_structure
+24898994,316,330,achado_clinico,postmenopausal,Detailed_description
+24898994,366,378,exame,hysteroscopy,Diagnostic_procedure
+24898994,347,353,achado_clinico,pelvic,Biological_structure
+24898994,426,433,diagnóstico,sarcoma,Disease_disorder
+24898994,409,425,achado_clinico,undifferentiated,Detailed_description
+24898994,435,449,exame,unclassifiable,Lab_value
+24898994,563,569,achado_clinico,tumour,Sign_symptom
+24898994,616,626,diagnóstico,metastasis,Disease_disorder
+24898994,636,642,achado_clinico,breast,Biological_structure
+24898994,644,656,procedimento,Hysterectomy,Therapeutic_procedure
+24898994,671,692,procedimento,salpingo-oophorectomy,Therapeutic_procedure
+24898994,888,894,achado_clinico,tumour,Sign_symptom
+24898994,963,973,achado_clinico,myometrium,Biological_structure
+24898994,1105,1127,achado_clinico,eosinophilic cytoplasm,Detailed_description
+24898994,1139,1154,achado_clinico,osteoclast-like,Detailed_description
+24898994,1558,1577,exame,immunohistochemical,Diagnostic_procedure
+24898994,1681,1694,exame,not expressed,Lab_value
+24898994,1638,1645,exame,focally,Lab_value
+24898994,1811,1823,diagnóstico,osteosarcoma,Disease_disorder
+24898994,1771,1807,achado_clinico,primary uterine osteoblastic variant,Detailed_description
+24898994,1913,1923,achado_clinico,peritoneal,Biological_structure
+24898994,1985,1997,diagnóstico,osteosarcoma,Disease_disorder
+24898994,1974,1984,achado_clinico,metastatic,Detailed_description
+24898994,791,807,procedimento,adjuvant therapy,Therapeutic_procedure
+24898994,1423,1453,achado_clinico,neoplastic epithelial elements,Sign_symptom
+24898994,1503,1535,diagnóstico,malignant mixed Müllerian tumour,Disease_disorder
+25024632,153,170,achado_clinico,on local pressure,Detailed_description
+25024632,106,129,achado_clinico,during deep inspiration,Detailed_description
+25024632,329,337,achado_clinico,hematoma,Sign_symptom
+25024632,311,322,achado_clinico,subcapsular,Detailed_description
+25024632,368,390,achado_clinico,resolved spontaneously,Detailed_description
+25024632,569,574,diagnóstico,(PID),Disease_disorder
+25024632,616,629,procedimento,interventions,Therapeutic_procedure
+25024632,600,615,achado_clinico,intra-abdominal,Biological_structure
+25024632,634,649,achado_clinico,upper-abdominal,Biological_structure
+25024632,696,723,achado_clinico,between liver and diaphragm,Biological_structure
+25024632,731,770,achado_clinico,site of the former subcapsular hematoma,Biological_structure
+25024632,783,804,achado_clinico,perihepatic adhesions,Sign_symptom
+25024632,881,892,exame,laparoscopy,Diagnostic_procedure
+25024632,940,986,achado_clinico,between liver segment V/VIII and the diaphragm,Biological_structure
+25024632,1050,1070,procedimento,monopolar diathermia,Therapeutic_procedure
+25024632,1075,1091,procedimento,sharp dissection,Therapeutic_procedure
+25024632,1138,1160,medicamento,4% icodextrin solution,Medication
+25024632,1171,1188,achado_clinico,peritoneal cavity,Biological_structure
+25024632,1162,1188,medicamento,into the peritoneal cavity,Administration
+25410034,177,185,achado_clinico,erythema,Sign_symptom
+25410034,193,206,achado_clinico,maculopapular,Detailed_description
+25410034,217,225,achado_clinico,vesicles,Detailed_description
+25410034,305,333,achado_clinico,flexor surface of the elbows,Biological_structure
+25410034,457,474,exame,under the weather,Lab_value
+25410034,819,839,exame,systemic examination,Diagnostic_procedure
+25410034,1406,1436,exame,within normal reference ranges,Lab_value
+25410034,1614,1634,diagnóstico,phytophotodermatitis,Disease_disorder
+25410034,1677,1691,medicamento,chlorphenamine,Medication
+25410034,1942,1950,achado_clinico,scarring,Sign_symptom
+26584481,254,261,achado_clinico,dyspnea,Sign_symptom
+26584481,266,278,achado_clinico,palpitations,Sign_symptom
+26584481,283,294,exame,examination,Diagnostic_procedure
+26584481,360,380,exame,Physical examination,Diagnostic_procedure
+26584481,392,400,achado_clinico,systolic,Detailed_description
+26584481,433,458,achado_clinico,irradiation to the axilla,Biological_structure
+26584481,463,478,achado_clinico,pulmonary rales,Sign_symptom
+26584481,509,531,exame,no remarkable findings,Lab_value
+26584481,550,561,achado_clinico,tachycardia,Sign_symptom
+26584481,544,549,achado_clinico,sinus,Detailed_description
+26584481,599,609,achado_clinico,N-terminal,Detailed_description
+26584481,672,700,achado_clinico,pulmonary interstitial edema,Sign_symptom
+26584481,801,814,diagnóstico,heart failure,Disease_disorder
+26584481,787,800,achado_clinico,decompensated,Detailed_description
+26584481,816,829,achado_clinico,Transthoracic,Detailed_description
+26584481,903,920,exame,ejection fraction,Diagnostic_procedure
+26584481,884,902,exame,severely depressed,Lab_value
+26584481,963,983,achado_clinico,mitral regurgitation,Sign_symptom
+26584481,1059,1066,achado_clinico,dyspnea,Sign_symptom
+26584481,1048,1058,achado_clinico,paroxysmal,Detailed_description
+26584481,1105,1114,medicamento,diuretics,Medication
+26584481,1149,1170,diagnóstico,adrenal gland disease,Disease_disorder
+26584481,1206,1223,exame,metanephrine test,Diagnostic_procedure
+26584481,1180,1187,achado_clinico,urinary,Biological_structure
+26584481,1172,1179,achado_clinico,24-hour,Detailed_description
+26584481,1292,1312,exame,cardiomyopathy study,Diagnostic_procedure
+26584481,1412,1422,achado_clinico,left renal,Biological_structure
+26584481,1499,1513,exame,norepinephrine,Diagnostic_procedure
+26584481,1471,1488,exame,markedly elevated,Lab_value
+26584481,1515,1535,exame,total catecholamines,Diagnostic_procedure
+26584481,1582,1593,exame,epinephrine,Diagnostic_procedure
+26584481,1789,1797,exame,"2,988 μg",Lab_value
+26584481,1850,1858,exame,"3,013 μg",Lab_value
+26584481,1898,1907,achado_clinico,abdominal,Biological_structure
+26584481,1960,1966,achado_clinico,cystic,Detailed_description
+26584481,1956,1959,achado_clinico,two,Detailed_description
+26584481,1997,2015,achado_clinico,left hypochondrium,Biological_structure
+26584481,2109,2119,procedimento,β-blockade,Therapeutic_procedure
+26584481,2088,2104,medicamento,phenoxybenzamine,Medication
+26584481,2125,2136,medicamento,propranolol,Medication
+26584481,2250,2259,exame,histology,Diagnostic_procedure
+26584481,2231,2246,procedimento,renal carcinoma,Therapeutic_procedure
+26584481,2316,2326,exame,normalized,Lab_value
+26584481,2351,2358,achado_clinico,24-hour,Detailed_description
+26584481,2429,2434,exame,69 μg,Lab_value
+26584481,2441,2460,exame,total catecholamine,Diagnostic_procedure
+26584481,2461,2467,exame,221 μg,Lab_value
+26584481,2474,2489,exame,normetanephrine,Diagnostic_procedure
+26584481,2490,2496,exame,202 μg,Lab_value
+26584481,2506,2524,exame,total metanephrine,Diagnostic_procedure
+26584481,2525,2531,exame,259 μg,Lab_value
+26584481,2577,2589,achado_clinico,palpitations,Sign_symptom
+26584481,2702,2718,achado_clinico,normal diameters,Sign_symptom
+26584481,2682,2696,achado_clinico,left ventricle,Biological_structure
+26584481,864,878,achado_clinico,left ventricle,Biological_structure
+26584481,2808,2823,achado_clinico,exon 3 deletion,Detailed_description
+26584481,2865,2890,achado_clinico,short arm of chromosome 3,Detailed_description
+26584481,2968,2984,achado_clinico,de novo mutation,Detailed_description
+26629302,92,101,achado_clinico,epistaxis,Sign_symptom
+26629302,54,66,achado_clinico,intermittent,Biological_structure
+26629302,215,221,achado_clinico,fleshy,Detailed_description
+26629302,239,260,achado_clinico,left posterior molars,Biological_structure
+26629302,264,290,exame,nasoendoscopic examination,Diagnostic_procedure
+26629302,328,362,achado_clinico,floor of left anterior nasal space,Biological_structure
+26629302,416,434,achado_clinico,inferior turbinate,Biological_structure
+26629302,516,521,achado_clinico,lytic,Detailed_description
+26629302,495,504,achado_clinico,lobulated,Detailed_description
+26629302,578,603,achado_clinico,peripheral calcifications,Detailed_description
+26629302,638,665,achado_clinico,large soft tissue component,Detailed_description
+26629302,703,723,achado_clinico,contrast enhancement,Sign_symptom
+26629302,689,702,achado_clinico,heterogeneous,Detailed_description
+26629302,756,779,achado_clinico,left maxillary alveolus,Biological_structure
+26629302,795,811,achado_clinico,left hard palate,Biological_structure
+26629302,813,862,achado_clinico,inferior part of the anterior left maxillary wall,Biological_structure
+26629302,867,893,achado_clinico,medial left maxillary wall,Biological_structure
+26629302,924,973,achado_clinico,roots of the left maxillary molars and pre-molars,Biological_structure
+26629302,995,1013,achado_clinico,left orbital floor,Biological_structure
+26629302,1082,1101,exame,18-FDG PET-CT study,Diagnostic_procedure
+26629302,1210,1228,diagnóstico,metastatic disease,Disease_disorder
+26629302,1201,1209,achado_clinico,FDG-avid,Detailed_description
+26629302,1162,1178,exame,index SUVmax 9.7,Lab_value
+26629302,1124,1136,achado_clinico,left maxilla,Biological_structure
+26629302,1243,1260,exame,incisional biopsy,Diagnostic_procedure
+26629302,1349,1375,diagnóstico,mesenchymal chondrosarcoma,Disease_disorder
+26629302,1500,1528,achado_clinico,mature cartilaginous islands,Detailed_description
+26629302,1605,1625,achado_clinico,translabial approach,Detailed_description
+26629302,1637,1646,exame,histology,Diagnostic_procedure
+26629302,1692,1718,diagnóstico,mesenchymal chondrosarcoma,Disease_disorder
+26629302,1671,1681,exame,high-grade,Lab_value
+26629302,1683,1690,exame,Grade 3,Lab_value
+26629302,1731,1748,achado_clinico,resection margins,Biological_structure
+26692730,79,88,achado_clinico,both eyes,Biological_structure
+26692730,474,483,achado_clinico,corrected,Detailed_description
+26692730,515,524,achado_clinico,right eye,Biological_structure
+26692730,530,548,exame,−0.75 + 1.25 × 60°,Lab_value
+26692730,566,574,achado_clinico,left eye,Biological_structure
+26692730,580,582,achado_clinico,OS,Biological_structure
+26692730,584,603,exame,+0.25 + 0.50 × 130°,Lab_value
+26692730,273,314,achado_clinico,characteristic features of achondroplasia,Sign_symptom
+26692730,668,701,achado_clinico,reverse afferent pupillary defect,Sign_symptom
+26692730,632,637,achado_clinico,round,Detailed_description
+26692730,617,630,achado_clinico,equal in size,Detailed_description
+26692730,791,811,exame,intraocular pressure,Diagnostic_procedure
+26692730,828,858,achado_clinico,Goldmann applanation tonometry,Detailed_description
+26692730,900,918,achado_clinico,right and left eye,Biological_structure
+26692730,910,918,achado_clinico,left eye,Biological_structure
+26692730,926,939,exame,561 and 557 μ,Lab_value
+26692730,1026,1032,achado_clinico,lesion,Sign_symptom
+26692730,993,1008,achado_clinico,well-demarcated,Detailed_description
+26692730,1036,1045,achado_clinico,both eyes,Biological_structure
+26692730,1070,1076,achado_clinico,lesion,Sign_symptom
+26692730,1172,1178,achado_clinico,lesion,Sign_symptom
+26692730,1054,1063,achado_clinico,right eye,Biological_structure
+26692730,1157,1165,achado_clinico,left eye,Biological_structure
+26692730,1239,1245,achado_clinico,border,Detailed_description
+26692730,1265,1274,achado_clinico,pigmented,Detailed_description
+26692730,1319,1330,achado_clinico,vasculature,Biological_structure
+26692730,1311,1318,achado_clinico,retinal,Biological_structure
+26692730,1287,1296,achado_clinico,choroidal,Biological_structure
+26692730,1450,1461,achado_clinico,Fluorescein,Detailed_description
+27793101,105,113,diagnóstico,aneurysm,Disease_disorder
+27793101,191,199,achado_clinico,stenosis,Sign_symptom
+27793101,366,386,procedimento,saphenous vein graft,Therapeutic_procedure
+27793101,388,391,procedimento,SVG,Therapeutic_procedure
+27793101,424,427,achado_clinico,LCX,Biological_structure
+27793101,3464,3488,procedimento,external cardiac massage,Therapeutic_procedure
+27793101,3438,3452,diagnóstico,aortic rupture,Disease_disorder
+27793101,52,65,achado_clinico,perioperative,Detailed_description
+27793101,478,486,diagnóstico,aneurysm,Disease_disorder
+27793101,540,549,exame,angiogram,Diagnostic_procedure
+27793101,557,561,exame,90 %,Lab_value
+27793101,593,602,achado_clinico,occlusion,Sign_symptom
+27793101,606,610,achado_clinico,both,Detailed_description
+27793101,641,645,achado_clinico,LMCA,Biological_structure
+27793101,3399,3414,procedimento,surgical repair,Therapeutic_procedure
+27793101,666,670,achado_clinico,7-Fr,Detailed_description
+27793101,700,720,achado_clinico,right femoral artery,Biological_structure
+27793101,808,828,achado_clinico,left coronary artery,Biological_structure
+27793101,830,833,achado_clinico,LCA,Biological_structure
+27793101,835,841,achado_clinico,ostium,Biological_structure
+27793101,917,927,achado_clinico,distal LAD,Biological_structure
+27793101,1041,1051,achado_clinico,distal LCX,Biological_structure
+27793101,1190,1196,achado_clinico,lesion,Sign_symptom
+27793101,1148,1163,achado_clinico,circumferential,Detailed_description
+27793101,1243,1251,procedimento,catheter,Therapeutic_procedure
+27793101,1235,1242,achado_clinico,balloon,Detailed_description
+27793101,1218,1234,achado_clinico,Quantum Maverick,Detailed_description
+27793101,1206,1217,achado_clinico,4.0 × 15-mm,Detailed_description
+27793101,1086,1100,achado_clinico,Intra-focus WR,Detailed_description
+27793101,952,970,achado_clinico,Hi-Torque Pilot 50,Detailed_description
+27793101,856,865,achado_clinico,SION Blue,Detailed_description
+27793101,1292,1298,achado_clinico,lesion,Sign_symptom
+27793101,1300,1303,achado_clinico,LCA,Biological_structure
+27793101,1325,1330,achado_clinico,large,Severity
+27793101,1353,1364,achado_clinico,4.0 × 28-mm,Detailed_description
+27793101,2456,2473,achado_clinico,cardiogenic shock,Sign_symptom
+27793101,2419,2428,achado_clinico,discharge,Clinical_event
+27793101,1433,1445,exame,Angiographic,Diagnostic_procedure
+27793101,1499,1504,procedimento,stent,Therapeutic_procedure
+27793101,1551,1567,procedimento,balloon catheter,Therapeutic_procedure
+27793101,1522,1533,achado_clinico,5.0 × 15-mm,Detailed_description
+27793101,1621,1632,exame,angiography,Diagnostic_procedure
+27793101,1593,1603,achado_clinico,dissection,Sign_symptom
+27793101,1459,1467,achado_clinico,residual,Detailed_description
+27793101,1687,1702,achado_clinico,kissing balloon,Detailed_description
+27793101,1678,1686,achado_clinico,LMCA-LCX,Biological_structure
+27793101,1665,1673,achado_clinico,LMCA-LAD,Biological_structure
+27793101,1764,1771,procedimento,balloon,Therapeutic_procedure
+27793101,1779,1782,achado_clinico,LAD,Biological_structure
+27793101,1858,1861,achado_clinico,LCX,Biological_structure
+27793101,1749,1763,achado_clinico,stent delivery,Detailed_description
+27793101,1737,1748,achado_clinico,4.0 × 28-mm,Detailed_description
+27793101,1789,1803,achado_clinico,3.0 mm × 15-mm,Detailed_description
+27793101,1804,1812,achado_clinico,Ikazuchi,Detailed_description
+27793101,1822,1849,achado_clinico,"Kaneka Medics, Tokyo, Japan",Detailed_description
+27793101,1873,1885,exame,angiographic,Diagnostic_procedure
+27793101,1909,1916,exame,results,Diagnostic_procedure
+27793101,1942,1948,achado_clinico,lesion,Sign_symptom
+27793101,1982,1987,procedimento,stent,Therapeutic_procedure
+27793101,1967,1974,exame,sealing,Diagnostic_procedure
+27793101,1956,1966,exame,completely,Lab_value
+27793101,2005,2013,achado_clinico,hematoma,Sign_symptom
+27793101,2167,2175,achado_clinico,hematoma,Sign_symptom
+27793101,2096,2110,procedimento,femoral sheath,Therapeutic_procedure
+27793101,2150,2161,procedimento,haemostasis,Therapeutic_procedure
+27793101,2021,2042,achado_clinico,femoral puncture site,Biological_structure
+27793101,2516,2527,exame,leads V1-V3,Diagnostic_procedure
+27793101,3223,3228,achado_clinico,clots,Sign_symptom
+27793101,972,1017,achado_clinico,"Abbott Vascular, Santa Clara, California, USA",Detailed_description
+27793101,751,785,achado_clinico,"Boston Scientific, Natick, MA, USA",Detailed_description
+27793101,1253,1270,achado_clinico,Boston Scientific,Detailed_description
+27793101,1390,1405,achado_clinico,Abbott Vascular,Detailed_description
+27793101,2572,2588,achado_clinico,left ventricular,Biological_structure
+27793101,2619,2661,achado_clinico,outflow tract of right ventricular chamber,Biological_structure
+27793101,2684,2701,achado_clinico,Contrast-enhanced,Detailed_description
+27793101,2762,2789,achado_clinico,main pulmonary artery trunk,Biological_structure
+27793101,2798,2813,achado_clinico,right ventricle,Biological_structure
+27793101,2746,2757,achado_clinico,compressing,Sign_symptom
+27793101,2830,2841,exame,examination,Diagnostic_procedure
+27793101,2871,2893,diagnóstico,cardiopulmonary arrest,Disease_disorder
+27793101,3025,3055,procedimento,cardiopulmonary support device,Therapeutic_procedure
+27793101,3012,3024,achado_clinico,percutaneous,Detailed_description
+27793101,3119,3127,achado_clinico,hematoma,Sign_symptom
+27793101,3328,3336,achado_clinico,hematoma,Sign_symptom
+27793101,3363,3378,achado_clinico,LMCA stent site,Biological_structure
+27793101,867,893,achado_clinico,"Asahi Intecc, Aichi, Japan",Detailed_description
+27793101,1102,1127,achado_clinico,"Terumo Corp, Tokyo, Japan",Detailed_description
+27980272,87,97,achado_clinico,distension,Sign_symptom
+27980272,155,161,exame,stools,Diagnostic_procedure
+27980272,371,380,diagnóstico,gastritis,Disease_disorder
+27980272,421,451,exame,Helicobacter pylori antibodies,Diagnostic_procedure
+27980272,494,522,exame,histopathological evaluation,Diagnostic_procedure
+27980272,691,709,exame,decreased by 23 kg,Lab_value
+27980272,726,736,medicamento,medication,Medication
+27980272,849,859,medicamento,Amlodipine,Medication
+27980272,913,923,medicamento,olmesartan,Medication
+27980272,1030,1045,medicamento,new medications,Medication
+27980272,1049,1085,medicamento,nonsteroidal anti-inflammatory drugs,Medication
+27980272,1418,1422,exame,SpO2,Diagnostic_procedure
+27980272,1452,1464,achado_clinico,heart murmur,Sign_symptom
+27980272,1466,1483,achado_clinico,third heart sound,Sign_symptom
+27980272,1487,1501,achado_clinico,jugular venous,Biological_structure
+27980272,1548,1553,achado_clinico,edema,Sign_symptom
+27980272,1591,1601,achado_clinico,unilateral,Detailed_description
+27980272,1710,1737,achado_clinico,dorsal regions of both feet,Biological_structure
+27980272,1845,1853,exame,reflexes,Diagnostic_procedure
+27980272,1871,1884,achado_clinico,Confabulation,Sign_symptom
+27980272,2076,2092,exame,hemoglobin level,Diagnostic_procedure
+27980272,2190,2205,exame,potassium level,Diagnostic_procedure
+27980272,2245,2255,exame,iron level,Diagnostic_procedure
+27980272,2299,2313,exame,ferritin level,Diagnostic_procedure
+27980272,2446,2462,exame,vitamin B1 level,Diagnostic_procedure
+27980272,2540,2545,achado_clinico,chest,Biological_structure
+27980272,2637,2653,diagnóstico,pleural effusion,Disease_disorder
+27980272,2699,2725,exame,magnetic resonance imaging,Diagnostic_procedure
+27980272,2663,2698,achado_clinico,fluid-attenuated inversion recovery,Detailed_description
+27980272,2655,2662,achado_clinico,Cranial,Biological_structure
+27980272,2744,2758,achado_clinico,periaqueductal,Biological_structure
+27980272,2796,2819,diagnóstico,Wernicke encephalopathy,Disease_disorder
+27980272,2854,2865,achado_clinico,tachycardia,Sign_symptom
+27980272,2848,2853,achado_clinico,sinus,Detailed_description
+27980272,2889,2900,achado_clinico,hypotension,Sign_symptom
+27980272,2951,2962,achado_clinico,dehydration,Sign_symptom
+27980272,3008,3029,diagnóstico,vitamin B1 deficiency,Disease_disorder
+27980272,3086,3109,medicamento,antihypertensive agents,Medication
+27980272,3181,3191,medicamento,vitamin B1,Medication
+27980272,3151,3162,medicamento,intravenous,Administration
+27980272,3287,3304,exame,increased by 3 kg,Lab_value
+27980272,3383,3397,achado_clinico,confabulations,Sign_symptom
+27980272,3407,3418,exame,HDS-R score,Diagnostic_procedure
+27980272,3455,3470,exame,did not improve,Lab_value
+27980272,3446,3454,exame,reflexes,Diagnostic_procedure
+27980272,3482,3507,achado_clinico,gastrointestinal symptoms,Sign_symptom
+27980272,3612,3622,medicamento,olmesartan,Medication
+27980272,3749,3757,achado_clinico,diarrhea,Sign_symptom
+27980272,3759,3801,exame,five bowel movements during a 2-day period,Lab_value
+27980272,3819,3825,exame,stools,Diagnostic_procedure
+27980272,3871,3876,exame,47 kg,Lab_value
+27980272,3942,3952,medicamento,olmesartan,Medication
+27980272,4083,4102,exame,neurologic findings,Diagnostic_procedure
+27980272,4238,4252,exame,chlorine level,Diagnostic_procedure
+27980272,4299,4361,exame,serum sodium level minus chloride level (139-116) was 23 mEq/L,Lab_value
+27980272,4381,4408,exame,arterial blood gas findings,Diagnostic_procedure
+27980272,4476,4486,exame,urinalysis,Diagnostic_procedure
+27980272,4513,4525,exame,sodium level,Diagnostic_procedure
+27980272,4537,4552,exame,potassium level,Diagnostic_procedure
+27980272,4564,4578,exame,chlorine level,Diagnostic_procedure
+27980272,4595,4610,exame,urine anion gap,Diagnostic_procedure
+27980272,4637,4657,exame,no apparent increase,Lab_value
+27980272,4716,4732,achado_clinico,absence of HCO3-,Sign_symptom
+27980272,4776,4785,achado_clinico,abdominal,Biological_structure
+27980272,4802,4811,achado_clinico,abdominal,Biological_structure
+27980272,4956,4985,diagnóstico,intestinal pseudo-obstruction,Disease_disorder
+27980272,4854,4864,achado_clinico,continuous,Detailed_description
+27980272,4881,4904,achado_clinico,entire intestinal tract,Biological_structure
+27980272,5034,5055,achado_clinico,body weight decreases,Sign_symptom
+27980272,5083,5091,achado_clinico,Duodenal,Biological_structure
+27980272,5215,5229,achado_clinico,fold structure,Sign_symptom
+28057913,76,86,achado_clinico,distention,Sign_symptom
+28057913,101,108,achado_clinico,vaginal,Biological_structure
+28057913,172,178,achado_clinico,pelvis,Biological_structure
+28057913,191,202,achado_clinico,ill-defined,Detailed_description
+28057913,303,310,achado_clinico,omental,Biological_structure
+28057913,288,298,achado_clinico,peritoneal,Biological_structure
+28057913,350,361,achado_clinico,lymph nodes,Biological_structure
+28057913,339,349,achado_clinico,paraaortic,Biological_structure
+28057913,380,387,achado_clinico,ascites,Sign_symptom
+28057913,367,379,achado_clinico,large-volume,Detailed_description
+28057913,449,461,achado_clinico,leukocytosis,Sign_symptom
+28057913,492,506,achado_clinico,thrombocytosis,Sign_symptom
+28057913,540,547,exame,calcium,Diagnostic_procedure
+28057913,534,539,achado_clinico,Serum,Biological_structure
+28057913,584,594,exame,creatinine,Diagnostic_procedure
+28057913,600,620,exame,within normal limits,Lab_value
+28057913,622,638,exame,Hepatic function,Diagnostic_procedure
+28057913,643,663,exame,within normal limits,Lab_value
+28057913,667,678,exame,pelvic exam,Diagnostic_procedure
+28057913,690,699,achado_clinico,fungating,Detailed_description
+28057913,700,707,achado_clinico,vaginal,Biological_structure
+28057913,772,779,achado_clinico,vaginal,Biological_structure
+28057913,814,819,achado_clinico,tumor,Sign_symptom
+28057913,803,813,achado_clinico,high-grade,Severity
+28057913,825,856,achado_clinico,predominantly oval-shaped cells,Detailed_description
+28057913,858,886,exame,Immunohistochemical staining,Diagnostic_procedure
+28057913,904,912,exame,vimentin,Diagnostic_procedure
+28057913,924,933,exame,cyclin D1,Diagnostic_procedure
+28057913,977,1004,diagnóstico,endometrial stromal sarcoma,Disease_disorder
+28057913,966,976,achado_clinico,high-grade,Severity
+28057913,1090,1118,exame,immunohistochemical staining,Diagnostic_procedure
+28057913,1123,1135,exame,cytokeratins,Diagnostic_procedure
+28057913,1376,1392,diagnóstico,pleural effusion,Disease_disorder
+28057913,1422,1437,diagnóstico,lymphadenopathy,Disease_disorder
+28057913,1509,1526,procedimento,debulking surgery,Therapeutic_procedure
+28057913,1585,1590,achado_clinico,serum,Biological_structure
+28057913,1684,1690,diagnóstico,injury,Disease_disorder
+28057913,1677,1683,achado_clinico,kidney,Biological_structure
+28057913,1877,1896,diagnóstico,medical instability,Disease_disorder
+28057913,2089,2124,diagnóstico,humoral hypercalcemia of malignancy,Disease_disorder
+28057913,2155,2166,medicamento,pamidronate,Medication
+28057913,2168,2178,medicamento,calcitonin,Medication
+28057913,2196,2202,medicamento,fluids,Medication
+28057913,2184,2195,medicamento,intravenous,Administration
+28057913,2238,2250,procedimento,hemodialysis,Therapeutic_procedure
+28057913,2255,2264,medicamento,denosumab,Medication
+28057913,2280,2293,achado_clinico,hypercalcemia,Sign_symptom
+28057913,2269,2279,achado_clinico,refractory,Detailed_description
+28057913,2525,2536,medicamento,carboplatin,Medication
+28057913,2541,2551,medicamento,paclitaxel,Medication
+28057913,2754,2781,diagnóstico,complications of malignancy,Disease_disorder
+28057913,1812,1828,achado_clinico,mucous membranes,Biological_structure
+28121940,135,140,diagnóstico,NSCLC,Disease_disorder
+28121940,126,134,achado_clinico,squamous,Detailed_description
+28121940,172,189,procedimento,chemoradiotherapy,Therapeutic_procedure
+28121940,209,220,medicamento,vinorelbine,Medication
+28121940,260,308,exame,positron emission tomography–computed tomography,Diagnostic_procedure
+28121940,309,317,exame,(PET-CT),Diagnostic_procedure
+28121940,359,373,achado_clinico,primary lesion,Biological_structure
+28121940,461,471,procedimento,irradiated,Therapeutic_procedure
+28121940,578,588,achado_clinico,metastases,Sign_symptom
+28121940,565,577,achado_clinico,subcutaneous,Biological_structure
+28121940,638,645,achado_clinico,dyspnea,Sign_symptom
+28121940,654,670,procedimento,oxygen-dependent,Therapeutic_procedure
+28121940,698,709,medicamento,carboplatin,Medication
+28121940,714,725,medicamento,gemcitabine,Medication
+28121940,789,798,medicamento,nivolumab,Medication
+28121940,880,892,achado_clinico,subcutaneous,Biological_structure
+28121940,907,917,achado_clinico,upper back,Biological_structure
+28121940,918,936,achado_clinico,grew substantially,Detailed_description
+28121940,969,980,achado_clinico,significant,Severity
+28121940,1031,1041,achado_clinico,metastases,Sign_symptom
+28121940,1018,1030,achado_clinico,subcutaneous,Biological_structure
+28121940,1108,1131,achado_clinico,symptomatic improvement,Sign_symptom
+28121940,1194,1201,achado_clinico,dyspnea,Sign_symptom
+28121940,1265,1287,procedimento,oxygen supplementation,Therapeutic_procedure
+28121940,1306,1313,achado_clinico,lesions,Sign_symptom
+28121940,1293,1305,achado_clinico,subcutaneous,Biological_structure
+28121940,1410,1414,achado_clinico,bone,Biological_structure
+28121940,1343,1362,exame,complete resolution,Lab_value
+28121940,1465,1474,medicamento,nivolumab,Medication
+28151916,48,56,achado_clinico,palpable,Detailed_description
+28151916,69,84,achado_clinico,presternal area,Biological_structure
+28151916,121,137,achado_clinico,weight reduction,Sign_symptom
+28151916,254,264,achado_clinico,nonmovable,Detailed_description
+28151916,309,321,achado_clinico,skin changes,Sign_symptom
+28151916,339,372,achado_clinico,midline position over the sternum,Biological_structure
+28151916,381,396,achado_clinico,manubrium level,Biological_structure
+28151916,528,536,exame,anechoic,Lab_value
+28151916,548,578,achado_clinico,posterior acoustic enhancement,Detailed_description
+28151916,643,665,achado_clinico,subcutaneous fat layer,Biological_structure
+28151916,675,682,achado_clinico,sternum,Biological_structure
+28151916,774,784,exame,hypoechoic,Lab_value
+28151916,728,736,achado_clinico,internal,Detailed_description
+28151916,829,867,achado_clinico,movement according to patient movement,Detailed_description
+28151916,691,708,achado_clinico,dependent portion,Biological_structure
+28151916,908,925,procedimento,linear transducer,Therapeutic_procedure
+28151916,950,963,exame,Doppler study,Diagnostic_procedure
+28151916,944,949,achado_clinico,color,Detailed_description
+28151916,1815,1832,diagnóstico,bronchogenic cyst,Disease_disorder
+28151916,1555,1579,diagnóstico,epidermal inclusion cyst,Disease_disorder
+28151916,1581,1603,diagnóstico,thyroglossal duct cyst,Disease_disorder
+28151916,1605,1625,diagnóstico,branchial cleft cyst,Disease_disorder
+28151916,1631,1643,diagnóstico,dermoid cyst,Disease_disorder
+28151916,887,897,exame,compressed,Lab_value
+28151916,1025,1035,exame,hypoechoic,Lab_value
+28151916,1016,1024,achado_clinico,internal,Detailed_description
+28151916,1105,1132,diagnóstico,postoperative complications,Disease_disorder
+28151916,1166,1178,exame,well-defined,Lab_value
+28151916,1187,1193,exame,cystic,Lab_value
+28151916,1287,1302,achado_clinico,mucous material,Sign_symptom
+28151916,1472,1480,achado_clinico,fibrosis,Sign_symptom
+28151916,1460,1471,achado_clinico,collagenous,Detailed_description
+28151916,1448,1459,exame,nonspecific,Lab_value
+28151916,1658,1679,achado_clinico,histological evidence,Sign_symptom
+28151916,1683,1702,achado_clinico,squamous epithelium,Detailed_description
+28151916,1704,1711,achado_clinico,keratin,Detailed_description
+28151916,1713,1727,achado_clinico,thyroid tissue,Detailed_description
+28151916,1732,1746,achado_clinico,skin appendage,Detailed_description
+28202862,121,128,achado_clinico,dyspnea,Sign_symptom
+28202862,129,138,achado_clinico,on effort,Detailed_description
+28202862,222,235,medicamento,contraceptive,Medication
+28202862,217,221,medicamento,oral,Administration
+28202862,236,240,medicamento,pill,Administration
+28202862,255,279,medicamento,ethinylestradiol betadex,Medication
+28202862,242,254,medicamento,drospirenone,Medication
+28202862,281,297,achado_clinico,trade name; Yaz™,Detailed_description
+28202862,299,325,achado_clinico,"Bayer, Leverkusen, Germany",Detailed_description
+28202862,457,464,achado_clinico,dyspnea,Sign_symptom
+28202862,820,823,diagnóstico,DVT,Disease_disorder
+28202862,730,750,achado_clinico,left lower extremity,Biological_structure
+28202862,760,773,exame,serum D-dimer,Diagnostic_procedure
+28202862,675,691,achado_clinico,hanging position,Detailed_description
+28202862,1511,1529,achado_clinico,arterial blood gas,Detailed_description
+28202862,1379,1388,achado_clinico,admission,Clinical_event
+28202862,920,936,achado_clinico,contrast deficit,Sign_symptom
+28202862,944,970,achado_clinico,bilateral pulmonary artery,Biological_structure
+28202862,991,1011,achado_clinico,left lower extremity,Biological_structure
+28202862,1013,1060,achado_clinico,"posterior tibial, soleus and gastrocnemius vein",Detailed_description
+28202862,1196,1221,exame,brain natriuretic peptide,Diagnostic_procedure
+28202862,1189,1195,achado_clinico,plasma,Detailed_description
+28202862,1237,1261,exame,troponin T concentration,Diagnostic_procedure
+28202862,1226,1236,achado_clinico,high-sense,Detailed_description
+28202862,1637,1650,diagnóstico,heart failure,Disease_disorder
+28202862,1866,1870,medicamento,oral,Administration
+28202862,1911,1922,medicamento,rivaroxaban,Medication
+28202862,1948,1952,medicamento,oral,Administration
+28202862,1968,1988,achado_clinico,trade name: Xarelto™,Detailed_description
+28202862,1990,1995,achado_clinico,Bayer,Detailed_description
+28202862,2011,2060,achado_clinico,according to the results of the EINSTEIN-PE trial,Detailed_description
+28202862,2082,2091,achado_clinico,follow-up,Clinical_event
+28202862,2092,2109,achado_clinico,contrast-enhanced,Detailed_description
+28202862,2146,2156,diagnóstico,thrombosis,Disease_disorder
+28202862,2199,2210,medicamento,rivaroxaban,Medication
+28207542,136,147,exame,examination,Diagnostic_procedure
+28207542,161,176,medicamento,anti-TB therapy,Medication
+28207542,191,200,medicamento,isoniazid,Medication
+28207542,234,244,medicamento,ethambutol,Medication
+28207542,266,278,medicamento,pyrazinamide,Medication
+28207542,280,283,medicamento,PZA,Medication
+28207542,385,390,achado_clinico,nasal,Biological_structure
+28207542,480,489,achado_clinico,Epistaxis,Sign_symptom
+28207542,506,527,procedimento,symptomatic treatment,Therapeutic_procedure
+28207542,558,570,achado_clinico,hematochezia,Sign_symptom
+28207542,572,581,achado_clinico,hematuria,Sign_symptom
+28207542,624,643,medicamento,fresh-frozen plasma,Medication
+28207542,648,657,medicamento,platelets,Medication
+28207542,791,800,procedimento,treatment,Therapeutic_procedure
+28207542,845,851,achado_clinico,pallor,Sign_symptom
+28207542,858,866,achado_clinico,jaundice,Sign_symptom
+28207542,874,880,achado_clinico,sclera,Biological_structure
+28207542,954,975,achado_clinico,base of the left lung,Biological_structure
+28207542,999,1008,achado_clinico,admission,Clinical_event
+28207542,1019,1022,diagnóstico,DIC,Disease_disorder
+28207542,1213,1223,exame,23.45 mg/L,Lab_value
+28207542,1901,1911,exame,16.70 mg/L,Lab_value
+28207542,2011,2021,exame,0.0797 g/L,Lab_value
+28207542,2198,2212,exame,red blood cell,Diagnostic_procedure
+28207542,2267,2273,exame,T-SPOT,Diagnostic_procedure
+28207542,2411,2423,achado_clinico,sputum smear,Detailed_description
+28207542,2438,2443,achado_clinico,Chest,Biological_structure
+28207542,2517,2528,achado_clinico,infiltrates,Sign_symptom
+28207542,2536,2563,achado_clinico,upper lobe of the left lung,Biological_structure
+28207542,2570,2586,diagnóstico,pleural effusion,Disease_disorder
+28207542,2592,2612,diagnóstico,pericardial effusion,Disease_disorder
+28207542,2565,2569,achado_clinico,left,Detailed_description
+28207542,2629,2640,achado_clinico,enlargement,Sign_symptom
+28207542,2644,2667,achado_clinico,mediastinal lymph nodes,Biological_structure
+28207542,2747,2753,achado_clinico,spleen,Biological_structure
+28207542,2755,2772,exame,Serologic markers,Diagnostic_procedure
+28207542,2808,2823,diagnóstico,viral hepatitis,Disease_disorder
+28207542,2825,2828,diagnóstico,HIV,Disease_disorder
+28207542,2830,2847,exame,direct Coomb test,Diagnostic_procedure
+28207542,2853,2873,diagnóstico,autoimmune hepatitis,Disease_disorder
+28207542,2985,3007,medicamento,antituberculosis drugs,Medication
+28207542,3063,3070,procedimento,fasting,Therapeutic_procedure
+28207542,3279,3309,procedimento,nutrition supportive treatment,Therapeutic_procedure
+28207542,3094,3102,medicamento,infusion,Administration
+28207542,3119,3125,medicamento,plasma,Medication
+28207542,3106,3118,achado_clinico,fresh-frozen,Detailed_description
+28207542,3127,3135,medicamento,platelet,Medication
+28207542,3137,3159,medicamento,packed red blood cells,Medication
+28207542,3161,3172,medicamento,intravenous,Administration
+28207542,3173,3188,medicamento,immune globulin,Medication
+28207542,3202,3222,medicamento,human thrombopoietin,Medication
+28207542,3190,3201,achado_clinico,recombinant,Detailed_description
+28207542,3327,3334,procedimento,fasting,Therapeutic_procedure
+28207542,3423,3431,medicamento,amikacin,Medication
+28207542,3580,3600,medicamento,intravenously guttae,Administration
+28207542,3677,3697,exame,liver function tests,Diagnostic_procedure
+28207542,3840,3845,achado_clinico,chest,Biological_structure
+28207542,3902,3922,diagnóstico,pericardial effusion,Disease_disorder
+28207542,4007,4020,achado_clinico,left hospital,Clinical_event
+28207542,4114,4137,medicamento,intramuscular injection,Administration
+28207542,4167,4170,diagnóstico,DIC,Disease_disorder
+28207542,4174,4184,achado_clinico,hemorrhage,Sign_symptom
+28207542,4204,4213,achado_clinico,follow-up,Clinical_event
+28207542,4281,4290,achado_clinico,discharge,Clinical_event
+28265107,227,246,procedimento,manual disimpaction,Therapeutic_procedure
+28265107,307,320,achado_clinico,fecal seepage,Sign_symptom
+28265107,354,369,procedimento,continence pads,Therapeutic_procedure
+28265107,185,188,exame,1–2,Lab_value
+28265107,421,429,medicamento,psyllium,Medication
+28265107,444,457,medicamento,suppositories,Administration
+28265107,461,473,exame,defecography,Diagnostic_procedure
+28265107,484,491,achado_clinico,atrophy,Sign_symptom
+28265107,516,528,achado_clinico,poor squeeze,Sign_symptom
+28265107,554,573,exame,Anorectal manometry,Diagnostic_procedure
+28265107,1447,1459,achado_clinico,constipation,Sign_symptom
+28265107,1239,1258,procedimento,biofeedback therapy,Therapeutic_procedure
+28265107,1326,1328,achado_clinico,FI,Sign_symptom
+28265107,1341,1344,exame,75%,Lab_value
+28265107,671,679,diagnóstico,weak EAS,Disease_disorder
+28265107,621,653,achado_clinico,augmentation of squeeze pressure,Sign_symptom
+28265107,868,870,diagnóstico,DD,Disease_disorder
+28265107,778,803,exame,posterior anorectal angle,Diagnostic_procedure
+28265107,841,850,achado_clinico,straining,Sign_symptom
+28265107,921,923,diagnóstico,DD,Disease_disorder
+28265107,1125,1152,exame,rectoanal inhibitory reflex,Diagnostic_procedure
+28265107,1157,1163,achado_clinico,rectal,Biological_structure
+28353596,75,85,achado_clinico,chest wall,Biological_structure
+28353596,136,151,achado_clinico,muscle weakness,Sign_symptom
+28353596,39,62,achado_clinico,progressively worsening,Detailed_description
+28353596,255,296,achado_clinico,excluding bone and muscular abnormalities,Detailed_description
+28353596,298,302,achado_clinico,Bone,Biological_structure
+28353596,316,357,achado_clinico,using technetium-99m methylenediphosphate,Detailed_description
+28353596,375,381,achado_clinico,uptake,Sign_symptom
+28353596,389,397,achado_clinico,shoulder,Biological_structure
+28353596,399,412,achado_clinico,multiple ribs,Biological_structure
+28353596,414,440,achado_clinico,thoracic and lumbar spines,Biological_structure
+28353596,442,469,achado_clinico,bilateral sacroiliac joints,Biological_structure
+28353596,471,481,achado_clinico,left ilium,Biological_structure
+28353596,487,496,achado_clinico,left foot,Biological_structure
+28353596,506,511,achado_clinico,Plain,Detailed_description
+28353596,533,545,diagnóstico,osteoporosis,Disease_disorder
+28353596,556,581,achado_clinico,thoracic and lumbar spine,Biological_structure
+28353596,593,604,achado_clinico,compression,Sign_symptom
+28353596,615,629,achado_clinico,several spines,Biological_structure
+28353596,734,743,exame,bone mass,Diagnostic_procedure
+28353596,765,777,achado_clinico,lumbar spine,Biological_structure
+28353596,795,807,achado_clinico,femoral neck,Biological_structure
+28353596,829,832,achado_clinico,hip,Biological_structure
+28353596,779,792,exame,T-score: −3.4,Lab_value
+28353596,809,822,exame,T-score: −3.1,Lab_value
+28353596,834,847,exame,T-score: −3.5,Lab_value
+28353596,942,954,achado_clinico,hypouricemia,Sign_symptom
+28353596,1022,1052,exame,carbon dioxide combining power,Diagnostic_procedure
+28353596,1058,1068,exame,urinalysis,Diagnostic_procedure
+28353596,1202,1212,achado_clinico,glycosuria,Sign_symptom
+28353596,1362,1387,exame,serum parathyroid hormone,Diagnostic_procedure
+28353596,1443,1462,exame,within normal range,Lab_value
+28353596,1484,1503,exame,serum tumor markers,Diagnostic_procedure
+28353596,1578,1611,exame,serum fibroblast growth factor 23,Diagnostic_procedure
+28353596,1644,1646,diagnóstico,HO,Disease_disorder
+28353596,1648,1695,exame,fluorodeoxyglucose positron emission tomography,Diagnostic_procedure
+28353596,1717,1728,exame,18F-FDG PET,Diagnostic_procedure
+28353596,1764,1773,achado_clinico,99mTc-OCT,Detailed_description
+28353596,1833,1842,achado_clinico,causative,Detailed_description
+28353596,1925,1931,achado_clinico,uptake,Sign_symptom
+28353596,1939,1950,achado_clinico,seventh rib,Biological_structure
+28353596,1920,1924,achado_clinico,mild,Severity
+28353596,2017,2023,achado_clinico,lesion,Sign_symptom
+28353596,2006,2016,achado_clinico,neoplastic,Detailed_description
+28353596,2068,2093,exame,immunological examination,Diagnostic_procedure
+28353596,2119,2128,exame,serum IgG,Diagnostic_procedure
+28353596,2186,2203,exame,anti-SSA antibody,Diagnostic_procedure
+28353596,2272,2275,achado_clinico,lip,Biological_structure
+28353596,2310,2312,diagnóstico,SS,Disease_disorder
+28353596,2366,2368,diagnóstico,HO,Disease_disorder
+28353596,2382,2384,diagnóstico,SS,Disease_disorder
+28353596,2416,2430,procedimento,alkalinization,Therapeutic_procedure
+28353596,2432,2439,medicamento,citrate,Medication
+28353596,2452,2469,medicamento,potassium citrate,Medication
+28353596,2561,2578,medicamento,neutral phosphate,Medication
+28353596,2670,2689,medicamento,activated vitamin D,Medication
+28353604,285,295,achado_clinico,exertional,Detailed_description
+28353604,390,431,exame,computed tomography pulmonary angiography,Diagnostic_procedure
+28353604,486,489,diagnóstico,PAH,Disease_disorder
+28353604,589,613,exame,right ventricle diameter,Diagnostic_procedure
+28353604,656,659,diagnóstico,PAH,Disease_disorder
+28353604,672,680,diagnóstico,thrombus,Disease_disorder
+28353604,688,723,achado_clinico,upper lobe artery of the right lung,Biological_structure
+28353604,738,756,achado_clinico,region in the lung,Biological_structure
+28353604,962,966,diagnóstico,IPAH,Disease_disorder
+28353604,981,983,diagnóstico,PE,Disease_disorder
+28353604,1096,1107,exame,1.5 and 2.5,Lab_value
+28353604,1113,1123,medicamento,slidenafil,Medication
+28353604,1182,1189,achado_clinico,dyspnea,Sign_symptom
+28353604,1534,1545,achado_clinico,Right heart,Biological_structure
+28353604,1806,1814,diagnóstico,thrombus,Disease_disorder
+28353604,1822,1857,achado_clinico,upper lobe artery of the right lung,Biological_structure
+28353604,1904,1908,diagnóstico,IPAH,Disease_disorder
+28353604,2002,2013,procedimento,PAH therapy,Therapeutic_procedure
+28353604,2032,2055,procedimento,anticoagulation therapy,Therapeutic_procedure
+28353604,2018,2022,medicamento,oral,Administration
+28353604,2134,2141,exame,2 and 3,Lab_value
+28353604,2165,2172,achado_clinico,dyspnea,Sign_symptom
+28353604,2237,2251,exame,around 95 mmHg,Lab_value
+28353604,1283,1299,achado_clinico,echocardiography,Detailed_description
+28353604,2216,2232,achado_clinico,echocardiography,Detailed_description
+28353604,2477,2500,diagnóstico,obstructive dysfunction,Disease_disorder
+28353604,2508,2529,achado_clinico,pulmonary ventilation,Detailed_description
+28353604,2548,2553,exame,FEV1%,Diagnostic_procedure
+28353604,2554,2564,achado_clinico,Prediction,Detailed_description
+28353604,2602,2653,exame,diffusing capacity of the lungs for carbon monoxide,Diagnostic_procedure
+28353604,2666,2674,achado_clinico,6-minute,Detailed_description
+28353604,2702,2737,exame,high-resolution computed tomography,Diagnostic_procedure
+28353604,2696,2701,achado_clinico,Chest,Biological_structure
+28353604,2788,2806,achado_clinico,interlobular septa,Biological_structure
+28353604,2847,2858,achado_clinico,enlargement,Sign_symptom
+28353604,2862,2885,achado_clinico,mediastinal lymph nodes,Biological_structure
+28353604,2774,2784,achado_clinico,thickening,Sign_symptom
+28353604,2808,2815,achado_clinico,diffuse,Detailed_description
+28353604,2816,2829,achado_clinico,centrilobular,Biological_structure
+28353604,2903,2918,exame,catheterization,Diagnostic_procedure
+28353604,3080,3101,exame,ventilation/perfusion,Diagnostic_procedure
+28353604,3103,3108,exame,V’/Q’,Diagnostic_procedure
+28353604,3070,3079,achado_clinico,pulmonary,Biological_structure
+28353604,3129,3170,achado_clinico,matched ventilation and perfusion defects,Sign_symptom
+28353604,3226,3229,exame,65%,Lab_value
+28353604,3347,3351,diagnóstico,IPAH,Disease_disorder
+28353604,3393,3397,diagnóstico,PVOD,Disease_disorder
+28353604,3445,3456,procedimento,PAH therapy,Therapeutic_procedure
+28353604,3491,3516,procedimento,anticoagulation treatment,Therapeutic_procedure
+28353604,3568,3578,achado_clinico,by himself,Detailed_description
+28353604,3859,3866,achado_clinico,dyspnea,Sign_symptom
+28353604,3940,3955,diagnóstico,pulmonary edema,Disease_disorder
+28353604,3917,3926,achado_clinico,not fatal,Severity
+28353604,3907,3911,achado_clinico,many,Detailed_description
+28353604,4031,4038,achado_clinico,dyspnea,Sign_symptom
+28353604,4052,4063,achado_clinico,exacerbated,Detailed_description
+28353604,3882,3888,exame,stable,Lab_value
+28353604,4079,4087,diagnóstico,thrombus,Disease_disorder
+28353604,4095,4122,achado_clinico,right main pulmonary artery,Biological_structure
+28353604,4166,4191,procedimento,anticoagulation treatment,Therapeutic_procedure
+28353604,4233,4240,achado_clinico,dyspnea,Sign_symptom
+28353604,4260,4275,achado_clinico,too ill to walk,Sign_symptom
+28353604,4363,4367,diagnóstico,PVOD,Disease_disorder
+28353604,4402,4404,diagnóstico,PE,Disease_disorder
+28353604,4385,4401,achado_clinico,life-threatening,Severity
+28353604,4416,4436,procedimento,lung transplantation,Therapeutic_procedure
+28353604,4523,4543,procedimento,lung transplantation,Therapeutic_procedure
+28353604,4608,4615,procedimento,VA-ECMO,Therapeutic_procedure
+28353604,4688,4711,achado_clinico,explanted lung specimen,Biological_structure
+28353604,4871,4873,diagnóstico,PE,Disease_disorder
+28353604,4886,4890,diagnóstico,IPAH,Disease_disorder
+28353604,4734,4743,exame,occlusion,Lab_value
+28353604,4719,4733,achado_clinico,pulmonary vein,Biological_structure
+28353604,4773,4781,exame,embolism,Lab_value
+28353604,4789,4811,achado_clinico,right pulmonary artery,Biological_structure
+28353604,4924,4931,achado_clinico,dyspnea,Sign_symptom
+28353604,5020,5034,exame,normalizations,Lab_value
+28353604,5064,5092,achado_clinico,right ventricle of his heart,Biological_structure
+28383413,163,171,diagnóstico,cataract,Disease_disorder
+28383413,424,437,achado_clinico,sellar region,Biological_structure
+28383413,534,540,exame,T2N0M0,Lab_value
+28383413,542,551,exame,ki67 3–5%,Lab_value
+28383413,553,561,exame,Stage II,Lab_value
+28383413,593,601,achado_clinico,recurred,Detailed_description
+28383413,652,658,exame,T3N3M0,Lab_value
+28383413,660,669,exame,Stage III,Lab_value
+28383413,680,695,procedimento,lymphadenectomy,Therapeutic_procedure
+28383413,787,795,achado_clinico,temporal,Detailed_description
+28383413,813,834,exame,right finger counting,Diagnostic_procedure
+28383413,852,872,exame,left finger counting,Diagnostic_procedure
+28383413,939,950,achado_clinico,right groin,Biological_structure
+28383413,999,1011,exame,right vision,Diagnostic_procedure
+28383413,1023,1034,exame,left vision,Diagnostic_procedure
+28383413,1088,1099,achado_clinico,bilaterally,Detailed_description
+28383413,1138,1157,exame,+6.00DS/+0.25DC∗65°,Lab_value
+28383413,1178,1197,exame,+6.25DS/+0.50DC∗20°,Lab_value
+28383413,1166,1174,achado_clinico,left eye,Biological_structure
+28383413,1125,1134,achado_clinico,right eye,Biological_structure
+28383413,1265,1273,achado_clinico,left eye,Biological_structure
+28383413,1347,1363,achado_clinico,brain parenchyma,Biological_structure
+28383413,1365,1372,achado_clinico,orbital,Biological_structure
+28383413,5164,5169,achado_clinico,alive,Sign_symptom
+28383413,5199,5215,achado_clinico,sensory deficits,Sign_symptom
+28383413,5219,5228,achado_clinico,both legs,Biological_structure
+28383413,5268,5273,achado_clinico,hands,Biological_structure
+28383413,5278,5283,achado_clinico,mouth,Biological_structure
+28383413,5285,5306,achado_clinico,impaired intelligence,Sign_symptom
+28383413,1495,1511,achado_clinico,lymphadenectasis,Sign_symptom
+28383413,1525,1547,achado_clinico,left lobe of the liver,Biological_structure
+28383413,1663,1684,achado_clinico,low echo light groups,Sign_symptom
+28383413,1654,1662,achado_clinico,multiple,Detailed_description
+28383413,1735,1752,achado_clinico,hilus of the echo,Detailed_description
+28383413,1788,1792,achado_clinico,skin,Biological_structure
+28383413,1757,1769,achado_clinico,asymmetrical,Detailed_description
+28383413,1805,1818,achado_clinico,sellar region,Biological_structure
+28383413,1865,1879,achado_clinico,sphenoid sinus,Biological_structure
+28383413,1907,1923,achado_clinico,bone destruction,Detailed_description
+28383413,1941,1949,exame,CT value,Diagnostic_procedure
+28383413,1973,1986,achado_clinico,Sellar region,Biological_structure
+28383413,2070,2085,achado_clinico,enlarged sellae,Biological_structure
+28383413,2115,2125,achado_clinico,isointense,Sign_symptom
+28383413,2223,2248,achado_clinico,Gadolinium-DTPA injection,Detailed_description
+28383413,2254,2269,achado_clinico,dural tail sign,Detailed_description
+28383413,2379,2398,achado_clinico,without enhancement,Detailed_description
+28383413,2349,2368,achado_clinico,hypointense signals,Sign_symptom
+28383413,2441,2449,achado_clinico,meninges,Biological_structure
+28383413,2466,2494,achado_clinico,left internal carotid artery,Biological_structure
+28383413,2521,2537,achado_clinico,left optic nerve,Biological_structure
+28383413,2539,2554,achado_clinico,Pituitary stalk,Biological_structure
+28383413,2577,2595,achado_clinico,right displacement,Detailed_description
+28383413,2860,2881,exame,free triiodothyronine,Diagnostic_procedure
+28383413,2973,2985,diagnóstico,prolactinoma,Disease_disorder
+28383413,3151,3156,achado_clinico,tumor,Sign_symptom
+28383413,3180,3215,achado_clinico,left interval of the sphenoid sinus,Biological_structure
+28383413,3279,3288,achado_clinico,destroyed,Sign_symptom
+28383413,3293,3301,achado_clinico,absorbed,Sign_symptom
+28383413,3378,3392,achado_clinico,sellar turcica,Biological_structure
+28383413,3305,3361,achado_clinico,little normal pituitary tissue was seen in the top right,Detailed_description
+28383413,3463,3506,achado_clinico,close adhesion to the surrounding structure,Detailed_description
+28383413,3635,3651,achado_clinico,melanin granules,Sign_symptom
+28383413,3681,3699,diagnóstico,malignant melanoma,Disease_disorder
+28383413,3703,3713,diagnóstico,meningioma,Disease_disorder
+28383413,5089,5098,diagnóstico,depressed,Disease_disorder
+28383413,5002,5011,achado_clinico,follow-up,Clinical_event
+28383413,4856,4864,diagnóstico,melanoma,Disease_disorder
+28383413,4889,4911,achado_clinico,skin of lower left leg,Biological_structure
+28383413,4924,4938,achado_clinico,upper left leg,Biological_structure
+28383413,4963,4974,achado_clinico,right groin,Biological_structure
+28383413,4984,4993,achado_clinico,right leg,Biological_structure
+28383413,3748,3786,achado_clinico,eosinophilic staining epithelial cells,Detailed_description
+28383413,4003,4028,exame,melanoma-specific markers,Diagnostic_procedure
+28383413,3844,3858,exame,hippocrepiform,Lab_value
+28383413,3872,3880,exame,nucleoli,Diagnostic_procedure
+28383413,3864,3871,exame,evident,Lab_value
+28383413,3906,3910,exame,seen,Lab_value
+28383413,3991,3998,achado_clinico,focally,Detailed_description
+28383413,4192,4245,achado_clinico,metastatic melanoma than in the adenomatous component,Detailed_description
+28383413,4375,4379,diagnóstico,MMPA,Disease_disorder
+28383413,4524,4551,medicamento,hormone replacement therapy,Medication
+28383413,4625,4635,achado_clinico,discomfort,Sign_symptom
+28383413,5114,5123,achado_clinico,follow-up,Clinical_event
+28559815,136,157,achado_clinico,delivery of her child,Clinical_event
+28559815,184,189,achado_clinico,itchy,Detailed_description
+28559815,202,209,achado_clinico,abdomen,Biological_structure
+28559815,551,563,achado_clinico,prepregnancy,Detailed_description
+28559815,435,442,achado_clinico,itching,Sign_symptom
+28559815,477,492,achado_clinico,prenatal course,Sign_symptom
+28559815,520,525,exame,13 kg,Lab_value
+28559815,526,542,achado_clinico,during pregnancy,Detailed_description
+28559815,591,595,achado_clinico,male,Detailed_description
+28559815,639,661,exame,at 38 weeks' gestation,Lab_value
+28559815,804,818,achado_clinico,drug allergies,Sign_symptom
+28559815,864,865,achado_clinico,b,Sign_symptom
+28559815,938,950,achado_clinico,erythematous,Detailed_description
+28559815,963,973,achado_clinico,urticarial,Detailed_description
+28559815,1018,1039,achado_clinico,periumbilical sparing,Biological_structure
+28559815,1075,1079,achado_clinico,legs,Biological_structure
+28559815,1084,1092,achado_clinico,buttocks,Biological_structure
+28559815,1107,1111,achado_clinico,face,Biological_structure
+28559815,1113,1118,achado_clinico,palms,Biological_structure
+28559815,1124,1129,achado_clinico,soles,Biological_structure
+28559815,1150,1158,achado_clinico,vesicles,Sign_symptom
+28559815,1276,1281,diagnóstico,PUPPP,Disease_disorder
+28559815,1449,1462,procedimento,AWB injection,Therapeutic_procedure
+28559815,1943,1950,achado_clinico,abscess,Sign_symptom
+28559815,1965,1973,achado_clinico,hematoma,Sign_symptom
+28559815,1991,2009,achado_clinico,the injection site,Biological_structure
+28559815,1839,1847,exame,improved,Lab_value
+28559815,1686,1698,exame,improvements,Lab_value
+28559815,1759,1772,procedimento,AWB injection,Therapeutic_procedure
+28559815,1741,1755,exame,1 more session,Lab_value
+28559815,1502,1514,achado_clinico,Venous blood,Biological_structure
+28559815,1603,1608,achado_clinico,blood,Biological_structure
+28559815,1612,1636,achado_clinico,each side of her buttock,Biological_structure
+28559815,1564,1577,medicamento,intramuscular,Administration

@@ -1,0 +1,10 @@
+gold\pred,causes,treats,indicates,contraindicated for,associated with,reveals,reduces,increases risk of,NONE
+causes,0,0,0,0,0,0,0,0,0
+treats,0,1,0,0,0,0,0,0,16
+indicates,0,0,0,0,0,0,0,0,0
+contraindicated for,0,0,0,0,0,0,0,0,0
+associated with,0,0,0,0,0,0,0,0,2
+reveals,2,0,0,0,0,0,2,0,9
+reduces,0,0,0,0,0,0,0,0,0
+increases risk of,0,0,0,0,0,0,0,0,0
+NONE,2,4,0,0,0,0,1,0,55

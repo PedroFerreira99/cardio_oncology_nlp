@@ -1,0 +1,11 @@
+Patient: Diana Cooper
+Age: 43 years
+Record: MRN 59248136
+Telephone: 646-555-2847
+Email: diana.cooper@example.org
+
+On 28/07/2026, Diana Cooper, a 43-year-old patient, was reviewed by Prof. Samuel Hayes at Manhattan Cancer Heart Centre in New York.
+
+The patient is receiving immune checkpoint inhibitor therapy for melanoma. She presented with elevated troponin and palpitations. Cardiac magnetic resonance imaging was requested to investigate possible myocarditis.
+
+A follow-up appointment was arranged for 25/08/2026 at Manhattan Cancer Heart Centre.

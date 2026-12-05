@@ -1,0 +1,337 @@
+{
+  "n_reports": 20,
+  "total_phi_annotations": 400,
+  "by_category": {
+    "HOSPITAL": 44,
+    "LOCATION": 20,
+    "PATIENT": 36,
+    "ID": 20,
+    "DATE": 96,
+    "AGE": 40,
+    "PHONE": 36,
+    "DOCTOR": 76,
+    "PROFESSION": 32
+  },
+  "per_report": [
+    {
+      "id": "report_01",
+      "n_chars": 1211,
+      "n_phi_total": 19,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "ID": 1,
+        "DATE": 5,
+        "AGE": 2,
+        "PHONE": 2,
+        "DOCTOR": 3,
+        "PROFESSION": 1
+      }
+    },
+    {
+      "id": "report_02",
+      "n_chars": 1301,
+      "n_phi_total": 20,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "ID": 1,
+        "DATE": 5,
+        "PHONE": 2,
+        "PATIENT": 1,
+        "AGE": 2,
+        "PROFESSION": 2,
+        "DOCTOR": 4
+      }
+    },
+    {
+      "id": "report_03",
+      "n_chars": 944,
+      "n_phi_total": 17,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "AGE": 2,
+        "ID": 1,
+        "DATE": 4,
+        "PHONE": 1,
+        "PROFESSION": 1,
+        "DOCTOR": 3
+      }
+    },
+    {
+      "id": "report_04",
+      "n_chars": 1139,
+      "n_phi_total": 21,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "DATE": 5,
+        "PATIENT": 2,
+        "ID": 1,
+        "AGE": 2,
+        "PROFESSION": 2,
+        "PHONE": 2,
+        "DOCTOR": 4
+      }
+    },
+    {
+      "id": "report_05",
+      "n_chars": 1431,
+      "n_phi_total": 23,
+      "by_category": {
+        "HOSPITAL": 3,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "ID": 1,
+        "DATE": 5,
+        "AGE": 2,
+        "PHONE": 2,
+        "PROFESSION": 2,
+        "DOCTOR": 5
+      }
+    },
+    {
+      "id": "report_06",
+      "n_chars": 1213,
+      "n_phi_total": 19,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "ID": 1,
+        "DATE": 5,
+        "AGE": 2,
+        "PHONE": 2,
+        "DOCTOR": 3,
+        "PROFESSION": 1
+      }
+    },
+    {
+      "id": "report_07",
+      "n_chars": 1369,
+      "n_phi_total": 20,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "ID": 1,
+        "DATE": 5,
+        "PHONE": 2,
+        "PATIENT": 1,
+        "AGE": 2,
+        "PROFESSION": 2,
+        "DOCTOR": 4
+      }
+    },
+    {
+      "id": "report_08",
+      "n_chars": 959,
+      "n_phi_total": 17,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "AGE": 2,
+        "ID": 1,
+        "DATE": 4,
+        "PHONE": 1,
+        "PROFESSION": 1,
+        "DOCTOR": 3
+      }
+    },
+    {
+      "id": "report_09",
+      "n_chars": 1185,
+      "n_phi_total": 21,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "DATE": 5,
+        "PATIENT": 2,
+        "ID": 1,
+        "AGE": 2,
+        "PROFESSION": 2,
+        "PHONE": 2,
+        "DOCTOR": 4
+      }
+    },
+    {
+      "id": "report_10",
+      "n_chars": 1362,
+      "n_phi_total": 23,
+      "by_category": {
+        "HOSPITAL": 3,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "ID": 1,
+        "DATE": 5,
+        "AGE": 2,
+        "PHONE": 2,
+        "PROFESSION": 2,
+        "DOCTOR": 5
+      }
+    },
+    {
+      "id": "report_11",
+      "n_chars": 1265,
+      "n_phi_total": 19,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "ID": 1,
+        "DATE": 5,
+        "AGE": 2,
+        "PHONE": 2,
+        "DOCTOR": 3,
+        "PROFESSION": 1
+      }
+    },
+    {
+      "id": "report_12",
+      "n_chars": 1375,
+      "n_phi_total": 20,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "ID": 1,
+        "DATE": 5,
+        "PHONE": 2,
+        "PATIENT": 1,
+        "AGE": 2,
+        "PROFESSION": 2,
+        "DOCTOR": 4
+      }
+    },
+    {
+      "id": "report_13",
+      "n_chars": 978,
+      "n_phi_total": 17,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "AGE": 2,
+        "ID": 1,
+        "DATE": 4,
+        "PHONE": 1,
+        "PROFESSION": 1,
+        "DOCTOR": 3
+      }
+    },
+    {
+      "id": "report_14",
+      "n_chars": 1165,
+      "n_phi_total": 21,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "DATE": 5,
+        "PATIENT": 2,
+        "ID": 1,
+        "AGE": 2,
+        "PROFESSION": 2,
+        "PHONE": 2,
+        "DOCTOR": 4
+      }
+    },
+    {
+      "id": "report_15",
+      "n_chars": 1295,
+      "n_phi_total": 23,
+      "by_category": {
+        "HOSPITAL": 3,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "ID": 1,
+        "DATE": 5,
+        "AGE": 2,
+        "PHONE": 2,
+        "PROFESSION": 2,
+        "DOCTOR": 5
+      }
+    },
+    {
+      "id": "report_16",
+      "n_chars": 1282,
+      "n_phi_total": 19,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "ID": 1,
+        "DATE": 5,
+        "AGE": 2,
+        "PHONE": 2,
+        "DOCTOR": 3,
+        "PROFESSION": 1
+      }
+    },
+    {
+      "id": "report_17",
+      "n_chars": 1365,
+      "n_phi_total": 20,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "ID": 1,
+        "DATE": 5,
+        "PHONE": 2,
+        "PATIENT": 1,
+        "AGE": 2,
+        "PROFESSION": 2,
+        "DOCTOR": 4
+      }
+    },
+    {
+      "id": "report_18",
+      "n_chars": 984,
+      "n_phi_total": 17,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "AGE": 2,
+        "ID": 1,
+        "DATE": 4,
+        "PHONE": 1,
+        "PROFESSION": 1,
+        "DOCTOR": 3
+      }
+    },
+    {
+      "id": "report_19",
+      "n_chars": 1140,
+      "n_phi_total": 21,
+      "by_category": {
+        "HOSPITAL": 2,
+        "LOCATION": 1,
+        "DATE": 5,
+        "PATIENT": 2,
+        "ID": 1,
+        "AGE": 2,
+        "PROFESSION": 2,
+        "PHONE": 2,
+        "DOCTOR": 4
+      }
+    },
+    {
+      "id": "report_20",
+      "n_chars": 1423,
+      "n_phi_total": 23,
+      "by_category": {
+        "HOSPITAL": 3,
+        "LOCATION": 1,
+        "PATIENT": 2,
+        "ID": 1,
+        "DATE": 5,
+        "AGE": 2,
+        "PHONE": 2,
+        "PROFESSION": 2,
+        "DOCTOR": 5
+      }
+    }
+  ]
+}

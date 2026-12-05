@@ -1,0 +1,9 @@
+relation,tp,fp,fn,precision,recall,f1,support,predicted
+causes,0,4,0,0.0,0.0,0.0,0,4
+treats,1,4,16,0.2,0.058823529411764705,0.0909090909090909,17,5
+indicates,0,0,0,0.0,0.0,0.0,0,0
+contraindicated for,0,0,0,0.0,0.0,0.0,0,0
+associated with,0,0,2,0.0,0.0,0.0,2,0
+reveals,0,0,13,0.0,0.0,0.0,13,0
+reduces,0,3,0,0.0,0.0,0.0,0,3
+increases risk of,0,0,0,0.0,0.0,0.0,0,0

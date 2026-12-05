@@ -1,0 +1,1390 @@
+report_id,start,end,label,text,confidence,source
+16778410,65,70,achado_clinico,fever,0.98,gliner
+16778410,77,90,achado_clinico,chronic cough,0.969,gliner
+16778410,129,151,diagnóstico,pulmonary tuberculosis,0.703,gliner
+16778410,187,217,exame,computed tomographic (CT) scan,0.805,gliner
+16778410,227,248,achado_clinico,multiple tiny nodules,0.416,gliner
+16778410,266,291,exame,thoracoscopic lung biopsy,0.862,gliner
+16778410,333,356,exame,microscopic examination,0.417,gliner
+16778410,376,379,tipo_cancro,LCH,0.629,gliner
+16778410,385,396,tipo_cancro,tumor cells,0.625,gliner
+16778410,401,429,achado_clinico,vesicular and grooved nuclei,0.588,gliner
+16778410,477,488,tipo_cancro,bronchioles,0.532,gliner
+16778410,502,513,tipo_cancro,tumor cells,0.629,gliner
+16778410,541,554,exame,S-100 protein,0.982,gliner
+16778410,556,564,exame,vimentin,0.961,gliner
+16778410,566,570,exame,CD68,0.96,gliner
+16778410,575,579,exame,CD1a,0.944,gliner
+16778410,609,620,tipo_cancro,lymphocytes,0.489,gliner
+16778410,625,636,exame,eosinophils,0.583,gliner
+16778410,648,659,tipo_cancro,tumor cells,0.697,gliner
+16778410,688,711,exame,radiologic examinations,0.606,gliner
+16778410,874,891,exame,follow-up CT scan,0.554,gliner
+16778410,990,1002,achado_clinico,tiny nodules,0.419,gliner
+16778410,1028,1050,exame,needle biopsy specimen,0.611,gliner
+16778410,1081,1088,tipo_cancro,sarcoma,0.651,gliner
+16778410,1103,1112,procedimento,lobectomy,0.769,gliner
+16778410,1304,1315,tipo_cancro,tumor cells,0.652,gliner
+16778410,1367,1386,achado_clinico,infiltrative growth,0.64,gliner
+16778410,1392,1410,achado_clinico,cytologic features,0.546,gliner
+16778410,1426,1437,tipo_cancro,tumor cells,0.672,gliner
+16778410,1478,1481,tipo_cancro,LCH,0.433,gliner
+16778410,1497,1508,tipo_cancro,tumor cells,0.64,gliner
+16778410,1534,1552,achado_clinico,cytologic features,0.415,gliner
+16778410,1561,1594,achado_clinico,pleomorphic/hyperchromatic nuclei,0.694,gliner
+16778410,1599,1617,achado_clinico,prominent nucleoli,0.701,gliner
+16778410,1646,1663,tipo_cancro,tumor giant cells,0.527,gliner
+16778410,1701,1716,achado_clinico,mitotic figures,0.665,gliner
+16778410,1819,1822,tipo_cancro,LCH,0.406,gliner
+16778410,1848,1853,tipo_cancro,tumor,0.595,gliner
+16778410,1860,1881,exame,Immunohistochemically,0.449,gliner
+16778410,1887,1898,tipo_cancro,tumor cells,0.642,gliner
+16778410,1926,1939,exame,S-100 protein,0.986,gliner
+16778410,1952,1960,exame,vimentin,0.973,gliner
+16778410,1990,1994,exame,CD68,0.983,gliner
+16778410,1996,2006,exame,Dako N1577,0.804,gliner
+16778410,2008,2017,exame,Clone KPI,0.746,gliner
+16778410,2045,2049,exame,CD1a,0.972,gliner
+16778410,2086,2097,exame,cytokeratin,0.96,gliner
+16778410,2099,2126,exame,epithelial membrane antigen,0.93,gliner
+16778410,2128,2131,exame,CD3,0.866,gliner
+16778410,2133,2137,exame,CD20,0.878,gliner
+16778410,2142,2147,exame,HMB45,0.912,gliner
+16778410,2153,2177,exame,ultrastructural analysis,0.638,gliner
+16778410,2204,2220,achado_clinico,Birbeck granules,0.465,gliner
+16778410,2245,2256,tipo_cancro,tumor cells,0.719,gliner
+16778410,2284,2293,procedimento,lobectomy,0.736,gliner
+19214295,31,65,diagnóstico,diastolic congestive heart failure,0.629,gliner
+19214295,67,70,diagnóstico,CHF,0.82,gliner
+19214295,97,109,achado_clinico,exacerbation,0.765,gliner
+19214295,113,116,diagnóstico,CHF,0.787,gliner
+19214295,123,155,achado_clinico,decreased level of consciousness,0.826,gliner
+19214295,157,180,achado_clinico,Brachial blood pressure,0.897,gliner
+19214295,182,184,achado_clinico,BP,0.941,gliner
+19214295,258,270,achado_clinico,exacerbation,0.529,gliner
+19214295,274,277,diagnóstico,CHF,0.782,gliner
+19214295,324,344,diagnóstico,autoimmune hepatitis,0.793,gliner
+19214295,376,394,diagnóstico,esophageal varices,0.721,gliner
+19214295,402,418,achado_clinico,bleeding episode,0.656,gliner
+19214295,434,456,medicamento,corticosteroid therapy,0.754,gliner
+19214295,472,493,diagnóstico,adrenal insufficiency,0.765,gliner
+19214295,495,519,diagnóstico,type 2 diabetes mellitus,0.832,gliner
+19214295,524,536,diagnóstico,osteoporosis,0.801,gliner
+19214295,545,561,exame,echocardiography,0.899,gliner
+19214295,595,623,diagnóstico,left ventricular hypertrophy,0.724,gliner
+19214295,629,650,diagnóstico,diastolic dysfunction,0.827,gliner
+19214295,673,693,diagnóstico,mitral regurgitation,0.814,gliner
+19214295,695,718,exame,Cardiac catheterization,0.899,gliner
+19214295,758,766,achado_clinico,stenosis,0.478,gliner
+19214295,803,823,achado_clinico,mild diffuse disease,0.495,gliner
+19214295,856,895,exame,Right ventricular endomyocardial biopsy,0.777,gliner
+19214295,910,921,diagnóstico,myocarditis,0.831,gliner
+19214295,926,955,diagnóstico,infiltrative cardiomyopathies,0.797,gliner
+19214295,969,991,diagnóstico,ischemic microinfarcts,0.519,gliner
+19214295,997,1009,diagnóstico,atheroemboli,0.67,gliner
+19214295,1034,1036,achado_clinico,BP,0.954,gliner
+19214295,1068,1070,achado_clinico,BP,0.981,gliner
+19214295,1118,1120,achado_clinico,BP,0.988,gliner
+19214295,1164,1174,procedimento,intubation,0.621,gliner
+19214295,1176,1184,medicamento,dopamine,0.866,gliner
+19214295,1201,1212,achado_clinico,hypotension,0.54,gliner
+19214295,1252,1265,medicamento,noradrenaline,0.847,gliner
+19214295,1289,1303,diagnóstico,atrial flutter,0.808,gliner
+19214295,1334,1346,diagnóstico,sinus rhythm,0.556,gliner
+19214295,1388,1411,procedimento,Cardiology consultation,0.75,gliner
+19214295,1492,1494,achado_clinico,BP,0.978,gliner
+19214295,1637,1639,achado_clinico,BP,0.976,gliner
+19214295,1669,1671,achado_clinico,BP,0.959,gliner
+19214295,1875,1877,achado_clinico,BP,0.974,gliner
+19214295,2101,2103,achado_clinico,BP,0.978,gliner
+19214295,2114,2143,exame,computed tomography (CT) scan,0.554,gliner
+19214295,2505,2517,exame,CT angiogram,0.627,gliner
+19214295,2586,2594,achado_clinico,stenosis,0.446,gliner
+19214295,2651,2659,achado_clinico,stenosis,0.481,gliner
+19214295,2870,2872,achado_clinico,BP,0.978,gliner
+19214295,2887,2896,medicamento,diuretics,0.798,gliner
+19214295,2901,2912,achado_clinico,BP-lowering,0.477,gliner
+19214295,3103,3115,achado_clinico,exacerbation,0.477,gliner
+19214295,3119,3122,diagnóstico,CHF,0.799,gliner
+19860925,65,75,achado_clinico,hemoptysis,0.705,gliner
+19860925,115,134,achado_clinico,right thoracic pain,0.863,gliner
+19860925,242,246,achado_clinico,cold,0.86,gliner
+19860925,252,257,achado_clinico,fever,0.935,gliner
+19860925,264,276,achado_clinico,strong cough,0.895,gliner
+19860925,293,298,achado_clinico,cough,0.94,gliner
+19860925,333,337,diagnóstico,cold,0.669,gliner
+19860925,378,384,achado_clinico,weight,0.407,gliner
+19860925,398,405,exame,CT scan,0.911,gliner
+19860925,429,449,achado_clinico,12 × 4 cm solid mass,0.424,gliner
+19860925,511,521,diagnóstico,metastases,0.561,gliner
+19860925,538,550,exame,bronchoscopy,0.944,gliner
+19860925,568,587,exame,non-bleeding biopsy,0.825,gliner
+19860925,599,631,achado_clinico,mass of the lower right bronchus,0.551,gliner
+19860925,701,714,tipo_cancro,granular cell,0.632,gliner
+19860925,718,735,tipo_cancro,Abrikossoff tumor,0.883,gliner
+19860925,745,761,exame,bronchial lavage,0.94,gliner
+19860925,842,863,procedimento,surgical intervention,0.746,gliner
+19860925,917,927,diagnóstico,hemothorax,0.646,gliner
+19860925,983,993,diagnóstico,hemothorax,0.687,gliner
+19860925,1010,1025,exame,malignant cells,0.423,gliner
+19860925,1047,1070,exame,cytological examination,0.728,gliner
+19860925,1143,1151,diagnóstico,hematoma,0.511,gliner
+19860925,1191,1212,procedimento,lower right lobectomy,0.487,gliner
+19860925,1261,1285,exame,histological examination,0.637,gliner
+19860925,1329,1333,exame,S100,0.726,gliner
+19860925,1343,1348,tipo_cancro,tumor,0.433,gliner
+20977862,59,78,achado_clinico,intracranial bruits,0.92,gliner
+20977862,84,97,exame,cranial nerve,0.414,gliner
+20977862,102,125,exame,laboratory examinations,0.519,gliner
+20977862,141,145,exame,DVAF,0.871,gliner
+20977862,175,206,exame,digital subtraction angiography,0.692,gliner
+20977862,248,252,exame,DVAF,0.827,gliner
+20977862,306,310,exame,DVAF,0.879,gliner
+20977862,527,549,procedimento,Endovascular treatment,0.907,gliner
+20977862,621,639,achado_clinico,intracranial bruit,0.694,gliner
+20977862,641,650,procedimento,Treatment,0.489,gliner
+20977862,668,690,procedimento,transarterial approach,0.833,gliner
+20977862,697,715,procedimento,general anesthesia,0.573,gliner
+20977862,724,749,exame,biplane angiographic unit,0.516,gliner
+20977862,751,778,procedimento,Standard coaxial techniques,0.453,gliner
+20977862,1006,1013,diagnóstico,fistula,0.486,gliner
+20977862,1139,1157,medicamento,dimethyl sulfoxide,0.641,gliner
+20977862,1159,1163,medicamento,DMSO,0.804,gliner
+20977862,1166,1173,medicamento,Onyx-18,0.927,gliner
+20977862,1254,1258,medicamento,DMSO,0.767,gliner
+20977862,1397,1416,exame,follow-up angiogram,0.613,gliner
+20977862,1459,1478,achado_clinico,intracranial bruits,0.941,gliner
+20977862,1532,1540,cardiotoxicidade,toxicity,0.467,gliner
+20977862,1544,1548,medicamento,DMSO,0.716,gliner
+20977862,1556,1569,medicamento,dexamethasone,0.846,gliner
+20977862,1637,1659,procedimento,endovascular treatment,0.748,gliner
+20977862,1730,1755,exame,Cranial nerve examination,0.58,gliner
+20977862,1783,1812,diagnóstico,right hypoglossal nerve palsy,0.752,gliner
+20977862,1982,2003,achado_clinico,difficulty swallowing,0.89,gliner
+20977862,2005,2014,achado_clinico,dysphagia,0.896,gliner
+20977862,2020,2034,achado_clinico,slurred speech,0.89,gliner
+20977862,2036,2046,achado_clinico,dysarthria,0.878,gliner
+20977862,2136,2159,diagnóstico,right-sided hemiatrophy,0.539,gliner
+20977862,2190,2213,exame,cranial nerve examation,0.53,gliner
+20977862,2221,2250,diagnóstico,right hypoglossal nerve palsy,0.705,gliner
+20977862,2329,2350,exame,vocal cord evaluation,0.694,gliner
+20977862,2393,2413,diagnóstico,Vocal cord paralysis,0.625,gliner
+20977862,2458,2481,diagnóstico,vagus nerve dysfunction,0.788,gliner
+20977862,2488,2499,medicamento,Vitamin B12,0.858,gliner
+21308977,86,104,achado_clinico,absent C1 vertebra,0.609,gliner
+21308977,106,136,achado_clinico,supernumerary lumbar vertebrae,0.547,gliner
+21308977,138,163,achado_clinico,hypoplastic sacrum/coccyx,0.619,gliner
+21308977,165,212,achado_clinico,fatty filum terminale with tethered spinal cord,0.489,gliner
+21308977,218,234,achado_clinico,three fused ribs,0.63,gliner
+21308977,239,261,achado_clinico,anorectal malformation,0.68,gliner
+21308977,327,340,achado_clinico,duplex vagina,0.448,gliner
+21308977,346,360,achado_clinico,midline septum,0.416,gliner
+21308977,362,379,achado_clinico,type C TE fistula,0.689,gliner
+21308977,381,401,achado_clinico,right renal agenesis,0.701,gliner
+21308977,407,435,achado_clinico,moderate left hydronephrosis,0.64,gliner
+21308977,440,461,achado_clinico,vesicoureteral reflux,0.635,gliner
+21308977,474,503,achado_clinico,cardiac or limb malformations,0.603,gliner
+21308977,609,648,diagnóstico,hypermobile type Ehlers–Danlos syndrome,0.657,gliner
+21308977,775,788,achado_clinico,hypermobility,0.861,gliner
+21308977,810,823,achado_clinico,hypermobility,0.43,gliner
+21308977,861,877,achado_clinico,unusual scarring,0.555,gliner
+21308977,883,900,achado_clinico,poor skin healing,0.723,gliner
+21308977,902,913,exame,Skin biopsy,0.878,gliner
+21308977,948,964,exame,peripheral blood,0.528,gliner
+21308977,1021,1043,diagnóstico,Ehlers–Danlos syndrome,0.478,gliner
+21308977,1045,1064,exame,Microarray analysis,0.812,gliner
+21308977,1165,1169,exame,FISH,0.807,gliner
+21308977,1171,1182,exame,RP11-173M11,0.575,gliner
+21308977,1214,1252,exame,180K custom oligonucleotide microarray,0.499,gliner
+21308977,1383,1392,exame,karyotype,0.498,gliner
+21308977,1554,1558,exame,CNVs,0.629,gliner
+21308977,1599,1605,tipo_cancro,CYP4V2,0.887,gliner
+21308977,1607,1612,tipo_cancro,KLKB2,0.853,gliner
+21308977,1614,1617,tipo_cancro,F11,0.781,gliner
+21308977,1619,1626,tipo_cancro,MTRNR1A,0.795,gliner
+21308977,1632,1636,tipo_cancro,FAT1,0.867,gliner
+21308977,1785,1810,diagnóstico,mitochondrial dysfunction,0.637,gliner
+21308977,1854,1869,achado_clinico,muscle weakness,0.885,gliner
+21308977,1871,1894,achado_clinico,autonomic dysregulation,0.864,gliner
+21308977,1896,1917,achado_clinico,hypoglycemic episodes,0.884,gliner
+21308977,1919,1950,achado_clinico,exocrine pancreatic dysfunction,0.825,gliner
+21308977,1956,1992,achado_clinico,decline of gastrointestinal function,0.643,gliner
+21308977,2061,2082,achado_clinico,visceral hyperalgesia,0.743,gliner
+21308977,2084,2095,achado_clinico,dysmotility,0.767,gliner
+21308977,2101,2114,achado_clinico,malabsorption,0.689,gliner
+21308977,2116,2129,exame,Muscle biopsy,0.857,gliner
+21308977,2217,2238,diagnóstico,mitochondrial disease,0.479,gliner
+21308977,2254,2273,exame,electron microscopy,0.797,gliner
+21308977,2407,2427,exame,cytochrome c oxidase,0.451,gliner
+21308977,2538,2550,exame,ETC analysis,0.61,gliner
+21308977,2637,2653,exame,Citrate synthase,0.564,gliner
+21308977,2774,2811,exame,Whole mitochondrial genome sequencing,0.698,gliner
+21308977,2861,2866,tipo_cancro,POLG1,0.459,gliner
+21308977,2871,2876,tipo_cancro,POLG2,0.568,gliner
+21308977,2882,2905,exame,Thymidine Phosphorylase,0.645,gliner
+22218279,95,109,achado_clinico,subacute onset,0.589,gliner
+22218279,113,136,achado_clinico,right-sided hemiparesis,0.917,gliner
+22218279,141,148,achado_clinico,aphasia,0.926,gliner
+22218279,173,180,achado_clinico,aphasia,0.951,gliner
+22218279,182,205,achado_clinico,word-finding difficulty,0.915,gliner
+22218279,216,234,achado_clinico,paraphrasic errors,0.84,gliner
+22218279,261,290,achado_clinico,right central facial weakness,0.923,gliner
+22218279,337,346,achado_clinico,dysmetria,0.859,gliner
+22218279,389,397,achado_clinico,Reflexes,0.669,gliner
+22218279,435,464,achado_clinico,right-sided Babinski response,0.542,gliner
+22218279,466,469,exame,MRI,0.738,gliner
+22218279,490,540,achado_clinico,multiple bilateral concentric ring-like structures,0.481,gliner
+22218279,592,602,exame,T2 imaging,0.862,gliner
+22218279,646,671,diagnóstico,Balo concentric sclerosis,0.818,gliner
+22218279,694,714,achado_clinico,restricted diffusion,0.56,gliner
+22218279,732,759,achado_clinico,incomplete ring enhancement,0.473,gliner
+22218279,773,785,exame,CSF analysis,0.886,gliner
+22218279,796,806,exame,leukocytes,0.718,gliner
+22218279,812,823,exame,lymphocytes,0.438,gliner
+22218279,828,837,exame,monocytes,0.607,gliner
+22218279,840,857,exame,erythrocyte count,0.539,gliner
+22218279,871,888,exame,oligoclonal bands,0.832,gliner
+22218279,929,950,medicamento,IV methylprednisolone,0.631,gliner
+22218279,1014,1038,procedimento,plasmapheresis exchanges,0.626,gliner
+22218279,1088,1103,achado_clinico,speech deficits,0.556,gliner
+22218279,1109,1113,achado_clinico,gait,0.584,gliner
+22218279,1234,1263,achado_clinico,right-sided positional tremor,0.7,gliner
+22218279,1265,1269,achado_clinico,Gait,0.679,gliner
+22218279,1281,1285,achado_clinico,gait,0.742,gliner
+22218279,1316,1331,medicamento,β-interferon-1a,0.756,gliner
+22218279,1395,1423,diagnóstico,clinically isolated syndrome,0.544,gliner
+22218279,1465,1487,exame,neurologic examination,0.476,gliner
+22218279,1543,1580,diagnóstico,demyelinating or autoimmune disorders,0.419,gliner
+22218279,1622,1631,achado_clinico,headaches,0.854,gliner
+22218279,1694,1700,tipo_cancro,Notch3,0.78,gliner
+22218279,1726,1792,diagnóstico,cerebral autosomal dominant arteriopathy with subcortical infarcts,0.415,gliner
+22218279,1797,1816,diagnóstico,leukoencephalopathy,0.563,gliner
+22218279,1818,1825,diagnóstico,CADASIL,0.625,gliner
+22218279,1845,1851,achado_clinico,stroke,0.452,gliner
+22218279,1890,1899,achado_clinico,headaches,0.921,gliner
+22218279,1955,1962,diagnóstico,CADASIL,0.498,gliner
+22218279,1989,1995,tipo_cancro,Notch3,0.821,gliner
+22218279,2021,2028,diagnóstico,CADASIL,0.571,gliner
+22218279,2084,2095,exame,Skin biopsy,0.753,gliner
+22218279,2103,2140,exame,electron-dense extracellular material,0.498,gliner
+22814979,66,76,achado_clinico,chest pain,0.937,gliner
+22814979,81,93,achado_clinico,hypertension,0.723,gliner
+22814979,119,142,diagnóstico,urinary tract infection,0.568,gliner
+22814979,169,179,medicamento,antibiotic,0.768,gliner
+22814979,184,201,medicamento,thiazide diuretic,0.804,gliner
+22814979,237,252,achado_clinico,epigastric pain,0.979,gliner
+22814979,254,260,achado_clinico,nausea,0.971,gliner
+22814979,262,268,achado_clinico,emesis,0.938,gliner
+22814979,273,281,achado_clinico,myalgias,0.943,gliner
+22814979,341,368,achado_clinico,cardio-respiratory symptoms,0.509,gliner
+22814979,399,421,achado_clinico,low exercise tolerance,0.538,gliner
+22814979,639,651,achado_clinico,hypertensive,0.728,gliner
+22814979,669,680,achado_clinico,tachycardic,0.836,gliner
+22814979,696,716,achado_clinico,dry mucous membranes,0.714,gliner
+22814979,730,741,achado_clinico,ill looking,0.607,gliner
+22814979,777,793,exame,serum creatinine,0.87,gliner
+22814979,857,875,medicamento,intravenous fluids,0.514,gliner
+22814979,910,928,diagnóstico,prerenal azotaemia,0.561,gliner
+22814979,940,955,achado_clinico,short of breath,0.725,gliner
+22814979,957,965,achado_clinico,Crackles,0.942,gliner
+22814979,1045,1061,achado_clinico,hazy infiltrates,0.727,gliner
+22814979,1086,1102,diagnóstico,pulmonary oedema,0.618,gliner
+22814979,1123,1134,diagnóstico,hypotension,0.651,gliner
+22814979,1140,1158,achado_clinico,systolic pressures,0.791,gliner
+22814979,1171,1213,procedimento,Non-invasive positive pressure ventilation,0.56,gliner
+22814979,1232,1235,exame,ECG,0.966,gliner
+22814979,1249,1266,diagnóstico,sinus tachycardia,0.861,gliner
+22814979,1302,1315,diagnóstico,ST depression,0.422,gliner
+22814979,1420,1430,medicamento,furosemide,0.743,gliner
+22814979,1435,1449,exame,echocardiogram,0.911,gliner
+22814979,1463,1481,diagnóstico,global hypokinesis,0.646,gliner
+22814979,1489,1523,exame,left-ventricular ejection fraction,0.905,gliner
+22814979,1634,1645,achado_clinico,tachycardic,0.771,gliner
+22814979,1716,1730,procedimento,Foley catheter,0.62,gliner
+22814979,1753,1779,medicamento,intravenous loop diuretics,0.546,gliner
+22814979,1863,1882,diagnóstico,acute kidney injury,0.548,gliner
+22814979,1985,1999,medicamento,norepinephrine,0.78,gliner
+22814979,2004,2013,medicamento,milrinone,0.726,gliner
+22814979,2025,2039,achado_clinico,cardiac output,0.798,gliner
+22814979,2234,2249,cardiotoxicidade,lactic acidosis,0.679,gliner
+22814979,2306,2353,exame,aspartate aminotransferase/alanine transaminase,0.592,gliner
+22814979,2404,2438,exame,cardiac catheterisation laboratory,0.426,gliner
+22814979,2452,2479,procedimento,right heart catheterisation,0.463,gliner
+22814979,2484,2490,procedimento,biopsy,0.416,gliner
+22814979,2502,2519,diagnóstico,acute myocarditis,0.403,gliner
+22814979,2616,2630,achado_clinico,cardiac output,0.712,gliner
+22814979,2788,2803,cardiotoxicidade,lactic acidosis,0.726,gliner
+22814979,2822,2841,exame,liver transaminases,0.852,gliner
+22814979,2968,2981,medicamento,ACE inhibitor,0.814,gliner
+22814979,2986,2993,medicamento,nitrate,0.733,gliner
+22814979,3107,3121,achado_clinico,blood pressure,0.547,gliner
+22814979,3123,3129,achado_clinico,nausea,0.973,gliner
+22814979,3134,3148,achado_clinico,abdominal pain,0.941,gliner
+22814979,3152,3165,exame,contrast scan,0.547,gliner
+22814979,3190,3202,diagnóstico,pancreatitis,0.537,gliner
+22814979,3210,3222,tipo_cancro,adrenal mass,0.453,gliner
+22814979,3249,3261,diagnóstico,pancreatitis,0.542,gliner
+22814979,3293,3302,achado_clinico,headaches,0.916,gliner
+22814979,3304,3310,achado_clinico,nausea,0.978,gliner
+22814979,3312,3318,achado_clinico,emesis,0.957,gliner
+22814979,3323,3337,achado_clinico,abdominal pain,0.965,gliner
+22814979,3357,3369,diagnóstico,hypertension,0.72,gliner
+22814979,3395,3406,diagnóstico,tachycardia,0.545,gliner
+22814979,3431,3448,achado_clinico,systolic pressure,0.635,gliner
+22814979,3452,3464,exame,90–110 mm Hg,0.455,gliner
+22814979,3485,3518,exame,urinary and plasma catecholamines,0.598,gliner
+22814979,3680,3714,exame,left-ventricular ejection fraction,0.904,gliner
+22814979,3840,3856,tipo_cancro,pheochromocytoma,0.452,gliner
+23033875,37,51,diagnóstico,twin pregnancy,0.683,gliner
+23033875,84,106,achado_clinico,38th week of gestation,0.538,gliner
+23033875,121,135,achado_clinico,blood pressure,0.95,gliner
+23033875,168,194,medicamento,antihypertensive treatment,0.811,gliner
+23033875,195,209,achado_clinico,blood pressure,0.931,gliner
+23033875,258,273,exame,plasma proteins,0.826,gliner
+23033875,371,383,achado_clinico,contractions,0.808,gliner
+23033875,401,418,procedimento,caesarean section,0.965,gliner
+23033875,444,474,achado_clinico,vertex-transverse presentation,0.564,gliner
+23033875,625,640,achado_clinico,epigastric pain,0.922,gliner
+23033875,646,660,achado_clinico,blood pressure,0.971,gliner
+23033875,705,715,achado_clinico,haemolysis,0.511,gliner
+23033875,717,733,diagnóstico,thrombocytopenia,0.611,gliner
+23033875,760,770,exame,creatinine,0.817,gliner
+23033875,775,792,exame,aminotransferases,0.88,gliner
+23033875,804,834,medicamento,Intravenous magnesium sulphate,0.879,gliner
+23033875,853,873,exame,Abdominal ultrasound,0.791,gliner
+23033875,887,907,achado_clinico,empty uterine cavity,0.507,gliner
+23033875,1023,1040,achado_clinico,poor urine output,0.823,gliner
+23033875,1042,1052,achado_clinico,drowsiness,0.871,gliner
+23033875,1071,1074,diagnóstico,DIC,0.618,gliner
+23033875,1099,1105,achado_clinico,sleepy,0.647,gliner
+23033875,1110,1121,achado_clinico,disoriented,0.559,gliner
+23033875,1142,1152,achado_clinico,haemolysis,0.751,gliner
+23033875,1154,1170,diagnóstico,thrombocytopenia,0.483,gliner
+23033875,1185,1198,exame,liver enzymes,0.441,gliner
+23033875,1222,1236,diagnóstico,HELLP syndrome,0.748,gliner
+23033875,1253,1256,diagnóstico,DIC,0.502,gliner
+23033875,1320,1339,medicamento,fresh frozen plasma,0.759,gliner
+23033875,1341,1361,medicamento,red cell transfusion,0.738,gliner
+23033875,1363,1378,medicamento,fresh platelets,0.622,gliner
+23033875,1384,1394,medicamento,kybernin P,0.718,gliner
+23033875,1396,1412,medicamento,antithrombin III,0.473,gliner
+23033875,1420,1430,exame,serum urea,0.748,gliner
+23033875,1432,1442,exame,creatinine,0.677,gliner
+23033875,1448,1465,achado_clinico,persistent anuria,0.477,gliner
+23033875,1487,1506,diagnóstico,acute renal failure,0.791,gliner
+23033875,1523,1533,medicamento,furosemide,0.848,gliner
+23033875,1553,1561,achado_clinico,diuresis,0.57,gliner
+23033875,1592,1606,achado_clinico,blood pressure,0.969,gliner
+23033875,1621,1638,achado_clinico,oxygen saturation,0.904,gliner
+23033875,1678,1698,diagnóstico,acute cardiac arrest,0.594,gliner
+23033875,1704,1717,procedimento,resuscitation,0.653,gliner
+23033875,1727,1740,procedimento,Resuscitation,0.67,gliner
+23033875,1801,1815,achado_clinico,blood pressure,0.973,gliner
+23033875,1837,1854,achado_clinico,oxygen saturation,0.972,gliner
+23033875,1922,1941,diagnóstico,acute renal failure,0.774,gliner
+23033875,1976,1984,procedimento,dialysis,0.634,gliner
+23033875,1996,2004,procedimento,dialysis,0.647,gliner
+23033875,2030,2047,achado_clinico,oxygen saturation,0.966,gliner
+23033875,2101,2123,diagnóstico,cardiopulmonary arrest,0.601,gliner
+23033875,2133,2146,procedimento,resuscitation,0.594,gliner
+23033875,2278,2298,exame,medico-legal autopsy,0.699,gliner
+23033875,2315,2322,exame,autopsy,0.511,gliner
+23033875,2332,2361,achado_clinico,oedema of the brain and lungs,0.422,gliner
+23033875,2414,2425,achado_clinico,Hydrothorax,0.551,gliner
+23033875,2436,2451,achado_clinico,hydroperitoneum,0.469,gliner
+23033875,2467,2483,achado_clinico,hydropericardium,0.465,gliner
+23033875,2537,2554,procedimento,caesarean section,0.951,gliner
+23033875,2738,2747,exame,Histology,0.485,gliner
+23033875,2757,2791,diagnóstico,periportal hepatocellular necrosis,0.673,gliner
+23033875,2952,2974,diagnóstico,multiple organ failure,0.585,gliner
+23033875,2982,2985,diagnóstico,DIC,0.488,gliner
+23033875,3006,3020,diagnóstico,HELLP syndrome,0.778,gliner
+23678274,107,121,exame,left ventricle,0.421,gliner
+23678274,123,125,exame,LV,0.532,gliner
+23678274,128,139,diagnóstico,neutropenia,0.647,gliner
+23678274,145,164,achado_clinico,developmental delay,0.768,gliner
+23678274,218,229,achado_clinico,body weight,0.559,gliner
+23678274,307,319,achado_clinico,irritability,0.82,gliner
+23678274,323,339,exame,chest radiograph,0.846,gliner
+23678274,347,359,diagnóstico,cardiomegaly,0.766,gliner
+23678274,368,382,exame,echocardiogram,0.939,gliner
+23678274,402,404,exame,LV,0.646,gliner
+23678274,420,437,achado_clinico,ejection fraction,0.865,gliner
+23678274,439,442,exame,24%,0.629,gliner
+23678274,469,480,diagnóstico,myocarditis,0.751,gliner
+23678274,577,595,achado_clinico,feeding difficulty,0.927,gliner
+23678274,600,619,achado_clinico,developmental delay,0.785,gliner
+23678274,742,752,medicamento,furosemide,0.918,gliner
+23678274,754,768,medicamento,spironolactone,0.868,gliner
+23678274,770,779,medicamento,enalapril,0.852,gliner
+23678274,785,795,medicamento,carvedilol,0.867,gliner
+23678274,872,883,achado_clinico,body weight,0.844,gliner
+23678274,928,934,achado_clinico,height,0.619,gliner
+23678274,985,1002,achado_clinico,motor development,0.479,gliner
+23678274,1089,1103,achado_clinico,blood pressure,0.903,gliner
+23678274,1108,1118,achado_clinico,heart rate,0.898,gliner
+23678274,1124,1134,exame,94/30 mmHg,0.705,gliner
+23678274,1139,1159,achado_clinico,132 beats per minute,0.675,gliner
+23678274,1212,1224,achado_clinico,heart murmur,0.651,gliner
+23678274,1295,1306,achado_clinico,neutropenia,0.628,gliner
+23678274,1368,1371,exame,WBC,0.918,gliner
+23678274,1376,1393,exame,neutrophil counts,0.67,gliner
+23678274,1448,1475,exame,B-natriuretic peptide level,0.803,gliner
+23678274,1495,1511,exame,chest radiograph,0.863,gliner
+23678274,1524,1536,diagnóstico,cardiomegaly,0.752,gliner
+23678274,1538,1558,achado_clinico,cardiothoracic ratio,0.731,gliner
+23678274,1583,1600,exame,electrocardiogram,0.925,gliner
+23678274,1614,1625,achado_clinico,QRS voltage,0.52,gliner
+23678274,1648,1662,exame,echocardiogram,0.96,gliner
+23678274,1709,1711,exame,LV,0.707,gliner
+23678274,1719,1749,diagnóstico,hypertrophied papillary muscle,0.705,gliner
+23678274,1754,1773,diagnóstico,hyper-trabeculation,0.669,gliner
+23678274,1810,1812,exame,LV,0.611,gliner
+23678274,1885,1887,exame,LV,0.654,gliner
+23678274,1939,1956,achado_clinico,ejection fraction,0.884,gliner
+23678274,1958,1963,exame,36.6%,0.701,gliner
+23678274,1969,1982,achado_clinico,LV mass index,0.804,gliner
+23678274,2074,2076,exame,LV,0.631,gliner
+23678274,2093,2148,exame,thoraco-abdominal computed tomographic (CT) angiography,0.659,gliner
+23678274,2276,2290,exame,CT angiography,0.64,gliner
+23678274,2318,2342,achado_clinico,high-grade spiking fever,0.644,gliner
+23678274,2365,2383,achado_clinico,secretory diarrhea,0.842,gliner
+23678274,2417,2435,cardiotoxicidade,metabolic acidosis,0.739,gliner
+23678274,2455,2458,exame,WBC,0.891,gliner
+23678274,2463,2480,exame,neutrophil counts,0.592,gliner
+23678274,2537,2564,exame,B-natriuretic peptide level,0.846,gliner
+23678274,2622,2642,achado_clinico,respiratory symptoms,0.748,gliner
+23678274,2791,2809,exame,C-reactive protein,0.795,gliner
+23678274,2902,2923,medicamento,empirical antibiotics,0.56,gliner
+23678274,2975,2993,cardiotoxicidade,metabolic acidosis,0.693,gliner
+23678274,2998,3020,achado_clinico,respiratory difficulty,0.73,gliner
+23678274,3109,3117,exame,serum pH,0.629,gliner
+23678274,3129,3146,exame,bicarbonate level,0.41,gliner
+23678274,3164,3173,achado_clinico,total CO2,0.535,gliner
+23678274,3361,3379,cardiotoxicidade,metabolic acidosis,0.61,gliner
+23678274,3406,3419,diagnóstico,heart failure,0.599,gliner
+23678274,3505,3519,diagnóstico,Barth syndrome,0.661,gliner
+23678274,3551,3565,diagnóstico,cardiomyopathy,0.775,gliner
+23678274,3567,3578,diagnóstico,neutropenia,0.614,gliner
+23678274,3584,3603,achado_clinico,developmental delay,0.787,gliner
+23678274,3650,3658,tipo_cancro,TAZ gene,0.646,gliner
+24781756,188,192,diagnóstico,SIDS,0.752,gliner
+24781756,287,303,exame,exome sequencing,0.61,gliner
+24781756,455,459,diagnóstico,IUGR,0.612,gliner
+24781756,481,497,exame,Cesarian section,0.807,gliner
+24781756,529,541,achado_clinico,Apgar scores,0.777,gliner
+24781756,552,564,achado_clinico,Birth weight,0.964,gliner
+24781756,569,575,achado_clinico,2.3 kg,0.492,gliner
+24781756,598,616,achado_clinico,head circumference,0.898,gliner
+24781756,680,695,achado_clinico,systolic murmur,0.588,gliner
+24781756,749,767,cardiotoxicidade,metabolic acidosis,0.656,gliner
+24781756,773,786,exame,lactate level,0.793,gliner
+24781756,835,849,exame,ammonia levels,0.49,gliner
+24781756,914,928,exame,acylcarnitines,0.871,gliner
+24781756,939,952,exame,alanine level,0.563,gliner
+24781756,983,1002,exame,urine organic acids,0.765,gliner
+24781756,1020,1035,achado_clinico,lactic acidosis,0.511,gliner
+24781756,1040,1047,exame,ketones,0.728,gliner
+24781756,1049,1060,exame,Chest X-ray,0.851,gliner
+24781756,1070,1082,diagnóstico,cardiomegaly,0.723,gliner
+24781756,1088,1100,exame,cardiac Echo,0.737,gliner
+24781756,1122,1150,diagnóstico,left ventricular hypertrophy,0.691,gliner
+24781756,1151,1168,diagnóstico,tricuspid regurge,0.672,gliner
+24781756,1173,1195,diagnóstico,pulmonary hypertension,0.812,gliner
+24781756,1254,1265,medicamento,bicarbonate,0.84,gliner
+24781756,1267,1274,medicamento,acetate,0.713,gliner
+24781756,1279,1288,medicamento,diuretics,0.867,gliner
+24781756,1312,1336,exame,quadriceps muscle biopsy,0.727,gliner
+24781756,1379,1405,exame,cytochrome c oxidase stain,0.722,gliner
+24781756,1407,1423,exame,Brain ultrasound,0.8,gliner
+24781756,1474,1492,achado_clinico,head circumference,0.977,gliner
+24781756,1553,1561,exame,brain US,0.642,gliner
+24781756,1571,1589,achado_clinico,dilated ventricles,0.588,gliner
+24781756,1603,1610,exame,head CT,0.872,gliner
+24781756,1765,1772,exame,Head CT,0.94,gliner
+24781756,1863,1872,achado_clinico,hypotonia,0.767,gliner
+24781756,1878,1898,achado_clinico,feeding difficulties,0.641,gliner
+24781756,1903,1924,achado_clinico,recurrent aspirations,0.556,gliner
+24781756,2061,2079,achado_clinico,cortical blindness,0.613,gliner
+24781756,2094,2097,exame,ABR,0.767,gliner
+24781756,2119,2131,exame,cardiac Echo,0.838,gliner
+24781756,2155,2172,diagnóstico,tricuspid regurge,0.605,gliner
+24781756,2179,2207,diagnóstico,left ventricular hypertrophy,0.576,gliner
+24781756,2218,2240,diagnóstico,pulmonary hypertension,0.807,gliner
+24781756,2242,2246,diagnóstico,PHTN,0.546,gliner
+24781756,2323,2362,diagnóstico,hypertrophic obstructive cardiomyopathy,0.854,gliner
+24781756,2382,2391,medicamento,diuretics,0.872,gliner
+24781756,2396,2409,medicamento,beta blockers,0.669,gliner
+24781756,2420,2444,medicamento,calcium channel blockers,0.799,gliner
+24781756,2522,2525,exame,LVH,0.525,gliner
+24781756,2533,2537,diagnóstico,PHTN,0.592,gliner
+24781756,2539,2551,medicamento,Coenzyme Q10,0.831,gliner
+24781756,2784,2790,achado_clinico,fevers,0.751,gliner
+25293719,53,80,procedimento,emergency caesarean section,0.789,gliner
+25293719,165,180,exame,Antenatal scans,0.897,gliner
+25293719,259,277,achado_clinico,head circumference,0.79,gliner
+25293719,328,347,procedimento,Induction of labour,0.685,gliner
+25293719,382,400,achado_clinico,growth retardation,0.625,gliner
+25293719,432,459,procedimento,emergency caesarean section,0.861,gliner
+25293719,465,477,achado_clinico,Apgar scores,0.652,gliner
+25293719,580,627,procedimento,continuous positive airway pressure ventilation,0.698,gliner
+25293719,675,690,diagnóstico,lactic acidosis,0.82,gliner
+25293719,704,715,exame,lactic acid,0.816,gliner
+25293719,862,880,medicamento,sodium bicarbonate,0.892,gliner
+25293719,885,916,medicamento,Tris-hydroxymethyl aminomethane,0.773,gliner
+25293719,918,922,medicamento,THAM,0.765,gliner
+25293719,966,984,diagnóstico,metabolic acidosis,0.686,gliner
+25293719,1005,1018,diagnóstico,hypoglycaemia,0.682,gliner
+25293719,1092,1103,medicamento,15% glucose,0.459,gliner
+25293719,1125,1132,exame,ammonia,0.673,gliner
+25293719,1159,1185,exame,Urine organic acid profile,0.851,gliner
+25293719,1214,1225,exame,lactic acid,0.786,gliner
+25293719,1240,1254,exame,phenolic acids,0.68,gliner
+25293719,1267,1287,exame,hydroxyphenyllactate,0.759,gliner
+25293719,1289,1307,exame,Plasma amino acids,0.716,gliner
+25293719,1340,1347,exame,alanine,0.804,gliner
+25293719,1352,1361,exame,glutamine,0.846,gliner
+25293719,1420,1435,diagnóstico,lactic acidosis,0.8,gliner
+25293719,1451,1462,exame,amino acids,0.488,gliner
+25293719,1501,1532,achado_clinico,gross generalised aminoaciduria,0.596,gliner
+25293719,1534,1562,exame,Blood acylcarnitine analysis,0.782,gliner
+25293719,1575,1591,exame,Echocardiography,0.902,gliner
+25293719,1636,1656,achado_clinico,ventricular function,0.428,gliner
+25293719,1658,1676,exame,Cranial ultrasound,0.725,gliner
+25293719,1684,1716,achado_clinico,bilateral intraventricular cysts,0.631,gliner
+25293719,1936,1947,achado_clinico,hyperechoic,0.411,gliner
+25293719,2013,2033,exame,Abdominal ultrasound,0.747,gliner
+25293719,2043,2068,achado_clinico,distended urinary bladder,0.684,gliner
+25293719,2118,2130,diagnóstico,coagulopathy,0.599,gliner
+25293719,2148,2164,exame,prothrombin time,0.651,gliner
+25293719,2208,2222,exame,plasma albumin,0.752,gliner
+25293719,2269,2289,exame,liver function tests,0.452,gliner
+25293719,2303,2318,exame,creatine kinase,0.89,gliner
+25293719,2416,2434,diagnóstico,metabolic acidosis,0.77,gliner
+25293719,2455,2463,achado_clinico,seizures,0.806,gliner
+25293719,2518,2522,medicamento,THAM,0.797,gliner
+25293719,2558,2582,procedimento,Muscle and skin biopsies,0.447,gliner
+25410883,25,34,achado_clinico,dysphagia,0.906,gliner
+25410883,72,76,achado_clinico,rash,0.875,gliner
+25410883,94,107,achado_clinico,brown plaques,0.832,gliner
+25410883,113,133,achado_clinico,erythematous borders,0.781,gliner
+25410883,148,160,achado_clinico,thick scales,0.689,gliner
+25410883,192,227,exame,percutaneous endoscopic gastrostomy,0.651,gliner
+25410883,329,349,medicamento,parenteral nutrition,0.855,gliner
+25410883,390,398,exame,PEG tube,0.535,gliner
+25410883,406,415,diagnóstico,infection,0.659,gliner
+25410883,462,483,diagnóstico,drug hypersensitivity,0.739,gliner
+25410883,485,505,diagnóstico,autoimmune disorders,0.823,gliner
+25410883,510,532,diagnóstico,nutritional deficiency,0.791,gliner
+25410883,538,542,achado_clinico,rash,0.88,gliner
+25410883,579,621,diagnóstico,acrodermatitis enteropathica-like eruption,0.637,gliner
+25410883,635,650,diagnóstico,zinc deficiency,0.697,gliner
+25410883,656,672,exame,serum zinc level,0.881,gliner
+25410883,677,686,achado_clinico,12 mcg/dL,0.47,gliner
+25410883,720,724,achado_clinico,rash,0.85,gliner
+25410883,764,768,exame,zinc,0.641,gliner
+25410883,798,802,exame,Zinc,0.691,gliner
+25410883,857,885,diagnóstico,Acrodermatitis enteropathica,0.709,gliner
+25410883,911,948,diagnóstico,periorificial desquamative dermatitis,0.524,gliner
+25410883,968,996,diagnóstico,autosomal recessive mutation,0.621,gliner
+25410883,1010,1014,exame,zinc,0.718,gliner
+25410883,1063,1090,diagnóstico,nutritional zinc deficiency,0.676,gliner
+25410883,1132,1152,medicamento,parenteral nutrition,0.849,gliner
+25410883,1175,1179,exame,zinc,0.568,gliner
+25410883,1218,1233,medicamento,supplementation,0.4,gliner
+25410883,1307,1311,exame,zinc,0.576,gliner
+25743872,78,97,achado_clinico,exertional dyspnoea,0.857,gliner
+25743872,114,124,achado_clinico,orthopnoea,0.896,gliner
+25743872,129,151,achado_clinico,lower extremity oedema,0.847,gliner
+25743872,200,212,diagnóstico,hypertension,0.751,gliner
+25743872,228,243,diagnóstico,G6PD deficiency,0.757,gliner
+25743872,267,277,cardiotoxicidade,haemolysis,0.456,gliner
+25743872,341,356,diagnóstico,G6PD deficiency,0.686,gliner
+25743872,358,370,diagnóstico,hypertension,0.791,gliner
+25743872,375,392,diagnóstico,diabetes mellitus,0.66,gliner
+25743872,429,443,achado_clinico,blood pressure,0.908,gliner
+25743872,447,459,achado_clinico,150/73 mm Hg,0.853,gliner
+25743872,461,471,achado_clinico,pulse rate,0.709,gliner
+25743872,475,481,achado_clinico,70 bpm,0.851,gliner
+25743872,483,499,achado_clinico,respiratory rate,0.752,gliner
+25743872,503,517,achado_clinico,24 breaths/min,0.882,gliner
+25743872,519,540,achado_clinico,temperature of 36.6°C,0.905,gliner
+25743872,545,571,achado_clinico,97% saturation on room air,0.876,gliner
+25743872,634,657,achado_clinico,distended jugular veins,0.827,gliner
+25743872,659,679,achado_clinico,inspiratory crackles,0.782,gliner
+25743872,707,741,achado_clinico,laterally displaced apical impulse,0.763,gliner
+25743872,746,760,achado_clinico,bipedal oedema,0.831,gliner
+25743872,766,769,exame,ECG,0.917,gliner
+25743872,777,805,diagnóstico,left ventricular hypertrophy,0.759,gliner
+25743872,810,841,diagnóstico,inferolateral T-wave inversions,0.712,gliner
+25743872,843,860,exame,Chest radiography,0.924,gliner
+25743872,870,882,diagnóstico,cardiomegaly,0.788,gliner
+25743872,887,908,achado_clinico,mild pulmonary oedema,0.656,gliner
+25743872,914,929,exame,metabolic panel,0.866,gliner
+25743872,934,949,exame,troponin levels,0.87,gliner
+25743872,970,996,exame,B-type natriuretic peptide,0.953,gliner
+25743872,1014,1025,exame,826.5 pg/mL,0.692,gliner
+25743872,1027,1043,exame,Echocardiography,0.854,gliner
+25743872,1053,1075,diagnóstico,dilated left ventricle,0.698,gliner
+25743872,1084,1101,achado_clinico,ejection fraction,0.535,gliner
+25743872,1110,1113,exame,30%,0.5,gliner
+25743872,1123,1161,diagnóstico,right ventricular systolic dysfunction,0.7,gliner
+25743872,1163,1194,exame,Coronary artery catheterisation,0.892,gliner
+25743872,1233,1248,medicamento,Ethacrynic acid,0.87,gliner
+25743872,1328,1336,achado_clinico,dyspnoea,0.664,gliner
+25743872,1350,1364,medicamento,spironolactone,0.811,gliner
+25743872,1380,1400,medicamento,metoprolol succinate,0.851,gliner
+25743872,1405,1413,medicamento,losartan,0.76,gliner
+25743872,1451,1468,exame,chest radiography,0.864,gliner
+25743872,1490,1506,achado_clinico,pulmonary oedema,0.731,gliner
+25743872,1650,1661,cardiotoxicidade,ototoxicity,0.899,gliner
+26228535,41,63,achado_clinico,left-sided visual loss,0.952,gliner
+26228535,68,78,achado_clinico,amenorrhea,0.913,gliner
+26228535,113,130,achado_clinico,right hemiparesis,0.808,gliner
+26228535,163,182,achado_clinico,Aggravated symptoms,0.626,gliner
+26228535,184,215,achado_clinico,drooping at corner of right lip,0.901,gliner
+26228535,220,249,achado_clinico,bilateral temporal hemianopia,0.878,gliner
+26228535,268,283,procedimento,hospitalization,0.585,gliner
+26228535,317,322,tipo_cancro,tumor,0.783,gliner
+26228535,405,428,exame,computerized tomography,0.631,gliner
+26228535,430,432,exame,CT,0.481,gliner
+26228535,516,525,exame,prolactin,0.864,gliner
+26228535,527,530,exame,PRL,0.842,gliner
+26228535,623,637,exame,growth hormone,0.801,gliner
+26228535,639,641,exame,GH,0.688,gliner
+26228535,656,675,exame,luteinizing hormone,0.649,gliner
+26228535,677,679,exame,LH,0.718,gliner
+26228535,695,723,exame,follicle-stimulating hormone,0.736,gliner
+26228535,725,728,exame,FSH,0.745,gliner
+26228535,744,771,exame,adrenocorticotropic hormone,0.743,gliner
+26228535,773,777,exame,ACTH,0.73,gliner
+26228535,792,819,exame,thyroid-stimulating hormone,0.643,gliner
+26228535,821,824,exame,TSH,0.8,gliner
+26228535,841,871,exame,T1-weighted magnetic resonance,0.509,gliner
+26228535,931,936,tipo_cancro,tumor,0.569,gliner
+26228535,1067,1082,medicamento,dopamine analog,0.587,gliner
+26228535,1084,1095,medicamento,cabergoline,0.888,gliner
+26228535,1119,1122,exame,PRL,0.954,gliner
+26228535,1198,1221,exame,right lateral ventricle,0.585,gliner
+26228535,1353,1358,tipo_cancro,tumor,0.558,gliner
+26228535,1386,1396,exame,craniotomy,0.673,gliner
+26228535,1410,1434,procedimento,transsphenoidal approach,0.724,gliner
+26228535,1472,1477,tipo_cancro,tumor,0.756,gliner
+26228535,1619,1622,exame,PRL,0.95,gliner
+26228535,1670,1686,achado_clinico,procedural stage,0.624,gliner
+26228535,1713,1716,exame,PRL,0.933,gliner
+26228535,1772,1783,medicamento,cabergoline,0.9,gliner
+26228535,1825,1830,tipo_cancro,tumor,0.798,gliner
+26228535,1927,1948,exame,hematoxylin and eosin,0.431,gliner
+26228535,2011,2030,procedimento,surgical procedures,0.442,gliner
+26228535,2303,2323,achado_clinico,nuclear pleomorphism,0.439,gliner
+26228535,2390,2398,achado_clinico,necrosis,0.547,gliner
+26228535,2454,2459,tipo_cancro,tumor,0.67,gliner
+26228535,2530,2535,tipo_cancro,tumor,0.668,gliner
+26228535,2568,2588,exame,Periodic Acid Schiff,0.452,gliner
+26228535,2611,2623,exame,Immunostains,0.485,gliner
+26228535,2661,2664,exame,PRL,0.939,gliner
+26228535,2675,2689,exame,chromogranin-A,0.894,gliner
+26228535,2695,2708,exame,synaptophysin,0.893,gliner
+26228535,2729,2731,exame,GH,0.834,gliner
+26228535,2733,2736,exame,TSH,0.814,gliner
+26228535,2738,2742,exame,ACTH,0.716,gliner
+26228535,2744,2746,exame,LH,0.73,gliner
+26228535,2748,2751,exame,FSH,0.896,gliner
+26228535,2771,2776,tipo_cancro,tumor,0.734,gliner
+26228535,2817,2830,exame,S-100 protein,0.94,gliner
+26228535,2841,2872,exame,glial fibrillary acidic protein,0.795,gliner
+26228535,2874,2878,exame,GFAP,0.723,gliner
+26228535,2881,2908,exame,epithelial membrane antigen,0.742,gliner
+26228535,2910,2913,exame,EMA,0.724,gliner
+26228535,2916,2935,exame,cytokeratin AE1/AE3,0.595,gliner
+26228535,2937,2947,exame,CK AE1/AE3,0.509,gliner
+26228535,2950,2958,exame,vimentin,0.899,gliner
+26228535,2960,2963,exame,p53,0.862,gliner
+26228535,2969,2974,exame,bcl-2,0.853,gliner
+26228535,3014,3019,exame,Ki-67,0.866,gliner
+26228535,3079,3092,exame,PRL-producing,0.721,gliner
+26228535,3200,3209,exame,prolactin,0.849,gliner
+26228535,3228,3233,tipo_cancro,tumor,0.774,gliner
+26257516,54,73,achado_clinico,dyspnea on exertion,0.91,gliner
+26257516,96,117,achado_clinico,lower extremity edema,0.831,gliner
+26257516,168,186,achado_clinico,abdominal bloating,0.929,gliner
+26257516,191,200,achado_clinico,tasteless,0.688,gliner
+26257516,228,244,achado_clinico,body weight loss,0.472,gliner
+26257516,316,340,diagnóstico,multiple system disorder,0.92,gliner
+26257516,357,397,achado_clinico,painless paresthesias in the lower limbs,0.729,gliner
+26257516,399,419,achado_clinico,erectile dysfunction,0.915,gliner
+26257516,425,441,achado_clinico,chronic diarrhea,0.899,gliner
+26257516,453,476,achado_clinico,average stool frequency,0.521,gliner
+26257516,543,557,achado_clinico,abdominal pain,0.649,gliner
+26257516,561,569,achado_clinico,tenesmus,0.621,gliner
+26257516,595,620,exame,stomach and rectum biopsy,0.821,gliner
+26257516,658,680,exame,amyloid fibril protein,0.906,gliner
+26257516,748,762,achado_clinico,blood pressure,0.943,gliner
+26257516,767,777,exame,82/56 mmHg,0.844,gliner
+26257516,782,792,achado_clinico,heart rate,0.909,gliner
+26257516,797,803,exame,52 bpm,0.862,gliner
+26257516,817,842,achado_clinico,jugular venous distention,0.692,gliner
+26257516,844,865,achado_clinico,moderate hepatomegaly,0.719,gliner
+26257516,871,892,achado_clinico,lower extremity edema,0.844,gliner
+26257516,907,931,exame,neurological examination,0.836,gliner
+26257516,941,949,achado_clinico,weakness,0.687,gliner
+26257516,954,970,achado_clinico,muscular atrophy,0.59,gliner
+26257516,1025,1037,achado_clinico,Hyporeflexia,0.86,gliner
+26257516,1103,1140,achado_clinico,diminished tactile and pain sensation,0.573,gliner
+26257516,1177,1196,achado_clinico,vibratory sensation,0.571,gliner
+26257516,1353,1369,exame,full blood count,0.868,gliner
+26257516,1371,1383,exame,transaminase,0.821,gliner
+26257516,1385,1395,exame,creatinine,0.641,gliner
+26257516,1397,1409,exame,electrolytes,0.833,gliner
+26257516,1411,1427,exame,cardiac troponin,0.878,gliner
+26257516,1433,1449,exame,thyroid function,0.828,gliner
+26257516,1475,1539,exame,N-terminal fragment of pro-brain natriuretic peptide (NT-proBNP),0.669,gliner
+26257516,1557,1581,exame,Nerve conduction studies,0.781,gliner
+26257516,1592,1626,diagnóstico,bilateral sensory-motor neuropathy,0.471,gliner
+26257516,1641,1663,exame,electromyography study,0.781,gliner
+26257516,1774,1791,exame,Electrocardiogram,0.725,gliner
+26257516,1793,1796,exame,ECG,0.887,gliner
+26257516,1807,1819,diagnóstico,sinus rhythm,0.736,gliner
+26257516,1821,1847,achado_clinico,low voltages in limb leads,0.416,gliner
+26257516,1892,1927,diagnóstico,first-degree atrioventricular block,0.756,gliner
+26257516,1933,1946,diagnóstico,prolonged QTc,0.551,gliner
+26257516,1959,1991,exame,Two-dimensional echocardiography,0.85,gliner
+26257516,2079,2098,diagnóstico,biatrial dilatation,0.634,gliner
+26257516,2104,2138,achado_clinico,left ventricular ejection fraction,0.743,gliner
+26257516,2142,2145,exame,70%,0.567,gliner
+26257516,2158,2165,exame,Doppler,0.868,gliner
+26257516,2177,2218,achado_clinico,severe restrictive mitral filling pattern,0.418,gliner
+26257516,2239,2259,exame,Coronary angiography,0.645,gliner
+26257516,2332,2335,exame,ECG,0.844,gliner
+26257516,2337,2359,achado_clinico,ventricular thickening,0.405,gliner
+26257516,2422,2441,diagnóstico,cardiac amyloidosis,0.731,gliner
+26257516,2457,2490,exame,serum λ light-chain concentration,0.69,gliner
+26257516,2537,2564,exame,κ light-chain concentration,0.66,gliner
+26257516,2577,2590,exame,Rectum biopsy,0.875,gliner
+26257516,2653,2667,diagnóstico,AL amyloidosis,0.505,gliner
+26257516,2724,2733,medicamento,melphalan,0.89,gliner
+26257516,2735,2748,medicamento,dexamethasone,0.876,gliner
+26257516,2766,2778,medicamento,lenalidomide,0.813,gliner
+26257516,2813,2828,medicamento,montmorillonite,0.782,gliner
+26257516,2841,2849,achado_clinico,diarrhea,0.556,gliner
+26257516,2863,2873,medicamento,furosemide,0.841,gliner
+26264228,53,62,achado_clinico,dysphagia,0.983,gliner
+26264228,88,139,tipo_cancro,middle thoracic oesophageal squamous cell carcinoma,0.728,gliner
+26264228,150,161,exame,gastroscopy,0.883,gliner
+26264228,168,174,exame,biopsy,0.766,gliner
+26264228,178,213,exame,chest computed tomography (CT) scan,0.838,gliner
+26264228,224,244,achado_clinico,enlarged azygos vein,0.713,gliner
+26264228,318,325,exame,CT scan,0.748,gliner
+26264228,350,356,achado_clinico,defect,0.554,gliner
+26264228,413,428,achado_clinico,direct drainage,0.466,gliner
+26264228,599,621,procedimento,McKeown oesophagectomy,0.858,gliner
+26264228,703,729,procedimento,posterolateral thoracotomy,0.616,gliner
+26264228,733,757,procedimento,traditional open surgery,0.647,gliner
+26264228,782,828,procedimento,jugular and femoral vein percutaneous puncture,0.55,gliner
+26264228,841,859,procedimento,veno-venous bypass,0.462,gliner
+26264228,948,972,achado_clinico,real-time pressure value,0.557,gliner
+26264228,1036,1063,achado_clinico,diameter of the azygos arch,0.446,gliner
+26264228,1128,1134,tipo_cancro,tumour,0.551,gliner
+26264228,1272,1281,tipo_cancro,carcinoma,0.66,gliner
+26264228,1287,1294,exame,monitor,0.403,gliner
+26264228,1311,1332,achado_clinico,femoral vein pressure,0.557,gliner
+26264228,1346,1354,achado_clinico,52 mmH2O,0.516,gliner
+26264228,1481,1488,procedimento,surgery,0.42,gliner
+26264228,1643,1688,achado_clinico,poorly differentiated squamous cell carcinoma,0.615,gliner
+26309459,67,79,diagnóstico,hypertension,0.504,gliner
+26309459,84,99,diagnóstico,type 2 diabetes,0.594,gliner
+26309459,128,145,diagnóstico,cardiogenic shock,0.674,gliner
+26309459,159,186,diagnóstico,acute myocardial infarction,0.692,gliner
+26309459,218,248,achado_clinico,reduced level of consciousness,0.797,gliner
+26309459,250,274,achado_clinico,Glasgow Coma Scale 10/15,0.442,gliner
+26309459,280,296,achado_clinico,weak vital signs,0.631,gliner
+26309459,300,328,achado_clinico,blood pressure of 80/50 mmHg,0.875,gliner
+26309459,330,354,achado_clinico,80% of oxygen saturation,0.874,gliner
+26309459,356,391,achado_clinico,capillary blood glucose at 2.26 g/L,0.613,gliner
+26309459,395,405,achado_clinico,heart rate,0.913,gliner
+26309459,411,418,achado_clinico,125 bpm,0.749,gliner
+26309459,424,433,achado_clinico,crackling,0.605,gliner
+26309459,437,459,exame,pulmonary auscultation,0.604,gliner
+26309459,461,487,exame,Cardiovascular examination,0.734,gliner
+26309459,503,517,achado_clinico,cardiac murmur,0.781,gliner
+26309459,531,550,diagnóstico,right heart failure,0.794,gliner
+26309459,552,555,exame,ECG,0.969,gliner
+26309459,576,595,achado_clinico,normal sinus rhythm,0.621,gliner
+26309459,602,612,achado_clinico,heart rate,0.894,gliner
+26309459,616,623,achado_clinico,125 bpm,0.804,gliner
+26309459,637,649,exame,ST-elevation,0.5,gliner
+26309459,705,715,exame,Troponin I,0.837,gliner
+26309459,737,761,exame,creatinine kinase (CKMB),0.654,gliner
+26309459,775,797,exame,Lactate deshydrogenase,0.897,gliner
+26309459,812,825,exame,glucose level,0.413,gliner
+26309459,836,840,exame,urea,0.595,gliner
+26309459,917,933,medicamento,inotropic agents,0.701,gliner
+26309459,948,962,medicamento,norepinephrine,0.601,gliner
+26309459,980,990,medicamento,dobutamine,0.481,gliner
+26309459,1005,1017,exame,Chest X-rays,0.765,gliner
+26309459,1025,1050,diagnóstico,diffuse alveolar syndrome,0.651,gliner
+26309459,1052,1082,exame,Transthoracic echocardiography,0.86,gliner
+26309459,1092,1117,diagnóstico,wall motion abnormalities,0.689,gliner
+26309459,1210,1247,diagnóstico,left ventricular systolic dysfunction,0.761,gliner
+26309459,1249,1266,achado_clinico,ejection fraction,0.716,gliner
+26309459,1270,1273,exame,29%,0.861,gliner
+26309459,1310,1331,medicamento,anticoagulant therapy,0.836,gliner
+26309459,1336,1359,diagnóstico,acute coronary syndrome,0.485,gliner
+26309459,1383,1403,medicamento,acetylsalicylic acid,0.732,gliner
+26309459,1408,1449,medicamento,subcutaneous low-molecular-weight heparin,0.656,gliner
+26309459,1460,1470,medicamento,enoxaparin,0.683,gliner
+26309459,1502,1530,procedimento,myocardial revascularization,0.688,gliner
+26309459,1534,1554,procedimento,coronary angioplasty,0.744,gliner
+26309459,1624,1632,achado_clinico,seizures,0.742,gliner
+26309459,1636,1644,exame,brain CT,0.862,gliner
+26309459,1672,1705,diagnóstico,infratentorial diffuse hemorrhage,0.62,gliner
+26309459,1737,1757,exame,Cerebral angiography,0.879,gliner
+26309459,1770,1789,diagnóstico,dissecting aneurysm,0.488,gliner
+26309459,2024,2032,achado_clinico,seizures,0.796,gliner
+26309459,2051,2075,medicamento,anticonvulsant treatment,0.441,gliner
+26309459,2085,2093,exame,brain CT,0.88,gliner
+26309459,2320,2327,achado_clinico,amnesia,0.407,gliner
+26313770,84,104,achado_clinico,massive gum bleeding,0.779,gliner
+26313770,145,164,diagnóstico,chronic hepatitis C,0.679,gliner
+26313770,166,178,medicamento,PEG-IFN-α-2a,0.898,gliner
+26313770,193,202,medicamento,ribavirin,0.907,gliner
+26313770,284,305,diagnóstico,autoimmune conditions,0.401,gliner
+26313770,380,387,exame,HCV RNA,0.835,gliner
+26313770,410,421,achado_clinico,genotype 1b,0.483,gliner
+26313770,487,494,exame,HCV RNA,0.881,gliner
+26313770,551,558,exame,HCV RNA,0.906,gliner
+26313770,616,623,exame,HCV RNA,0.918,gliner
+26313770,638,645,achado_clinico,Week 24,0.472,gliner
+26313770,668,675,achado_clinico,fatigue,0.964,gliner
+26313770,677,683,achado_clinico,anemia,0.913,gliner
+26313770,689,699,achado_clinico,depression,0.813,gliner
+26313770,728,737,achado_clinico,30th week,0.468,gliner
+26313770,782,789,achado_clinico,Week 36,0.599,gliner
+26313770,831,834,exame,EOT,0.411,gliner
+26313770,858,872,achado_clinico,platelet count,0.88,gliner
+26313770,876,879,achado_clinico,EOT,0.403,gliner
+26313770,1006,1018,achado_clinico,gum bleeding,0.844,gliner
+26313770,1024,1044,exame,physical examination,0.528,gliner
+26313770,1065,1074,achado_clinico,petechiae,0.618,gliner
+26313770,1115,1139,achado_clinico,intracerebral hemorrhage,0.676,gliner
+26313770,1141,1166,achado_clinico,gastrointestinal bleeding,0.704,gliner
+26313770,1177,1194,achado_clinico,internal bleeding,0.591,gliner
+26313770,1208,1222,achado_clinico,platelet count,0.895,gliner
+26313770,1244,1263,exame,Coagulation profile,0.707,gliner
+26313770,1278,1294,exame,prothrombin time,0.838,gliner
+26313770,1296,1333,exame,activated partial thromboplastin time,0.817,gliner
+26313770,1335,1345,exame,fibrinogen,0.92,gliner
+26313770,1347,1354,exame,d-dimer,0.743,gliner
+26313770,1360,1386,exame,fibrin degradation product,0.802,gliner
+26313770,1388,1410,exame,Peripheral blood smear,0.864,gliner
+26313770,1426,1452,achado_clinico,fragmented red blood cells,0.602,gliner
+26313770,1454,1466,achado_clinico,helmet cells,0.448,gliner
+26313770,1471,1500,achado_clinico,abnormal platelet aggregation,0.634,gliner
+26313770,1514,1551,diagnóstico,autoimmune connective tissue diseases,0.443,gliner
+26313770,1560,1588,diagnóstico,systemic lupus erythematosus,0.743,gliner
+26313770,1592,1608,diagnóstico,cryoglobulinemia,0.541,gliner
+26313770,1639,1660,exame,anti-nuclear antibody,0.732,gliner
+26313770,1665,1677,exame,cryoglobulin,0.488,gliner
+26313770,1698,1718,exame,anti-cardiolipin IgG,0.899,gliner
+26313770,1755,1776,exame,anti-phospholipid IgG,0.882,gliner
+26313770,1806,1832,diagnóstico,Anti-phospholipid syndrome,0.452,gliner
+26313770,1926,1944,exame,Bone marrow biopsy,0.936,gliner
+26313770,1980,1999,achado_clinico,hypocellular marrow,0.439,gliner
+26313770,2056,2074,tipo_cancro,lymphoid neoplasia,0.606,gliner
+26313770,2142,2159,procedimento,Blood transfusion,0.619,gliner
+26313770,2227,2241,achado_clinico,platelet count,0.824,gliner
+26313770,2289,2320,diagnóstico,immune thrombocytopenic purpura,0.593,gliner
+26313770,2354,2372,medicamento,methylprednisolone,0.865,gliner
+26313770,2433,2453,procedimento,platelet transfusion,0.426,gliner
+26313770,2510,2522,medicamento,Azathioprine,0.904,gliner
+26313770,2578,2596,medicamento,Hydroxychloroquine,0.91,gliner
+26313770,2690,2704,achado_clinico,Platelet count,0.871,gliner
+26313770,2774,2792,medicamento,methylprednisolone,0.731,gliner
+26313770,3054,3068,achado_clinico,platelet count,0.845,gliner
+26313770,3109,3129,exame,anti-cardiolipin IgG,0.929,gliner
+26313770,3144,3165,exame,anti-phospholipid IgG,0.893,gliner
+26361431,56,60,achado_clinico,mass,0.499,gliner
+26361431,85,93,diagnóstico,diabetes,0.831,gliner
+26361431,98,117,diagnóstico,alcoholic hepatitis,0.789,gliner
+26361431,146,156,achado_clinico,large mass,0.486,gliner
+26361431,284,303,exame,Serum tumor markers,0.661,gliner
+26361431,315,318,exame,CEA,0.958,gliner
+26361431,323,330,exame,CA 19-9,0.945,gliner
+26361431,367,380,exame,serum amylase,0.939,gliner
+26361431,419,425,exame,lipase,0.887,gliner
+26361431,457,476,achado_clinico,fasting blood sugar,0.968,gliner
+26361431,522,541,exame,liver function test,0.866,gliner
+26361431,560,586,exame,aspartate aminotransferase,0.935,gliner
+26361431,624,648,exame,alanine aminotransferase,0.916,gliner
+26361431,690,716,exame,serum alkaline phosphatase,0.914,gliner
+26361431,790,833,exame,abdominal computerized tomography (CT) scan,0.902,gliner
+26361431,867,871,achado_clinico,mass,0.732,gliner
+26361431,879,912,achado_clinico,enlarged left inguinal lymph node,0.665,gliner
+26361431,954,958,tipo_cancro,mass,0.482,gliner
+26361431,1005,1013,exame,PET scan,0.959,gliner
+26361431,1066,1080,procedimento,staged surgery,0.859,gliner
+26361431,1154,1178,procedimento,histopathological report,0.428,gliner
+26361431,1190,1200,achado_clinico,metastatic,0.459,gliner
+26361431,1201,1236,tipo_cancro,small cell neuroendocrine carcinoma,0.665,gliner
+26361431,1244,1260,achado_clinico,maximal diameter,0.407,gliner
+26361431,1287,1291,achado_clinico,mass,0.61,gliner
+26361431,1298,1309,achado_clinico,7 cm growth,0.42,gliner
+26361431,1341,1354,exame,mitotic index,0.9,gliner
+26361431,1394,1405,exame,Ki-67 index,0.838,gliner
+26361431,1459,1479,procedimento,total pancreatectomy,0.811,gliner
+26361431,1486,1503,procedimento,total gastrectomy,0.734,gliner
+26361431,1535,1568,tipo_cancro,tumor of the body of the pancreas,0.773,gliner
+26361431,1723,1740,achado_clinico,metastatic lesion,0.411,gliner
+26361431,1760,1765,tipo_cancro,tumor,0.653,gliner
+26361431,1872,1882,achado_clinico,high fever,0.966,gliner
+26361431,1887,1899,achado_clinico,leukocytosis,0.869,gliner
+26361431,1920,1937,exame,abdominal CT scan,0.798,gliner
+26361431,1954,1979,achado_clinico,infected fluid collection,0.683,gliner
+26361431,2017,2031,achado_clinico,recurring mass,0.566,gliner
+26361431,2166,2177,medicamento,antibiotics,0.737,gliner
+26361431,2194,2202,tipo_cancro,left hip,0.537,gliner
+26361431,2213,2217,achado_clinico,mass,0.698,gliner
+26361431,2435,2447,medicamento,chemotherapy,0.59,gliner
+26361431,2457,2466,medicamento,etoposide,0.929,gliner
+26361431,2471,2480,medicamento,cisplatin,0.894,gliner
+26361640,69,81,diagnóstico,hypertension,0.679,gliner
+26361640,116,124,achado_clinico,jaundice,0.895,gliner
+26361640,129,137,achado_clinico,pruritus,0.917,gliner
+26361640,164,182,achado_clinico,9.9 kg weight loss,0.51,gliner
+26361640,187,203,achado_clinico,chronic diarrhea,0.896,gliner
+26361640,274,283,medicamento,vitamin D,0.975,gliner
+26361640,285,295,medicamento,amlodipine,0.959,gliner
+26361640,300,310,medicamento,eprosartan,0.955,gliner
+26361640,312,332,achado_clinico,Physical examination,0.644,gliner
+26361640,355,363,achado_clinico,jaundice,0.905,gliner
+26361640,368,382,achado_clinico,muscle wasting,0.792,gliner
+26361640,391,402,exame,colonoscopy,0.86,gliner
+26361640,430,446,exame,direct bilirubin,0.522,gliner
+26361640,558,588,exame,international normalized ratio,0.797,gliner
+26361640,597,627,exame,alanine aminotransferase level,0.817,gliner
+26361640,654,686,exame,aspartate aminotransferase level,0.755,gliner
+26361640,716,736,exame,alkaline phosphatase,0.673,gliner
+26361640,775,801,exame,Viral hepatitis serologies,0.559,gliner
+26361640,807,833,exame,antimitochondrial antibody,0.793,gliner
+26361640,838,865,exame,anti-smooth muscle antibody,0.852,gliner
+26361640,891,908,exame,alpha-fetoprotein,0.8,gliner
+26361640,954,975,exame,immunoglobulin (Ig) G,0.688,gliner
+26361640,1012,1037,exame,carbohydrate antigen 19-9,0.923,gliner
+26361640,1073,1077,exame,IgG4,0.872,gliner
+26361640,1107,1125,exame,Doppler ultrasound,0.817,gliner
+26361640,1127,1170,exame,magnetic resonance cholangiopancreatography,0.912,gliner
+26361640,1175,1214,exame,magnetic resonance imaging of the liver,0.658,gliner
+26361640,1387,1433,exame,Endoscopic retrograde cholangiopancreatography,0.929,gliner
+26361640,1541,1559,tipo_cancro,cholangiocarcinoma,0.665,gliner
+26361640,1572,1589,exame,Biliary brushings,0.816,gliner
+26361640,1620,1646,exame,Esophagogastroduodenoscopy,0.85,gliner
+26361640,1659,1691,exame,Biopsies of the ampulla of Vater,0.639,gliner
+26361640,1701,1726,achado_clinico,chronic active duodenitis,0.468,gliner
+26361640,1822,1837,medicamento,corticosteroids,0.477,gliner
+27057898,65,86,achado_clinico,stuttering chest pain,0.954,gliner
+27057898,314,331,exame,electrocardiogram,0.985,gliner
+27057898,339,355,achado_clinico,T-wave inversion,0.505,gliner
+27057898,389,409,exame,Coronary angiography,0.937,gliner
+27057898,421,429,diagnóstico,stenosis,0.532,gliner
+27057898,483,486,tipo_cancro,LAD,0.405,gliner
+27057898,572,606,procedimento,percutaneous coronary intervention,0.862,gliner
+27057898,608,611,procedimento,PCI,0.809,gliner
+27057898,659,662,procedimento,PCI,0.811,gliner
+27057898,731,748,exame,electrocardiogram,0.98,gliner
+27057898,762,785,diagnóstico,ventricular tachycardia,0.952,gliner
+27057898,803,822,diagnóstico,severe hypertension,0.676,gliner
+27057898,835,849,achado_clinico,blood pressure,0.895,gliner
+27057898,911,933,medicamento,antihypertensive drugs,0.863,gliner
+27057898,945,968,diagnóstico,ventricular tachycardia,0.962,gliner
+27057898,1037,1051,achado_clinico,blood pressure,0.875,gliner
+27057898,1109,1121,diagnóstico,hypertension,0.638,gliner
+27057898,1147,1161,achado_clinico,abdominal pain,0.973,gliner
+27057898,1170,1190,exame,abdominal ultrasound,0.828,gliner
+27057898,1209,1234,tipo_cancro,right adrenal gland tumor,0.96,gliner
+27057898,1236,1281,exame,Enhanced computed tomography of adrenal gland,0.514,gliner
+27057898,1309,1314,tipo_cancro,tumor,0.491,gliner
+27057898,1371,1382,exame,aldosterone,0.947,gliner
+27057898,1399,1404,tipo_cancro,tumor,0.5,gliner
+27057898,1437,1461,exame,pathological examination,0.444,gliner
+27057898,1469,1485,tipo_cancro,pheochromocytoma,0.748,gliner
+27057898,1509,1516,procedimento,surgery,0.529,gliner
+27057898,1522,1536,achado_clinico,blood pressure,0.945,gliner
+27057898,1575,1591,achado_clinico,T-wave inversion,0.449,gliner
+27974938,82,88,achado_clinico,nausea,0.991,gliner
+27974938,90,116,achado_clinico,numbness of the left limbs,0.963,gliner
+27974938,118,143,achado_clinico,incoordination of walking,0.94,gliner
+27974938,148,158,achado_clinico,dysarthria,0.977,gliner
+27974938,249,255,achado_clinico,nausea,0.989,gliner
+27974938,307,315,achado_clinico,headache,0.926,gliner
+27974938,317,328,achado_clinico,nuchal pain,0.914,gliner
+27974938,333,338,achado_clinico,vomit,0.836,gliner
+27974938,369,395,achado_clinico,numbness of the left limbs,0.965,gliner
+27974938,404,429,achado_clinico,incoordination of walking,0.96,gliner
+27974938,442,452,achado_clinico,dysarthria,0.985,gliner
+27974938,707,722,diagnóstico,thromboembolism,0.496,gliner
+27974938,724,747,diagnóstico,cardiovascular problems,0.4,gliner
+27974938,847,860,exame,brain CT scan,0.899,gliner
+27974938,878,906,achado_clinico,infracentimetric hypodensity,0.496,gliner
+27974938,1035,1046,exame,chest X-ray,0.817,gliner
+27974938,1365,1373,achado_clinico,vomiting,0.486,gliner
+27974938,1447,1473,achado_clinico,blood pressure 130/ 80mmHg,0.873,gliner
+27974938,1475,1506,achado_clinico,heart rate 100 beats per minute,0.908,gliner
+27974938,1518,1534,achado_clinico,body temperature,0.688,gliner
+27974938,1535,1541,achado_clinico,"36,8°C",0.569,gliner
+27974938,1547,1567,exame,cardiopulmonary exam,0.703,gliner
+27974938,1583,1597,achado_clinico,carotid bruits,0.639,gliner
+27974938,1619,1643,exame,neurological examination,0.584,gliner
+27974938,1703,1718,achado_clinico,reactive pupils,0.673,gliner
+27974938,1720,1756,achado_clinico,divergent strabismus to the left eye,0.87,gliner
+27974938,1758,1778,achado_clinico,horizontal nystagmus,0.954,gliner
+27974938,1780,1798,achado_clinico,normal deglutition,0.784,gliner
+27974938,1800,1828,achado_clinico,mild paresis of the left arm,0.867,gliner
+27974938,1830,1849,achado_clinico,ataxia of all limbs,0.93,gliner
+27974938,1859,1889,achado_clinico,accent on the left extremities,0.662,gliner
+27974938,1891,1917,achado_clinico,numbness of the left limbs,0.978,gliner
+27974938,1919,1972,achado_clinico,bilateral response present at all deep tendons reflex,0.588,gliner
+27974938,1974,1987,achado_clinico,Babinski sign,0.949,gliner
+27974938,2006,2028,achado_clinico,stereotypical language,0.648,gliner
+27974938,2195,2208,exame,hemoleucogram,0.788,gliner
+27974938,2217,2236,exame,blood glucose level,0.533,gliner
+27974938,2281,2297,exame,serum creatinine,0.846,gliner
+27974938,2334,2357,exame,total serum cholesterol,0.651,gliner
+27974938,2413,2426,diagnóstico,thrombophilia,0.559,gliner
+27974938,2489,2492,exame,ECG,0.958,gliner
+27974938,2498,2506,exame,brain CT,0.655,gliner
+27974938,2577,2605,achado_clinico,infracentimetric hypodensity,0.549,gliner
+27974938,2723,2741,exame,Doppler ultrasound,0.56,gliner
+27974938,3000,3028,diagnóstico,carotid atheromatous lesions,0.418,gliner
+27974938,3278,3280,exame,T2,0.426,gliner
+27974938,3282,3299,achado_clinico,FLAIR hypersignal,0.463,gliner
+27974938,3352,3355,exame,ADC,0.468,gliner
+27974938,3664,3681,achado_clinico,T1 FS hypersignal,0.434,gliner
+27974938,3798,3835,exame,angiographic arterial 3D TOF sequence,0.704,gliner
+27974938,4510,4517,medicamento,Heparin,0.835,gliner
+27974938,4622,4626,achado_clinico,APTT,0.639,gliner
+27974938,4708,4720,diagnóstico,stress ulcer,0.558,gliner
+27974938,4797,4809,medicamento,acenocumarol,0.88,gliner
+27974938,4860,4872,medicamento,acenocumarol,0.909,gliner
+27974938,4897,4904,medicamento,heparin,0.899,gliner
+27974938,4931,4934,exame,INR,0.769,gliner
+27974938,5086,5092,achado_clinico,ataxia,0.963,gliner
+27974938,5288,5300,medicamento,Acenocumarol,0.877,gliner
+27998312,35,59,diagnóstico,type 2 diabetes mellitus,0.902,gliner
+27998312,64,80,diagnóstico,bipolar disorder,0.928,gliner
+27998312,130,148,achado_clinico,abdominal symptoms,0.933,gliner
+27998312,153,161,achado_clinico,vomiting,0.985,gliner
+27998312,194,220,procedimento,left below knee amputation,0.752,gliner
+27998312,225,246,procedimento,right toes amputation,0.588,gliner
+27998312,278,297,diagnóstico,diabetic neuropathy,0.784,gliner
+27998312,438,442,diagnóstico,CAPD,0.621,gliner
+27998312,459,472,diagnóstico,renal disease,0.735,gliner
+27998312,474,484,exame,creatinine,0.847,gliner
+27998312,497,522,exame,blood urea nitrogen (BUN),0.543,gliner
+27998312,537,557,achado_clinico,blood glucose levels,0.901,gliner
+27998312,585,615,medicamento,subcutaneous insulin injection,0.8,gliner
+27998312,701,721,achado_clinico,blood glucose levels,0.936,gliner
+27998312,803,818,medicamento,insulin regimen,0.54,gliner
+27998312,837,857,exame,non-contrast CT scan,0.82,gliner
+27998312,906,921,achado_clinico,hypoattenuation,0.63,gliner
+27998312,927,951,achado_clinico,subcapsular distribution,0.543,gliner
+27998312,984,1002,exame,MRI liver protocol,0.891,gliner
+27998312,1125,1135,diagnóstico,infarction,0.556,gliner
+27998312,1176,1205,exame,In-phase gradient echo images,0.757,gliner
+27998312,1219,1236,achado_clinico,hyperintense foci,0.705,gliner
+27998312,1289,1312,achado_clinico,hypoattenuating regions,0.456,gliner
+27998312,1321,1323,exame,CT,0.407,gliner
+27998312,1332,1354,procedimento,opposed-phase sequence,0.445,gliner
+27998312,1549,1577,exame,fat suppression MR sequences,0.543,gliner
+27998312,1643,1646,diagnóstico,SHS,0.573,gliner
+27998312,1673,1675,exame,CT,0.62,gliner
+27998312,1857,1876,achado_clinico,blood glucose level,0.633,gliner
+28120581,43,66,diagnóstico,coronary artery disease,0.885,gliner
+28120581,71,85,diagnóstico,situs inversus,0.719,gliner
+28120581,108,134,achado_clinico,left arm exercise weakness,0.94,gliner
+28120581,140,168,exame,magnetic resonance angiogram,0.913,gliner
+28120581,173,192,exame,computer tomography,0.83,gliner
+28120581,226,243,achado_clinico,critical stenosis,0.733,gliner
+28120581,270,283,achado_clinico,calcification,0.716,gliner
+28120581,310,340,procedimento,Percutaneous revascularization,0.892,gliner
+28120581,354,383,procedimento,right femoral artery approach,0.795,gliner
+28120581,405,413,achado_clinico,stenosis,0.654,gliner
+28120581,482,490,procedimento,stenting,0.651,gliner
+28120581,549,574,medicamento,Express LD 10×25 mm stent,0.422,gliner
+28120581,685,704,achado_clinico,shortness of breath,0.955,gliner
+28120581,709,720,achado_clinico,hypotension,0.892,gliner
+28120581,737,745,procedimento,stenting,0.567,gliner
+28120581,751,765,achado_clinico,blood pressure,0.976,gliner
+28120581,778,783,achado_clinico,88/56,0.718,gliner
+28120581,793,803,achado_clinico,heart rate,0.973,gliner
+28120581,814,816,achado_clinico,90,0.656,gliner
+28120581,822,839,exame,oxygen saturation,0.898,gliner
+28120581,852,855,achado_clinico,74%,0.411,gliner
+28120581,857,876,procedimento,Emergent intubation,0.788,gliner
+28120581,878,892,procedimento,fluid infusion,0.809,gliner
+28120581,894,909,medicamento,inotropic agent,0.732,gliner
+28120581,915,929,medicamento,norepinephrine,0.812,gliner
+28120581,956,967,exame,angiography,0.769,gliner
+28120581,975,995,achado_clinico,vascular perforation,0.687,gliner
+28120581,1078,1105,procedimento,Emergency balloon inflation,0.569,gliner
+28120581,1246,1252,procedimento,bypass,0.504,gliner
+28120581,1254,1276,procedimento,endovascular treatment,0.696,gliner
+28120581,1311,1330,procedimento,retrograde approach,0.772,gliner
+28120581,1367,1384,procedimento,surgical cut-down,0.656,gliner
+28120581,1501,1512,medicamento,Endurant II,0.565,gliner
+28120581,1614,1640,diagnóstico,abdominal aortic aneurysms,0.724,gliner
+28120581,1642,1645,diagnóstico,AAA,0.46,gliner
+28120581,1739,1750,medicamento,Endurant II,0.644,gliner
+28120581,1857,1865,procedimento,stenting,0.463,gliner
+28120581,1957,1968,exame,angiography,0.725,gliner
+28120581,2109,2121,medicamento,Conquest pro,0.529,gliner
+28120581,2312,2336,exame,Intravascular ultrasound,0.719,gliner
+28120581,2601,2609,exame,TIMI III,0.871,gliner
+28120581,2646,2654,procedimento,stenting,0.602,gliner
+28120581,2704,2728,exame,Intravascular ultrasound,0.781,gliner
+28120581,2803,2820,exame,chest radiography,0.712,gliner
+28120581,2830,2850,achado_clinico,left-side hemothorax,0.578,gliner
+28120581,2858,2873,procedimento,thoracocentesis,0.68,gliner
+28151860,106,116,achado_clinico,hemoptysis,0.876,gliner
+28151860,207,217,achado_clinico,hemoptysis,0.918,gliner
+28151860,255,288,diagnóstico,upper respiratory tract infection,0.554,gliner
+28151860,290,323,exame,"Ear, nose, and throat examination",0.915,gliner
+28151860,328,340,exame,laryngoscope,0.926,gliner
+28151860,382,390,achado_clinico,bleeding,0.602,gliner
+28151860,392,405,exame,CT chest scan,0.971,gliner
+28151860,418,429,achado_clinico,abnormality,0.437,gliner
+28151860,473,506,diagnóstico,upper respiratory tract infection,0.506,gliner
+28151860,599,609,achado_clinico,hemoptysis,0.914,gliner
+28151860,635,655,medicamento,anti-tussive therapy,0.913,gliner
+28151860,719,736,exame,Diagnostic workup,0.562,gliner
+28151860,761,773,diagnóstico,coagulopathy,0.708,gliner
+28151860,791,811,exame,physical examination,0.469,gliner
+28151860,830,837,achado_clinico,rhonchi,0.827,gliner
+28151860,842,863,achado_clinico,reduced breath sounds,0.609,gliner
+28151860,865,877,exame,Bronchoscopy,0.943,gliner
+28151860,887,898,achado_clinico,1-cm lesion,0.549,gliner
+28151860,945,967,achado_clinico,Tortuous blood vessels,0.535,gliner
+28151860,1031,1045,exame,CT angiography,0.957,gliner
+28151860,1164,1196,diagnóstico,Dieulafoy disease of the trachea,0.44,gliner
+28151860,1273,1283,achado_clinico,hemoptysis,0.9,gliner
+28151860,1285,1316,procedimento,selective arterial embolization,0.702,gliner
+28151860,1371,1381,achado_clinico,hemoptysis,0.865,gliner
+28239141,82,93,achado_clinico,acute onset,0.62,gliner
+28239141,97,106,achado_clinico,confusion,0.983,gliner
+28239141,108,122,achado_clinico,disorientation,0.962,gliner
+28239141,124,150,achado_clinico,inability to walk steadily,0.918,gliner
+28239141,156,167,achado_clinico,dehydration,0.91,gliner
+28239141,184,204,achado_clinico,generalized weakness,0.947,gliner
+28239141,206,214,achado_clinico,polyuria,0.902,gliner
+28239141,220,230,achado_clinico,polydipsia,0.899,gliner
+28239141,282,285,tipo_cancro,CML,0.761,gliner
+28239141,348,369,medicamento,chemotherapy regimens,0.442,gliner
+28239141,409,420,medicamento,allopurinol,0.897,gliner
+28239141,434,466,procedimento,allogenic bone marrow transplant,0.861,gliner
+28239141,512,522,achado_clinico,heart rate,0.924,gliner
+28239141,526,533,achado_clinico,104 bpm,0.901,gliner
+28239141,535,565,achado_clinico,blood pressure of 122/68 mm Hg,0.844,gliner
+28239141,570,581,achado_clinico,temperature,0.638,gliner
+28239141,585,591,achado_clinico,99.7°F,0.485,gliner
+28239141,671,692,achado_clinico,altered mental status,0.851,gliner
+28239141,697,708,achado_clinico,dehydration,0.835,gliner
+28239141,739,749,exame,hemoglobin,0.852,gliner
+28239141,761,783,exame,white blood cell count,0.835,gliner
+28239141,796,807,exame,neutrophils,0.795,gliner
+28239141,815,826,exame,lymphocytes,0.708,gliner
+28239141,837,846,exame,monocytes,0.796,gliner
+28239141,858,872,exame,platelet count,0.903,gliner
+28239141,903,910,exame,calcium,0.807,gliner
+28239141,923,932,exame,phosphate,0.518,gliner
+28239141,944,950,exame,sodium,0.515,gliner
+28239141,962,971,exame,potassium,0.464,gliner
+28239141,983,990,exame,albumin,0.694,gliner
+28239141,1001,1011,exame,creatinine,0.713,gliner
+28239141,1023,1038,exame,total bilirubin,0.769,gliner
+28239141,1050,1070,exame,alkaline phosphatase,0.779,gliner
+28239141,1081,1107,exame,aspartate aminotransferase,0.673,gliner
+28239141,1121,1145,exame,alanine aminotransferase,0.713,gliner
+28239141,1155,1159,exame,SPEP,0.814,gliner
+28239141,1224,1227,exame,PTH,0.863,gliner
+28239141,1251,1256,exame,PHTrP,0.714,gliner
+28239141,1277,1292,exame,25-OH vitamin D,0.618,gliner
+28239141,1330,1340,exame,vitamin D3,0.467,gliner
+28239141,1367,1380,exame,Chest CT scan,0.923,gliner
+28239141,1388,1409,achado_clinico,diffuse lytic lesions,0.656,gliner
+28239141,1414,1430,achado_clinico,bone destruction,0.608,gliner
+28239141,1491,1522,achado_clinico,diffuse bone marrow involvement,0.518,gliner
+28239141,1592,1606,tipo_cancro,CML-associated,0.557,gliner
+28239141,1641,1652,achado_clinico,blast phase,0.85,gliner
+28239141,1711,1721,medicamento,calcitonin,0.504,gliner
+28239141,1777,1792,medicamento,zoledronic acid,0.704,gliner
+28239141,1826,1845,diagnóstico,renal insufficiency,0.464,gliner
+28239141,1924,1931,exame,calcium,0.852,gliner
+28239141,2042,2051,medicamento,ponatinib,0.851,gliner
+28239141,2056,2068,procedimento,radiotherapy,0.538,gliner
+28239141,2087,2094,exame,calcium,0.892,gliner
+28239141,2123,2138,medicamento,zoledronic acid,0.759,gliner
+28239141,2192,2198,tipo_cancro,cancer,0.456,gliner
+28321071,64,71,achado_clinico,dyspnea,0.985,gliner
+28321071,76,94,achado_clinico,massive hemoptysis,0.797,gliner
+28321071,125,141,diagnóstico,bronchial asthma,0.778,gliner
+28321071,172,198,medicamento,bronchodilator medications,0.91,gliner
+28321071,222,234,tipo_cancro,tuberculosis,0.815,gliner
+28321071,236,274,tipo_cancro,nontuberculous mycobacterial infection,0.651,gliner
+28321071,322,348,achado_clinico,diffuse bilateral crackles,0.78,gliner
+28321071,368,384,achado_clinico,severe hypoxemia,0.648,gliner
+28321071,386,394,achado_clinico,pH 7.362,0.777,gliner
+28321071,396,410,achado_clinico,PCO2 35.1 mmHg,0.723,gliner
+28321071,412,425,achado_clinico,PO2 61.0 mmHg,0.622,gliner
+28321071,427,442,achado_clinico,HCO3- 20.1 mmHg,0.505,gliner
+28321071,444,456,achado_clinico,BE -5.5 mmHg,0.458,gliner
+28321071,458,462,achado_clinico,SpO2,0.778,gliner
+28321071,516,535,procedimento,tracheal intubation,0.899,gliner
+28321071,581,597,exame,chest radiograph,0.917,gliner
+28321071,605,626,achado_clinico,bilateral infiltrates,0.764,gliner
+28321071,638,646,exame,chest CT,0.883,gliner
+28321071,668,691,achado_clinico,multiple consolidations,0.787,gliner
+28321071,696,716,achado_clinico,ground glass opacity,0.761,gliner
+28321071,721,741,achado_clinico,focal bronchiectasis,0.636,gliner
+28321071,789,812,achado_clinico,space-occupying lesions,0.623,gliner
+28321071,845,866,achado_clinico,respiratory condition,0.431,gliner
+28321071,957,966,procedimento,extubated,0.412,gliner
+28321071,1084,1104,exame,contrast-enhanced CT,0.948,gliner
+28321071,1119,1133,achado_clinico,bronchiectasis,0.643,gliner
+28321071,1150,1180,achado_clinico,regression of the infiltration,0.413,gliner
+28321071,1182,1185,exame,CTA,0.89,gliner
+28321071,1198,1227,achado_clinico,abnormal vascular anastomosis,0.505,gliner
+28321071,1314,1328,achado_clinico,bronchiectasis,0.666,gliner
+28321071,1420,1438,achado_clinico,massive hemoptysis,0.772,gliner
+28321071,1463,1475,procedimento,embolization,0.917,gliner
+28321071,1569,1578,exame,angiogram,0.878,gliner
+28321071,1634,1642,achado_clinico,bleeding,0.448,gliner
+28321071,1666,1678,procedimento,embolization,0.824,gliner
+28321071,1745,1755,achado_clinico,hemoptysis,0.67,gliner
+28321073,107,128,achado_clinico,abnormal chest shadow,0.664,gliner
+28321073,132,137,exame,X-ray,0.829,gliner
+28321073,214,228,medicamento,anticoagulants,0.754,gliner
+28321073,232,251,medicamento,antiplatelet agents,0.659,gliner
+28321073,255,284,exame,computed tomography (CT) scan,0.784,gliner
+28321073,313,328,tipo_cancro,left upper lobe,0.71,gliner
+28321073,441,466,tipo_cancro,intrapulmonary metastasis,0.434,gliner
+28321073,482,497,tipo_cancro,left lower lobe,0.754,gliner
+28321073,499,515,achado_clinico,pleural effusion,0.731,gliner
+28321073,547,559,tipo_cancro,liver tumors,0.883,gliner
+28321073,764,786,exame,white blood cell count,0.789,gliner
+28321073,799,819,exame,hemoglobin 14.8 g/dL,0.517,gliner
+28321073,821,835,exame,platelet count,0.718,gliner
+28321073,849,871,exame,aspartate transaminase,0.625,gliner
+28321073,881,901,exame,alanine transaminase,0.666,gliner
+28321073,915,936,exame,lactate dehydrogenase,0.517,gliner
+28321073,956,981,achado_clinico,coagulation abnormalities,0.632,gliner
+28321073,1007,1031,exame,histological examination,0.704,gliner
+28321073,1064,1076,exame,bronchoscopy,0.855,gliner
+28321073,1104,1124,tipo_cancro,small cell carcinoma,0.811,gliner
+28321073,1236,1258,medicamento,antitumor chemotherapy,0.64,gliner
+28321073,1273,1282,medicamento,cisplatin,0.935,gliner
+28321073,1325,1334,medicamento,etoposide,0.899,gliner
+28321073,1418,1425,exame,CT scan,0.492,gliner
+28321073,1527,1547,achado_clinico,abdominal discomfort,0.974,gliner
+28321073,1576,1587,diagnóstico,tachycardia,0.989,gliner
+28321073,1589,1609,achado_clinico,120 beats per minute,0.673,gliner
+28321073,1615,1626,diagnóstico,hypotension,0.975,gliner
+28321073,1628,1638,achado_clinico,85/55 mmHg,0.592,gliner
+28321073,1643,1668,exame,hematological examination,0.794,gliner
+28321073,1676,1689,achado_clinico,severe anemia,0.733,gliner
+28321073,1691,1701,exame,hemoglobin,0.702,gliner
+28321073,1817,1843,exame,gastrointestinal endoscopy,0.757,gliner
+28321073,1864,1871,exame,CT scan,0.749,gliner
+28321073,1908,1919,tipo_cancro,liver tumor,0.833,gliner
+28321073,2028,2035,achado_clinico,ascites,0.697,gliner
+28321073,2088,2113,achado_clinico,ruptured liver metastasis,0.423,gliner
+28321073,2141,2148,achado_clinico,ascites,0.686,gliner
+28321073,2171,2197,exame,contrast-enhanced CT image,0.542,gliner
+28321073,2243,2254,exame,angiography,0.902,gliner
+28321073,2346,2363,tipo_cancro,left hepatic lobe,0.442,gliner
+28321073,2534,2558,procedimento,therapeutic embolization,0.524,gliner
+28321073,2620,2631,exame,angiography,0.74,gliner
+28321073,2646,2681,procedimento,transcatheter arterial embolization,0.689,gliner
+28321073,2683,2686,exame,TAE,0.599,gliner
+28321073,2695,2719,tipo_cancro,left main hepatic artery,0.443,gliner
+28321073,2726,2743,medicamento,gelform particles,0.408,gliner
+28321073,2793,2804,exame,angiography,0.868,gliner
+28321073,2841,2860,tipo_cancro,left hepatic artery,0.448,gliner
+28321073,2994,3010,medicamento,RBC transfusions,0.661,gliner
+28321073,3079,3093,achado_clinico,blood pressure,0.955,gliner
+28321073,3110,3121,achado_clinico,120/70 mmHg,0.654,gliner
+28321073,3123,3134,diagnóstico,tachycardia,0.989,gliner
+28321073,3156,3162,achado_clinico,anemia,0.769,gliner
+28321073,3222,3239,achado_clinico,Liver dysfunction,0.605,gliner
+28321073,3340,3362,medicamento,antitumor chemotherapy,0.571,gliner
+28353561,38,52,achado_clinico,abdominal pain,0.954,gliner
+28353561,56,76,achado_clinico,right upper quadrant,0.431,gliner
+28353561,130,150,procedimento,medical consultation,0.443,gliner
+28353561,262,272,diagnóstico,ascariasis,0.697,gliner
+28353561,287,302,achado_clinico,low-grade fever,0.847,gliner
+28353561,338,346,achado_clinico,jaundice,0.927,gliner
+28353561,348,356,achado_clinico,diarrhea,0.931,gliner
+28353561,361,367,diagnóstico,anemia,0.642,gliner
+28353561,369,389,exame,Physical examination,0.616,gliner
+28353561,399,409,achado_clinico,tenderness,0.924,gliner
+28353561,439,460,achado_clinico,total leukocyte count,0.758,gliner
+28353561,493,504,exame,eosinophils,0.706,gliner
+28353561,506,511,exame,Serum,0.774,gliner
+28353561,516,529,exame,urine amylase,0.868,gliner
+28353561,578,597,achado_clinico,liver functionality,0.603,gliner
+28353561,612,627,exame,total bilirubin,0.809,gliner
+28353561,664,679,exame,hepatic enzymes,0.784,gliner
+28353561,705,729,exame,alanine aminotransferase,0.761,gliner
+28353561,739,765,exame,aspartate aminotransferase,0.661,gliner
+28353561,775,795,exame,Abdominal ultrasound,0.777,gliner
+28353561,810,840,achado_clinico,enlargement of the gallbladder,0.552,gliner
+28353561,1122,1132,diagnóstico,ascariasis,0.711,gliner
+28353561,1169,1191,diagnóstico,biliary duct infection,0.697,gliner
+28353561,1203,1227,exame,laparoscopic exploration,0.904,gliner
+28353561,1387,1395,procedimento,incision,0.451,gliner
+28353561,1632,1647,exame,chodedochoscopy,0.852,gliner
+28353561,1873,1901,exame,laparoscopic cholecystectomy,0.658,gliner
+28353561,2123,2148,medicamento,oral antihelminthic drugs,0.766,gliner
+28353561,2165,2171,medicamento,T-tube,0.489,gliner
+28353613,139,144,achado_clinico,fever,0.922,gliner
+28353613,169,185,achado_clinico,productive cough,0.948,gliner
+28353613,191,198,achado_clinico,dyspnea,0.974,gliner
+28353613,240,249,diagnóstico,pneumonia,0.644,gliner
+28353613,267,276,medicamento,latamoxef,0.921,gliner
+28353613,278,287,medicamento,ofloxacin,0.938,gliner
+28353613,289,299,medicamento,vancomycin,0.944,gliner
+28353613,305,317,medicamento,voriconazole,0.913,gliner
+28353613,404,421,tipo_cancro,hepatitis B virus,0.529,gliner
+28353613,491,508,diagnóstico,diabetes mellitus,0.611,gliner
+28353613,510,522,diagnóstico,tuberculosis,0.666,gliner
+28353613,535,550,medicamento,glucocorticoids,0.672,gliner
+28353613,592,606,achado_clinico,blood pressure,0.985,gliner
+28353613,608,620,achado_clinico,145/95 mm Hg,0.421,gliner
+28353613,622,632,achado_clinico,heart rate,0.971,gliner
+28353613,650,666,achado_clinico,respiratory rate,0.977,gliner
+28353613,668,681,achado_clinico,30 per minute,0.436,gliner
+28353613,687,698,achado_clinico,temperature,0.97,gliner
+28353613,700,707,achado_clinico,39.3 °C,0.464,gliner
+28353613,709,729,procedimento,Physical examination,0.6,gliner
+28353613,739,763,achado_clinico,diminished breath sounds,0.669,gliner
+28353613,772,777,achado_clinico,rales,0.617,gliner
+28353613,846,875,achado_clinico,moderate edema of lower limbs,0.415,gliner
+28353613,877,897,exame,Arterial blood gases,0.681,gliner
+28353613,914,922,exame,pH 7.361,0.755,gliner
+28353613,924,939,achado_clinico,PCO2 53.5 mm Hg,0.462,gliner
+28353613,945,959,achado_clinico,PO2 62.8 mm Hg,0.557,gliner
+28353613,1005,1017,exame,leukocytosis,0.86,gliner
+28353613,1037,1054,exame,97.4% neutrophils,0.662,gliner
+28353613,1069,1082,exame,procalcitonin,0.857,gliner
+28353613,1098,1123,exame,Chest computed tomography,0.935,gliner
+28353613,1137,1144,achado_clinico,nodules,0.647,gliner
+28353613,1146,1152,achado_clinico,masses,0.606,gliner
+28353613,1154,1175,achado_clinico,patchy consolidations,0.672,gliner
+28353613,1181,1207,achado_clinico,bilateral pleural effusion,0.672,gliner
+28353613,1262,1274,exame,sputum smear,0.917,gliner
+28353613,1384,1402,diagnóstico,Nocardia infection,0.483,gliner
+28353613,1416,1445,medicamento,Trimethoprim-sulfamethoxazole,0.873,gliner
+28353613,1524,1538,exame,Sputum culture,0.408,gliner
+28353613,1611,1629,tipo_cancro,N otitidiscaviarum,0.411,gliner
+28353613,1734,1742,medicamento,amikacin,0.914,gliner
+28353613,1747,1755,medicamento,imipenem,0.871,gliner
+28353613,1771,1800,medicamento,trimethoprim-sulfamethoxazole,0.928,gliner

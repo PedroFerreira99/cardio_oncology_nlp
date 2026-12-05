@@ -1,0 +1,10 @@
+id,input_text,category,test_group,expected_normalized_term,expected_umls_cui,expected_snomed_id,expected_code,notes,mapped,observed_normalized_term,observed_umls_cui,observed_snomed_id,observed_code,correct
+HN026,cardiac insufficiency,Diagnosis/Cardiotoxicity,unseen_alias,Heart failure,C0018801,84114007,I50.9,Clinically equivalent lexical form absent from the curated dictionary,0,cardiac insufficiency,,,,0
+HN027,AF,Diagnosis/Cardiotoxicity,unseen_alias,Atrial fibrillation,C0004238,49436004,I48.9,Clinically equivalent lexical form absent from the curated dictionary,0,AF,,,,0
+HN028,cardiac toxicity,Diagnosis/Cardiotoxicity,unseen_alias,Cardiotoxicity,C0876994,111975006,I51.8,Clinically equivalent lexical form absent from the curated dictionary,0,cardiac toxicity,,,,0
+HN029,breast carcinoma,Cancer type,unseen_alias,Breast cancer,C0006142,254837009,C50.9,Clinically equivalent lexical form absent from the curated dictionary,0,breast carcinoma,,,,0
+HN030,Hodgkin lymphoma,Cancer type,unseen_alias,Hodgkin lymphoma,C0019829,118599009,C81.9,Clinically equivalent lexical form absent from the curated dictionary,1,Lymphoma,C0024299,118600007,C85.9,0
+HN031,HER2 positive,Cancer type,unseen_alias,HER2-positive,C1960398,427685005,,Clinically equivalent lexical form absent from the curated dictionary,0,HER2 positive,,,,0
+HN032,TTE,Examination/Biomarker,unseen_alias,Transthoracic echocardiography,C0430462,433236007,,Clinically equivalent lexical form absent from the curated dictionary,0,TTE,,,,0
+HN033,electrocardiography,Examination/Biomarker,unseen_alias,Electrocardiography,C0013798,29303009,,Clinically equivalent lexical form absent from the curated dictionary,0,electrocardiography,,,,0
+HN034,NT proBNP,Examination/Biomarker,unseen_alias,NT-proBNP,C1449903,444869000,,Clinically equivalent lexical form absent from the curated dictionary,1,BNP,C0754710,444869000,,0

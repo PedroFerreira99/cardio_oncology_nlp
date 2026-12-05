@@ -1,0 +1,9 @@
+entity_condition,strategy,relation,tp,fp,fn,precision,recall,f1
+oracle,combined,associated with,1,1,5,0.5,0.16666666666666666,0.25
+oracle,combined,causes,5,4,1,0.5555555555555556,0.8333333333333334,0.6666666666666667
+oracle,combined,contraindicated for,6,6,0,0.5,1.0,0.6666666666666666
+oracle,combined,increases risk of,0,1,6,0.0,0.0,0.0
+oracle,combined,indicates,0,0,6,0.0,0.0,0.0
+oracle,combined,reduces,6,6,0,0.5,1.0,0.6666666666666666
+oracle,combined,reveals,0,0,6,0.0,0.0,0.0
+oracle,combined,treats,6,10,0,0.375,1.0,0.5454545454545454

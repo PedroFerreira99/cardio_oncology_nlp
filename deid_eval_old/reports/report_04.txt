@@ -1,0 +1,29 @@
+PROGRESS NOTE
+Cedars-Sinai Medical Center
+Location: Seattle, WA
+Date: 07/04/2024
+
+Patient Identification: Karen Petrov, DOB 04/25/1949, MRN CSMC-2024-7232
+Age: 34    Occupation: pharmacist
+Emergency Contact Phone: (459) 506-6406
+
+Attending: Dr. Benjamin Ross
+Oncology Attending: Dr. Thomas McKenzie
+
+SUBJECTIVE
+
+Karen Petrov is a 34-year-old pharmacist on cycle 3 of carboplatin and paclitaxel for ovarian carcinoma. Reports increasing dyspnea over the past week and one episode of near-syncope yesterday evening.
+
+OBJECTIVE
+
+Vital signs stable. Cardiac auscultation reveals a soft S3 gallop. Echocardiogram performed today, 12/23/2024, demonstrates a follow-up LVEF of 49%, a decrease from the baseline of a preserved baseline LVEF of 57% obtained prior to initiation of chemotherapy in 10/20/2024.
+
+ASSESSMENT
+
+Cancer therapy-related cardiac dysfunction, meeting criteria per the 2014 imaging consensus. Discussed with Dr. Thomas McKenzie at Cedars-Sinai Medical Center.
+
+PLAN
+
+Initiate low-dose carvedilol and lisinopril. Cardio-oncology follow-up on November 17, 2025. Patient's home contact remains (459) 506-6406.
+
+Dr. Benjamin Ross

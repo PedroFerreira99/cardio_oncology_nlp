@@ -1,0 +1,146 @@
+case_id,entity_condition,strategy,error,relation,head,tail,text
+R002,oracle,glirel,FN,causes,Epirubicin,cardiotoxicity,Epirubicin caused cardiotoxicity.
+R003,oracle,glirel,FN,causes,Trastuzumab,cardiotoxicity,Trastuzumab caused cardiotoxicity.
+R004,oracle,glirel,FN,causes,Cyclophosphamide,cardiotoxicity,Cyclophosphamide caused cardiotoxicity.
+R006,oracle,glirel,FN,causes,Trastuzumab,heart failure,Trastuzumab caused heart failure.
+R007,oracle,glirel,FP,treats,heart failure,Carvedilol,Carvedilol treats heart failure.
+R008,oracle,glirel,FP,treats,heart failure,Enalapril,Enalapril treats heart failure.
+R009,oracle,glirel,FP,treats,left ventricular dysfunction,Lisinopril,Lisinopril treats left ventricular dysfunction.
+R010,oracle,glirel,FP,treats,cardiomyopathy,Metoprolol,Metoprolol treats cardiomyopathy.
+R011,oracle,glirel,FP,treats,heart failure,Spironolactone,Spironolactone treats heart failure.
+R012,oracle,glirel,FP,treats,systolic dysfunction,Carvedilol,Carvedilol treats systolic dysfunction.
+R013,oracle,glirel,FN,indicates,troponin,myocardial injury,Elevated troponin indicates myocardial injury.
+R014,oracle,glirel,FN,indicates,LVEF,left ventricular dysfunction,Reduced LVEF indicates left ventricular dysfunction.
+R015,oracle,glirel,FN,indicates,BNP,heart failure,Elevated BNP indicates heart failure.
+R016,oracle,glirel,FN,indicates,NT-proBNP,heart failure,Elevated NT-proBNP indicates heart failure.
+R017,oracle,glirel,FN,indicates,ECG,arrhythmia,Abnormal ECG indicates arrhythmia.
+R018,oracle,glirel,FN,indicates,ejection fraction,systolic dysfunction,Reduced ejection fraction indicates systolic dysfunction.
+R019,oracle,glirel,FP,contraindicated for,cardiomyopathy,Doxorubicin,Doxorubicin is contraindicated for severe cardiomyopathy.
+R020,oracle,glirel,FP,contraindicated for,heart failure,Epirubicin,Epirubicin is contraindicated for severe heart failure.
+R021,oracle,glirel,FP,contraindicated for,left ventricular dysfunction,Trastuzumab,Trastuzumab is contraindicated for severe left ventricular dysfunction.
+R022,oracle,glirel,FP,contraindicated for,cardiac failure,Doxorubicin,Doxorubicin is contraindicated for advanced cardiac failure.
+R023,oracle,glirel,FP,contraindicated for,cardiomyopathy,Mitoxantrone,Mitoxantrone is contraindicated for severe cardiomyopathy.
+R024,oracle,glirel,FP,contraindicated for,systolic dysfunction,Epirubicin,Epirubicin is contraindicated for marked systolic dysfunction.
+R025,oracle,glirel,FN,associated with,Hypertension,heart failure,Hypertension is associated with heart failure.
+R026,oracle,glirel,FP,associated with,arrhythmia,Cardiomyopathy,Cardiomyopathy is associated with arrhythmia.
+R027,oracle,glirel,FN,associated with,Cardiotoxicity,left ventricular dysfunction,Cardiotoxicity is associated with left ventricular dysfunction.
+R028,oracle,glirel,FN,associated with,Breast cancer,cardiotoxicity,Breast cancer is associated with cardiotoxicity in this report.
+R029,oracle,glirel,FN,associated with,Heart failure,ejection fraction,Heart failure is associated with reduced ejection fraction.
+R030,oracle,glirel,FN,associated with,Pericardial effusion,cardiotoxicity,Pericardial effusion is associated with cardiotoxicity in the case narrative.
+R031,oracle,glirel,FN,reveals,Echocardiography,pericardial effusion,Echocardiography reveals pericardial effusion.
+R032,oracle,glirel,FN,reveals,Transthoracic echocardiography,left ventricular dysfunction,Transthoracic echocardiography reveals left ventricular dysfunction.
+R033,oracle,glirel,FN,reveals,ECG,atrial fibrillation,ECG reveals atrial fibrillation.
+R034,oracle,glirel,FN,reveals,Echocardiography,ejection fraction,Echocardiography reveals reduced ejection fraction.
+R035,oracle,glirel,FN,reveals,PET-CT,lymphoma,PET-CT reveals lymphoma.
+R036,oracle,glirel,FN,reveals,Echocardiography,cardiomyopathy,Echocardiography reveals cardiomyopathy.
+R037,oracle,glirel,FP,reduces,cardiotoxicity,Carvedilol,Carvedilol reduces cardiotoxicity.
+R038,oracle,glirel,FP,reduces,left ventricular dysfunction,Enalapril,Enalapril reduces left ventricular dysfunction.
+R039,oracle,glirel,FP,reduces,heart failure,Carvedilol,Carvedilol reduces heart failure symptoms.
+R040,oracle,glirel,FP,reduces,heart failure,Spironolactone,Spironolactone reduces heart failure symptoms.
+R041,oracle,glirel,FP,reduces,arrhythmia,Metoprolol,Metoprolol reduces arrhythmia.
+R042,oracle,glirel,FP,reduces,cardiotoxicity,Enalapril,Enalapril reduces cardiotoxicity.
+R043,oracle,glirel,FN,increases risk of,Doxorubicin,cardiotoxicity,Doxorubicin increases risk of cardiotoxicity.
+R044,oracle,glirel,FN,increases risk of,Epirubicin,cardiotoxicity,Epirubicin increases risk of cardiotoxicity.
+R045,oracle,glirel,FP,increases risk of,cardiotoxicity,Trastuzumab,Trastuzumab increases risk of cardiotoxicity.
+R045,oracle,glirel,FN,increases risk of,Trastuzumab,cardiotoxicity,Trastuzumab increases risk of cardiotoxicity.
+R046,oracle,glirel,FN,increases risk of,Hypertension,heart failure,Hypertension increases risk of heart failure.
+R047,oracle,glirel,FN,increases risk of,Doxorubicin,left ventricular dysfunction,Doxorubicin increases risk of left ventricular dysfunction.
+R048,oracle,glirel,FN,increases risk of,Cardiotoxicity,heart failure,Cardiotoxicity increases risk of heart failure.
+R005,oracle,rules,FN,causes,Doxorubicin,left ventricular dysfunction,Doxorubicin caused left ventricular dysfunction.
+R006,oracle,rules,FN,causes,Trastuzumab,heart failure,Trastuzumab caused heart failure.
+R013,oracle,rules,FN,indicates,troponin,myocardial injury,Elevated troponin indicates myocardial injury.
+R014,oracle,rules,FN,indicates,LVEF,left ventricular dysfunction,Reduced LVEF indicates left ventricular dysfunction.
+R015,oracle,rules,FN,indicates,BNP,heart failure,Elevated BNP indicates heart failure.
+R016,oracle,rules,FN,indicates,NT-proBNP,heart failure,Elevated NT-proBNP indicates heart failure.
+R017,oracle,rules,FN,indicates,ECG,arrhythmia,Abnormal ECG indicates arrhythmia.
+R018,oracle,rules,FN,indicates,ejection fraction,systolic dysfunction,Reduced ejection fraction indicates systolic dysfunction.
+R019,oracle,rules,FN,contraindicated for,Doxorubicin,cardiomyopathy,Doxorubicin is contraindicated for severe cardiomyopathy.
+R020,oracle,rules,FN,contraindicated for,Epirubicin,heart failure,Epirubicin is contraindicated for severe heart failure.
+R021,oracle,rules,FN,contraindicated for,Trastuzumab,left ventricular dysfunction,Trastuzumab is contraindicated for severe left ventricular dysfunction.
+R022,oracle,rules,FN,contraindicated for,Doxorubicin,cardiac failure,Doxorubicin is contraindicated for advanced cardiac failure.
+R023,oracle,rules,FN,contraindicated for,Mitoxantrone,cardiomyopathy,Mitoxantrone is contraindicated for severe cardiomyopathy.
+R024,oracle,rules,FN,contraindicated for,Epirubicin,systolic dysfunction,Epirubicin is contraindicated for marked systolic dysfunction.
+R025,oracle,rules,FN,associated with,Hypertension,heart failure,Hypertension is associated with heart failure.
+R026,oracle,rules,FN,associated with,Cardiomyopathy,arrhythmia,Cardiomyopathy is associated with arrhythmia.
+R027,oracle,rules,FN,associated with,Cardiotoxicity,left ventricular dysfunction,Cardiotoxicity is associated with left ventricular dysfunction.
+R028,oracle,rules,FN,associated with,Breast cancer,cardiotoxicity,Breast cancer is associated with cardiotoxicity in this report.
+R029,oracle,rules,FN,associated with,Heart failure,ejection fraction,Heart failure is associated with reduced ejection fraction.
+R030,oracle,rules,FN,associated with,Pericardial effusion,cardiotoxicity,Pericardial effusion is associated with cardiotoxicity in the case narrative.
+R031,oracle,rules,FN,reveals,Echocardiography,pericardial effusion,Echocardiography reveals pericardial effusion.
+R032,oracle,rules,FN,reveals,Transthoracic echocardiography,left ventricular dysfunction,Transthoracic echocardiography reveals left ventricular dysfunction.
+R033,oracle,rules,FN,reveals,ECG,atrial fibrillation,ECG reveals atrial fibrillation.
+R034,oracle,rules,FN,reveals,Echocardiography,ejection fraction,Echocardiography reveals reduced ejection fraction.
+R035,oracle,rules,FN,reveals,PET-CT,lymphoma,PET-CT reveals lymphoma.
+R036,oracle,rules,FN,reveals,Echocardiography,cardiomyopathy,Echocardiography reveals cardiomyopathy.
+R037,oracle,rules,FN,reduces,Carvedilol,cardiotoxicity,Carvedilol reduces cardiotoxicity.
+R038,oracle,rules,FP,treats,Enalapril,left ventricular dysfunction,Enalapril reduces left ventricular dysfunction.
+R038,oracle,rules,FN,reduces,Enalapril,left ventricular dysfunction,Enalapril reduces left ventricular dysfunction.
+R039,oracle,rules,FP,treats,Carvedilol,heart failure,Carvedilol reduces heart failure symptoms.
+R039,oracle,rules,FN,reduces,Carvedilol,heart failure,Carvedilol reduces heart failure symptoms.
+R040,oracle,rules,FP,treats,Spironolactone,heart failure,Spironolactone reduces heart failure symptoms.
+R040,oracle,rules,FN,reduces,Spironolactone,heart failure,Spironolactone reduces heart failure symptoms.
+R041,oracle,rules,FN,reduces,Metoprolol,arrhythmia,Metoprolol reduces arrhythmia.
+R042,oracle,rules,FN,reduces,Enalapril,cardiotoxicity,Enalapril reduces cardiotoxicity.
+R043,oracle,rules,FP,causes,Doxorubicin,cardiotoxicity,Doxorubicin increases risk of cardiotoxicity.
+R043,oracle,rules,FN,increases risk of,Doxorubicin,cardiotoxicity,Doxorubicin increases risk of cardiotoxicity.
+R044,oracle,rules,FP,causes,Epirubicin,cardiotoxicity,Epirubicin increases risk of cardiotoxicity.
+R044,oracle,rules,FN,increases risk of,Epirubicin,cardiotoxicity,Epirubicin increases risk of cardiotoxicity.
+R045,oracle,rules,FP,causes,Trastuzumab,cardiotoxicity,Trastuzumab increases risk of cardiotoxicity.
+R045,oracle,rules,FN,increases risk of,Trastuzumab,cardiotoxicity,Trastuzumab increases risk of cardiotoxicity.
+R046,oracle,rules,FN,increases risk of,Hypertension,heart failure,Hypertension increases risk of heart failure.
+R047,oracle,rules,FN,increases risk of,Doxorubicin,left ventricular dysfunction,Doxorubicin increases risk of left ventricular dysfunction.
+R048,oracle,rules,FN,increases risk of,Cardiotoxicity,heart failure,Cardiotoxicity increases risk of heart failure.
+R049,oracle,rules,FP,causes,Doxorubicin,cardiotoxicity,Doxorubicin was administered. No cardiotoxicity was observed.
+R050,oracle,rules,FP,treats,Carvedilol,heart failure,Carvedilol was considered but not prescribed for heart failure.
+R006,oracle,combined,FN,causes,Trastuzumab,heart failure,Trastuzumab caused heart failure.
+R007,oracle,combined,FP,treats,heart failure,Carvedilol,Carvedilol treats heart failure.
+R008,oracle,combined,FP,treats,heart failure,Enalapril,Enalapril treats heart failure.
+R009,oracle,combined,FP,treats,left ventricular dysfunction,Lisinopril,Lisinopril treats left ventricular dysfunction.
+R010,oracle,combined,FP,treats,cardiomyopathy,Metoprolol,Metoprolol treats cardiomyopathy.
+R011,oracle,combined,FP,treats,heart failure,Spironolactone,Spironolactone treats heart failure.
+R012,oracle,combined,FP,treats,systolic dysfunction,Carvedilol,Carvedilol treats systolic dysfunction.
+R013,oracle,combined,FN,indicates,troponin,myocardial injury,Elevated troponin indicates myocardial injury.
+R014,oracle,combined,FN,indicates,LVEF,left ventricular dysfunction,Reduced LVEF indicates left ventricular dysfunction.
+R015,oracle,combined,FN,indicates,BNP,heart failure,Elevated BNP indicates heart failure.
+R016,oracle,combined,FN,indicates,NT-proBNP,heart failure,Elevated NT-proBNP indicates heart failure.
+R017,oracle,combined,FN,indicates,ECG,arrhythmia,Abnormal ECG indicates arrhythmia.
+R018,oracle,combined,FN,indicates,ejection fraction,systolic dysfunction,Reduced ejection fraction indicates systolic dysfunction.
+R019,oracle,combined,FP,contraindicated for,cardiomyopathy,Doxorubicin,Doxorubicin is contraindicated for severe cardiomyopathy.
+R020,oracle,combined,FP,contraindicated for,heart failure,Epirubicin,Epirubicin is contraindicated for severe heart failure.
+R021,oracle,combined,FP,contraindicated for,left ventricular dysfunction,Trastuzumab,Trastuzumab is contraindicated for severe left ventricular dysfunction.
+R022,oracle,combined,FP,contraindicated for,cardiac failure,Doxorubicin,Doxorubicin is contraindicated for advanced cardiac failure.
+R023,oracle,combined,FP,contraindicated for,cardiomyopathy,Mitoxantrone,Mitoxantrone is contraindicated for severe cardiomyopathy.
+R024,oracle,combined,FP,contraindicated for,systolic dysfunction,Epirubicin,Epirubicin is contraindicated for marked systolic dysfunction.
+R025,oracle,combined,FN,associated with,Hypertension,heart failure,Hypertension is associated with heart failure.
+R026,oracle,combined,FP,associated with,arrhythmia,Cardiomyopathy,Cardiomyopathy is associated with arrhythmia.
+R027,oracle,combined,FN,associated with,Cardiotoxicity,left ventricular dysfunction,Cardiotoxicity is associated with left ventricular dysfunction.
+R028,oracle,combined,FN,associated with,Breast cancer,cardiotoxicity,Breast cancer is associated with cardiotoxicity in this report.
+R029,oracle,combined,FN,associated with,Heart failure,ejection fraction,Heart failure is associated with reduced ejection fraction.
+R030,oracle,combined,FN,associated with,Pericardial effusion,cardiotoxicity,Pericardial effusion is associated with cardiotoxicity in the case narrative.
+R031,oracle,combined,FN,reveals,Echocardiography,pericardial effusion,Echocardiography reveals pericardial effusion.
+R032,oracle,combined,FN,reveals,Transthoracic echocardiography,left ventricular dysfunction,Transthoracic echocardiography reveals left ventricular dysfunction.
+R033,oracle,combined,FN,reveals,ECG,atrial fibrillation,ECG reveals atrial fibrillation.
+R034,oracle,combined,FN,reveals,Echocardiography,ejection fraction,Echocardiography reveals reduced ejection fraction.
+R035,oracle,combined,FN,reveals,PET-CT,lymphoma,PET-CT reveals lymphoma.
+R036,oracle,combined,FN,reveals,Echocardiography,cardiomyopathy,Echocardiography reveals cardiomyopathy.
+R037,oracle,combined,FP,reduces,cardiotoxicity,Carvedilol,Carvedilol reduces cardiotoxicity.
+R038,oracle,combined,FP,reduces,left ventricular dysfunction,Enalapril,Enalapril reduces left ventricular dysfunction.
+R038,oracle,combined,FP,treats,Enalapril,left ventricular dysfunction,Enalapril reduces left ventricular dysfunction.
+R039,oracle,combined,FP,reduces,heart failure,Carvedilol,Carvedilol reduces heart failure symptoms.
+R039,oracle,combined,FP,treats,Carvedilol,heart failure,Carvedilol reduces heart failure symptoms.
+R040,oracle,combined,FP,reduces,heart failure,Spironolactone,Spironolactone reduces heart failure symptoms.
+R040,oracle,combined,FP,treats,Spironolactone,heart failure,Spironolactone reduces heart failure symptoms.
+R041,oracle,combined,FP,reduces,arrhythmia,Metoprolol,Metoprolol reduces arrhythmia.
+R042,oracle,combined,FP,reduces,cardiotoxicity,Enalapril,Enalapril reduces cardiotoxicity.
+R043,oracle,combined,FP,causes,Doxorubicin,cardiotoxicity,Doxorubicin increases risk of cardiotoxicity.
+R043,oracle,combined,FN,increases risk of,Doxorubicin,cardiotoxicity,Doxorubicin increases risk of cardiotoxicity.
+R044,oracle,combined,FP,causes,Epirubicin,cardiotoxicity,Epirubicin increases risk of cardiotoxicity.
+R044,oracle,combined,FN,increases risk of,Epirubicin,cardiotoxicity,Epirubicin increases risk of cardiotoxicity.
+R045,oracle,combined,FP,increases risk of,cardiotoxicity,Trastuzumab,Trastuzumab increases risk of cardiotoxicity.
+R045,oracle,combined,FP,causes,Trastuzumab,cardiotoxicity,Trastuzumab increases risk of cardiotoxicity.
+R045,oracle,combined,FN,increases risk of,Trastuzumab,cardiotoxicity,Trastuzumab increases risk of cardiotoxicity.
+R046,oracle,combined,FN,increases risk of,Hypertension,heart failure,Hypertension increases risk of heart failure.
+R047,oracle,combined,FN,increases risk of,Doxorubicin,left ventricular dysfunction,Doxorubicin increases risk of left ventricular dysfunction.
+R048,oracle,combined,FN,increases risk of,Cardiotoxicity,heart failure,Cardiotoxicity increases risk of heart failure.
+R049,oracle,combined,FP,causes,Doxorubicin,cardiotoxicity,Doxorubicin was administered. No cardiotoxicity was observed.
+R050,oracle,combined,FP,treats,Carvedilol,heart failure,Carvedilol was considered but not prescribed for heart failure.

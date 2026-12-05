@@ -1,0 +1,1514 @@
+document,model,error,start,end,text,label,score,source
+EN100046,d4data,FN_overlap,138,143,fever,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,145,154,bone pain,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,156,176,generalised bodyache,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,196,227,generalised macular skin rashes,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,253,267,abdominal pain,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,269,277,jaundice,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,293,314,chronic liver disease,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,360,368,backache,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,611,625,macular rashes,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,635,647,splenomegaly,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,700,705,fever,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,707,715,backache,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,717,726,skin rash,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,728,740,splenomegaly,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,805,816,Brucellosis,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,1419,1434,lymphadenopathy,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,1448,1458,metastasis,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,1586,1593,ascites,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,1782,1792,metastasis,CLINENTITY,,e3c-gold
+EN100046,d4data,FN_overlap,1798,1812,adenocarcinoma,CLINENTITY,,e3c-gold
+EN100046,d4data,FP_overlap,46,57,hemetemesis,Disease_disorder,0.748694658279419,biomedical-ner-all
+EN100046,d4data,FP_overlap,588,592,pale,Sign_symptom,0.9999018907546997,biomedical-ner-all
+EN100046,d4data,FP_overlap,790,799,infection,Disease_disorder,0.9984560012817383,biomedical-ner-all
+EN100046,d4data,FP_overlap,1857,1860,DIC,Disease_disorder,0.9720394015312195,biomedical-ner-all
+EN100046,gliner,FN_overlap,293,314,chronic liver disease,CLINENTITY,,e3c-gold
+EN100046,gliner,FN_overlap,805,816,Brucellosis,CLINENTITY,,e3c-gold
+EN100046,gliner,FN_overlap,836,844,gi bleed,CLINENTITY,,e3c-gold
+EN100046,gliner,FN_overlap,1782,1792,metastasis,CLINENTITY,,e3c-gold
+EN100046,gliner,FP_overlap,46,57,hemetemesis,clinical sign or symptom,0.5599701404571533,gliner-finetuned
+EN100046,gliner,FP_overlap,588,592,pale,clinical sign or symptom,0.8498286604881287,gliner-finetuned
+EN100046,gliner,FP_overlap,1474,1478,foci,clinical sign or symptom,0.5760873556137085,gliner-finetuned
+EN100046,gliner,FP_overlap,1520,1531,lytic areas,clinical sign or symptom,0.49162793159484863,gliner-finetuned
+EN100046,ensemble,FN_overlap,293,314,chronic liver disease,CLINENTITY,,e3c-gold
+EN100046,ensemble,FN_overlap,805,816,Brucellosis,CLINENTITY,,e3c-gold
+EN100046,ensemble,FN_overlap,1782,1792,metastasis,CLINENTITY,,e3c-gold
+EN100046,ensemble,FP_overlap,46,57,hemetemesis,Disease_disorder,0.748694658279419,biomedical-ner-all
+EN100046,ensemble,FP_overlap,588,592,pale,Sign_symptom,0.9999018907546997,biomedical-ner-all
+EN100046,ensemble,FP_overlap,790,799,infection,Disease_disorder,0.9984560012817383,biomedical-ner-all
+EN100046,ensemble,FP_overlap,1474,1478,foci,clinical sign or symptom,0.5760873556137085,gliner-finetuned
+EN100046,ensemble,FP_overlap,1520,1531,lytic areas,clinical sign or symptom,0.49162793159484863,gliner-finetuned
+EN100046,ensemble,FP_overlap,1857,1860,DIC,Disease_disorder,0.9720394015312195,biomedical-ner-all
+EN100067,d4data,FN_overlap,22,34,hypertensive,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,177,180,MNG,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,217,221,mass,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,292,355,"respiratory, digestive, laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,305,355,"digestive, laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,316,355,"laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,327,355,vascular or neurologic signs,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,339,355,neurologic signs,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,381,400,thyroid dysfunction,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,523,527,mass,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,743,747,mass,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,810,825,Lymphadenopathy,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,1284,1287,MNG,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,1561,1564,MNG,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,2143,2153,hemorrhage,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,2410,2418,hematoma,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,2490,2498,hematoma,CLINENTITY,,e3c-gold
+EN100067,d4data,FN_overlap,2843,2870,multinodular colloid goiter,CLINENTITY,,e3c-gold
+EN100067,d4data,FP_overlap,711,717,goiter,Disease_disorder,0.9527319073677063,biomedical-ner-all
+EN100067,gliner,FN_overlap,22,34,hypertensive,CLINENTITY,,e3c-gold
+EN100067,gliner,FN_overlap,292,355,"respiratory, digestive, laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,gliner,FN_overlap,305,355,"digestive, laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,gliner,FN_overlap,316,355,"laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,gliner,FN_overlap,327,355,vascular or neurologic signs,CLINENTITY,,e3c-gold
+EN100067,gliner,FN_overlap,339,355,neurologic signs,CLINENTITY,,e3c-gold
+EN100067,gliner,FN_overlap,381,400,thyroid dysfunction,CLINENTITY,,e3c-gold
+EN100067,gliner,FN_overlap,810,825,Lymphadenopathy,CLINENTITY,,e3c-gold
+EN100067,gliner,FN_overlap,2651,2671,hemodynamic collapse,CLINENTITY,,e3c-gold
+EN100067,gliner,FP_overlap,415,423,deformed,clinical sign or symptom,0.6906993985176086,gliner-finetuned
+EN100067,gliner,FP_overlap,590,598,embossed,clinical sign or symptom,0.4344806373119354,gliner-finetuned
+EN100067,gliner,FP_overlap,711,717,goiter,tumor,0.4015725255012512,gliner-finetuned
+EN100067,gliner,FP_overlap,982,989,opacity,clinical sign or symptom,0.8496646285057068,gliner-finetuned
+EN100067,gliner,FP_overlap,1323,1329,goiter,clinical sign or symptom,0.4338063895702362,gliner-finetuned
+EN100067,gliner,FP_overlap,1340,1348,narrowed,clinical sign or symptom,0.4979172945022583,gliner-finetuned
+EN100067,gliner,FP_overlap,1359,1367,deviated,clinical sign or symptom,0.6482939124107361,gliner-finetuned
+EN100067,gliner,FP_overlap,1493,1501,deviated,clinical sign or symptom,0.5081344246864319,gliner-finetuned
+EN100067,gliner,FP_overlap,1761,1767,goiter,tumor,0.42969512939453125,gliner-finetuned
+EN100067,gliner,FP_overlap,1836,1844,deviated,clinical sign or symptom,0.6063191294670105,gliner-finetuned
+EN100067,gliner,FP_overlap,2011,2017,goiter,tumor,0.48513439297676086,gliner-finetuned
+EN100067,gliner,FP_overlap,2192,2206,devascularized,clinical sign or symptom,0.5145940184593201,gliner-finetuned
+EN100067,gliner,FP_overlap,2520,2528,bleeding,clinical sign or symptom,0.7344591617584229,gliner-finetuned
+EN100067,ensemble,FN_overlap,22,34,hypertensive,CLINENTITY,,e3c-gold
+EN100067,ensemble,FN_overlap,292,355,"respiratory, digestive, laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,ensemble,FN_overlap,305,355,"digestive, laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,ensemble,FN_overlap,316,355,"laryngeal, vascular or neurologic signs",CLINENTITY,,e3c-gold
+EN100067,ensemble,FN_overlap,327,355,vascular or neurologic signs,CLINENTITY,,e3c-gold
+EN100067,ensemble,FN_overlap,339,355,neurologic signs,CLINENTITY,,e3c-gold
+EN100067,ensemble,FN_overlap,381,400,thyroid dysfunction,CLINENTITY,,e3c-gold
+EN100067,ensemble,FN_overlap,810,825,Lymphadenopathy,CLINENTITY,,e3c-gold
+EN100067,ensemble,FP_overlap,415,423,deformed,clinical sign or symptom,0.6906993985176086,gliner-finetuned
+EN100067,ensemble,FP_overlap,590,598,embossed,clinical sign or symptom,0.4344806373119354,gliner-finetuned
+EN100067,ensemble,FP_overlap,711,717,goiter,Disease_disorder,0.9527319073677063,biomedical-ner-all
+EN100067,ensemble,FP_overlap,982,989,opacity,clinical sign or symptom,0.8496646285057068,gliner-finetuned
+EN100067,ensemble,FP_overlap,1323,1329,goiter,clinical sign or symptom,0.4338063895702362,gliner-finetuned
+EN100067,ensemble,FP_overlap,1340,1348,narrowed,clinical sign or symptom,0.4979172945022583,gliner-finetuned
+EN100067,ensemble,FP_overlap,1359,1367,deviated,clinical sign or symptom,0.6482939124107361,gliner-finetuned
+EN100067,ensemble,FP_overlap,1493,1501,deviated,clinical sign or symptom,0.5081344246864319,gliner-finetuned
+EN100067,ensemble,FP_overlap,1761,1767,goiter,tumor,0.42969512939453125,gliner-finetuned
+EN100067,ensemble,FP_overlap,1836,1844,deviated,clinical sign or symptom,0.6063191294670105,gliner-finetuned
+EN100067,ensemble,FP_overlap,2011,2017,goiter,tumor,0.48513439297676086,gliner-finetuned
+EN100067,ensemble,FP_overlap,2192,2206,devascularized,clinical sign or symptom,0.5145940184593201,gliner-finetuned
+EN100067,ensemble,FP_overlap,2520,2528,bleeding,clinical sign or symptom,0.7344591617584229,gliner-finetuned
+EN100068,d4data,FN_overlap,1112,1117,fever,CLINENTITY,,e3c-gold
+EN100068,d4data,FN_overlap,1123,1131,vomiting,CLINENTITY,,e3c-gold
+EN100068,d4data,FP_overlap,234,238,lull,Sign_symptom,0.9872178435325623,biomedical-ner-all
+EN100068,d4data,FP_overlap,443,447,pain,Sign_symptom,0.9999579191207886,biomedical-ner-all
+EN100068,d4data,FP_overlap,919,924,signs,Sign_symptom,0.9143946170806885,biomedical-ner-all
+EN100068,d4data,FP_overlap,928,937,pregnancy,Sign_symptom,0.9987912774085999,biomedical-ner-all
+EN100068,d4data,FP_overlap,1618,1628,tenderness,Sign_symptom,0.9999666213989258,biomedical-ner-all
+EN100068,d4data,FP_overlap,2139,2145,tender,Sign_symptom,0.9998376369476318,biomedical-ner-all
+EN100068,d4data,FP_overlap,2331,2339,bleeding,Sign_symptom,0.9944368600845337,biomedical-ner-all
+EN100068,gliner,FN_overlap,703,736,acute pelvic inflammatory disease,CLINENTITY,,e3c-gold
+EN100068,gliner,FP_overlap,234,238,lull,clinical sign or symptom,0.6192885637283325,gliner-finetuned
+EN100068,gliner,FP_overlap,443,447,pain,clinical sign or symptom,0.8916824460029602,gliner-finetuned
+EN100068,gliner,FP_overlap,1453,1465,adenopathies,clinical sign or symptom,0.4791548550128937,gliner-finetuned
+EN100068,gliner,FP_overlap,1522,1535,abnormalities,clinical sign or symptom,0.6235857605934143,gliner-finetuned
+EN100068,gliner,FP_overlap,1618,1628,tenderness,clinical sign or symptom,0.9350816607475281,gliner-finetuned
+EN100068,gliner,FP_overlap,1798,1807,discharge,clinical sign or symptom,0.7577446699142456,gliner-finetuned
+EN100068,gliner,FP_overlap,2024,2028,mass,clinical sign or symptom,0.8432101011276245,gliner-finetuned
+EN100068,gliner,FP_overlap,2139,2145,tender,clinical sign or symptom,0.619159460067749,gliner-finetuned
+EN100068,gliner,FP_overlap,2150,2157,bulging,clinical sign or symptom,0.600357174873352,gliner-finetuned
+EN100068,gliner,FP_overlap,2331,2339,bleeding,clinical sign or symptom,0.8138852119445801,gliner-finetuned
+EN100068,gliner,FP_overlap,2564,2568,mass,clinical sign or symptom,0.9017804861068726,gliner-finetuned
+EN100068,gliner,FP_overlap,2930,2944,hemoperitoneum,clinical sign or symptom,0.7811810374259949,gliner-finetuned
+EN100068,ensemble,FP_overlap,234,238,lull,Sign_symptom,0.9872178435325623,biomedical-ner-all
+EN100068,ensemble,FP_overlap,443,447,pain,Sign_symptom,0.9999579191207886,biomedical-ner-all
+EN100068,ensemble,FP_overlap,919,924,signs,Sign_symptom,0.9143946170806885,biomedical-ner-all
+EN100068,ensemble,FP_overlap,928,937,pregnancy,Sign_symptom,0.9987912774085999,biomedical-ner-all
+EN100068,ensemble,FP_overlap,1453,1465,adenopathies,clinical sign or symptom,0.4791548550128937,gliner-finetuned
+EN100068,ensemble,FP_overlap,1522,1535,abnormalities,clinical sign or symptom,0.6235857605934143,gliner-finetuned
+EN100068,ensemble,FP_overlap,1618,1628,tenderness,Sign_symptom,0.9999666213989258,biomedical-ner-all
+EN100068,ensemble,FP_overlap,1798,1807,discharge,clinical sign or symptom,0.7577446699142456,gliner-finetuned
+EN100068,ensemble,FP_overlap,2024,2028,mass,clinical sign or symptom,0.8432101011276245,gliner-finetuned
+EN100068,ensemble,FP_overlap,2139,2145,tender,Sign_symptom,0.9998376369476318,biomedical-ner-all
+EN100068,ensemble,FP_overlap,2150,2157,bulging,clinical sign or symptom,0.600357174873352,gliner-finetuned
+EN100068,ensemble,FP_overlap,2331,2339,bleeding,Sign_symptom,0.9944368600845337,biomedical-ner-all
+EN100068,ensemble,FP_overlap,2564,2568,mass,clinical sign or symptom,0.9017804861068726,gliner-finetuned
+EN100068,ensemble,FP_overlap,2930,2944,hemoperitoneum,clinical sign or symptom,0.7811810374259949,gliner-finetuned
+EN100075,d4data,FN_overlap,69,71,NS,CLINENTITY,,e3c-gold
+EN100075,d4data,FN_overlap,171,187,nodding syndrome,CLINENTITY,,e3c-gold
+EN100075,d4data,FN_overlap,444,452,vomiting,CLINENTITY,,e3c-gold
+EN100075,d4data,FN_overlap,454,466,constipation,CLINENTITY,,e3c-gold
+EN100075,d4data,FN_overlap,501,512,weight loss,CLINENTITY,,e3c-gold
+EN100075,d4data,FN_overlap,586,593,nodding,CLINENTITY,,e3c-gold
+EN100075,d4data,FN_overlap,1773,1783,dehydrated,CLINENTITY,,e3c-gold
+EN100075,d4data,FN_overlap,1785,1792,febrile,CLINENTITY,,e3c-gold
+EN100075,d4data,FN_overlap,2186,2198,neutrophilia,CLINENTITY,,e3c-gold
+EN100075,d4data,FP_overlap,1848,1852,mass,Sign_symptom,0.9804311394691467,biomedical-ner-all
+EN100075,d4data,FP_overlap,2636,2644,inflamed,Sign_symptom,0.9305076599121094,biomedical-ner-all
+EN100075,d4data,FP_overlap,2916,2923,seizure,Sign_symptom,0.9996346235275269,biomedical-ner-all
+EN100075,gliner,FN_overlap,69,71,NS,CLINENTITY,,e3c-gold
+EN100075,gliner,FN_overlap,171,187,nodding syndrome,CLINENTITY,,e3c-gold
+EN100075,gliner,FP_overlap,1808,1814,wasted,clinical sign or symptom,0.8191279172897339,gliner-finetuned
+EN100075,gliner,FP_overlap,1848,1852,mass,clinical sign or symptom,0.9432227611541748,gliner-finetuned
+EN100075,gliner,FP_overlap,1854,1860,tender,clinical sign or symptom,0.8759889602661133,gliner-finetuned
+EN100075,gliner,FP_overlap,1862,1871,indurated,clinical sign or symptom,0.8359120488166809,gliner-finetuned
+EN100075,gliner,FP_overlap,1876,1889,non-fluctuant,clinical sign or symptom,0.4818967580795288,gliner-finetuned
+EN100075,gliner,FP_overlap,1965,1975,tenderness,clinical sign or symptom,0.930733323097229,gliner-finetuned
+EN100075,gliner,FP_overlap,2200,2212,lympocytosis,clinical sign or symptom,0.8633944988250732,gliner-finetuned
+EN100075,gliner,FP_overlap,2214,2225,monocytosis,clinical sign or symptom,0.8364449143409729,gliner-finetuned
+EN100075,gliner,FP_overlap,2231,2243,eosinophilia,clinical sign or symptom,0.8250994086265564,gliner-finetuned
+EN100075,gliner,FP_overlap,2636,2644,inflamed,clinical sign or symptom,0.6629049181938171,gliner-finetuned
+EN100075,ensemble,FN_overlap,69,71,NS,CLINENTITY,,e3c-gold
+EN100075,ensemble,FN_overlap,171,187,nodding syndrome,CLINENTITY,,e3c-gold
+EN100075,ensemble,FP_overlap,1808,1814,wasted,clinical sign or symptom,0.8191279172897339,gliner-finetuned
+EN100075,ensemble,FP_overlap,1848,1852,mass,Sign_symptom,0.9804311394691467,biomedical-ner-all
+EN100075,ensemble,FP_overlap,1854,1860,tender,clinical sign or symptom,0.8759889602661133,gliner-finetuned
+EN100075,ensemble,FP_overlap,1862,1871,indurated,clinical sign or symptom,0.8359120488166809,gliner-finetuned
+EN100075,ensemble,FP_overlap,1876,1889,non-fluctuant,clinical sign or symptom,0.4818967580795288,gliner-finetuned
+EN100075,ensemble,FP_overlap,1965,1975,tenderness,clinical sign or symptom,0.930733323097229,gliner-finetuned
+EN100075,ensemble,FP_overlap,2200,2212,lympocytosis,clinical sign or symptom,0.8633944988250732,gliner-finetuned
+EN100075,ensemble,FP_overlap,2214,2225,monocytosis,clinical sign or symptom,0.8364449143409729,gliner-finetuned
+EN100075,ensemble,FP_overlap,2231,2243,eosinophilia,clinical sign or symptom,0.8250994086265564,gliner-finetuned
+EN100075,ensemble,FP_overlap,2636,2644,inflamed,Sign_symptom,0.9305076599121094,biomedical-ner-all
+EN100075,ensemble,FP_overlap,2916,2923,seizure,Sign_symptom,0.9996346235275269,biomedical-ner-all
+EN100114,d4data,FN_overlap,73,80,ascites,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,121,139,autoimmune disease,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,165,174,hepatitis,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,176,184,jaundice,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,222,230,diabetes,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,232,244,hypertension,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,333,352,exudative pleuritis,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,651,658,ascites,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,1519,1545,bilateral pleural effusion,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,1940,1947,ascites,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,1981,2007,bilateral pleural effusion,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,2183,2189,ascite,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,2373,2401,Systemic lupus erythematosus,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,2425,2434,pleuritis,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,2436,2447,lymphopenia,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,2452,2462,leucopenia,CLINENTITY,,e3c-gold
+EN100114,d4data,FN_overlap,2878,2881,SLE,CLINENTITY,,e3c-gold
+EN100114,d4data,FP_overlap,615,625,distension,Sign_symptom,0.7903066277503967,biomedical-ner-all
+EN100114,d4data,FP_overlap,743,761,hepatosplenomegaly,Sign_symptom,0.8158777952194214,biomedical-ner-all
+EN100114,d4data,FP_overlap,1369,1374,fluid,Sign_symptom,0.917144775390625,biomedical-ner-all
+EN100114,d4data,FP_overlap,3015,3036,Erythematosus Disease,Disease_disorder,0.9717515110969543,biomedical-ner-all
+EN100114,d4data,FP_overlap,3206,3219,ascitic fluid,Sign_symptom,0.7681199312210083,biomedical-ner-all
+EN100114,d4data,FP_overlap,3287,3295,symptoms,Sign_symptom,0.999904990196228,biomedical-ner-all
+EN100114,gliner,FN_overlap,121,139,autoimmune disease,CLINENTITY,,e3c-gold
+EN100114,gliner,FN_overlap,165,174,hepatitis,CLINENTITY,,e3c-gold
+EN100114,gliner,FN_overlap,222,230,diabetes,CLINENTITY,,e3c-gold
+EN100114,gliner,FN_overlap,232,244,hypertension,CLINENTITY,,e3c-gold
+EN100114,gliner,FN_overlap,1519,1545,bilateral pleural effusion,CLINENTITY,,e3c-gold
+EN100114,gliner,FN_overlap,1981,2007,bilateral pleural effusion,CLINENTITY,,e3c-gold
+EN100114,gliner,FN_overlap,2373,2401,Systemic lupus erythematosus,CLINENTITY,,e3c-gold
+EN100114,gliner,FP_overlap,615,625,distension,clinical sign or symptom,0.8762884140014648,gliner-finetuned
+EN100114,gliner,FP_overlap,714,721,lesions,clinical sign or symptom,0.8071508407592773,gliner-finetuned
+EN100114,gliner,FP_overlap,723,738,lymphadenopathy,clinical sign or symptom,0.921595573425293,gliner-finetuned
+EN100114,gliner,FP_overlap,743,761,hepatosplenomegaly,clinical sign or symptom,0.8051321506500244,gliner-finetuned
+EN100114,gliner,FP_overlap,794,799,edema,clinical sign or symptom,0.9320875406265259,gliner-finetuned
+EN100114,gliner,FP_overlap,835,845,leucopenia,clinical sign or symptom,0.7582255005836487,gliner-finetuned
+EN100114,gliner,FP_overlap,886,897,lymphopenia,clinical sign or symptom,0.7167593240737915,gliner-finetuned
+EN100114,gliner,FP_overlap,1361,1374,ascitic fluid,clinical sign or symptom,0.6470844745635986,gliner-finetuned
+EN100114,gliner,FP_overlap,1406,1416,thickening,clinical sign or symptom,0.5545036196708679,gliner-finetuned
+EN100114,gliner,FP_overlap,1420,1429,enteritis,clinical sign or symptom,0.4289923310279846,gliner-finetuned
+EN100114,gliner,FP_overlap,1439,1454,lymphadenopathy,clinical sign or symptom,0.8794393539428711,gliner-finetuned
+EN100114,gliner,FP_overlap,1465,1476,abnormality,clinical sign or symptom,0.6313316226005554,gliner-finetuned
+EN100114,gliner,FP_overlap,2104,2111,varices,clinical sign or symptom,0.5578151345252991,gliner-finetuned
+EN100114,gliner,FP_overlap,2225,2237,granulations,clinical sign or symptom,0.7315424680709839,gliner-finetuned
+EN100114,gliner,FP_overlap,2359,2371,inflammation,clinical sign or symptom,0.6706929802894592,gliner-finetuned
+EN100114,gliner,FP_overlap,3206,3219,ascitic fluid,clinical sign or symptom,0.42507869005203247,gliner-finetuned
+EN100114,gliner,FP_overlap,3287,3295,symptoms,clinical sign or symptom,0.4913558065891266,gliner-finetuned
+EN100114,ensemble,FN_overlap,121,139,autoimmune disease,CLINENTITY,,e3c-gold
+EN100114,ensemble,FN_overlap,165,174,hepatitis,CLINENTITY,,e3c-gold
+EN100114,ensemble,FN_overlap,222,230,diabetes,CLINENTITY,,e3c-gold
+EN100114,ensemble,FN_overlap,232,244,hypertension,CLINENTITY,,e3c-gold
+EN100114,ensemble,FN_overlap,1519,1545,bilateral pleural effusion,CLINENTITY,,e3c-gold
+EN100114,ensemble,FN_overlap,1981,2007,bilateral pleural effusion,CLINENTITY,,e3c-gold
+EN100114,ensemble,FN_overlap,2373,2401,Systemic lupus erythematosus,CLINENTITY,,e3c-gold
+EN100114,ensemble,FP_overlap,615,625,distension,clinical sign or symptom,0.8762884140014648,gliner-finetuned
+EN100114,ensemble,FP_overlap,714,721,lesions,clinical sign or symptom,0.8071508407592773,gliner-finetuned
+EN100114,ensemble,FP_overlap,723,738,lymphadenopathy,clinical sign or symptom,0.921595573425293,gliner-finetuned
+EN100114,ensemble,FP_overlap,743,761,hepatosplenomegaly,Sign_symptom,0.8158777952194214,biomedical-ner-all
+EN100114,ensemble,FP_overlap,794,799,edema,clinical sign or symptom,0.9320875406265259,gliner-finetuned
+EN100114,ensemble,FP_overlap,835,845,leucopenia,clinical sign or symptom,0.7582255005836487,gliner-finetuned
+EN100114,ensemble,FP_overlap,886,897,lymphopenia,clinical sign or symptom,0.7167593240737915,gliner-finetuned
+EN100114,ensemble,FP_overlap,1369,1374,fluid,Sign_symptom,0.917144775390625,biomedical-ner-all
+EN100114,ensemble,FP_overlap,1406,1416,thickening,clinical sign or symptom,0.5545036196708679,gliner-finetuned
+EN100114,ensemble,FP_overlap,1420,1429,enteritis,clinical sign or symptom,0.4289923310279846,gliner-finetuned
+EN100114,ensemble,FP_overlap,1439,1454,lymphadenopathy,clinical sign or symptom,0.8794393539428711,gliner-finetuned
+EN100114,ensemble,FP_overlap,1465,1476,abnormality,clinical sign or symptom,0.6313316226005554,gliner-finetuned
+EN100114,ensemble,FP_overlap,2104,2111,varices,clinical sign or symptom,0.5578151345252991,gliner-finetuned
+EN100114,ensemble,FP_overlap,2225,2237,granulations,clinical sign or symptom,0.7315424680709839,gliner-finetuned
+EN100114,ensemble,FP_overlap,2359,2371,inflammation,clinical sign or symptom,0.6706929802894592,gliner-finetuned
+EN100114,ensemble,FP_overlap,3015,3036,Erythematosus Disease,Disease_disorder,0.9717515110969543,biomedical-ner-all
+EN100114,ensemble,FP_overlap,3206,3219,ascitic fluid,Sign_symptom,0.7681199312210083,biomedical-ner-all
+EN100114,ensemble,FP_overlap,3287,3295,symptoms,Sign_symptom,0.999904990196228,biomedical-ner-all
+EN100123,d4data,FN_overlap,114,119,fever,CLINENTITY,,e3c-gold
+EN100123,d4data,FN_overlap,153,164,hypotension,CLINENTITY,,e3c-gold
+EN100123,d4data,FN_overlap,179,189,tachypnoea,CLINENTITY,,e3c-gold
+EN100123,d4data,FN_overlap,221,230,neck pain,CLINENTITY,,e3c-gold
+EN100123,d4data,FN_overlap,601,625,Henoch-Schönlein purpura,CLINENTITY,,e3c-gold
+EN100123,d4data,FN_overlap,1034,1053,Fournier's gangrene,CLINENTITY,,e3c-gold
+EN100123,d4data,FN_overlap,2565,2597,ventilation associated pneumonia,CLINENTITY,,e3c-gold
+EN100123,d4data,FN_overlap,3342,3370,left jugular vein thrombosis,CLINENTITY,,e3c-gold
+EN100123,d4data,FP_overlap,240,244,pain,Sign_symptom,0.999969482421875,biomedical-ner-all
+EN100123,d4data,FP_overlap,256,262,oedema,Sign_symptom,0.9700813293457031,biomedical-ner-all
+EN100123,d4data,FP_overlap,400,407,abscess,Disease_disorder,0.7181158065795898,biomedical-ner-all
+EN100123,d4data,FP_overlap,495,499,ERPC,Disease_disorder,0.7493846416473389,biomedical-ner-all
+EN100123,d4data,FP_overlap,962,983,soft tissue stranding,Sign_symptom,0.8645421862602234,biomedical-ner-all
+EN100123,d4data,FP_overlap,2628,2634,oedema,Sign_symptom,0.9999504089355469,biomedical-ner-all
+EN100123,d4data,FP_overlap,2679,2683,mass,Sign_symptom,0.9999476671218872,biomedical-ner-all
+EN100123,gliner,FN_overlap,601,625,Henoch-Schönlein purpura,CLINENTITY,,e3c-gold
+EN100123,gliner,FN_overlap,1034,1053,Fournier's gangrene,CLINENTITY,,e3c-gold
+EN100123,gliner,FN_overlap,2565,2597,ventilation associated pneumonia,CLINENTITY,,e3c-gold
+EN100123,gliner,FN_overlap,3342,3370,left jugular vein thrombosis,CLINENTITY,,e3c-gold
+EN100123,gliner,FP_overlap,240,244,pain,clinical sign or symptom,0.9692214727401733,gliner-finetuned
+EN100123,gliner,FP_overlap,256,262,oedema,clinical sign or symptom,0.9386785626411438,gliner-finetuned
+EN100123,gliner,FP_overlap,813,825,leukocytosis,clinical sign or symptom,0.7997171878814697,gliner-finetuned
+EN100123,gliner,FP_overlap,887,896,effusions,clinical sign or symptom,0.6142783761024475,gliner-finetuned
+EN100123,gliner,FP_overlap,912,923,enlargement,clinical sign or symptom,0.8742964863777161,gliner-finetuned
+EN100123,gliner,FP_overlap,941,951,thickening,clinical sign or symptom,0.7611023783683777,gliner-finetuned
+EN100123,gliner,FP_overlap,974,983,stranding,clinical sign or symptom,0.5855645537376404,gliner-finetuned
+EN100123,gliner,FP_overlap,997,1007,thickening,clinical sign or symptom,0.8265842795372009,gliner-finetuned
+EN100123,gliner,FP_overlap,1912,1919,febrile,clinical sign or symptom,0.8613945245742798,gliner-finetuned
+EN100123,gliner,FP_overlap,2628,2634,oedema,clinical sign or symptom,0.9415180683135986,gliner-finetuned
+EN100123,gliner,FP_overlap,2679,2683,mass,clinical sign or symptom,0.9135054349899292,gliner-finetuned
+EN100123,gliner,FP_overlap,3202,3210,afebrile,clinical sign or symptom,0.8634069561958313,gliner-finetuned
+EN100123,ensemble,FN_overlap,601,625,Henoch-Schönlein purpura,CLINENTITY,,e3c-gold
+EN100123,ensemble,FN_overlap,1034,1053,Fournier's gangrene,CLINENTITY,,e3c-gold
+EN100123,ensemble,FN_overlap,2565,2597,ventilation associated pneumonia,CLINENTITY,,e3c-gold
+EN100123,ensemble,FN_overlap,3342,3370,left jugular vein thrombosis,CLINENTITY,,e3c-gold
+EN100123,ensemble,FP_overlap,240,244,pain,Sign_symptom,0.999969482421875,biomedical-ner-all
+EN100123,ensemble,FP_overlap,256,262,oedema,Sign_symptom,0.9700813293457031,biomedical-ner-all
+EN100123,ensemble,FP_overlap,400,407,abscess,Disease_disorder,0.7181158065795898,biomedical-ner-all
+EN100123,ensemble,FP_overlap,495,499,ERPC,Disease_disorder,0.7493846416473389,biomedical-ner-all
+EN100123,ensemble,FP_overlap,813,825,leukocytosis,clinical sign or symptom,0.7997171878814697,gliner-finetuned
+EN100123,ensemble,FP_overlap,887,896,effusions,clinical sign or symptom,0.6142783761024475,gliner-finetuned
+EN100123,ensemble,FP_overlap,912,923,enlargement,clinical sign or symptom,0.8742964863777161,gliner-finetuned
+EN100123,ensemble,FP_overlap,941,951,thickening,clinical sign or symptom,0.7611023783683777,gliner-finetuned
+EN100123,ensemble,FP_overlap,962,983,soft tissue stranding,Sign_symptom,0.8645421862602234,biomedical-ner-all
+EN100123,ensemble,FP_overlap,997,1007,thickening,clinical sign or symptom,0.8265842795372009,gliner-finetuned
+EN100123,ensemble,FP_overlap,1912,1919,febrile,clinical sign or symptom,0.8613945245742798,gliner-finetuned
+EN100123,ensemble,FP_overlap,2628,2634,oedema,Sign_symptom,0.9999504089355469,biomedical-ner-all
+EN100123,ensemble,FP_overlap,2679,2683,mass,Sign_symptom,0.9999476671218872,biomedical-ner-all
+EN100123,ensemble,FP_overlap,3202,3210,afebrile,clinical sign or symptom,0.8634069561958313,gliner-finetuned
+EN100129,d4data,FN_overlap,70,79,headaches,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,155,164,headaches,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,305,309,aura,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,341,349,headache,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,351,360,Headaches,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,650,653,SWS,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,719,727,seizures,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,803,822,port wine birthmark,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,1220,1235,port wine stain,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,1284,1287,SWS,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,1462,1479,chronic headaches,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,1560,1569,headaches,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,2300,2316,anxiety disorder,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,2381,2392,hemiparesis,CLINENTITY,,e3c-gold
+EN100129,d4data,FN_overlap,3380,3404,mildly mentally retarded,CLINENTITY,,e3c-gold
+EN100129,d4data,FP_overlap,1037,1055,normal development,Sign_symptom,0.9447298645973206,biomedical-ner-all
+EN100129,d4data,FP_overlap,1835,1845,overgrowth,Sign_symptom,0.8114844560623169,biomedical-ner-all
+EN100129,d4data,FP_overlap,2426,2433,atrophy,Sign_symptom,0.9997127652168274,biomedical-ner-all
+EN100129,d4data,FP_overlap,2507,2521,calcifications,Sign_symptom,0.9579473733901978,biomedical-ner-all
+EN100129,d4data,FP_overlap,2599,2606,dilated,Sign_symptom,0.8759310245513916,biomedical-ner-all
+EN100129,d4data,FP_overlap,2905,2922,venous formations,Sign_symptom,0.9981220960617065,biomedical-ner-all
+EN100129,d4data,FP_overlap,3011,3030,vascular formations,Sign_symptom,0.9977607727050781,biomedical-ner-all
+EN100129,gliner,FN_overlap,305,309,aura,CLINENTITY,,e3c-gold
+EN100129,gliner,FN_overlap,1389,1405,anxiety disorder,CLINENTITY,,e3c-gold
+EN100129,gliner,FN_overlap,1437,1453,anxiety disorder,CLINENTITY,,e3c-gold
+EN100129,gliner,FN_overlap,2222,2247,glaucoma of the right eye,CLINENTITY,,e3c-gold
+EN100129,gliner,FN_overlap,3285,3309,mildly mentally retarded,CLINENTITY,,e3c-gold
+EN100129,gliner,FN_overlap,3380,3404,mildly mentally retarded,CLINENTITY,,e3c-gold
+EN100129,gliner,FP_overlap,1597,1606,heaviness,clinical sign or symptom,0.8250699043273926,gliner-finetuned
+EN100129,gliner,FP_overlap,1676,1681,nevus,clinical sign or symptom,0.8399986624717712,gliner-finetuned
+EN100129,gliner,FP_overlap,1835,1845,overgrowth,clinical sign or symptom,0.8252147436141968,gliner-finetuned
+EN100129,gliner,FP_overlap,1867,1877,overgrowth,clinical sign or symptom,0.8758882880210876,gliner-finetuned
+EN100129,gliner,FP_overlap,1913,1922,blanching,clinical sign or symptom,0.6363263726234436,gliner-finetuned
+EN100129,gliner,FP_overlap,1967,1978,enlargement,clinical sign or symptom,0.5573980808258057,gliner-finetuned
+EN100129,gliner,FP_overlap,2006,2015,asymmetry,clinical sign or symptom,0.8383675813674927,gliner-finetuned
+EN100129,gliner,FP_overlap,2426,2433,atrophy,clinical sign or symptom,0.9212419390678406,gliner-finetuned
+EN100129,gliner,FP_overlap,2507,2521,calcifications,clinical sign or symptom,0.7048094272613525,gliner-finetuned
+EN100129,gliner,FP_overlap,2681,2688,atrophy,clinical sign or symptom,0.7993890643119812,gliner-finetuned
+EN100129,gliner,FP_overlap,2912,2922,formations,clinical sign or symptom,0.4222462475299835,gliner-finetuned
+EN100129,ensemble,FN_overlap,305,309,aura,CLINENTITY,,e3c-gold
+EN100129,ensemble,FN_overlap,3380,3404,mildly mentally retarded,CLINENTITY,,e3c-gold
+EN100129,ensemble,FP_overlap,1037,1055,normal development,Sign_symptom,0.9447298645973206,biomedical-ner-all
+EN100129,ensemble,FP_overlap,1597,1606,heaviness,clinical sign or symptom,0.8250699043273926,gliner-finetuned
+EN100129,ensemble,FP_overlap,1676,1681,nevus,clinical sign or symptom,0.8399986624717712,gliner-finetuned
+EN100129,ensemble,FP_overlap,1835,1845,overgrowth,clinical sign or symptom,0.8252147436141968,gliner-finetuned
+EN100129,ensemble,FP_overlap,1867,1877,overgrowth,clinical sign or symptom,0.8758882880210876,gliner-finetuned
+EN100129,ensemble,FP_overlap,1913,1922,blanching,clinical sign or symptom,0.6363263726234436,gliner-finetuned
+EN100129,ensemble,FP_overlap,1967,1978,enlargement,clinical sign or symptom,0.5573980808258057,gliner-finetuned
+EN100129,ensemble,FP_overlap,2006,2015,asymmetry,clinical sign or symptom,0.8383675813674927,gliner-finetuned
+EN100129,ensemble,FP_overlap,2426,2433,atrophy,Sign_symptom,0.9997127652168274,biomedical-ner-all
+EN100129,ensemble,FP_overlap,2507,2521,calcifications,Sign_symptom,0.9579473733901978,biomedical-ner-all
+EN100129,ensemble,FP_overlap,2599,2606,dilated,Sign_symptom,0.8759310245513916,biomedical-ner-all
+EN100129,ensemble,FP_overlap,2681,2688,atrophy,clinical sign or symptom,0.7993890643119812,gliner-finetuned
+EN100129,ensemble,FP_overlap,2905,2922,venous formations,Sign_symptom,0.9981220960617065,biomedical-ner-all
+EN100129,ensemble,FP_overlap,3011,3030,vascular formations,Sign_symptom,0.9977607727050781,biomedical-ner-all
+EN100247,d4data,FN_overlap,58,114,"swelling, pain, and limitation of movement at knee joint",CLINENTITY,,e3c-gold
+EN100247,d4data,FN_overlap,68,114,"pain, and limitation of movement at knee joint",CLINENTITY,,e3c-gold
+EN100247,d4data,FN_overlap,147,179,swellings and pain at knee joint,CLINENTITY,,e3c-gold
+EN100247,d4data,FN_overlap,788,811,synovial chondromatosis,CLINENTITY,,e3c-gold
+EN100247,d4data,FN_overlap,1700,1723,synovial chondromatosis,CLINENTITY,,e3c-gold
+EN100247,d4data,FP_overlap,417,421,mass,Sign_symptom,0.9996098875999451,biomedical-ner-all
+EN100247,d4data,FP_overlap,612,632,degenerative changes,Sign_symptom,0.832969069480896,biomedical-ner-all
+EN100247,d4data,FP_overlap,666,670,mass,Sign_symptom,0.8238754272460938,biomedical-ner-all
+EN100247,d4data,FP_overlap,758,770,loose bodies,Sign_symptom,0.9661206007003784,biomedical-ner-all
+EN100247,d4data,FP_overlap,1360,1364,mass,Sign_symptom,0.999951958656311,biomedical-ner-all
+EN100247,d4data,FP_overlap,1382,1386,mass,Sign_symptom,0.7076799273490906,biomedical-ner-all
+EN100247,d4data,FP_overlap,1675,1679,mass,Sign_symptom,0.9999362230300903,biomedical-ner-all
+EN100247,d4data,FP_overlap,1938,1942,pain,Sign_symptom,0.9999520778656006,biomedical-ner-all
+EN100247,gliner,FN_overlap,78,114,limitation of movement at knee joint,CLINENTITY,,e3c-gold
+EN100247,gliner,FN_overlap,1700,1723,synovial chondromatosis,CLINENTITY,,e3c-gold
+EN100247,gliner,FP_overlap,417,421,mass,clinical sign or symptom,0.9274231195449829,gliner-finetuned
+EN100247,gliner,FP_overlap,612,632,degenerative changes,clinical sign or symptom,0.5510462522506714,gliner-finetuned
+EN100247,gliner,FP_overlap,657,665,calcific,clinical sign or symptom,0.5046197175979614,gliner-finetuned
+EN100247,gliner,FP_overlap,666,670,mass,clinical sign or symptom,0.9368143677711487,gliner-finetuned
+EN100247,gliner,FP_overlap,758,770,loose bodies,clinical sign or symptom,0.4784887433052063,gliner-finetuned
+EN100247,gliner,FP_overlap,898,908,Scalloping,clinical sign or symptom,0.8795074820518494,gliner-finetuned
+EN100247,gliner,FP_overlap,1360,1364,mass,clinical sign or symptom,0.9167195558547974,gliner-finetuned
+EN100247,gliner,FP_overlap,1382,1386,mass,clinical sign or symptom,0.7385278344154358,gliner-finetuned
+EN100247,gliner,FP_overlap,1599,1603,mass,clinical sign or symptom,0.9050883650779724,gliner-finetuned
+EN100247,gliner,FP_overlap,1675,1679,mass,clinical sign or symptom,0.8822517991065979,gliner-finetuned
+EN100247,gliner,FP_overlap,1801,1811,Recurrence,clinical sign or symptom,0.7575785517692566,gliner-finetuned
+EN100247,gliner,FP_overlap,1938,1942,pain,clinical sign or symptom,0.9867889285087585,gliner-finetuned
+EN100247,gliner,FP_overlap,1952,1962,complaints,clinical sign or symptom,0.552744448184967,gliner-finetuned
+EN100247,ensemble,FN_overlap,1700,1723,synovial chondromatosis,CLINENTITY,,e3c-gold
+EN100247,ensemble,FP_overlap,417,421,mass,Sign_symptom,0.9996098875999451,biomedical-ner-all
+EN100247,ensemble,FP_overlap,612,632,degenerative changes,Sign_symptom,0.832969069480896,biomedical-ner-all
+EN100247,ensemble,FP_overlap,657,665,calcific,clinical sign or symptom,0.5046197175979614,gliner-finetuned
+EN100247,ensemble,FP_overlap,666,670,mass,clinical sign or symptom,0.9368143677711487,gliner-finetuned
+EN100247,ensemble,FP_overlap,758,770,loose bodies,Sign_symptom,0.9661206007003784,biomedical-ner-all
+EN100247,ensemble,FP_overlap,898,908,Scalloping,clinical sign or symptom,0.8795074820518494,gliner-finetuned
+EN100247,ensemble,FP_overlap,1360,1364,mass,Sign_symptom,0.999951958656311,biomedical-ner-all
+EN100247,ensemble,FP_overlap,1382,1386,mass,clinical sign or symptom,0.7385278344154358,gliner-finetuned
+EN100247,ensemble,FP_overlap,1599,1603,mass,clinical sign or symptom,0.9050883650779724,gliner-finetuned
+EN100247,ensemble,FP_overlap,1675,1679,mass,Sign_symptom,0.9999362230300903,biomedical-ner-all
+EN100247,ensemble,FP_overlap,1801,1811,Recurrence,clinical sign or symptom,0.7575785517692566,gliner-finetuned
+EN100247,ensemble,FP_overlap,1938,1942,pain,Sign_symptom,0.9999520778656006,biomedical-ner-all
+EN100247,ensemble,FP_overlap,1952,1962,complaints,clinical sign or symptom,0.552744448184967,gliner-finetuned
+EN100275,d4data,FN_overlap,143,158,not menstruated,CLINENTITY,,e3c-gold
+EN100275,d4data,FN_overlap,421,435,menstrual pain,CLINENTITY,,e3c-gold
+EN100275,d4data,FN_overlap,698,718,secondary amenorrhea,CLINENTITY,,e3c-gold
+EN100275,d4data,FN_overlap,876,898,right pleural effusion,CLINENTITY,,e3c-gold
+EN100275,d4data,FN_overlap,1750,1780,adhesions in the uterine cavum,CLINENTITY,,e3c-gold
+EN100275,d4data,FN_overlap,1875,1895,secondary amenorrhea,CLINENTITY,,e3c-gold
+EN100275,d4data,FN_overlap,1904,1929,tuberculosis endometritis,CLINENTITY,,e3c-gold
+EN100275,d4data,FN_overlap,2295,2315,secondary amenorrhea,CLINENTITY,,e3c-gold
+EN100275,d4data,FP_overlap,942,961,ethmoidal sinusitis,Disease_disorder,0.7116706371307373,biomedical-ner-all
+EN100275,d4data,FP_overlap,2813,2827,aplastic cells,Sign_symptom,0.7113531827926636,biomedical-ner-all
+EN100275,gliner,FN_overlap,143,158,not menstruated,CLINENTITY,,e3c-gold
+EN100275,gliner,FN_overlap,876,898,right pleural effusion,CLINENTITY,,e3c-gold
+EN100275,gliner,FN_overlap,1904,1929,tuberculosis endometritis,CLINENTITY,,e3c-gold
+EN100275,gliner,FN_overlap,2326,2351,tuberculosis endometritis,CLINENTITY,,e3c-gold
+EN100275,gliner,FP_overlap,952,961,sinusitis,clinical sign or symptom,0.6627330780029297,gliner-finetuned
+EN100275,gliner,FP_overlap,1237,1245,bleeding,clinical sign or symptom,0.7530974745750427,gliner-finetuned
+EN100275,gliner,FP_overlap,2111,2121,granulomas,clinical sign or symptom,0.732073187828064,gliner-finetuned
+EN100275,gliner,FP_overlap,2755,2761,polyps,clinical sign or symptom,0.7080643177032471,gliner-finetuned
+EN100275,ensemble,FN_overlap,143,158,not menstruated,CLINENTITY,,e3c-gold
+EN100275,ensemble,FN_overlap,876,898,right pleural effusion,CLINENTITY,,e3c-gold
+EN100275,ensemble,FN_overlap,1904,1929,tuberculosis endometritis,CLINENTITY,,e3c-gold
+EN100275,ensemble,FP_overlap,942,961,ethmoidal sinusitis,Disease_disorder,0.7116706371307373,biomedical-ner-all
+EN100275,ensemble,FP_overlap,1237,1245,bleeding,clinical sign or symptom,0.7530974745750427,gliner-finetuned
+EN100275,ensemble,FP_overlap,2111,2121,granulomas,clinical sign or symptom,0.732073187828064,gliner-finetuned
+EN100275,ensemble,FP_overlap,2755,2761,polyps,clinical sign or symptom,0.7080643177032471,gliner-finetuned
+EN100275,ensemble,FP_overlap,2813,2827,aplastic cells,Sign_symptom,0.7113531827926636,biomedical-ner-all
+EN100315,d4data,FN_overlap,607,641,dislocated head of the right femur,CLINENTITY,,e3c-gold
+EN100315,d4data,FN_overlap,756,790,fractures of the head of the femur,CLINENTITY,,e3c-gold
+EN100315,d4data,FN_overlap,848,893,Salter I epiphyseal separation of the humerus,CLINENTITY,,e3c-gold
+EN100315,d4data,FN_overlap,956,970,dislocated hip,CLINENTITY,,e3c-gold
+EN100315,d4data,FP_overlap,288,296,deformed,Sign_symptom,0.9358091950416565,biomedical-ner-all
+EN100315,d4data,FP_overlap,319,326,painful,Sign_symptom,0.99695885181427,biomedical-ner-all
+EN100315,d4data,FP_overlap,407,416,shortened,Sign_symptom,0.8485152721405029,biomedical-ner-all
+EN100315,d4data,FP_overlap,471,479,rotation,Sign_symptom,0.9899521470069885,biomedical-ner-all
+EN100315,d4data,FP_overlap,1139,1157,bilateral symmetry,Sign_symptom,0.8664718866348267,biomedical-ner-all
+EN100315,d4data,FP_overlap,1612,1619,changes,Sign_symptom,0.9938859343528748,biomedical-ner-all
+EN100315,gliner,FN_overlap,104,110,trauma,CLINENTITY,,e3c-gold
+EN100315,gliner,FN_overlap,1590,1608,avascular necrosis,CLINENTITY,,e3c-gold
+EN100315,gliner,FP_overlap,288,296,deformed,clinical sign or symptom,0.8022342920303345,gliner-finetuned
+EN100315,gliner,FP_overlap,319,326,painful,clinical sign or symptom,0.7649068236351013,gliner-finetuned
+EN100315,gliner,FP_overlap,407,416,shortened,clinical sign or symptom,0.6731882095336914,gliner-finetuned
+EN100315,gliner,FP_overlap,421,427,flexed,clinical sign or symptom,0.6808399558067322,gliner-finetuned
+EN100315,gliner,FP_overlap,451,460,adduction,clinical sign or symptom,0.6103127002716064,gliner-finetuned
+EN100315,gliner,FP_overlap,471,479,rotation,clinical sign or symptom,0.409529447555542,gliner-finetuned
+EN100315,gliner,FP_overlap,726,737,dislocation,clinical sign or symptom,0.669992983341217,gliner-finetuned
+EN100315,gliner,FP_overlap,1197,1207,detachment,clinical sign or symptom,0.7036489844322205,gliner-finetuned
+EN100315,gliner,FP_overlap,1494,1504,recidivism,clinical sign or symptom,0.6894623041152954,gliner-finetuned
+EN100315,gliner,FP_overlap,1612,1619,changes,clinical sign or symptom,0.6059061288833618,gliner-finetuned
+EN100315,ensemble,FP_overlap,288,296,deformed,Sign_symptom,0.9358091950416565,biomedical-ner-all
+EN100315,ensemble,FP_overlap,319,326,painful,Sign_symptom,0.99695885181427,biomedical-ner-all
+EN100315,ensemble,FP_overlap,407,416,shortened,Sign_symptom,0.8485152721405029,biomedical-ner-all
+EN100315,ensemble,FP_overlap,421,427,flexed,clinical sign or symptom,0.6808399558067322,gliner-finetuned
+EN100315,ensemble,FP_overlap,451,460,adduction,clinical sign or symptom,0.6103127002716064,gliner-finetuned
+EN100315,ensemble,FP_overlap,471,479,rotation,Sign_symptom,0.9899521470069885,biomedical-ner-all
+EN100315,ensemble,FP_overlap,726,737,dislocation,clinical sign or symptom,0.669992983341217,gliner-finetuned
+EN100315,ensemble,FP_overlap,1139,1157,bilateral symmetry,Sign_symptom,0.8664718866348267,biomedical-ner-all
+EN100315,ensemble,FP_overlap,1197,1207,detachment,clinical sign or symptom,0.7036489844322205,gliner-finetuned
+EN100315,ensemble,FP_overlap,1494,1504,recidivism,clinical sign or symptom,0.6894623041152954,gliner-finetuned
+EN100315,ensemble,FP_overlap,1612,1619,changes,Sign_symptom,0.9938859343528748,biomedical-ner-all
+EN100339,d4data,FN_overlap,97,117,chronic pancreatitis,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,175,187,pancreatitis,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,287,298,renal colic,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,351,364,renal calculi,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,458,476,pancreatic atrophy,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,544,564,chronic pancreatitis,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,632,656,pancreatic insufficiency,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,667,682,epigastric pain,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,684,692,vomiting,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,694,705,steatorrhea,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,762,780,acute pancreatitis,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,1017,1029,pancreatitis,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,1829,1853,pancreatic insufficiency,CLINENTITY,,e3c-gold
+EN100339,d4data,FN_overlap,2090,2096,cancer,CLINENTITY,,e3c-gold
+EN100339,d4data,FP_overlap,506,520,calcifications,Sign_symptom,0.7326544523239136,biomedical-ner-all
+EN100339,d4data,FP_overlap,607,615,symptoms,Sign_symptom,0.945046067237854,biomedical-ner-all
+EN100339,d4data,FP_overlap,1129,1148,parenchymal atrophy,Sign_symptom,0.821587324142456,biomedical-ner-all
+EN100339,d4data,FP_overlap,1164,1177,ductal stones,Sign_symptom,0.7541879415512085,biomedical-ner-all
+EN100339,d4data,FP_overlap,1183,1198,ductal dilation,Sign_symptom,0.7498358488082886,biomedical-ner-all
+EN100339,d4data,FP_overlap,1982,2003,pancreatic malignancy,Disease_disorder,0.823416531085968,biomedical-ner-all
+EN100339,gliner,FN_overlap,97,117,chronic pancreatitis,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,175,187,pancreatitis,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,287,298,renal colic,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,544,564,chronic pancreatitis,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,632,656,pancreatic insufficiency,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,762,780,acute pancreatitis,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,1017,1029,pancreatitis,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,1370,1393,hereditary pancreatitis,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,1829,1853,pancreatic insufficiency,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,1878,1890,pancreatitis,CLINENTITY,,e3c-gold
+EN100339,gliner,FN_overlap,2090,2096,cancer,CLINENTITY,,e3c-gold
+EN100339,gliner,FP_overlap,163,171,symptoms,clinical sign or symptom,0.656033456325531,gliner-finetuned
+EN100339,gliner,FP_overlap,506,520,calcifications,clinical sign or symptom,0.7795091867446899,gliner-finetuned
+EN100339,gliner,FP_overlap,710,721,weight loss,clinical sign or symptom,0.7048491835594177,gliner-finetuned
+EN100339,gliner,FP_overlap,1141,1148,atrophy,clinical sign or symptom,0.851205587387085,gliner-finetuned
+EN100339,gliner,FP_overlap,1171,1177,stones,clinical sign or symptom,0.5770333409309387,gliner-finetuned
+EN100339,ensemble,FN_overlap,97,117,chronic pancreatitis,CLINENTITY,,e3c-gold
+EN100339,ensemble,FN_overlap,175,187,pancreatitis,CLINENTITY,,e3c-gold
+EN100339,ensemble,FN_overlap,287,298,renal colic,CLINENTITY,,e3c-gold
+EN100339,ensemble,FN_overlap,544,564,chronic pancreatitis,CLINENTITY,,e3c-gold
+EN100339,ensemble,FN_overlap,632,656,pancreatic insufficiency,CLINENTITY,,e3c-gold
+EN100339,ensemble,FN_overlap,762,780,acute pancreatitis,CLINENTITY,,e3c-gold
+EN100339,ensemble,FN_overlap,1017,1029,pancreatitis,CLINENTITY,,e3c-gold
+EN100339,ensemble,FN_overlap,1829,1853,pancreatic insufficiency,CLINENTITY,,e3c-gold
+EN100339,ensemble,FN_overlap,2090,2096,cancer,CLINENTITY,,e3c-gold
+EN100339,ensemble,FP_overlap,163,171,symptoms,clinical sign or symptom,0.656033456325531,gliner-finetuned
+EN100339,ensemble,FP_overlap,506,520,calcifications,clinical sign or symptom,0.7795091867446899,gliner-finetuned
+EN100339,ensemble,FP_overlap,607,615,symptoms,Sign_symptom,0.945046067237854,biomedical-ner-all
+EN100339,ensemble,FP_overlap,710,721,weight loss,clinical sign or symptom,0.7048491835594177,gliner-finetuned
+EN100339,ensemble,FP_overlap,1141,1148,atrophy,clinical sign or symptom,0.851205587387085,gliner-finetuned
+EN100339,ensemble,FP_overlap,1164,1177,ductal stones,Sign_symptom,0.7541879415512085,biomedical-ner-all
+EN100339,ensemble,FP_overlap,1183,1198,ductal dilation,Sign_symptom,0.7498358488082886,biomedical-ner-all
+EN100339,ensemble,FP_overlap,1982,2003,pancreatic malignancy,Disease_disorder,0.823416531085968,biomedical-ner-all
+EN100340,d4data,FN_overlap,185,206,postpartum hemorrhage,CLINENTITY,,e3c-gold
+EN100340,d4data,FN_overlap,446,462,involuted uterus,CLINENTITY,,e3c-gold
+EN100340,d4data,FN_overlap,636,657,postpartum hemorrhage,CLINENTITY,,e3c-gold
+EN100340,d4data,FN_overlap,673,685,coagulopathy,CLINENTITY,,e3c-gold
+EN100340,d4data,FN_overlap,842,854,coagulopathy,CLINENTITY,,e3c-gold
+EN100340,d4data,FN_overlap,859,865,anemia,CLINENTITY,,e3c-gold
+EN100340,d4data,FN_overlap,904,927,severe thrombocytopenia,CLINENTITY,,e3c-gold
+EN100340,d4data,FN_overlap,1754,1764,rebleeding,CLINENTITY,,e3c-gold
+EN100340,d4data,FN_overlap,2053,2063,hemorrhage,CLINENTITY,,e3c-gold
+EN100340,d4data,FP_overlap,1969,1985,arterial vessels,Sign_symptom,0.9871476888656616,biomedical-ner-all
+EN100340,gliner,FP_overlap,332,343,tachycardia,clinical sign or symptom,0.8466090559959412,gliner-finetuned
+EN100340,gliner,FP_overlap,369,377,polypnea,clinical sign or symptom,0.7934817671775818,gliner-finetuned
+EN100340,gliner,FP_overlap,508,515,lesions,clinical sign or symptom,0.7744519710540771,gliner-finetuned
+EN100340,gliner,FP_overlap,519,524,fluid,clinical sign or symptom,0.47678524255752563,gliner-finetuned
+EN100340,gliner,FP_overlap,590,597,purpura,clinical sign or symptom,0.8239465355873108,gliner-finetuned
+EN100340,gliner,FP_overlap,1986,1999,proliferation,clinical sign or symptom,0.5291721224784851,gliner-finetuned
+EN100340,ensemble,FP_overlap,332,343,tachycardia,clinical sign or symptom,0.8466090559959412,gliner-finetuned
+EN100340,ensemble,FP_overlap,369,377,polypnea,clinical sign or symptom,0.7934817671775818,gliner-finetuned
+EN100340,ensemble,FP_overlap,508,515,lesions,clinical sign or symptom,0.7744519710540771,gliner-finetuned
+EN100340,ensemble,FP_overlap,519,524,fluid,clinical sign or symptom,0.47678524255752563,gliner-finetuned
+EN100340,ensemble,FP_overlap,590,597,purpura,clinical sign or symptom,0.8239465355873108,gliner-finetuned
+EN100340,ensemble,FP_overlap,1969,1985,arterial vessels,Sign_symptom,0.9871476888656616,biomedical-ner-all
+EN100340,ensemble,FP_overlap,1986,1999,proliferation,clinical sign or symptom,0.5291721224784851,gliner-finetuned
+EN100345,d4data,FN_overlap,568,607,dislocation of the three lesser fingers,CLINENTITY,,e3c-gold
+EN100345,d4data,FN_overlap,624,674,fractures of the hamatum and the second metacarpal,CLINENTITY,,e3c-gold
+EN100345,d4data,FP_overlap,122,128,trauma,Sign_symptom,0.9633427858352661,biomedical-ner-all
+EN100345,d4data,FP_overlap,468,475,deficit,Sign_symptom,0.9999493360519409,biomedical-ner-all
+EN100345,gliner,FN_overlap,624,674,fractures of the hamatum and the second metacarpal,CLINENTITY,,e3c-gold
+EN100345,gliner,FP_overlap,122,128,trauma,clinical sign or symptom,0.8300999402999878,gliner-finetuned
+EN100345,gliner,FP_overlap,200,207,crushed,clinical sign or symptom,0.5527697205543518,gliner-finetuned
+EN100345,gliner,FP_overlap,468,475,deficit,clinical sign or symptom,0.718664824962616,gliner-finetuned
+EN100345,gliner,FP_overlap,758,767,displaced,clinical sign or symptom,0.7516821622848511,gliner-finetuned
+EN100345,gliner,FP_overlap,962,967,wound,clinical sign or symptom,0.4318523406982422,gliner-finetuned
+EN100345,gliner,FP_overlap,1194,1202,painless,clinical sign or symptom,0.8106760382652283,gliner-finetuned
+EN100345,ensemble,FN_overlap,624,674,fractures of the hamatum and the second metacarpal,CLINENTITY,,e3c-gold
+EN100345,ensemble,FP_overlap,122,128,trauma,Sign_symptom,0.9633427858352661,biomedical-ner-all
+EN100345,ensemble,FP_overlap,200,207,crushed,clinical sign or symptom,0.5527697205543518,gliner-finetuned
+EN100345,ensemble,FP_overlap,468,475,deficit,Sign_symptom,0.9999493360519409,biomedical-ner-all
+EN100345,ensemble,FP_overlap,758,767,displaced,clinical sign or symptom,0.7516821622848511,gliner-finetuned
+EN100345,ensemble,FP_overlap,962,967,wound,clinical sign or symptom,0.4318523406982422,gliner-finetuned
+EN100345,ensemble,FP_overlap,1194,1202,painless,clinical sign or symptom,0.8106760382652283,gliner-finetuned
+EN100372,d4data,FN_overlap,297,320,perinatal complications,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,621,641,abdominal distension,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,828,836,jaundice,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,838,846,vomiting,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,859,875,bowel complaints,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1013,1022,hypotonic,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1024,1035,tachycardic,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1052,1068,lymphoadenopathy,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1073,1092,hepato-splenomegaly,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1117,1129,pancytopenia,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1404,1415,low albumin,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1432,1462,increased alkaline phosphatase,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1481,1495,low fibrinogen,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1739,1751,hepatomegaly,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1758,1770,splenomegaly,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1799,1806,ascites,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1819,1838,hepato-splenomegaly,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1840,1852,pancytopenia,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,1876,1894,hypofibrinogenemia,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,2111,2114,SAM,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,2731,2749,Griscelli Syndrome,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,2882,2900,Griscelli Syndrome,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,3052,3082,Macrophage activation syndrome,CLINENTITY,,e3c-gold
+EN100372,d4data,FN_overlap,3096,3121,Griscelli syndrome type 2,CLINENTITY,,e3c-gold
+EN100372,d4data,FP_overlap,2051,2075,haemophagocytic activity,Sign_symptom,0.8975237607955933,biomedical-ner-all
+EN100372,d4data,FP_overlap,2643,2652,infection,Disease_disorder,0.9995540976524353,biomedical-ner-all
+EN100372,d4data,FP_overlap,2845,2863,clumps of pigments,Sign_symptom,0.9795897603034973,biomedical-ner-all
+EN100372,d4data,FP_overlap,2931,2942,mutation in,Sign_symptom,0.9309666156768799,biomedical-ner-all
+EN100372,d4data,FP_overlap,3303,3314,involvement,Sign_symptom,0.9938163757324219,biomedical-ner-all
+EN100372,gliner,FN_overlap,73,98,Griscelli syndrome type 2,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,297,320,perinatal complications,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,1324,1344,cytoplasmic granules,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,1404,1415,low albumin,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,1432,1462,increased alkaline phosphatase,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,1481,1495,low fibrinogen,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,2111,2114,SAM,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,2731,2749,Griscelli Syndrome,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,2882,2900,Griscelli Syndrome,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,2985,3010,Griscelli syndrome type 2,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,3052,3082,Macrophage activation syndrome,CLINENTITY,,e3c-gold
+EN100372,gliner,FN_overlap,3096,3121,Griscelli syndrome type 2,CLINENTITY,,e3c-gold
+EN100372,gliner,FP_overlap,667,673,pallor,clinical sign or symptom,0.8996121287345886,gliner-finetuned
+EN100372,gliner,FP_overlap,877,885,bleeding,clinical sign or symptom,0.8491790294647217,gliner-finetuned
+EN100372,gliner,FP_overlap,916,926,complaints,clinical sign or symptom,0.4288879334926605,gliner-finetuned
+EN100372,gliner,FP_overlap,954,958,pale,clinical sign or symptom,0.7374921441078186,gliner-finetuned
+EN100372,gliner,FP_overlap,2931,2939,mutation,clinical sign or symptom,0.4296451210975647,gliner-finetuned
+EN100372,ensemble,FN_overlap,297,320,perinatal complications,CLINENTITY,,e3c-gold
+EN100372,ensemble,FN_overlap,1404,1415,low albumin,CLINENTITY,,e3c-gold
+EN100372,ensemble,FN_overlap,1432,1462,increased alkaline phosphatase,CLINENTITY,,e3c-gold
+EN100372,ensemble,FN_overlap,1481,1495,low fibrinogen,CLINENTITY,,e3c-gold
+EN100372,ensemble,FN_overlap,2111,2114,SAM,CLINENTITY,,e3c-gold
+EN100372,ensemble,FN_overlap,2731,2749,Griscelli Syndrome,CLINENTITY,,e3c-gold
+EN100372,ensemble,FN_overlap,2882,2900,Griscelli Syndrome,CLINENTITY,,e3c-gold
+EN100372,ensemble,FN_overlap,3052,3082,Macrophage activation syndrome,CLINENTITY,,e3c-gold
+EN100372,ensemble,FN_overlap,3096,3121,Griscelli syndrome type 2,CLINENTITY,,e3c-gold
+EN100372,ensemble,FP_overlap,667,673,pallor,clinical sign or symptom,0.8996121287345886,gliner-finetuned
+EN100372,ensemble,FP_overlap,877,885,bleeding,clinical sign or symptom,0.8491790294647217,gliner-finetuned
+EN100372,ensemble,FP_overlap,916,926,complaints,clinical sign or symptom,0.4288879334926605,gliner-finetuned
+EN100372,ensemble,FP_overlap,954,958,pale,clinical sign or symptom,0.7374921441078186,gliner-finetuned
+EN100372,ensemble,FP_overlap,2051,2075,haemophagocytic activity,Sign_symptom,0.8975237607955933,biomedical-ner-all
+EN100372,ensemble,FP_overlap,2643,2652,infection,Disease_disorder,0.9995540976524353,biomedical-ner-all
+EN100372,ensemble,FP_overlap,2845,2863,clumps of pigments,Sign_symptom,0.9795897603034973,biomedical-ner-all
+EN100372,ensemble,FP_overlap,2931,2942,mutation in,Sign_symptom,0.9309666156768799,biomedical-ner-all
+EN100372,ensemble,FP_overlap,3303,3314,involvement,Sign_symptom,0.9938163757324219,biomedical-ner-all
+EN100376,d4data,FN_overlap,470,490,respiratory distress,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,975,986,dehydration,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,1004,1012,vomiting,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,1196,1209,hypernatremia,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,1223,1235,hyperkalemia,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,1344,1356,leukocytosis,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,1617,1628,dehydration,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,1696,1704,acidosis,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,1709,1721,hyperkalemia,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,2296,2304,diarrhea,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,2356,2364,diarrhea,CLINENTITY,,e3c-gold
+EN100376,d4data,FN_overlap,3094,3098,MVID,CLINENTITY,,e3c-gold
+EN100376,d4data,FP_overlap,330,344,amniotic fluid,Sign_symptom,0.7553359270095825,biomedical-ner-all
+EN100376,d4data,FP_overlap,658,666,symptoms,Sign_symptom,0.9985542893409729,biomedical-ner-all
+EN100376,d4data,FP_overlap,925,933,apyrexia,Disease_disorder,0.839847981929779,biomedical-ner-all
+EN100376,d4data,FP_overlap,1088,1094,tender,Sign_symptom,0.999881386756897,biomedical-ner-all
+EN100376,d4data,FP_overlap,1761,1770,bat wings,Sign_symptom,0.901067852973938,biomedical-ner-all
+EN100376,d4data,FP_overlap,1859,1870,hyperechoic,Sign_symptom,0.9983155131340027,biomedical-ner-all
+EN100376,d4data,FP_overlap,2142,2153,cholestasis,Sign_symptom,0.7329695820808411,biomedical-ner-all
+EN100376,d4data,FP_overlap,2209,2218,infection,Disease_disorder,0.9514957070350647,biomedical-ner-all
+EN100376,d4data,FP_overlap,2680,2693,abnormalities,Sign_symptom,0.9999068975448608,biomedical-ner-all
+EN100376,d4data,FP_overlap,2731,2742,loss of the,Sign_symptom,0.8114528656005859,biomedical-ner-all
+EN100376,d4data,FP_overlap,2809,2819,PAS + band,Sign_symptom,0.8809855580329895,biomedical-ner-all
+EN100376,d4data,FP_overlap,3337,3349,septic shock,Disease_disorder,0.7430419921875,biomedical-ner-all
+EN100376,d4data,FP_overlap,3363,3368,organ,Disease_disorder,0.9798032641410828,biomedical-ner-all
+EN100376,gliner,FN_overlap,1650,1680,functional acute renal failure,CLINENTITY,,e3c-gold
+EN100376,gliner,FP_overlap,658,666,symptoms,clinical sign or symptom,0.7869609594345093,gliner-finetuned
+EN100376,gliner,FP_overlap,880,886,stools,clinical sign or symptom,0.6675412654876709,gliner-finetuned
+EN100376,gliner,FP_overlap,925,933,apyrexia,clinical sign or symptom,0.5405048131942749,gliner-finetuned
+EN100376,gliner,FP_overlap,1088,1094,tender,clinical sign or symptom,0.7998437285423279,gliner-finetuned
+EN100376,gliner,FP_overlap,1099,1108,distended,clinical sign or symptom,0.7911635041236877,gliner-finetuned
+EN100376,gliner,FP_overlap,1911,1924,malformations,clinical sign or symptom,0.4771677851676941,gliner-finetuned
+EN100376,gliner,FP_overlap,2619,2632,abnormalities,clinical sign or symptom,0.5173786878585815,gliner-finetuned
+EN100376,gliner,FP_overlap,2680,2693,abnormalities,clinical sign or symptom,0.5174518823623657,gliner-finetuned
+EN100376,gliner,FP_overlap,3015,3025,suffusions,clinical sign or symptom,0.5724068284034729,gliner-finetuned
+EN100376,gliner,FP_overlap,3246,3254,mutation,clinical sign or symptom,0.46504807472229004,gliner-finetuned
+EN100376,ensemble,FP_overlap,330,344,amniotic fluid,Sign_symptom,0.7553359270095825,biomedical-ner-all
+EN100376,ensemble,FP_overlap,658,666,symptoms,Sign_symptom,0.9985542893409729,biomedical-ner-all
+EN100376,ensemble,FP_overlap,880,886,stools,clinical sign or symptom,0.6675412654876709,gliner-finetuned
+EN100376,ensemble,FP_overlap,925,933,apyrexia,Disease_disorder,0.839847981929779,biomedical-ner-all
+EN100376,ensemble,FP_overlap,1088,1094,tender,Sign_symptom,0.999881386756897,biomedical-ner-all
+EN100376,ensemble,FP_overlap,1099,1108,distended,clinical sign or symptom,0.7911635041236877,gliner-finetuned
+EN100376,ensemble,FP_overlap,1761,1770,bat wings,Sign_symptom,0.901067852973938,biomedical-ner-all
+EN100376,ensemble,FP_overlap,1859,1870,hyperechoic,Sign_symptom,0.9983155131340027,biomedical-ner-all
+EN100376,ensemble,FP_overlap,1911,1924,malformations,clinical sign or symptom,0.4771677851676941,gliner-finetuned
+EN100376,ensemble,FP_overlap,2142,2153,cholestasis,Sign_symptom,0.7329695820808411,biomedical-ner-all
+EN100376,ensemble,FP_overlap,2209,2218,infection,Disease_disorder,0.9514957070350647,biomedical-ner-all
+EN100376,ensemble,FP_overlap,2619,2632,abnormalities,clinical sign or symptom,0.5173786878585815,gliner-finetuned
+EN100376,ensemble,FP_overlap,2680,2693,abnormalities,Sign_symptom,0.9999068975448608,biomedical-ner-all
+EN100376,ensemble,FP_overlap,2731,2742,loss of the,Sign_symptom,0.8114528656005859,biomedical-ner-all
+EN100376,ensemble,FP_overlap,2809,2819,PAS + band,Sign_symptom,0.8809855580329895,biomedical-ner-all
+EN100376,ensemble,FP_overlap,3015,3025,suffusions,clinical sign or symptom,0.5724068284034729,gliner-finetuned
+EN100376,ensemble,FP_overlap,3246,3254,mutation,clinical sign or symptom,0.46504807472229004,gliner-finetuned
+EN100376,ensemble,FP_overlap,3337,3349,septic shock,Disease_disorder,0.7430419921875,biomedical-ner-all
+EN100376,ensemble,FP_overlap,3363,3368,organ,Disease_disorder,0.9798032641410828,biomedical-ner-all
+EN100383,d4data,FN_overlap,168,199,aneurysm of the abdominal aorta,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,379,394,right epistaxis,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,399,416,bloody rhinorrhea,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,436,448,eye watering,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,1272,1283,tissue mass,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,1705,1723,inverted papilloma,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,1782,1787,tumor,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,2115,2125,tumor mass,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,2222,2227,tumor,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,2605,2629,neuroendocrine carcinoma,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,2721,2756,large-cell neuroendocrine carcinoma,CLINENTITY,,e3c-gold
+EN100383,d4data,FN_overlap,3014,3061,in complete clinical and radiological remission,CLINENTITY,,e3c-gold
+EN100383,d4data,FP_overlap,329,340,obstruction,Disease_disorder,0.9504666924476624,biomedical-ner-all
+EN100383,d4data,FP_overlap,509,513,mass,Sign_symptom,0.7736543416976929,biomedical-ner-all
+EN100383,d4data,FP_overlap,514,522,bleeding,Sign_symptom,0.9933634996414185,biomedical-ner-all
+EN100383,d4data,FP_overlap,878,885,washing,Sign_symptom,0.9326028823852539,biomedical-ner-all
+EN100383,d4data,FP_overlap,927,948,extension involvement,Sign_symptom,0.9348504543304443,biomedical-ner-all
+EN100383,d4data,FP_overlap,1160,1174,left deviation,Sign_symptom,0.9940212368965149,biomedical-ner-all
+EN100383,d4data,FP_overlap,1409,1418,extension,Sign_symptom,0.9999213218688965,biomedical-ner-all
+EN100383,d4data,FP_overlap,1450,1458,invasion,Sign_symptom,0.9997510313987732,biomedical-ner-all
+EN100383,d4data,FP_overlap,1506,1510,mass,Sign_symptom,0.9999502897262573,biomedical-ner-all
+EN100383,gliner,FN_overlap,603,621,neurological signs,CLINENTITY,,e3c-gold
+EN100383,gliner,FN_overlap,1705,1723,inverted papilloma,CLINENTITY,,e3c-gold
+EN100383,gliner,FN_overlap,1782,1787,tumor,CLINENTITY,,e3c-gold
+EN100383,gliner,FN_overlap,1887,1909,malignant tumor lesion,CLINENTITY,,e3c-gold
+EN100383,gliner,FN_overlap,2115,2125,tumor mass,CLINENTITY,,e3c-gold
+EN100383,gliner,FN_overlap,2222,2227,tumor,CLINENTITY,,e3c-gold
+EN100383,gliner,FN_overlap,2568,2591,olfactory neuroblastoma,CLINENTITY,,e3c-gold
+EN100383,gliner,FN_overlap,2721,2756,large-cell neuroendocrine carcinoma,CLINENTITY,,e3c-gold
+EN100383,gliner,FN_overlap,3014,3061,in complete clinical and radiological remission,CLINENTITY,,e3c-gold
+EN100383,gliner,FP_overlap,329,340,obstruction,clinical sign or symptom,0.9228965044021606,gliner-finetuned
+EN100383,gliner,FP_overlap,509,513,mass,clinical sign or symptom,0.5571799278259277,gliner-finetuned
+EN100383,gliner,FP_overlap,514,522,bleeding,clinical sign or symptom,0.7557424306869507,gliner-finetuned
+EN100383,gliner,FP_overlap,538,545,filling,clinical sign or symptom,0.5153335928916931,gliner-finetuned
+EN100383,gliner,FP_overlap,802,809,process,clinical sign or symptom,0.46512141823768616,gliner-finetuned
+EN100383,gliner,FP_overlap,937,948,involvement,clinical sign or symptom,0.6196239590644836,gliner-finetuned
+EN100383,gliner,FP_overlap,1165,1174,deviation,clinical sign or symptom,0.5719389319419861,gliner-finetuned
+EN100383,gliner,FP_overlap,1450,1458,invasion,clinical sign or symptom,0.4696500897407532,gliner-finetuned
+EN100383,gliner,FP_overlap,2001,2013,anisocytosis,clinical sign or symptom,0.6662924289703369,gliner-finetuned
+EN100383,ensemble,FN_overlap,1705,1723,inverted papilloma,CLINENTITY,,e3c-gold
+EN100383,ensemble,FN_overlap,1782,1787,tumor,CLINENTITY,,e3c-gold
+EN100383,ensemble,FN_overlap,2115,2125,tumor mass,CLINENTITY,,e3c-gold
+EN100383,ensemble,FN_overlap,2222,2227,tumor,CLINENTITY,,e3c-gold
+EN100383,ensemble,FN_overlap,2721,2756,large-cell neuroendocrine carcinoma,CLINENTITY,,e3c-gold
+EN100383,ensemble,FN_overlap,3014,3061,in complete clinical and radiological remission,CLINENTITY,,e3c-gold
+EN100383,ensemble,FP_overlap,329,340,obstruction,Disease_disorder,0.9504666924476624,biomedical-ner-all
+EN100383,ensemble,FP_overlap,509,513,mass,Sign_symptom,0.7736543416976929,biomedical-ner-all
+EN100383,ensemble,FP_overlap,514,522,bleeding,Sign_symptom,0.9933634996414185,biomedical-ner-all
+EN100383,ensemble,FP_overlap,538,545,filling,clinical sign or symptom,0.5153335928916931,gliner-finetuned
+EN100383,ensemble,FP_overlap,802,809,process,clinical sign or symptom,0.46512141823768616,gliner-finetuned
+EN100383,ensemble,FP_overlap,878,885,washing,Sign_symptom,0.9326028823852539,biomedical-ner-all
+EN100383,ensemble,FP_overlap,927,948,extension involvement,Sign_symptom,0.9348504543304443,biomedical-ner-all
+EN100383,ensemble,FP_overlap,1160,1174,left deviation,Sign_symptom,0.9940212368965149,biomedical-ner-all
+EN100383,ensemble,FP_overlap,1409,1418,extension,Sign_symptom,0.9999213218688965,biomedical-ner-all
+EN100383,ensemble,FP_overlap,1450,1458,invasion,Sign_symptom,0.9997510313987732,biomedical-ner-all
+EN100383,ensemble,FP_overlap,1506,1510,mass,Sign_symptom,0.9999502897262573,biomedical-ner-all
+EN100383,ensemble,FP_overlap,2001,2013,anisocytosis,clinical sign or symptom,0.6662924289703369,gliner-finetuned
+EN100385,d4data,FN_overlap,37,56,sickle cell disease,CLINENTITY,,e3c-gold
+EN100385,d4data,FN_overlap,72,86,abdominal pain,CLINENTITY,,e3c-gold
+EN100385,d4data,FN_overlap,120,130,renal mass,CLINENTITY,,e3c-gold
+EN100385,d4data,FN_overlap,739,773,artery and vein vascular occlusion,CLINENTITY,,e3c-gold
+EN100385,d4data,FN_overlap,755,773,vascular occlusion,CLINENTITY,,e3c-gold
+EN100385,d4data,FN_overlap,1017,1031,thrombocytosis,CLINENTITY,,e3c-gold
+EN100385,d4data,FN_overlap,1162,1174,splenomegaly,CLINENTITY,,e3c-gold
+EN100385,d4data,FN_overlap,1299,1323,papillary renal neoplasm,CLINENTITY,,e3c-gold
+EN100385,d4data,FN_overlap,1356,1365,carcinoma,CLINENTITY,,e3c-gold
+EN100385,d4data,FP_overlap,1274,1278,mass,Sign_symptom,0.9996635913848877,biomedical-ner-all
+EN100385,d4data,FP_overlap,1380,1394,splenic tissue,Sign_symptom,0.7605134844779968,biomedical-ner-all
+EN100385,d4data,FP_overlap,1784,1796,asymptomatic,Sign_symptom,0.9887807965278625,biomedical-ner-all
+EN100385,gliner,FN_overlap,739,773,artery and vein vascular occlusion,CLINENTITY,,e3c-gold
+EN100385,gliner,FN_overlap,1299,1323,papillary renal neoplasm,CLINENTITY,,e3c-gold
+EN100385,gliner,FN_overlap,1356,1365,carcinoma,CLINENTITY,,e3c-gold
+EN100385,gliner,FN_overlap,1540,1560,renal cell carcinoma,CLINENTITY,,e3c-gold
+EN100385,gliner,FN_overlap,1604,1609,tumor,CLINENTITY,,e3c-gold
+EN100385,gliner,FP_overlap,559,563,mass,clinical sign or symptom,0.5262755751609802,gliner-finetuned
+EN100385,gliner,FP_overlap,1274,1278,mass,clinical sign or symptom,0.49895185232162476,gliner-finetuned
+EN100385,gliner,FP_overlap,1746,1755,splenules,clinical sign or symptom,0.5873881578445435,gliner-finetuned
+EN100385,gliner,FP_overlap,1784,1796,asymptomatic,clinical sign or symptom,0.870237410068512,gliner-finetuned
+EN100385,ensemble,FN_overlap,739,773,artery and vein vascular occlusion,CLINENTITY,,e3c-gold
+EN100385,ensemble,FN_overlap,1299,1323,papillary renal neoplasm,CLINENTITY,,e3c-gold
+EN100385,ensemble,FN_overlap,1356,1365,carcinoma,CLINENTITY,,e3c-gold
+EN100385,ensemble,FP_overlap,559,563,mass,clinical sign or symptom,0.5262755751609802,gliner-finetuned
+EN100385,ensemble,FP_overlap,1274,1278,mass,Sign_symptom,0.9996635913848877,biomedical-ner-all
+EN100385,ensemble,FP_overlap,1380,1394,splenic tissue,Sign_symptom,0.7605134844779968,biomedical-ner-all
+EN100385,ensemble,FP_overlap,1746,1755,splenules,clinical sign or symptom,0.5873881578445435,gliner-finetuned
+EN100385,ensemble,FP_overlap,1784,1796,asymptomatic,Sign_symptom,0.9887807965278625,biomedical-ner-all
+EN100437,d4data,FN_overlap,315,325,thymoma MG,CLINENTITY,,e3c-gold
+EN100437,d4data,FN_overlap,528,541,carious teeth,CLINENTITY,,e3c-gold
+EN100437,d4data,FN_overlap,583,597,tongue atrophy,CLINENTITY,,e3c-gold
+EN100437,d4data,FN_overlap,934,957,difficulty in breathing,CLINENTITY,,e3c-gold
+EN100437,d4data,FN_overlap,934,966,"difficulty in breathing, chewing",CLINENTITY,,e3c-gold
+EN100437,d4data,FN_overlap,934,981,"difficulty in breathing, chewing and swallowing",CLINENTITY,,e3c-gold
+EN100437,d4data,FP_overlap,774,786,complication,Sign_symptom,0.9992477893829346,biomedical-ner-all
+EN100437,gliner,FN_overlap,315,325,thymoma MG,CLINENTITY,,e3c-gold
+EN100437,gliner,FN_overlap,528,541,carious teeth,CLINENTITY,,e3c-gold
+EN100437,gliner,FN_overlap,934,957,difficulty in breathing,CLINENTITY,,e3c-gold
+EN100437,gliner,FN_overlap,934,966,"difficulty in breathing, chewing",CLINENTITY,,e3c-gold
+EN100437,gliner,FN_overlap,934,981,"difficulty in breathing, chewing and swallowing",CLINENTITY,,e3c-gold
+EN100437,gliner,FN_overlap,1264,1284,thymoma benign tumor,CLINENTITY,,e3c-gold
+EN100437,gliner,FP_overlap,1012,1020,weakness,clinical sign or symptom,0.964468777179718,gliner-finetuned
+EN100437,gliner,FP_overlap,1028,1036,weakness,clinical sign or symptom,0.9215412735939026,gliner-finetuned
+EN100437,gliner,FP_overlap,1061,1077,sensory deficits,clinical sign or symptom,0.5688949227333069,gliner-finetuned
+EN100437,gliner,FP_overlap,1079,1093,muscle wasting,clinical sign or symptom,0.5129554867744446,gliner-finetuned
+EN100437,gliner,FP_overlap,1110,1118,diplopia,clinical sign or symptom,0.960385799407959,gliner-finetuned
+EN100437,gliner,FP_overlap,1120,1129,dizziness,clinical sign or symptom,0.9785803556442261,gliner-finetuned
+EN100437,gliner,FP_overlap,1131,1144,double vision,clinical sign or symptom,0.799498438835144,gliner-finetuned
+EN100437,gliner,FP_overlap,1146,1152,ptosis,clinical sign or symptom,0.9034537672996521,gliner-finetuned
+EN100437,ensemble,FN_overlap,315,325,thymoma MG,CLINENTITY,,e3c-gold
+EN100437,ensemble,FN_overlap,528,541,carious teeth,CLINENTITY,,e3c-gold
+EN100437,ensemble,FN_overlap,934,957,difficulty in breathing,CLINENTITY,,e3c-gold
+EN100437,ensemble,FN_overlap,934,966,"difficulty in breathing, chewing",CLINENTITY,,e3c-gold
+EN100437,ensemble,FN_overlap,934,981,"difficulty in breathing, chewing and swallowing",CLINENTITY,,e3c-gold
+EN100437,ensemble,FP_overlap,774,786,complication,Sign_symptom,0.9992477893829346,biomedical-ner-all
+EN100437,ensemble,FP_overlap,1012,1020,weakness,clinical sign or symptom,0.964468777179718,gliner-finetuned
+EN100437,ensemble,FP_overlap,1028,1036,weakness,clinical sign or symptom,0.9215412735939026,gliner-finetuned
+EN100437,ensemble,FP_overlap,1061,1077,sensory deficits,clinical sign or symptom,0.5688949227333069,gliner-finetuned
+EN100437,ensemble,FP_overlap,1079,1093,muscle wasting,clinical sign or symptom,0.5129554867744446,gliner-finetuned
+EN100437,ensemble,FP_overlap,1110,1118,diplopia,clinical sign or symptom,0.960385799407959,gliner-finetuned
+EN100437,ensemble,FP_overlap,1120,1129,dizziness,clinical sign or symptom,0.9785803556442261,gliner-finetuned
+EN100437,ensemble,FP_overlap,1131,1144,double vision,clinical sign or symptom,0.799498438835144,gliner-finetuned
+EN100437,ensemble,FP_overlap,1146,1152,ptosis,clinical sign or symptom,0.9034537672996521,gliner-finetuned
+EN100453,d4data,FN_overlap,224,236,exophthalmia,CLINENTITY,,e3c-gold
+EN100453,d4data,FN_overlap,411,425,conjunctivitis,CLINENTITY,,e3c-gold
+EN100453,d4data,FN_overlap,429,438,keratitis,CLINENTITY,,e3c-gold
+EN100453,d4data,FN_overlap,450,469,monocular blindness,CLINENTITY,,e3c-gold
+EN100453,d4data,FN_overlap,471,483,right ptosis,CLINENTITY,,e3c-gold
+EN100453,d4data,FN_overlap,1137,1141,cyst,CLINENTITY,,e3c-gold
+EN100453,d4data,FN_overlap,1453,1464,hydatidosis,CLINENTITY,,e3c-gold
+EN100453,d4data,FN_overlap,1682,1694,exophthalmia,CLINENTITY,,e3c-gold
+EN100453,d4data,FN_overlap,1939,1943,cyst,CLINENTITY,,e3c-gold
+EN100453,d4data,FP_overlap,1884,1888,cure,Sign_symptom,0.9379981160163879,biomedical-ner-all
+EN100453,gliner,FN_overlap,864,870,lesion,CLINENTITY,,e3c-gold
+EN100453,gliner,FN_overlap,1137,1141,cyst,CLINENTITY,,e3c-gold
+EN100453,gliner,FN_overlap,1939,1943,cyst,CLINENTITY,,e3c-gold
+EN100453,gliner,FP_overlap,78,87,suffering,clinical sign or symptom,0.5370205044746399,gliner-finetuned
+EN100453,gliner,FP_overlap,353,361,painless,clinical sign or symptom,0.4226550757884979,gliner-finetuned
+EN100453,gliner,FP_overlap,540,546,oedema,clinical sign or symptom,0.8710732460021973,gliner-finetuned
+EN100453,gliner,FP_overlap,765,776,hypo-signal,clinical sign or symptom,0.6640681624412537,gliner-finetuned
+EN100453,gliner,FP_overlap,787,799,hyper-signal,clinical sign or symptom,0.4514022171497345,gliner-finetuned
+EN100453,gliner,FP_overlap,871,881,compressed,clinical sign or symptom,0.4001002609729767,gliner-finetuned
+EN100453,ensemble,FN_overlap,1137,1141,cyst,CLINENTITY,,e3c-gold
+EN100453,ensemble,FN_overlap,1939,1943,cyst,CLINENTITY,,e3c-gold
+EN100453,ensemble,FP_overlap,78,87,suffering,clinical sign or symptom,0.5370205044746399,gliner-finetuned
+EN100453,ensemble,FP_overlap,353,361,painless,clinical sign or symptom,0.4226550757884979,gliner-finetuned
+EN100453,ensemble,FP_overlap,540,546,oedema,clinical sign or symptom,0.8710732460021973,gliner-finetuned
+EN100453,ensemble,FP_overlap,765,776,hypo-signal,clinical sign or symptom,0.6640681624412537,gliner-finetuned
+EN100453,ensemble,FP_overlap,787,799,hyper-signal,clinical sign or symptom,0.4514022171497345,gliner-finetuned
+EN100453,ensemble,FP_overlap,871,881,compressed,clinical sign or symptom,0.4001002609729767,gliner-finetuned
+EN100453,ensemble,FP_overlap,1884,1888,cure,Sign_symptom,0.9379981160163879,biomedical-ner-all
+EN100490,d4data,FN_overlap,176,202,autistic spectrum disorder,CLINENTITY,,e3c-gold
+EN100490,d4data,FN_overlap,915,941,autistic spectrum disorder,CLINENTITY,,e3c-gold
+EN100490,d4data,FN_overlap,1368,1376,bloating,CLINENTITY,,e3c-gold
+EN100490,d4data,FN_overlap,1378,1390,constipation,CLINENTITY,,e3c-gold
+EN100490,d4data,FN_overlap,1395,1403,diarrhea,CLINENTITY,,e3c-gold
+EN100490,d4data,FP_overlap,320,351,social interaction difficulties,Sign_symptom,0.9151535034179688,biomedical-ner-all
+EN100490,d4data,FP_overlap,715,735,demyelinating attack,Disease_disorder,0.8112850189208984,biomedical-ner-all
+EN100490,d4data,FP_overlap,1448,1457,depressed,Sign_symptom,0.715150773525238,biomedical-ner-all
+EN100490,d4data,FP_overlap,1737,1745,concerns,Sign_symptom,0.8273419737815857,biomedical-ner-all
+EN100490,d4data,FP_overlap,2046,2067,change in temperament,Sign_symptom,0.9997252821922302,biomedical-ner-all
+EN100490,d4data,FP_overlap,2308,2318,dark rings,Sign_symptom,0.9775248765945435,biomedical-ner-all
+EN100490,d4data,FP_overlap,2350,2369,dysmorphic features,Sign_symptom,0.7691889405250549,biomedical-ner-all
+EN100490,d4data,FP_overlap,3030,3055,gastrointestinal symptoms,Sign_symptom,0.8734825849533081,biomedical-ner-all
+EN100490,d4data,FP_overlap,3259,3266,healthy,Sign_symptom,0.9989410042762756,biomedical-ner-all
+EN100490,gliner,FP_overlap,289,311,communication disorder,disorder,0.773636519908905,gliner-finetuned
+EN100490,gliner,FP_overlap,339,351,difficulties,clinical sign or symptom,0.5342376232147217,gliner-finetuned
+EN100490,gliner,FP_overlap,375,380,delay,clinical sign or symptom,0.4050150513648987,gliner-finetuned
+EN100490,gliner,FP_overlap,1324,1331,fatigue,clinical sign or symptom,0.9568999409675598,gliner-finetuned
+EN100490,gliner,FP_overlap,1458,1462,mood,clinical sign or symptom,0.6455578804016113,gliner-finetuned
+EN100490,gliner,FP_overlap,1481,1486,anger,clinical sign or symptom,0.872245192527771,gliner-finetuned
+EN100490,gliner,FP_overlap,1502,1510,lability,clinical sign or symptom,0.7024868726730347,gliner-finetuned
+EN100490,gliner,FP_overlap,2085,2090,whine,clinical sign or symptom,0.75431889295578,gliner-finetuned
+EN100490,gliner,FP_overlap,2109,2115,scream,clinical sign or symptom,0.6658296585083008,gliner-finetuned
+EN100490,gliner,FP_overlap,2210,2225,uncommunicative,clinical sign or symptom,0.8610495924949646,gliner-finetuned
+EN100490,gliner,FP_overlap,2227,2235,restless,clinical sign or symptom,0.9085372686386108,gliner-finetuned
+EN100490,gliner,FP_overlap,2250,2258,agitated,clinical sign or symptom,0.8346068263053894,gliner-finetuned
+EN100490,gliner,FP_overlap,2438,2451,disinterested,clinical sign or symptom,0.4021320044994354,gliner-finetuned
+EN100490,gliner,FP_overlap,2481,2492,abnormality,clinical sign or symptom,0.4436260759830475,gliner-finetuned
+EN100490,gliner,FP_overlap,2670,2684,celiac disease,disorder,0.5665972828865051,gliner-finetuned
+EN100490,gliner,FP_overlap,3047,3055,symptoms,clinical sign or symptom,0.6401102542877197,gliner-finetuned
+EN100490,ensemble,FP_overlap,289,311,communication disorder,disorder,0.773636519908905,gliner-finetuned
+EN100490,ensemble,FP_overlap,320,351,social interaction difficulties,Sign_symptom,0.9151535034179688,biomedical-ner-all
+EN100490,ensemble,FP_overlap,375,380,delay,clinical sign or symptom,0.4050150513648987,gliner-finetuned
+EN100490,ensemble,FP_overlap,715,735,demyelinating attack,Disease_disorder,0.8112850189208984,biomedical-ner-all
+EN100490,ensemble,FP_overlap,1324,1331,fatigue,clinical sign or symptom,0.9568999409675598,gliner-finetuned
+EN100490,ensemble,FP_overlap,1448,1457,depressed,Sign_symptom,0.715150773525238,biomedical-ner-all
+EN100490,ensemble,FP_overlap,1458,1462,mood,clinical sign or symptom,0.6455578804016113,gliner-finetuned
+EN100490,ensemble,FP_overlap,1481,1486,anger,clinical sign or symptom,0.872245192527771,gliner-finetuned
+EN100490,ensemble,FP_overlap,1502,1510,lability,clinical sign or symptom,0.7024868726730347,gliner-finetuned
+EN100490,ensemble,FP_overlap,1737,1745,concerns,Sign_symptom,0.8273419737815857,biomedical-ner-all
+EN100490,ensemble,FP_overlap,2046,2067,change in temperament,Sign_symptom,0.9997252821922302,biomedical-ner-all
+EN100490,ensemble,FP_overlap,2085,2090,whine,clinical sign or symptom,0.75431889295578,gliner-finetuned
+EN100490,ensemble,FP_overlap,2109,2115,scream,clinical sign or symptom,0.6658296585083008,gliner-finetuned
+EN100490,ensemble,FP_overlap,2210,2225,uncommunicative,clinical sign or symptom,0.8610495924949646,gliner-finetuned
+EN100490,ensemble,FP_overlap,2227,2235,restless,clinical sign or symptom,0.9085372686386108,gliner-finetuned
+EN100490,ensemble,FP_overlap,2250,2258,agitated,clinical sign or symptom,0.8346068263053894,gliner-finetuned
+EN100490,ensemble,FP_overlap,2308,2318,dark rings,Sign_symptom,0.9775248765945435,biomedical-ner-all
+EN100490,ensemble,FP_overlap,2350,2369,dysmorphic features,Sign_symptom,0.7691889405250549,biomedical-ner-all
+EN100490,ensemble,FP_overlap,2438,2451,disinterested,clinical sign or symptom,0.4021320044994354,gliner-finetuned
+EN100490,ensemble,FP_overlap,2481,2492,abnormality,clinical sign or symptom,0.4436260759830475,gliner-finetuned
+EN100490,ensemble,FP_overlap,2670,2684,celiac disease,disorder,0.5665972828865051,gliner-finetuned
+EN100490,ensemble,FP_overlap,3030,3055,gastrointestinal symptoms,Sign_symptom,0.8734825849533081,biomedical-ner-all
+EN100490,ensemble,FP_overlap,3259,3266,healthy,Sign_symptom,0.9989410042762756,biomedical-ner-all
+EN100506,d4data,FN_overlap,238,261,urinary tract infection,CLINENTITY,,e3c-gold
+EN100506,d4data,FN_overlap,1832,1849,neurofibromatosis,CLINENTITY,,e3c-gold
+EN100506,d4data,FN_overlap,1873,1890,neurofibromatosis,CLINENTITY,,e3c-gold
+EN100506,d4data,FN_overlap,1986,2012,von Recklinghausen disease,CLINENTITY,,e3c-gold
+EN100506,d4data,FP_overlap,1606,1616,schwannoma,Disease_disorder,0.7496272325515747,biomedical-ner-all
+EN100506,d4data,FP_overlap,1806,1816,schwannoma,Disease_disorder,0.7420998811721802,biomedical-ner-all
+EN100506,d4data,FP_overlap,1945,1952,café au,Sign_symptom,0.8108661770820618,biomedical-ner-all
+EN100506,gliner,FN_overlap,238,261,urinary tract infection,CLINENTITY,,e3c-gold
+EN100506,gliner,FN_overlap,945,950,tumor,CLINENTITY,,e3c-gold
+EN100506,gliner,FN_overlap,1832,1849,neurofibromatosis,CLINENTITY,,e3c-gold
+EN100506,gliner,FN_overlap,1873,1890,neurofibromatosis,CLINENTITY,,e3c-gold
+EN100506,gliner,FN_overlap,1986,2012,von Recklinghausen disease,CLINENTITY,,e3c-gold
+EN100506,gliner,FP_overlap,56,73,urinary frequency,clinical sign or symptom,0.7498415112495422,gliner-finetuned
+EN100506,gliner,FP_overlap,299,307,symptoms,clinical sign or symptom,0.8463443517684937,gliner-finetuned
+EN100506,gliner,FP_overlap,834,839,Tumor,tumor,0.45346713066101074,gliner-finetuned
+EN100506,gliner,FP_overlap,1317,1321,mass,clinical sign or symptom,0.6826575398445129,gliner-finetuned
+EN100506,gliner,FP_overlap,1606,1616,schwannoma,disorder,0.40968918800354004,gliner-finetuned
+EN100506,gliner,FP_overlap,1958,1962,spot,clinical sign or symptom,0.4092598557472229,gliner-finetuned
+EN100506,ensemble,FN_overlap,238,261,urinary tract infection,CLINENTITY,,e3c-gold
+EN100506,ensemble,FN_overlap,1832,1849,neurofibromatosis,CLINENTITY,,e3c-gold
+EN100506,ensemble,FN_overlap,1873,1890,neurofibromatosis,CLINENTITY,,e3c-gold
+EN100506,ensemble,FN_overlap,1986,2012,von Recklinghausen disease,CLINENTITY,,e3c-gold
+EN100506,ensemble,FP_overlap,56,73,urinary frequency,clinical sign or symptom,0.7498415112495422,gliner-finetuned
+EN100506,ensemble,FP_overlap,299,307,symptoms,clinical sign or symptom,0.8463443517684937,gliner-finetuned
+EN100506,ensemble,FP_overlap,834,839,Tumor,tumor,0.45346713066101074,gliner-finetuned
+EN100506,ensemble,FP_overlap,1317,1321,mass,clinical sign or symptom,0.6826575398445129,gliner-finetuned
+EN100506,ensemble,FP_overlap,1606,1616,schwannoma,Disease_disorder,0.7496272325515747,biomedical-ner-all
+EN100506,ensemble,FP_overlap,1806,1816,schwannoma,Disease_disorder,0.7420998811721802,biomedical-ner-all
+EN100506,ensemble,FP_overlap,1945,1952,café au,Sign_symptom,0.8108661770820618,biomedical-ner-all
+EN100506,ensemble,FP_overlap,1958,1962,spot,clinical sign or symptom,0.4092598557472229,gliner-finetuned
+EN100508,d4data,FN_overlap,97,110,empty scrotum,CLINENTITY,,e3c-gold
+EN100508,d4data,FN_overlap,441,457,spigelian hernia,CLINENTITY,,e3c-gold
+EN100508,d4data,FN_overlap,717,748,undescended testis on the right,CLINENTITY,,e3c-gold
+EN100508,d4data,FN_overlap,1842,1856,left hydrocele,CLINENTITY,,e3c-gold
+EN100508,d4data,FP_overlap,371,375,mass,Sign_symptom,0.9999446868896484,biomedical-ner-all
+EN100508,d4data,FP_overlap,489,495,defect,Sign_symptom,0.9954156875610352,biomedical-ner-all
+EN100508,d4data,FP_overlap,565,570,empty,Sign_symptom,0.9033575654029846,biomedical-ner-all
+EN100508,d4data,FP_overlap,1121,1127,hernia,Disease_disorder,0.9856760501861572,biomedical-ner-all
+EN100508,d4data,FP_overlap,1204,1208,bulk,Sign_symptom,0.98552006483078,biomedical-ner-all
+EN100508,d4data,FP_overlap,1775,1788,complications,Disease_disorder,0.7660796046257019,biomedical-ner-all
+EN100508,gliner,FN_overlap,717,748,undescended testis on the right,CLINENTITY,,e3c-gold
+EN100508,gliner,FN_overlap,882,892,hernia sac,CLINENTITY,,e3c-gold
+EN100508,gliner,FP_overlap,221,227,crying,clinical sign or symptom,0.5731306672096252,gliner-finetuned
+EN100508,gliner,FP_overlap,371,375,mass,clinical sign or symptom,0.8496601581573486,gliner-finetuned
+EN100508,gliner,FP_overlap,489,495,defect,clinical sign or symptom,0.5667452216148376,gliner-finetuned
+EN100508,gliner,FP_overlap,565,570,empty,clinical sign or symptom,0.6668944358825684,gliner-finetuned
+EN100508,gliner,FP_overlap,688,697,herniated,clinical sign or symptom,0.6828113794326782,gliner-finetuned
+EN100508,gliner,FP_overlap,1520,1523,lax,clinical sign or symptom,0.6074670553207397,gliner-finetuned
+EN100508,gliner,FP_overlap,1775,1788,complications,clinical sign or symptom,0.43265029788017273,gliner-finetuned
+EN100508,ensemble,FN_overlap,717,748,undescended testis on the right,CLINENTITY,,e3c-gold
+EN100508,ensemble,FP_overlap,221,227,crying,clinical sign or symptom,0.5731306672096252,gliner-finetuned
+EN100508,ensemble,FP_overlap,371,375,mass,Sign_symptom,0.9999446868896484,biomedical-ner-all
+EN100508,ensemble,FP_overlap,489,495,defect,Sign_symptom,0.9954156875610352,biomedical-ner-all
+EN100508,ensemble,FP_overlap,565,570,empty,Sign_symptom,0.9033575654029846,biomedical-ner-all
+EN100508,ensemble,FP_overlap,688,697,herniated,clinical sign or symptom,0.6828113794326782,gliner-finetuned
+EN100508,ensemble,FP_overlap,1121,1127,hernia,Disease_disorder,0.9856760501861572,biomedical-ner-all
+EN100508,ensemble,FP_overlap,1204,1208,bulk,Sign_symptom,0.98552006483078,biomedical-ner-all
+EN100508,ensemble,FP_overlap,1520,1523,lax,clinical sign or symptom,0.6074670553207397,gliner-finetuned
+EN100508,ensemble,FP_overlap,1775,1788,complications,Disease_disorder,0.7660796046257019,biomedical-ner-all
+EN100543,d4data,FN_overlap,32,46,abdominal pain,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,91,98,fatigue,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,135,147,hepatomegaly,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,163,175,splenomegaly,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,555,558,CML,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,905,920,severe headache,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,941,962,bilateral visual loss,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,1240,1252,exophthalmia,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,2095,2103,vomiting,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,2157,2166,headaches,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,2212,2220,seizures,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,2258,2271,neck rigidity,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,2305,2326,lower limb paraplegia,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,2353,2378,subdural chronic hematoma,CLINENTITY,,e3c-gold
+EN100543,d4data,FN_overlap,2959,2982,bilateral optic atrophy,CLINENTITY,,e3c-gold
+EN100543,d4data,FP_overlap,741,764,hematological remission,Sign_symptom,0.8169964551925659,biomedical-ner-all
+EN100543,d4data,FP_overlap,1009,1017,afebrile,Sign_symptom,0.7418673634529114,biomedical-ner-all
+EN100543,d4data,FP_overlap,1271,1276,pupil,Sign_symptom,0.9404271245002747,biomedical-ner-all
+EN100543,d4data,FP_overlap,1474,1485,involvement,Sign_symptom,0.7088339328765869,biomedical-ner-all
+EN100543,d4data,FP_overlap,2407,2418,enhancement,Sign_symptom,0.9999305009841919,biomedical-ner-all
+EN100543,d4data,FP_overlap,2772,2777,blast,Sign_symptom,0.987307608127594,biomedical-ner-all
+EN100543,d4data,FP_overlap,3088,3094,blasts,Sign_symptom,0.9999568462371826,biomedical-ner-all
+EN100543,d4data,FP_overlap,3612,3623,visual loss,Disease_disorder,0.9997197389602661,biomedical-ner-all
+EN100543,gliner,FN_overlap,3002,3042,extramedullary isolated CNS blast crises,CLINENTITY,,e3c-gold
+EN100543,gliner,FP_overlap,127,133,pallor,clinical sign or symptom,0.966620683670044,gliner-finetuned
+EN100543,gliner,FP_overlap,375,387,leukocytosis,clinical sign or symptom,0.9120450019836426,gliner-finetuned
+EN100543,gliner,FP_overlap,1009,1017,afebrile,clinical sign or symptom,0.859286904335022,gliner-finetuned
+EN100543,gliner,FP_overlap,1031,1035,pale,clinical sign or symptom,0.8218007683753967,gliner-finetuned
+EN100543,gliner,FP_overlap,1116,1131,lymphadenopathy,clinical sign or symptom,0.7682235240936279,gliner-finetuned
+EN100543,gliner,FP_overlap,1528,1533,edema,clinical sign or symptom,0.8583320379257202,gliner-finetuned
+EN100543,gliner,FP_overlap,1641,1644,CML,cancer,0.44424062967300415,gliner-finetuned
+EN100543,gliner,FP_overlap,1818,1823,edema,clinical sign or symptom,0.6647011041641235,gliner-finetuned
+EN100543,gliner,FP_overlap,2285,2300,meningeal signs,clinical sign or symptom,0.4445838928222656,gliner-finetuned
+EN100543,gliner,FP_overlap,2407,2418,enhancement,clinical sign or symptom,0.590889036655426,gliner-finetuned
+EN100543,gliner,FP_overlap,2430,2439,contusion,clinical sign or symptom,0.7379080653190613,gliner-finetuned
+EN100543,gliner,FP_overlap,2520,2532,lymphoblasts,clinical sign or symptom,0.7199779152870178,gliner-finetuned
+EN100543,gliner,FP_overlap,3088,3094,blasts,clinical sign or symptom,0.4986589848995209,gliner-finetuned
+EN100543,ensemble,FP_overlap,127,133,pallor,clinical sign or symptom,0.966620683670044,gliner-finetuned
+EN100543,ensemble,FP_overlap,375,387,leukocytosis,clinical sign or symptom,0.9120450019836426,gliner-finetuned
+EN100543,ensemble,FP_overlap,741,764,hematological remission,Sign_symptom,0.8169964551925659,biomedical-ner-all
+EN100543,ensemble,FP_overlap,1009,1017,afebrile,clinical sign or symptom,0.859286904335022,gliner-finetuned
+EN100543,ensemble,FP_overlap,1031,1035,pale,clinical sign or symptom,0.8218007683753967,gliner-finetuned
+EN100543,ensemble,FP_overlap,1116,1131,lymphadenopathy,clinical sign or symptom,0.7682235240936279,gliner-finetuned
+EN100543,ensemble,FP_overlap,1271,1276,pupil,Sign_symptom,0.9404271245002747,biomedical-ner-all
+EN100543,ensemble,FP_overlap,1474,1485,involvement,Sign_symptom,0.7088339328765869,biomedical-ner-all
+EN100543,ensemble,FP_overlap,1528,1533,edema,clinical sign or symptom,0.8583320379257202,gliner-finetuned
+EN100543,ensemble,FP_overlap,1641,1644,CML,cancer,0.44424062967300415,gliner-finetuned
+EN100543,ensemble,FP_overlap,1818,1823,edema,clinical sign or symptom,0.6647011041641235,gliner-finetuned
+EN100543,ensemble,FP_overlap,2285,2300,meningeal signs,clinical sign or symptom,0.4445838928222656,gliner-finetuned
+EN100543,ensemble,FP_overlap,2407,2418,enhancement,Sign_symptom,0.9999305009841919,biomedical-ner-all
+EN100543,ensemble,FP_overlap,2430,2439,contusion,clinical sign or symptom,0.7379080653190613,gliner-finetuned
+EN100543,ensemble,FP_overlap,2520,2532,lymphoblasts,clinical sign or symptom,0.7199779152870178,gliner-finetuned
+EN100543,ensemble,FP_overlap,2772,2777,blast,Sign_symptom,0.987307608127594,biomedical-ner-all
+EN100543,ensemble,FP_overlap,3088,3094,blasts,Sign_symptom,0.9999568462371826,biomedical-ner-all
+EN100543,ensemble,FP_overlap,3612,3623,visual loss,Disease_disorder,0.9997197389602661,biomedical-ner-all
+EN100600,d4data,FN_overlap,363,381,maxillary swelling,CLINENTITY,,e3c-gold
+EN100600,d4data,FN_overlap,396,408,facial palsy,CLINENTITY,,e3c-gold
+EN100600,d4data,FN_overlap,604,609,tumor,CLINENTITY,,e3c-gold
+EN100600,d4data,FN_overlap,694,704,tumor mass,CLINENTITY,,e3c-gold
+EN100600,d4data,FP_overlap,433,444,enlargement,Sign_symptom,0.999687910079956,biomedical-ner-all
+EN100600,d4data,FP_overlap,519,523,mass,Sign_symptom,0.9468651413917542,biomedical-ner-all
+EN100600,d4data,FP_overlap,811,819,mobility,Sign_symptom,0.8426465392112732,biomedical-ner-all
+EN100600,d4data,FP_overlap,831,838,incisor,Sign_symptom,0.9385831952095032,biomedical-ner-all
+EN100600,gliner,FN_overlap,604,609,tumor,CLINENTITY,,e3c-gold
+EN100600,gliner,FN_overlap,1901,1917,giant cell tumor,CLINENTITY,,e3c-gold
+EN100600,gliner,FP_overlap,205,209,pain,clinical sign or symptom,0.9530245661735535,gliner-finetuned
+EN100600,gliner,FP_overlap,315,323,swelling,clinical sign or symptom,0.9442380666732788,gliner-finetuned
+EN100600,gliner,FP_overlap,433,444,enlargement,clinical sign or symptom,0.8955336809158325,gliner-finetuned
+EN100600,gliner,FP_overlap,519,523,mass,clinical sign or symptom,0.7452319860458374,gliner-finetuned
+EN100600,gliner,FP_overlap,664,672,involved,clinical sign or symptom,0.4588157534599304,gliner-finetuned
+EN100600,gliner,FP_overlap,677,686,displaced,clinical sign or symptom,0.6074830293655396,gliner-finetuned
+EN100600,gliner,FP_overlap,1034,1042,impacted,clinical sign or symptom,0.912025511264801,gliner-finetuned
+EN100600,gliner,FP_overlap,1081,1093,radiolucency,clinical sign or symptom,0.43358007073402405,gliner-finetuned
+EN100600,gliner,FP_overlap,1386,1390,mass,clinical sign or symptom,0.7259452939033508,gliner-finetuned
+EN100600,gliner,FP_overlap,2021,2031,recurrence,clinical sign or symptom,0.49498361349105835,gliner-finetuned
+EN100600,ensemble,FN_overlap,604,609,tumor,CLINENTITY,,e3c-gold
+EN100600,ensemble,FP_overlap,205,209,pain,clinical sign or symptom,0.9530245661735535,gliner-finetuned
+EN100600,ensemble,FP_overlap,315,323,swelling,clinical sign or symptom,0.9442380666732788,gliner-finetuned
+EN100600,ensemble,FP_overlap,433,444,enlargement,Sign_symptom,0.999687910079956,biomedical-ner-all
+EN100600,ensemble,FP_overlap,519,523,mass,Sign_symptom,0.9468651413917542,biomedical-ner-all
+EN100600,ensemble,FP_overlap,664,672,involved,clinical sign or symptom,0.4588157534599304,gliner-finetuned
+EN100600,ensemble,FP_overlap,677,686,displaced,clinical sign or symptom,0.6074830293655396,gliner-finetuned
+EN100600,ensemble,FP_overlap,811,819,mobility,Sign_symptom,0.8426465392112732,biomedical-ner-all
+EN100600,ensemble,FP_overlap,831,838,incisor,Sign_symptom,0.9385831952095032,biomedical-ner-all
+EN100600,ensemble,FP_overlap,1034,1042,impacted,clinical sign or symptom,0.912025511264801,gliner-finetuned
+EN100600,ensemble,FP_overlap,1081,1093,radiolucency,clinical sign or symptom,0.43358007073402405,gliner-finetuned
+EN100600,ensemble,FP_overlap,1386,1390,mass,clinical sign or symptom,0.7259452939033508,gliner-finetuned
+EN100600,ensemble,FP_overlap,2021,2031,recurrence,clinical sign or symptom,0.49498361349105835,gliner-finetuned
+EN100606,d4data,FN_overlap,128,138,chest pain,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,231,245,breathlessness,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,282,301,blood in his sputum,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,1311,1322,crepitation,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,1507,1509,TB,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,1515,1523,COVID-19,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,1756,1764,COVID-19,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,2104,2114,SARS-CoV-2,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,2182,2225,consolidations on the middle lobes of lungs,CLINENTITY,,e3c-gold
+EN100606,d4data,FN_overlap,2621,2647,Mycobacterium tuberculosis,CLINENTITY,,e3c-gold
+EN100606,d4data,FP_overlap,385,390,cough,Sign_symptom,0.9996761083602905,biomedical-ner-all
+EN100606,d4data,FP_overlap,1008,1019,weight loss,Sign_symptom,0.9895281791687012,biomedical-ner-all
+EN100606,gliner,FN_overlap,1507,1509,TB,CLINENTITY,,e3c-gold
+EN100606,gliner,FN_overlap,1891,1917,Mycobacterium tuberculosis,CLINENTITY,,e3c-gold
+EN100606,gliner,FN_overlap,2104,2114,SARS-CoV-2,CLINENTITY,,e3c-gold
+EN100606,gliner,FN_overlap,2621,2647,Mycobacterium tuberculosis,CLINENTITY,,e3c-gold
+EN100606,gliner,FP_overlap,113,126,expectoration,clinical sign or symptom,0.838299572467804,gliner-finetuned
+EN100606,gliner,FP_overlap,158,163,fever,clinical sign or symptom,0.8957568407058716,gliner-finetuned
+EN100606,ensemble,FN_overlap,1507,1509,TB,CLINENTITY,,e3c-gold
+EN100606,ensemble,FN_overlap,2104,2114,SARS-CoV-2,CLINENTITY,,e3c-gold
+EN100606,ensemble,FN_overlap,2621,2647,Mycobacterium tuberculosis,CLINENTITY,,e3c-gold
+EN100606,ensemble,FP_overlap,113,126,expectoration,clinical sign or symptom,0.838299572467804,gliner-finetuned
+EN100606,ensemble,FP_overlap,158,163,fever,Sign_symptom,0.9998887777328491,biomedical-ner-all
+EN100606,ensemble,FP_overlap,385,390,cough,Sign_symptom,0.9996761083602905,biomedical-ner-all
+EN100606,ensemble,FP_overlap,1008,1019,weight loss,Sign_symptom,0.9895281791687012,biomedical-ner-all
+EN100653,d4data,FN_overlap,82,92,chest pain,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,94,113,bone and joint pain,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,103,113,joint pain,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,115,124,hair loss,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,129,137,asthenia,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,287,314,"synovitis of wrists, elbows",CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,287,325,"synovitis of wrists, elbows and ankles",CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,1159,1177,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,1243,1252,nephritis,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,1254,1269,lupus nephritis,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,1281,1304,mesangial proliferation,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,1880,1886,nodule,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,2234,2252,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,2310,2323,hypercalcemia,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,2325,2337,osteoporosis,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,2711,2729,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,2852,2865,Hypercalcemia,CLINENTITY,,e3c-gold
+EN100653,d4data,FN_overlap,3505,3508,SLE,CLINENTITY,,e3c-gold
+EN100653,d4data,FP_overlap,246,258,hypertension,Sign_symptom,0.9673031568527222,biomedical-ner-all
+EN100653,d4data,FP_overlap,1311,1319,activity,Sign_symptom,0.9137116074562073,biomedical-ner-all
+EN100653,d4data,FP_overlap,1320,1335,lupus nephritis,Disease_disorder,0.8120251893997192,biomedical-ner-all
+EN100653,d4data,FP_overlap,1453,1468,hyper-calciuria,Sign_symptom,0.8991394639015198,biomedical-ner-all
+EN100653,d4data,FP_overlap,1719,1730,proteinuria,Sign_symptom,0.8365234136581421,biomedical-ner-all
+EN100653,d4data,FP_overlap,2041,2048,lesions,Sign_symptom,0.9999474287033081,biomedical-ner-all
+EN100653,d4data,FP_overlap,2191,2208,anti-phospholipid,Disease_disorder,0.9096763730049133,biomedical-ner-all
+EN100653,d4data,FP_overlap,2639,2648,nephritis,Disease_disorder,0.8303058743476868,biomedical-ner-all
+EN100653,gliner,FN_overlap,94,113,bone and joint pain,CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,287,314,"synovitis of wrists, elbows",CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,287,325,"synovitis of wrists, elbows and ankles",CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,1159,1177,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,1254,1269,lupus nephritis,CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,2152,2186,SLE with lupus nephritis class III,CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,2234,2252,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,2325,2337,osteoporosis,CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,2711,2729,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,2852,2865,Hypercalcemia,CLINENTITY,,e3c-gold
+EN100653,gliner,FN_overlap,3505,3508,SLE,CLINENTITY,,e3c-gold
+EN100653,gliner,FP_overlap,210,218,polypnea,clinical sign or symptom,0.9194119572639465,gliner-finetuned
+EN100653,gliner,FP_overlap,246,258,hypertension,clinical sign or symptom,0.8523076772689819,gliner-finetuned
+EN100653,gliner,FP_overlap,281,285,rash,clinical sign or symptom,0.9680923223495483,gliner-finetuned
+EN100653,gliner,FP_overlap,742,753,proteinuria,clinical sign or symptom,0.8802069425582886,gliner-finetuned
+EN100653,gliner,FP_overlap,1453,1468,hyper-calciuria,clinical sign or symptom,0.7650290727615356,gliner-finetuned
+EN100653,gliner,FP_overlap,1577,1590,hypercalcemia,clinical sign or symptom,0.6512672901153564,gliner-finetuned
+EN100653,gliner,FP_overlap,1640,1663,hypergammaglobulinaemia,clinical sign or symptom,0.7994208335876465,gliner-finetuned
+EN100653,gliner,FP_overlap,1719,1730,proteinuria,clinical sign or symptom,0.9022133946418762,gliner-finetuned
+EN100653,gliner,FP_overlap,2077,2090,hypercalcemia,clinical sign or symptom,0.48646649718284607,gliner-finetuned
+EN100653,gliner,FP_overlap,3296,3307,paresthesia,clinical sign or symptom,0.9275564551353455,gliner-finetuned
+EN100653,gliner,FP_overlap,3317,3329,hypocalcemia,clinical sign or symptom,0.8895729780197144,gliner-finetuned
+EN100653,gliner,FP_overlap,3487,3499,asymptomatic,clinical sign or symptom,0.780887246131897,gliner-finetuned
+EN100653,gliner,FP_overlap,3550,3561,proteinuria,clinical sign or symptom,0.8699453473091125,gliner-finetuned
+EN100653,ensemble,FN_overlap,94,113,bone and joint pain,CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,287,314,"synovitis of wrists, elbows",CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,287,325,"synovitis of wrists, elbows and ankles",CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,1159,1177,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,1254,1269,lupus nephritis,CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,2234,2252,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,2325,2337,osteoporosis,CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,2711,2729,pulmonary embolism,CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,2852,2865,Hypercalcemia,CLINENTITY,,e3c-gold
+EN100653,ensemble,FN_overlap,3505,3508,SLE,CLINENTITY,,e3c-gold
+EN100653,ensemble,FP_overlap,210,218,polypnea,clinical sign or symptom,0.9194119572639465,gliner-finetuned
+EN100653,ensemble,FP_overlap,246,258,hypertension,Sign_symptom,0.9673031568527222,biomedical-ner-all
+EN100653,ensemble,FP_overlap,281,285,rash,clinical sign or symptom,0.9680923223495483,gliner-finetuned
+EN100653,ensemble,FP_overlap,742,753,proteinuria,clinical sign or symptom,0.8802069425582886,gliner-finetuned
+EN100653,ensemble,FP_overlap,1311,1319,activity,Sign_symptom,0.9137116074562073,biomedical-ner-all
+EN100653,ensemble,FP_overlap,1320,1335,lupus nephritis,Disease_disorder,0.8120251893997192,biomedical-ner-all
+EN100653,ensemble,FP_overlap,1453,1468,hyper-calciuria,Sign_symptom,0.8991394639015198,biomedical-ner-all
+EN100653,ensemble,FP_overlap,1577,1590,hypercalcemia,clinical sign or symptom,0.6512672901153564,gliner-finetuned
+EN100653,ensemble,FP_overlap,1640,1663,hypergammaglobulinaemia,clinical sign or symptom,0.7994208335876465,gliner-finetuned
+EN100653,ensemble,FP_overlap,1719,1730,proteinuria,clinical sign or symptom,0.9022133946418762,gliner-finetuned
+EN100653,ensemble,FP_overlap,2041,2048,lesions,Sign_symptom,0.9999474287033081,biomedical-ner-all
+EN100653,ensemble,FP_overlap,2077,2090,hypercalcemia,clinical sign or symptom,0.48646649718284607,gliner-finetuned
+EN100653,ensemble,FP_overlap,2191,2208,anti-phospholipid,Disease_disorder,0.9096763730049133,biomedical-ner-all
+EN100653,ensemble,FP_overlap,2639,2648,nephritis,Disease_disorder,0.8303058743476868,biomedical-ner-all
+EN100653,ensemble,FP_overlap,3296,3307,paresthesia,clinical sign or symptom,0.9275564551353455,gliner-finetuned
+EN100653,ensemble,FP_overlap,3317,3329,hypocalcemia,clinical sign or symptom,0.8895729780197144,gliner-finetuned
+EN100653,ensemble,FP_overlap,3487,3499,asymptomatic,clinical sign or symptom,0.780887246131897,gliner-finetuned
+EN100653,ensemble,FP_overlap,3550,3561,proteinuria,clinical sign or symptom,0.8699453473091125,gliner-finetuned
+EN100658,d4data,FN_overlap,485,498,schizophrenia,CLINENTITY,,e3c-gold
+EN100658,d4data,FN_overlap,3090,3111,subcutaneous fat loss,CLINENTITY,,e3c-gold
+EN100658,d4data,FP_overlap,622,632,rebellious,Sign_symptom,0.9037947654724121,biomedical-ner-all
+EN100658,d4data,FP_overlap,637,641,self,Sign_symptom,0.9805054068565369,biomedical-ner-all
+EN100658,d4data,FP_overlap,642,653,destruction,Sign_symptom,0.9436251521110535,biomedical-ner-all
+EN100658,d4data,FP_overlap,922,938,Gastrointestinal,Sign_symptom,0.7440855503082275,biomedical-ner-all
+EN100658,d4data,FP_overlap,939,947,symptoms,Sign_symptom,0.9946755170822144,biomedical-ner-all
+EN100658,d4data,FP_overlap,952,957,signs,Sign_symptom,0.9346222877502441,biomedical-ner-all
+EN100658,d4data,FP_overlap,1051,1064,weight change,Sign_symptom,0.9910123348236084,biomedical-ner-all
+EN100658,d4data,FP_overlap,1163,1174,lose weight,Sign_symptom,0.9989169836044312,biomedical-ner-all
+EN100658,d4data,FP_overlap,1338,1356,fluid accumulation,Sign_symptom,0.9999458193778992,biomedical-ner-all
+EN100658,d4data,FP_overlap,1909,1920,weight loss,Sign_symptom,0.9999352097511292,biomedical-ner-all
+EN100658,d4data,FP_overlap,2396,2400,pain,Sign_symptom,0.9998283386230469,biomedical-ner-all
+EN100658,d4data,FP_overlap,2774,2793,granulation tissues,Sign_symptom,0.7680715322494507,biomedical-ner-all
+EN100658,gliner,FN_overlap,485,498,schizophrenia,CLINENTITY,,e3c-gold
+EN100658,gliner,FN_overlap,3090,3111,subcutaneous fat loss,CLINENTITY,,e3c-gold
+EN100658,gliner,FP_overlap,177,183,injury,clinical sign or symptom,0.6108677983283997,gliner-finetuned
+EN100658,gliner,FP_overlap,939,947,symptoms,clinical sign or symptom,0.7489045858383179,gliner-finetuned
+EN100658,gliner,FP_overlap,952,957,signs,clinical sign or symptom,0.40722227096557617,gliner-finetuned
+EN100658,gliner,FP_overlap,1473,1485,malnourished,clinical sign or symptom,0.44414809346199036,gliner-finetuned
+EN100658,gliner,FP_overlap,2296,2304,unstable,clinical sign or symptom,0.46814119815826416,gliner-finetuned
+EN100658,gliner,FP_overlap,2396,2400,pain,clinical sign or symptom,0.8625138401985168,gliner-finetuned
+EN100658,ensemble,FN_overlap,485,498,schizophrenia,CLINENTITY,,e3c-gold
+EN100658,ensemble,FN_overlap,3090,3111,subcutaneous fat loss,CLINENTITY,,e3c-gold
+EN100658,ensemble,FP_overlap,177,183,injury,clinical sign or symptom,0.6108677983283997,gliner-finetuned
+EN100658,ensemble,FP_overlap,622,632,rebellious,Sign_symptom,0.9037947654724121,biomedical-ner-all
+EN100658,ensemble,FP_overlap,637,641,self,Sign_symptom,0.9805054068565369,biomedical-ner-all
+EN100658,ensemble,FP_overlap,642,653,destruction,Sign_symptom,0.9436251521110535,biomedical-ner-all
+EN100658,ensemble,FP_overlap,922,938,Gastrointestinal,Sign_symptom,0.7440855503082275,biomedical-ner-all
+EN100658,ensemble,FP_overlap,939,947,symptoms,Sign_symptom,0.9946755170822144,biomedical-ner-all
+EN100658,ensemble,FP_overlap,952,957,signs,Sign_symptom,0.9346222877502441,biomedical-ner-all
+EN100658,ensemble,FP_overlap,1051,1064,weight change,Sign_symptom,0.9910123348236084,biomedical-ner-all
+EN100658,ensemble,FP_overlap,1163,1174,lose weight,Sign_symptom,0.9989169836044312,biomedical-ner-all
+EN100658,ensemble,FP_overlap,1338,1356,fluid accumulation,Sign_symptom,0.9999458193778992,biomedical-ner-all
+EN100658,ensemble,FP_overlap,1473,1485,malnourished,clinical sign or symptom,0.44414809346199036,gliner-finetuned
+EN100658,ensemble,FP_overlap,1909,1920,weight loss,Sign_symptom,0.9999352097511292,biomedical-ner-all
+EN100658,ensemble,FP_overlap,2296,2304,unstable,clinical sign or symptom,0.46814119815826416,gliner-finetuned
+EN100658,ensemble,FP_overlap,2396,2400,pain,Sign_symptom,0.9998283386230469,biomedical-ner-all
+EN100658,ensemble,FP_overlap,2774,2793,granulation tissues,Sign_symptom,0.7680715322494507,biomedical-ner-all
+EN100668,d4data,FN_overlap,699,709,malignancy,CLINENTITY,,e3c-gold
+EN100668,d4data,FN_overlap,848,863,adnexal torsion,CLINENTITY,,e3c-gold
+EN100668,d4data,FP_overlap,741,745,pain,Sign_symptom,0.9999479055404663,biomedical-ner-all
+EN100668,d4data,FP_overlap,2343,2358,traction forces,Sign_symptom,0.7787858247756958,biomedical-ner-all
+EN100668,d4data,FP_overlap,2620,2636,cystic structure,Sign_symptom,0.7447420358657837,biomedical-ner-all
+EN100668,gliner,FN_overlap,699,709,malignancy,CLINENTITY,,e3c-gold
+EN100668,gliner,FP_overlap,417,426,edematous,clinical sign or symptom,0.559336245059967,gliner-finetuned
+EN100668,gliner,FP_overlap,534,538,mass,clinical sign or symptom,0.5226663947105408,gliner-finetuned
+EN100668,gliner,FP_overlap,741,745,pain,clinical sign or symptom,0.9048992395401001,gliner-finetuned
+EN100668,gliner,FP_overlap,2439,2448,edematous,clinical sign or symptom,0.5127253532409668,gliner-finetuned
+EN100668,gliner,FP_overlap,2450,2458,necrotic,clinical sign or symptom,0.4555237293243408,gliner-finetuned
+EN100668,gliner,FP_overlap,2502,2506,mass,clinical sign or symptom,0.6753961443901062,gliner-finetuned
+EN100668,gliner,FP_overlap,2851,2859,necrotic,clinical sign or symptom,0.4931867718696594,gliner-finetuned
+EN100668,ensemble,FN_overlap,699,709,malignancy,CLINENTITY,,e3c-gold
+EN100668,ensemble,FP_overlap,417,426,edematous,clinical sign or symptom,0.559336245059967,gliner-finetuned
+EN100668,ensemble,FP_overlap,534,538,mass,clinical sign or symptom,0.5226663947105408,gliner-finetuned
+EN100668,ensemble,FP_overlap,741,745,pain,Sign_symptom,0.9999479055404663,biomedical-ner-all
+EN100668,ensemble,FP_overlap,2343,2358,traction forces,Sign_symptom,0.7787858247756958,biomedical-ner-all
+EN100668,ensemble,FP_overlap,2439,2448,edematous,clinical sign or symptom,0.5127253532409668,gliner-finetuned
+EN100668,ensemble,FP_overlap,2450,2458,necrotic,clinical sign or symptom,0.4555237293243408,gliner-finetuned
+EN100668,ensemble,FP_overlap,2502,2506,mass,Sign_symptom,0.9953044652938843,biomedical-ner-all
+EN100668,ensemble,FP_overlap,2620,2636,cystic structure,Sign_symptom,0.7447420358657837,biomedical-ner-all
+EN100668,ensemble,FP_overlap,2851,2859,necrotic,clinical sign or symptom,0.4931867718696594,gliner-finetuned
+EN100682,d4data,FN_overlap,80,96,syncopal episode,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,165,178,heart disease,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,182,194,sudden death,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,215,222,syncope,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,292,298,fevers,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,300,310,rhinorrhea,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,367,374,febrile,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,411,422,bradycardia,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,474,487,heart failure,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,524,560,grade III atrioventricular (AV) bloc,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,552,554,AV,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,1094,1105,hypokinesia,CLINENTITY,,e3c-gold
+EN100682,d4data,FN_overlap,1463,1474,myocarditis,CLINENTITY,,e3c-gold
+EN100682,d4data,FP_overlap,14,21,healthy,Sign_symptom,0.9895897507667542,biomedical-ner-all
+EN100682,d4data,FP_overlap,1233,1249,signal intensity,Sign_symptom,0.986413836479187,biomedical-ner-all
+EN100682,gliner,FN_overlap,165,178,heart disease,CLINENTITY,,e3c-gold
+EN100682,gliner,FN_overlap,182,194,sudden death,CLINENTITY,,e3c-gold
+EN100682,gliner,FN_overlap,316,327,sore throat,CLINENTITY,,e3c-gold
+EN100682,gliner,FN_overlap,474,487,heart failure,CLINENTITY,,e3c-gold
+EN100682,gliner,FN_overlap,552,554,AV,CLINENTITY,,e3c-gold
+EN100682,gliner,FP_overlap,1346,1362,hyperenhancement,clinical sign or symptom,0.6855298280715942,gliner-finetuned
+EN100682,gliner,FP_overlap,1706,1718,asymptomatic,clinical sign or symptom,0.7916858792304993,gliner-finetuned
+EN100682,ensemble,FN_overlap,165,178,heart disease,CLINENTITY,,e3c-gold
+EN100682,ensemble,FN_overlap,182,194,sudden death,CLINENTITY,,e3c-gold
+EN100682,ensemble,FN_overlap,474,487,heart failure,CLINENTITY,,e3c-gold
+EN100682,ensemble,FN_overlap,552,554,AV,CLINENTITY,,e3c-gold
+EN100682,ensemble,FP_overlap,14,21,healthy,Sign_symptom,0.9895897507667542,biomedical-ner-all
+EN100682,ensemble,FP_overlap,1233,1249,signal intensity,Sign_symptom,0.986413836479187,biomedical-ner-all
+EN100682,ensemble,FP_overlap,1346,1362,hyperenhancement,clinical sign or symptom,0.6855298280715942,gliner-finetuned
+EN100682,ensemble,FP_overlap,1706,1718,asymptomatic,clinical sign or symptom,0.7916858792304993,gliner-finetuned
+EN101114,d4data,FN_overlap,68,73,fever,CLINENTITY,,e3c-gold
+EN101114,d4data,FN_overlap,252,293,"brain, cervical, and myocardial abscesses",CLINENTITY,,e3c-gold
+EN101114,d4data,FN_overlap,259,293,"cervical, and myocardial abscesses",CLINENTITY,,e3c-gold
+EN101114,d4data,FN_overlap,273,293,myocardial abscesses,CLINENTITY,,e3c-gold
+EN101114,d4data,FN_overlap,413,434,Aspergillus fumigatus,CLINENTITY,,e3c-gold
+EN101114,d4data,FN_overlap,597,607,vegetation,CLINENTITY,,e3c-gold
+EN101114,d4data,FP_overlap,661,668,healthy,Sign_symptom,0.9995148181915283,biomedical-ner-all
+EN101114,gliner,FN_overlap,252,293,"brain, cervical, and myocardial abscesses",CLINENTITY,,e3c-gold
+EN101114,gliner,FN_overlap,259,293,"cervical, and myocardial abscesses",CLINENTITY,,e3c-gold
+EN101114,gliner,FN_overlap,413,434,Aspergillus fumigatus,CLINENTITY,,e3c-gold
+EN101114,gliner,FN_overlap,505,515,vegetation,CLINENTITY,,e3c-gold
+EN101114,gliner,FN_overlap,597,607,vegetation,CLINENTITY,,e3c-gold
+EN101114,gliner,FP_overlap,373,380,abscess,clinical sign or symptom,0.42719465494155884,gliner-finetuned
+EN101114,ensemble,FN_overlap,252,293,"brain, cervical, and myocardial abscesses",CLINENTITY,,e3c-gold
+EN101114,ensemble,FN_overlap,259,293,"cervical, and myocardial abscesses",CLINENTITY,,e3c-gold
+EN101114,ensemble,FN_overlap,413,434,Aspergillus fumigatus,CLINENTITY,,e3c-gold
+EN101114,ensemble,FN_overlap,597,607,vegetation,CLINENTITY,,e3c-gold
+EN101114,ensemble,FP_overlap,373,380,abscess,clinical sign or symptom,0.42719465494155884,gliner-finetuned
+EN101114,ensemble,FP_overlap,661,668,healthy,Sign_symptom,0.9995148181915283,biomedical-ner-all
+EN101318,d4data,FN_overlap,57,74,venous thrombosis,CLINENTITY,,e3c-gold
+EN101318,d4data,FN_overlap,114,124,thrombosis,CLINENTITY,,e3c-gold
+EN101783,d4data,FN_overlap,40,52,dyslipidemia,CLINENTITY,,e3c-gold
+EN101783,d4data,FN_overlap,186,197,hypokalemia,CLINENTITY,,e3c-gold
+EN101783,d4data,FN_overlap,326,358,primary right parotid malignancy,CLINENTITY,,e3c-gold
+EN101783,d4data,FN_overlap,364,380,liver metastases,CLINENTITY,,e3c-gold
+EN101783,d4data,FN_overlap,491,507,liver metastasis,CLINENTITY,,e3c-gold
+EN101783,d4data,FN_overlap,594,597,ACC,CLINENTITY,,e3c-gold
+EN101783,d4data,FN_overlap,610,626,hypercortisolism,CLINENTITY,,e3c-gold
+EN101783,d4data,FP_overlap,477,487,expression,Sign_symptom,0.9854744672775269,biomedical-ner-all
+EN101783,d4data,FP_overlap,746,775,clinical course deterioration,Sign_symptom,0.9992513656616211,biomedical-ner-all
+EN101783,gliner,FN_overlap,91,118,new-onset diabetes mellitus,CLINENTITY,,e3c-gold
+EN101783,gliner,FN_overlap,326,358,primary right parotid malignancy,CLINENTITY,,e3c-gold
+EN101783,gliner,FN_overlap,594,597,ACC,CLINENTITY,,e3c-gold
+EN101783,gliner,FN_overlap,722,741,disease progression,CLINENTITY,,e3c-gold
+EN101783,gliner,FP_overlap,23,35,hypertension,clinical sign or symptom,0.9380380511283875,gliner-finetuned
+EN101783,gliner,FP_overlap,762,775,deterioration,clinical sign or symptom,0.4907290041446686,gliner-finetuned
+EN101783,ensemble,FN_overlap,326,358,primary right parotid malignancy,CLINENTITY,,e3c-gold
+EN101783,ensemble,FN_overlap,594,597,ACC,CLINENTITY,,e3c-gold
+EN101783,ensemble,FP_overlap,23,35,hypertension,clinical sign or symptom,0.9380380511283875,gliner-finetuned
+EN101783,ensemble,FP_overlap,477,487,expression,Sign_symptom,0.9854744672775269,biomedical-ner-all
+EN101783,ensemble,FP_overlap,746,775,clinical course deterioration,Sign_symptom,0.9992513656616211,biomedical-ner-all
+EN102305,d4data,FN_overlap,93,107,pseudarthrosis,CLINENTITY,,e3c-gold
+EN102305,d4data,FN_overlap,296,312,dysplastic femur,CLINENTITY,,e3c-gold
+EN102305,d4data,FP_overlap,456,465,of motion,Sign_symptom,0.7103270292282104,biomedical-ner-all
+EN102305,gliner,FN_overlap,34,49,Kniest syndrome,CLINENTITY,,e3c-gold
+EN102305,gliner,FP_overlap,85,92,painful,clinical sign or symptom,0.6870469450950623,gliner-finetuned
+EN102305,gliner,FP_overlap,402,413,dislocation,clinical sign or symptom,0.8079051375389099,gliner-finetuned
+EN102305,gliner,FP_overlap,568,579,comfortable,clinical sign or symptom,0.5207253694534302,gliner-finetuned
+EN102305,gliner,FP_overlap,727,736,loosening,clinical sign or symptom,0.8603933453559875,gliner-finetuned
+EN102305,gliner,FP_overlap,740,749,migration,clinical sign or symptom,0.7338468432426453,gliner-finetuned
+EN102305,ensemble,FP_overlap,85,92,painful,clinical sign or symptom,0.6870469450950623,gliner-finetuned
+EN102305,ensemble,FP_overlap,402,413,dislocation,clinical sign or symptom,0.8079051375389099,gliner-finetuned
+EN102305,ensemble,FP_overlap,456,465,of motion,Sign_symptom,0.7103270292282104,biomedical-ner-all
+EN102305,ensemble,FP_overlap,568,579,comfortable,clinical sign or symptom,0.5207253694534302,gliner-finetuned
+EN102305,ensemble,FP_overlap,727,736,loosening,clinical sign or symptom,0.8603933453559875,gliner-finetuned
+EN102305,ensemble,FP_overlap,740,749,migration,clinical sign or symptom,0.7338468432426453,gliner-finetuned
+EN103589,d4data,FN_overlap,277,292,benign teratoma,CLINENTITY,,e3c-gold
+EN103589,d4data,FN_overlap,416,422,tumour,CLINENTITY,,e3c-gold
+EN103589,d4data,FN_overlap,610,618,teratoma,CLINENTITY,,e3c-gold
+EN103589,d4data,FN_overlap,624,648,strumal carcinoid tumour,CLINENTITY,,e3c-gold
+EN103589,d4data,FP_overlap,817,823,tumour,Sign_symptom,0.9992626905441284,biomedical-ner-all
+EN103589,gliner,FN_overlap,624,648,strumal carcinoid tumour,CLINENTITY,,e3c-gold
+EN103589,gliner,FP_overlap,451,456,fluid,clinical sign or symptom,0.6803048253059387,gliner-finetuned
+EN103589,ensemble,FN_overlap,624,648,strumal carcinoid tumour,CLINENTITY,,e3c-gold
+EN103589,ensemble,FP_overlap,451,456,fluid,clinical sign or symptom,0.6803048253059387,gliner-finetuned
+EN103589,ensemble,FP_overlap,817,823,tumour,Sign_symptom,0.9992626905441284,biomedical-ner-all
+EN104179,d4data,FN_overlap,318,323,tumor,CLINENTITY,,e3c-gold
+EN104179,d4data,FN_overlap,392,397,tumor,CLINENTITY,,e3c-gold
+EN104179,d4data,FN_overlap,544,558,chondrosarcoma,CLINENTITY,,e3c-gold
+EN104179,d4data,FN_overlap,786,791,tumor,CLINENTITY,,e3c-gold
+EN104179,d4data,FP_overlap,42,46,mass,Sign_symptom,0.9935296177864075,biomedical-ner-all
+EN104179,d4data,FP_overlap,464,475,destruction,Sign_symptom,0.9992048144340515,biomedical-ner-all
+EN104179,d4data,FP_overlap,615,621,lesion,Sign_symptom,0.9998713731765747,biomedical-ner-all
+EN104179,d4data,FP_overlap,687,691,mass,Sign_symptom,0.9998958110809326,biomedical-ner-all
+EN104179,gliner,FP_overlap,42,46,mass,clinical sign or symptom,0.8708387613296509,gliner-finetuned
+EN104179,gliner,FP_overlap,464,475,destruction,clinical sign or symptom,0.8711902499198914,gliner-finetuned
+EN104179,gliner,FP_overlap,510,523,calcification,clinical sign or symptom,0.7679281830787659,gliner-finetuned
+EN104179,gliner,FP_overlap,615,621,lesion,clinical sign or symptom,0.7162219285964966,gliner-finetuned
+EN104179,gliner,FP_overlap,687,691,mass,clinical sign or symptom,0.7894696593284607,gliner-finetuned
+EN104179,gliner,FP_overlap,750,759,complains,clinical sign or symptom,0.8784978985786438,gliner-finetuned
+EN104179,gliner,FP_overlap,768,778,recurrence,clinical sign or symptom,0.480877161026001,gliner-finetuned
+EN104179,ensemble,FP_overlap,42,46,mass,Sign_symptom,0.9935296177864075,biomedical-ner-all
+EN104179,ensemble,FP_overlap,464,475,destruction,Sign_symptom,0.9992048144340515,biomedical-ner-all
+EN104179,ensemble,FP_overlap,510,523,calcification,clinical sign or symptom,0.7679281830787659,gliner-finetuned
+EN104179,ensemble,FP_overlap,615,621,lesion,Sign_symptom,0.9998713731765747,biomedical-ner-all
+EN104179,ensemble,FP_overlap,687,691,mass,Sign_symptom,0.9998958110809326,biomedical-ner-all
+EN104179,ensemble,FP_overlap,750,759,complains,clinical sign or symptom,0.8784978985786438,gliner-finetuned
+EN104179,ensemble,FP_overlap,768,778,recurrence,clinical sign or symptom,0.480877161026001,gliner-finetuned
+EN104263,d4data,FN_overlap,205,253,ipsilateral femoral head and mid-shaft fractures,CLINENTITY,,e3c-gold
+EN104263,d4data,FN_overlap,234,253,mid-shaft fractures,CLINENTITY,,e3c-gold
+EN104263,d4data,FN_overlap,586,607,femoral head fracture,CLINENTITY,,e3c-gold
+EN104263,d4data,FP_overlap,469,490,ipsilateral fractures,Disease_disorder,0.8653907775878906,biomedical-ner-all
+EN104263,gliner,FN_overlap,205,253,ipsilateral femoral head and mid-shaft fractures,CLINENTITY,,e3c-gold
+EN104263,gliner,FP_overlap,306,317,dislocation,clinical sign or symptom,0.819968581199646,gliner-finetuned
+EN104263,gliner,FP_overlap,481,490,fractures,clinical sign or symptom,0.5035194158554077,gliner-finetuned
+EN104263,gliner,FP_overlap,559,572,complications,clinical sign or symptom,0.5597928166389465,gliner-finetuned
+EN104263,ensemble,FN_overlap,205,253,ipsilateral femoral head and mid-shaft fractures,CLINENTITY,,e3c-gold
+EN104263,ensemble,FP_overlap,306,317,dislocation,clinical sign or symptom,0.819968581199646,gliner-finetuned
+EN104263,ensemble,FP_overlap,469,490,ipsilateral fractures,Disease_disorder,0.8653907775878906,biomedical-ner-all
+EN104263,ensemble,FP_overlap,559,572,complications,clinical sign or symptom,0.5597928166389465,gliner-finetuned
+EN105023,d4data,FN_overlap,98,100,PV,CLINENTITY,,e3c-gold
+EN105023,d4data,FN_overlap,227,243,pulmonary emboli,CLINENTITY,,e3c-gold
+EN105023,d4data,FN_overlap,359,361,PV,CLINENTITY,,e3c-gold
+EN105023,d4data,FN_overlap,553,562,pemphigus,CLINENTITY,,e3c-gold
+EN105023,d4data,FP_overlap,1043,1048,flare,Sign_symptom,0.9264830350875854,biomedical-ner-all
+EN105023,gliner,FN_overlap,98,100,PV,CLINENTITY,,e3c-gold
+EN105023,gliner,FN_overlap,359,361,PV,CLINENTITY,,e3c-gold
+EN105023,gliner,FN_overlap,378,398,deep vein thrombosis,CLINENTITY,,e3c-gold
+EN105023,gliner,FN_overlap,553,562,pemphigus,CLINENTITY,,e3c-gold
+EN105023,gliner,FP_overlap,74,84,blistering,clinical sign or symptom,0.8974570035934448,gliner-finetuned
+EN105023,gliner,FP_overlap,350,355,flare,clinical sign or symptom,0.7965041399002075,gliner-finetuned
+EN105023,gliner,FP_overlap,827,836,remission,clinical sign or symptom,0.6014399528503418,gliner-finetuned
+EN105023,gliner,FP_overlap,1043,1048,flare,clinical sign or symptom,0.7920987606048584,gliner-finetuned
+EN105023,ensemble,FN_overlap,98,100,PV,CLINENTITY,,e3c-gold
+EN105023,ensemble,FN_overlap,359,361,PV,CLINENTITY,,e3c-gold
+EN105023,ensemble,FN_overlap,553,562,pemphigus,CLINENTITY,,e3c-gold
+EN105023,ensemble,FP_overlap,74,84,blistering,clinical sign or symptom,0.8974570035934448,gliner-finetuned
+EN105023,ensemble,FP_overlap,350,355,flare,clinical sign or symptom,0.7965041399002075,gliner-finetuned
+EN105023,ensemble,FP_overlap,827,836,remission,clinical sign or symptom,0.6014399528503418,gliner-finetuned
+EN105023,ensemble,FP_overlap,1043,1048,flare,Sign_symptom,0.9264830350875854,biomedical-ner-all
+EN105094,d4data,FN_overlap,56,76,obstructive jaundice,CLINENTITY,,e3c-gold
+EN105094,d4data,FN_overlap,321,338,villous papilloma,CLINENTITY,,e3c-gold
+EN105094,d4data,FN_overlap,369,376,tumor's,CLINENTITY,,e3c-gold
+EN105094,d4data,FN_overlap,427,465,extrahepatic bile duct malignant tumor,CLINENTITY,,e3c-gold
+EN105094,d4data,FN_overlap,555,570,bile duct tumor,CLINENTITY,,e3c-gold
+EN105094,d4data,FN_overlap,628,643,villous adenoma,CLINENTITY,,e3c-gold
+EN105094,d4data,FP_overlap,219,223,mass,Sign_symptom,0.9999129772186279,biomedical-ner-all
+EN105094,gliner,FN_overlap,321,338,villous papilloma,CLINENTITY,,e3c-gold
+EN105094,gliner,FP_overlap,219,223,mass,clinical sign or symptom,0.6723017692565918,gliner-finetuned
+EN105094,ensemble,FN_overlap,321,338,villous papilloma,CLINENTITY,,e3c-gold
+EN105094,ensemble,FP_overlap,219,223,mass,Sign_symptom,0.9999129772186279,biomedical-ner-all
+EN105114,d4data,FN_overlap,178,184,smoker,CLINENTITY,,e3c-gold
+EN105114,d4data,FN_overlap,326,354,oral squamous cell carcinoma,CLINENTITY,,e3c-gold
+EN105114,d4data,FN_overlap,615,621,lesion,CLINENTITY,,e3c-gold
+EN105114,d4data,FN_overlap,844,850,lesion,CLINENTITY,,e3c-gold
+EN105114,d4data,FN_overlap,1004,1027,inflammatory infiltrate,CLINENTITY,,e3c-gold
+EN105114,d4data,FN_overlap,1344,1367,inflammatory infiltrate,CLINENTITY,,e3c-gold
+EN105114,d4data,FN_overlap,1517,1520,LCH,CLINENTITY,,e3c-gold
+EN105114,d4data,FP_overlap,43,48,wound,Sign_symptom,0.9997381567955017,biomedical-ner-all
+EN105114,d4data,FP_overlap,89,93,pain,Sign_symptom,0.999950647354126,biomedical-ner-all
+EN105114,d4data,FP_overlap,1166,1177,eosinophils,Sign_symptom,0.8177927732467651,biomedical-ner-all
+EN105114,d4data,FP_overlap,1222,1236,atypical cells,Sign_symptom,0.8724832534790039,biomedical-ner-all
+EN105114,gliner,FN_overlap,178,184,smoker,CLINENTITY,,e3c-gold
+EN105114,gliner,FN_overlap,326,354,oral squamous cell carcinoma,CLINENTITY,,e3c-gold
+EN105114,gliner,FN_overlap,441,464,inflammatory infiltrate,CLINENTITY,,e3c-gold
+EN105114,gliner,FN_overlap,844,850,lesion,CLINENTITY,,e3c-gold
+EN105114,gliner,FN_overlap,1004,1027,inflammatory infiltrate,CLINENTITY,,e3c-gold
+EN105114,gliner,FN_overlap,1344,1367,inflammatory infiltrate,CLINENTITY,,e3c-gold
+EN105114,gliner,FN_overlap,1517,1520,LCH,CLINENTITY,,e3c-gold
+EN105114,gliner,FP_overlap,43,48,wound,clinical sign or symptom,0.8547334671020508,gliner-finetuned
+EN105114,gliner,FP_overlap,89,93,pain,clinical sign or symptom,0.960721492767334,gliner-finetuned
+EN105114,gliner,FP_overlap,109,117,bleeding,clinical sign or symptom,0.8563302159309387,gliner-finetuned
+EN105114,gliner,FP_overlap,829,838,remission,clinical sign or symptom,0.40221333503723145,gliner-finetuned
+EN105114,gliner,FP_overlap,915,923,symptoms,clinical sign or symptom,0.8229548335075378,gliner-finetuned
+EN105114,ensemble,FN_overlap,178,184,smoker,CLINENTITY,,e3c-gold
+EN105114,ensemble,FN_overlap,326,354,oral squamous cell carcinoma,CLINENTITY,,e3c-gold
+EN105114,ensemble,FN_overlap,844,850,lesion,CLINENTITY,,e3c-gold
+EN105114,ensemble,FN_overlap,1004,1027,inflammatory infiltrate,CLINENTITY,,e3c-gold
+EN105114,ensemble,FN_overlap,1344,1367,inflammatory infiltrate,CLINENTITY,,e3c-gold
+EN105114,ensemble,FN_overlap,1517,1520,LCH,CLINENTITY,,e3c-gold
+EN105114,ensemble,FP_overlap,43,48,wound,Sign_symptom,0.9997381567955017,biomedical-ner-all
+EN105114,ensemble,FP_overlap,89,93,pain,Sign_symptom,0.999950647354126,biomedical-ner-all
+EN105114,ensemble,FP_overlap,109,117,bleeding,clinical sign or symptom,0.8563302159309387,gliner-finetuned
+EN105114,ensemble,FP_overlap,829,838,remission,clinical sign or symptom,0.40221333503723145,gliner-finetuned
+EN105114,ensemble,FP_overlap,915,923,symptoms,clinical sign or symptom,0.8229548335075378,gliner-finetuned
+EN105114,ensemble,FP_overlap,1166,1177,eosinophils,Sign_symptom,0.8177927732467651,biomedical-ner-all
+EN105114,ensemble,FP_overlap,1222,1236,atypical cells,Sign_symptom,0.8724832534790039,biomedical-ner-all
+EN105551,d4data,FN_overlap,90,115,progressive heart failure,CLINENTITY,,e3c-gold
+EN105551,d4data,FN_overlap,491,516,abnormal bronchial artery,CLINENTITY,,e3c-gold
+EN105551,d4data,FN_overlap,596,630,anomalous ectatic bronchial artery,CLINENTITY,,e3c-gold
+EN105551,d4data,FP_overlap,33,53,dextro-transposition,Disease_disorder,0.7395085692405701,biomedical-ner-all
+EN105551,gliner,FN_overlap,90,115,progressive heart failure,CLINENTITY,,e3c-gold
+EN105551,gliner,FN_overlap,596,630,anomalous ectatic bronchial artery,CLINENTITY,,e3c-gold
+EN105551,gliner,FP_overlap,33,53,dextro-transposition,clinical sign or symptom,0.47028663754463196,gliner-finetuned
+EN105551,gliner,FP_overlap,197,202,edema,clinical sign or symptom,0.886520504951477,gliner-finetuned
+EN105551,ensemble,FN_overlap,90,115,progressive heart failure,CLINENTITY,,e3c-gold
+EN105551,ensemble,FN_overlap,596,630,anomalous ectatic bronchial artery,CLINENTITY,,e3c-gold
+EN105551,ensemble,FP_overlap,33,53,dextro-transposition,Disease_disorder,0.7395085692405701,biomedical-ner-all
+EN105551,ensemble,FP_overlap,197,202,edema,clinical sign or symptom,0.886520504951477,gliner-finetuned
+EN106233,d4data,FN_overlap,73,97,bilateral Osteoarthritis,CLINENTITY,,e3c-gold
+EN106233,d4data,FN_overlap,145,152,OA Knee,CLINENTITY,,e3c-gold
+EN106233,d4data,FN_overlap,148,176,Knee with Varus Malalignment,CLINENTITY,,e3c-gold
+EN106233,d4data,FN_overlap,518,522,Cyst,CLINENTITY,,e3c-gold
+EN106233,d4data,FN_overlap,631,635,cyst,CLINENTITY,,e3c-gold
+EN106233,d4data,FP_overlap,361,373,of extension,Sign_symptom,0.7887609004974365,biomedical-ner-all
+EN106233,gliner,FN_overlap,631,635,cyst,CLINENTITY,,e3c-gold
+EN106233,gliner,FN_overlap,772,780,fracture,CLINENTITY,,e3c-gold
+EN106233,ensemble,FN_overlap,631,635,cyst,CLINENTITY,,e3c-gold
+EN106233,ensemble,FP_overlap,361,373,of extension,Sign_symptom,0.7887609004974365,biomedical-ner-all
+EN106841,d4data,FN_overlap,105,129,diabetes mellitus type 2,CLINENTITY,,e3c-gold
+EN106841,d4data,FN_overlap,134,157,subarachnoid hemorrhage,CLINENTITY,,e3c-gold
+EN106841,d4data,FN_overlap,169,176,aphasia,CLINENTITY,,e3c-gold
+EN106841,d4data,FN_overlap,178,188,hemiplegia,CLINENTITY,,e3c-gold
+EN106841,d4data,FN_overlap,203,212,dysphagia,CLINENTITY,,e3c-gold
+EN106841,d4data,FN_overlap,389,402,gastroparesis,CLINENTITY,,e3c-gold
+EN106841,d4data,FN_overlap,531,541,aspiration,CLINENTITY,,e3c-gold
+EN106841,d4data,FN_overlap,692,703,aspirations,CLINENTITY,,e3c-gold
+EN106841,gliner,FN_overlap,105,129,diabetes mellitus type 2,CLINENTITY,,e3c-gold
+EN106841,gliner,FN_overlap,134,157,subarachnoid hemorrhage,CLINENTITY,,e3c-gold
+EN106841,gliner,FP_overlap,494,502,symptoms,clinical sign or symptom,0.7596046328544617,gliner-finetuned
+EN106841,ensemble,FN_overlap,105,129,diabetes mellitus type 2,CLINENTITY,,e3c-gold
+EN106841,ensemble,FN_overlap,134,157,subarachnoid hemorrhage,CLINENTITY,,e3c-gold
+EN106841,ensemble,FP_overlap,307,316,pneumonia,Sign_symptom,0.9987080097198486,biomedical-ner-all
+EN106841,ensemble,FP_overlap,494,502,symptoms,clinical sign or symptom,0.7596046328544617,gliner-finetuned
+EN107021,d4data,FN_overlap,34,39,fever,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,41,49,myalgias,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,51,62,arthralgias,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,233,242,headaches,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,244,259,unconsciousness,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,272,288,altered behavior,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,367,372,fever,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,383,395,palpitations,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,421,432,odynophagia,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,463,470,swollen,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,472,492,tender thyroid gland,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,516,531,hyperthyroidism,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,880,901,reduced tracer uptake,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,930,950,subacute thyroiditis,CLINENTITY,,e3c-gold
+EN107021,d4data,FN_overlap,1039,1047,hematoma,CLINENTITY,,e3c-gold
+EN107021,gliner,FN_overlap,880,901,reduced tracer uptake,CLINENTITY,,e3c-gold
+EN107021,gliner,FN_overlap,930,950,subacute thyroiditis,CLINENTITY,,e3c-gold
+EN107021,gliner,FP_overlap,199,207,afebrile,clinical sign or symptom,0.9146367311477661,gliner-finetuned
+EN107021,gliner,FP_overlap,330,337,painful,clinical sign or symptom,0.6465968489646912,gliner-finetuned
+EN107021,gliner,FP_overlap,374,381,tremors,clinical sign or symptom,0.9623405337333679,gliner-finetuned
+EN107021,gliner,FP_overlap,583,599,thrombocytopenia,clinical sign or symptom,0.8477910757064819,gliner-finetuned
+EN107021,gliner,FP_overlap,604,614,leukopenia,clinical sign or symptom,0.7027533650398254,gliner-finetuned
+EN107021,gliner,FP_overlap,778,786,hematoma,clinical sign or symptom,0.8559417128562927,gliner-finetuned
+EN107021,ensemble,FN_overlap,880,901,reduced tracer uptake,CLINENTITY,,e3c-gold
+EN107021,ensemble,FN_overlap,930,950,subacute thyroiditis,CLINENTITY,,e3c-gold
+EN107021,ensemble,FP_overlap,199,207,afebrile,clinical sign or symptom,0.9146367311477661,gliner-finetuned
+EN107021,ensemble,FP_overlap,330,337,painful,clinical sign or symptom,0.6465968489646912,gliner-finetuned
+EN107021,ensemble,FP_overlap,374,381,tremors,clinical sign or symptom,0.9623405337333679,gliner-finetuned
+EN107021,ensemble,FP_overlap,583,599,thrombocytopenia,clinical sign or symptom,0.8477910757064819,gliner-finetuned
+EN107021,ensemble,FP_overlap,604,614,leukopenia,clinical sign or symptom,0.7027533650398254,gliner-finetuned
+EN107021,ensemble,FP_overlap,778,786,hematoma,clinical sign or symptom,0.8559417128562927,gliner-finetuned
+EN107423,d4data,FN_overlap,313,335,benign cystic teratoma,CLINENTITY,,e3c-gold
+EN107423,d4data,FN_overlap,382,387,tumor,CLINENTITY,,e3c-gold
+EN107423,d4data,FN_overlap,451,456,tumor,CLINENTITY,,e3c-gold
+EN107423,d4data,FN_overlap,531,539,teratoma,CLINENTITY,,e3c-gold
+EN107423,d4data,FP_overlap,484,488,hair,Sign_symptom,0.9711518883705139,biomedical-ner-all
+EN107423,d4data,FP_overlap,493,512,pultaceous material,Sign_symptom,0.7902880907058716,biomedical-ner-all
+EN107423,gliner,FP_overlap,257,270,abnormalities,clinical sign or symptom,0.559460461139679,gliner-finetuned
+EN107423,gliner,FP_overlap,484,488,hair,clinical sign or symptom,0.6450198292732239,gliner-finetuned
+EN107423,ensemble,FP_overlap,257,270,abnormalities,clinical sign or symptom,0.559460461139679,gliner-finetuned
+EN107423,ensemble,FP_overlap,484,488,hair,Sign_symptom,0.9711518883705139,biomedical-ner-all
+EN107423,ensemble,FP_overlap,493,512,pultaceous material,Sign_symptom,0.7902880907058716,biomedical-ner-all
+EN107465,d4data,FN_overlap,74,97,Silver-Russell syndrome,CLINENTITY,,e3c-gold
+EN107465,d4data,FN_overlap,744,758,Laron syndrome,CLINENTITY,,e3c-gold
+EN107465,d4data,FN_overlap,992,1014,central hypothyroidism,CLINENTITY,,e3c-gold
+EN107465,gliner,FN_overlap,816,853,growth hormone insensitivity syndrome,CLINENTITY,,e3c-gold
+EN107559,d4data,FN_overlap,100,105,fever,CLINENTITY,,e3c-gold
+EN107559,d4data,FN_overlap,107,114,dyspnea,CLINENTITY,,e3c-gold
+EN107559,d4data,FN_overlap,116,121,cough,CLINENTITY,,e3c-gold
+EN107559,d4data,FN_overlap,127,141,abdominal pain,CLINENTITY,,e3c-gold
+EN107559,d4data,FN_overlap,501,510,hypoxemic,CLINENTITY,,e3c-gold
+EN107559,d4data,FN_overlap,562,569,fistula,CLINENTITY,,e3c-gold
+EN107559,gliner,FN_overlap,204,234,bilateral lower lobe pneumonia,CLINENTITY,,e3c-gold
+EN107559,gliner,FP_overlap,405,411,injury,clinical sign or symptom,0.5475757122039795,gliner-finetuned
+EN107559,ensemble,FP_overlap,405,411,injury,clinical sign or symptom,0.5475757122039795,gliner-finetuned
+EN108055,d4data,FN_overlap,25,37,hypertension,CLINENTITY,,e3c-gold
+EN108055,d4data,FN_overlap,42,61,Parkinson's disease,CLINENTITY,,e3c-gold
+EN108055,d4data,FN_overlap,97,107,chest pain,CLINENTITY,,e3c-gold
+EN108055,d4data,FN_overlap,235,252,focal dissections,CLINENTITY,,e3c-gold
+EN108055,d4data,FN_overlap,443,497,no significant atherosclerotic coronary artery disease,CLINENTITY,,e3c-gold
+EN108055,d4data,FN_overlap,596,613,dissected vessels,CLINENTITY,,e3c-gold
+EN108055,d4data,FN_overlap,744,754,dissection,CLINENTITY,,e3c-gold
+EN108055,gliner,FN_overlap,143,163,ST-segment elevation,CLINENTITY,,e3c-gold
+EN108055,gliner,FN_overlap,443,497,no significant atherosclerotic coronary artery disease,CLINENTITY,,e3c-gold
+EN108055,gliner,FN_overlap,596,613,dissected vessels,CLINENTITY,,e3c-gold
+EN108055,gliner,FP_overlap,134,142,ischemic,symptom,0.44297537207603455,gliner-finetuned
+EN108055,ensemble,FN_overlap,443,497,no significant atherosclerotic coronary artery disease,CLINENTITY,,e3c-gold
+EN108055,ensemble,FN_overlap,596,613,dissected vessels,CLINENTITY,,e3c-gold
+EN108055,ensemble,FP_overlap,134,142,ischemic,symptom,0.44297537207603455,gliner-finetuned
+EN108139,d4data,FN_overlap,75,114,lump in the right breast and the axilla,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,195,208,breast lesion,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,281,316,lymph nodes positive for metastasis,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,608,616,weakness,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,685,697,hepatomegaly,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,715,726,mild anemia,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,975,1005,T-cell prolymphocytic leukemia,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,1232,1247,lung metastasis,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,1430,1457,metastatic breast carcinoma,CLINENTITY,,e3c-gold
+EN108139,d4data,FN_overlap,1495,1500,T-PLL,CLINENTITY,,e3c-gold
+EN108139,d4data,FP_overlap,1128,1139,destruction,Sign_symptom,0.8255791068077087,biomedical-ner-all
+EN108139,d4data,FP_overlap,1185,1192,shadows,Sign_symptom,0.9999195337295532,biomedical-ner-all
+EN108139,gliner,FN_overlap,75,114,lump in the right breast and the axilla,CLINENTITY,,e3c-gold
+EN108139,gliner,FN_overlap,281,316,lymph nodes positive for metastasis,CLINENTITY,,e3c-gold
+EN108139,gliner,FN_overlap,975,1005,T-cell prolymphocytic leukemia,CLINENTITY,,e3c-gold
+EN108139,gliner,FN_overlap,1232,1247,lung metastasis,CLINENTITY,,e3c-gold
+EN108139,gliner,FN_overlap,1495,1500,T-PLL,CLINENTITY,,e3c-gold
+EN108139,gliner,FP_overlap,1128,1139,destruction,clinical sign or symptom,0.6450086832046509,gliner-finetuned
+EN108139,gliner,FP_overlap,1185,1192,shadows,clinical sign or symptom,0.41720202565193176,gliner-finetuned
+EN108139,gliner,FP_overlap,1288,1292,mass,clinical sign or symptom,0.6965824961662292,gliner-finetuned
+EN108139,gliner,FP_overlap,1335,1347,pleomorphism,clinical sign or symptom,0.46171367168426514,gliner-finetuned
+EN108139,ensemble,FN_overlap,75,114,lump in the right breast and the axilla,CLINENTITY,,e3c-gold
+EN108139,ensemble,FN_overlap,281,316,lymph nodes positive for metastasis,CLINENTITY,,e3c-gold
+EN108139,ensemble,FN_overlap,975,1005,T-cell prolymphocytic leukemia,CLINENTITY,,e3c-gold
+EN108139,ensemble,FN_overlap,1232,1247,lung metastasis,CLINENTITY,,e3c-gold
+EN108139,ensemble,FN_overlap,1495,1500,T-PLL,CLINENTITY,,e3c-gold
+EN108139,ensemble,FP_overlap,1128,1139,destruction,Sign_symptom,0.8255791068077087,biomedical-ner-all
+EN108139,ensemble,FP_overlap,1185,1192,shadows,Sign_symptom,0.9999195337295532,biomedical-ner-all
+EN108139,ensemble,FP_overlap,1288,1292,mass,clinical sign or symptom,0.6965824961662292,gliner-finetuned
+EN108139,ensemble,FP_overlap,1335,1347,pleomorphism,clinical sign or symptom,0.46171367168426514,gliner-finetuned

@@ -1,0 +1,309 @@
+case_id,report_id,criterion,error_type,gold_label,pred_label,head_text,tail_text,text
+TST_CAU_01,TST,exact,FN,causes,,Epirubicin,a new reduction in ventricular contractility,Epirubicin produced a new reduction in ventricular contractility.
+TST_CAU_02,TST,exact,FN,causes,,Carfilzomib,acute decompensated heart failure,Carfilzomib caused acute decompensated heart failure.
+TST_CAU_03,TST,exact,FN,causes,,Fluoropyrimidine treatment,coronary vasospasm,Fluoropyrimidine treatment induced coronary vasospasm during infusion.
+TST_CAU_04,TST,exact,FN,causes,,Radiation injury,restrictive cardiomyopathy,Radiation injury led to restrictive cardiomyopathy.
+TST_CAU_05,TST,exact,FN,causes,,High-dose interleukin therapy,atrial fibrillation,High-dose interleukin therapy precipitated atrial fibrillation.
+TST_CAU_06,TST,exact,FN,causes,,Abiraterone-associated mineralocorticoid excess,severe hypertension,Abiraterone-associated mineralocorticoid excess caused severe hypertension.
+TST_CAU_07,TST,exact,FN,causes,,Cisplatin-induced electrolyte loss,ventricular ectopy,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,Cisplatin,ectopy,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,Cisplatin,Cisplatin-induced,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,Cisplatin,induced,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,Cisplatin,electrolyte loss,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,ectopy,Cisplatin,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,Cisplatin-induced,ectopy,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,Cisplatin-induced,Cisplatin,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,ectopy,Cisplatin-induced,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,electrolyte loss,Cisplatin,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,induced,Cisplatin,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,ectopy,induced,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,induced,ectopy,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,electrolyte loss,ectopy,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,exact,FP,,causes,ectopy,electrolyte loss,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_08,TST,exact,FN,causes,,Cytokine release syndrome,persistent sinus tachycardia,Cytokine release syndrome caused persistent sinus tachycardia.
+TST_TRE_01,TST,exact,FN,treats,,Metoprolol,symptomatic tachycardia,Metoprolol was initiated for symptomatic tachycardia.
+TST_TRE_02,TST,exact,FN,treats,,Furosemide,pulmonary congestion,Furosemide was given to treat pulmonary congestion.
+TST_TRE_02,TST,exact,FP,,treats,Furosemide,congestion,Furosemide was given to treat pulmonary congestion.
+TST_TRE_02,TST,exact,FP,,treats,Furosemide,pulmonary,Furosemide was given to treat pulmonary congestion.
+TST_TRE_02,TST,exact,FP,,treats,congestion,Furosemide,Furosemide was given to treat pulmonary congestion.
+TST_TRE_02,TST,exact,FP,,treats,pulmonary,Furosemide,Furosemide was given to treat pulmonary congestion.
+TST_TRE_03,TST,exact,FN,treats,,Spironolactone,chronic heart failure,Spironolactone was prescribed for chronic heart failure.
+TST_TRE_04,TST,exact,FN,treats,,Pertuzumab,HER2-positive breast cancer,Pertuzumab was administered for HER2-positive breast cancer.
+TST_TRE_05,TST,exact,FN,treats,,Pembrolizumab,metastatic melanoma,Pembrolizumab was used to treat metastatic melanoma.
+TST_TRE_06,TST,exact,FN,treats,,Radiotherapy,mediastinal lymphoma,Radiotherapy was delivered for mediastinal lymphoma.
+TST_TRE_07,TST,exact,FN,treats,,Potassium replacement,hypokalaemia,Potassium replacement was started for hypokalaemia.
+TST_TRE_08,TST,exact,FN,treats,,Diuretic therapy,volume overload,Diuretic therapy was given for volume overload.
+TST_IND_01,TST,exact,FN,indicates,,A marked troponin rise,acute myocardial injury,A marked troponin rise indicated acute myocardial injury.
+TST_IND_02,TST,exact,FN,indicates,,Progressive BNP elevation,worsening heart failure,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,exact,FP,,causes,BNP,heart failure,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,exact,FP,,causes,BNP,worsening,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,exact,FP,,causes,BNP,Progressive,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,exact,FP,,causes,heart failure,BNP,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,exact,FP,,causes,BNP,elevation,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_03,TST,exact,FN,indicates,,Diffuse ST elevation,acute pericarditis,Diffuse ST elevation was consistent with acute pericarditis.
+TST_IND_04,TST,exact,FN,indicates,,Reduced global longitudinal strain,early cardiotoxicity,Reduced global longitudinal strain suggested early cardiotoxicity.
+TST_IND_04,TST,exact,FP,,reduces,cardiotoxicity,global longitudinal strain,Reduced global longitudinal strain suggested early cardiotoxicity.
+TST_IND_04,TST,exact,FP,,reduces,global longitudinal strain,cardiotoxicity,Reduced global longitudinal strain suggested early cardiotoxicity.
+TST_IND_05,TST,exact,FN,indicates,,A new ventricular arrhythmia,cardiac involvement,A new ventricular arrhythmia indicated cardiac involvement.
+TST_IND_06,TST,exact,FN,indicates,,Persistent tachycardia,cytokine release syndrome,Persistent tachycardia suggested cytokine release syndrome.
+TST_IND_07,TST,exact,FN,indicates,,Elevated filling pressures,diastolic dysfunction,Elevated filling pressures indicated diastolic dysfunction.
+TST_IND_08,TST,exact,FN,indicates,,A prolonged QTc interval,drug-related electrical instability,A prolonged QTc interval suggested drug-related electrical instability.
+TST_CON_01,TST,exact,FN,contraindicated for,,Doxorubicin,advanced systolic heart failure,Doxorubicin was contraindicated in advanced systolic heart failure.
+TST_CON_02,TST,exact,FN,contraindicated for,,Further anthracycline therapy,severe cardiotoxicity,Further anthracycline therapy was contraindicated because of severe cardiotoxicity.
+TST_CON_03,TST,exact,FN,contraindicated for,,Ponatinib,uncontrolled arterial hypertension,Ponatinib was contraindicated in uncontrolled arterial hypertension.
+TST_CON_04,TST,exact,FN,contraindicated for,,Trastuzumab,persistent severe ventricular dysfunction,Trastuzumab was contraindicated for persistent severe ventricular dysfunction.
+TST_CON_05,TST,exact,FN,contraindicated for,,QT-prolonging therapy,congenital long-QT syndrome,QT-prolonging therapy was contraindicated in congenital long-QT syndrome.
+TST_CON_06,TST,exact,FN,contraindicated for,,Bevacizumab,uncontrolled hypertension,Bevacizumab was contraindicated because of uncontrolled hypertension.
+TST_CON_07,TST,exact,FN,contraindicated for,,High-dose cyclophosphamide,severe ventricular failure,High-dose cyclophosphamide was contraindicated in severe ventricular failure.
+TST_CON_08,TST,exact,FN,contraindicated for,,Additional cisplatin,advanced renal dysfunction,Additional cisplatin was contraindicated for advanced renal dysfunction.
+TST_CON_08,TST,exact,FP,,contraindicated for,renal,cisplatin,Additional cisplatin was contraindicated for advanced renal dysfunction.
+TST_ASS_01,TST,exact,FN,associated with,,Anthracycline exposure,reduced global longitudinal strain,Anthracycline exposure was associated with reduced global longitudinal strain.
+TST_ASS_01,TST,exact,FP,,reduces,Anthracycline,reduced,Anthracycline exposure was associated with reduced global longitudinal strain.
+TST_ASS_01,TST,exact,FP,,reduces,reduced,Anthracycline,Anthracycline exposure was associated with reduced global longitudinal strain.
+TST_ASS_02,TST,exact,FN,associated with,,Immune checkpoint inhibitor therapy,myocarditis,Immune checkpoint inhibitor therapy was associated with myocarditis.
+TST_ASS_03,TST,exact,FN,associated with,,Carfilzomib treatment,worsening hypertension,Carfilzomib treatment was associated with worsening hypertension.
+TST_ASS_04,TST,exact,FN,associated with,,Thoracic radiotherapy,late valvular disease,Thoracic radiotherapy was associated with late valvular disease.
+TST_ASS_05,TST,exact,FN,associated with,,Fluoropyrimidine exposure,recurrent chest discomfort,Fluoropyrimidine exposure was associated with recurrent chest discomfort.
+TST_ASS_06,TST,exact,FN,associated with,,Cytokine release syndrome,transient hypotension,Cytokine release syndrome was associated with transient hypotension.
+TST_ASS_06,TST,exact,FP,,associated with,hypotension,Cytokine release syndrome,Cytokine release syndrome was associated with transient hypotension.
+TST_ASS_06,TST,exact,FP,,associated with,Cytokine release syndrome,hypotension,Cytokine release syndrome was associated with transient hypotension.
+TST_ASS_07,TST,exact,FN,associated with,,Abiraterone therapy,hypokalaemia,Abiraterone therapy was associated with hypokalaemia.
+TST_ASS_07,TST,exact,FP,,associated with,hypokalaemia,Abiraterone,Abiraterone therapy was associated with hypokalaemia.
+TST_ASS_07,TST,exact,FP,,associated with,Abiraterone,hypokalaemia,Abiraterone therapy was associated with hypokalaemia.
+TST_ASS_08,TST,exact,FN,associated with,,Mediastinal irradiation,coronary artery disease,Mediastinal irradiation was associated with coronary artery disease.
+TST_REV_01,TST,exact,FN,reveals,,Surveillance echocardiography,an LVEF of 45%,Surveillance echocardiography showed an LVEF of 45%.
+TST_REV_01,TST,exact,FP,,causes,Surveillance,45%,Surveillance echocardiography showed an LVEF of 45%.
+TST_REV_01,TST,exact,FP,,indicates,45%,Surveillance,Surveillance echocardiography showed an LVEF of 45%.
+TST_REV_02,TST,exact,FN,reveals,,The electrocardiogram,new atrial fibrillation,The electrocardiogram revealed new atrial fibrillation.
+TST_REV_03,TST,exact,FN,reveals,,Cardiac MRI,late gadolinium enhancement,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,exact,FP,,causes,Cardiac,gadolinium,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,exact,FP,,causes,MRI,gadolinium,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,exact,FP,,causes,gadolinium,Cardiac,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,exact,FP,,indicates,Cardiac,MRI,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,exact,FP,,indicates,MRI,Cardiac,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_04,TST,exact,FN,reveals,,Coronary angiography,severe left anterior descending stenosis,Coronary angiography detected severe left anterior descending stenosis.
+TST_REV_05,TST,exact,FN,reveals,,Repeat echocardiography,impaired relaxation,Repeat echocardiography demonstrated impaired relaxation.
+TST_REV_06,TST,exact,FN,reveals,,Holter monitoring,frequent ventricular ectopy,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_06,TST,exact,FP,,causes,Holter monitoring,ectopy,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_06,TST,exact,FP,,causes,ectopy,frequent,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_06,TST,exact,FP,,causes,Holter monitoring,frequent,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_07,TST,exact,FN,reveals,,Laboratory testing,marked hypokalaemia,Laboratory testing showed marked hypokalaemia.
+TST_REV_08,TST,exact,FN,reveals,,CT imaging,a moderate pericardial effusion,CT imaging revealed a moderate pericardial effusion.
+TST_RED_01,TST,exact,FN,reduces,,Bisoprolol,the resting heart rate,Bisoprolol reduced the resting heart rate.
+TST_RED_02,TST,exact,FN,reduces,,Ramipril,systolic blood pressure,Ramipril lowered systolic blood pressure.
+TST_RED_03,TST,exact,FN,reduces,,Loop diuretic therapy,ankle oedema,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,Loop,oedema,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,Loop,ankle,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,ankle,Loop,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,oedema,Loop,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,Loop,reduced,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,reduced,Loop,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,diuretic therapy,oedema,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,Loop,diuretic therapy,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,oedema,diuretic therapy,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,ankle,diuretic therapy,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,diuretic therapy,ankle,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,diuretic therapy,Loop,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,ankle,oedema,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,exact,FP,,reduces,oedema,ankle,Loop diuretic therapy reduced ankle oedema.
+TST_RED_04,TST,exact,FN,reduces,,Magnesium replacement,ventricular ectopy,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,exact,FP,,reduces,Magnesium replacement,ectopy,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,exact,FP,,reduces,ectopy,Magnesium replacement,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,exact,FP,,reduces,reduced,ectopy,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,exact,FP,,reduces,ectopy,reduced,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,exact,FP,,reduces,reduced,Magnesium replacement,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,exact,FP,,reduces,Magnesium replacement,reduced,Magnesium replacement reduced ventricular ectopy.
+TST_RED_05,TST,exact,FN,reduces,,Dose interruption,the QTc interval,Dose interruption reduced the QTc interval.
+TST_RED_06,TST,exact,FN,reduces,,Antihypertensive treatment,ambulatory blood pressure,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_06,TST,exact,FP,,reduces,Antihypertensive,blood pressure,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_06,TST,exact,FP,,reduces,Antihypertensive,lowered,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_06,TST,exact,FP,,treats,lowered,Antihypertensive,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_06,TST,exact,FP,,treats,blood pressure,Antihypertensive,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_07,TST,exact,FN,reduces,,Cardioprotective therapy,the decline in ejection fraction,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_07,TST,exact,FP,,reduces,Cardioprotective therapy,ejection fraction,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_07,TST,exact,FP,,reduces,Cardioprotective therapy,decline,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_07,TST,exact,FP,,reduces,ejection fraction,Cardioprotective therapy,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_07,TST,exact,FP,,reduces,decline,Cardioprotective therapy,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_08,TST,exact,FN,reduces,,Diuresis,pulmonary congestion,Diuresis reduced pulmonary congestion.
+TST_RSK_01,TST,exact,FN,increases risk of,,Cumulative doxorubicin exposure,cardiomyopathy,Cumulative doxorubicin exposure increases the risk of cardiomyopathy.
+TST_RSK_02,TST,exact,FN,increases risk of,,Trastuzumab therapy,ventricular dysfunction,Trastuzumab therapy increases the risk of ventricular dysfunction.
+TST_RSK_03,TST,exact,FN,increases risk of,,Immune checkpoint inhibition,myocarditis,Immune checkpoint inhibition increases the risk of myocarditis.
+TST_RSK_04,TST,exact,FN,increases risk of,,Thoracic irradiation,valvular heart disease,Thoracic irradiation increases the risk of valvular heart disease.
+TST_RSK_05,TST,exact,FN,increases risk of,,Androgen-deprivation therapy,metabolic complications,Androgen-deprivation therapy increases the risk of metabolic complications.
+TST_RSK_06,TST,exact,FN,increases risk of,,VEGF-pathway inhibition,arterial hypertension,VEGF-pathway inhibition increases the risk of arterial hypertension.
+TST_RSK_06,TST,exact,FP,,increases risk of,VEGF-pathway inhibition,hypertension,VEGF-pathway inhibition increases the risk of arterial hypertension.
+TST_RSK_06,TST,exact,FP,,increases risk of,hypertension,VEGF-pathway inhibition,VEGF-pathway inhibition increases the risk of arterial hypertension.
+TST_RSK_07,TST,exact,FN,increases risk of,,Ponatinib exposure,arterial occlusive events,Ponatinib exposure increases the risk of arterial occlusive events.
+TST_RSK_08,TST,exact,FN,increases risk of,,Mediastinal radiotherapy,coronary atherosclerosis,Mediastinal radiotherapy increases the risk of coronary atherosclerosis.
+TST_NEG_05,TST,exact,FP,,causes,Troponin,within the reference range,Troponin was within the reference range despite suspected myocarditis.
+TST_NEG_06,TST,exact,FP,,causes,BNP,heart failure,A normal BNP value did not support heart failure.
+TST_NEG_12,TST,exact,FP,,causes,Cisplatin,normal,Cisplatin was continued because renal function remained normal.
+TST_NEG_12,TST,exact,FP,,causes,Cisplatin,renal function,Cisplatin was continued because renal function remained normal.
+TST_NEG_14,TST,exact,FP,,causes,Chest,pain,Chest pain was unrelated to fluoropyrimidine treatment.
+TST_NEG_14,TST,exact,FP,,causes,pain,Chest,Chest pain was unrelated to fluoropyrimidine treatment.
+TST_NEG_15,TST,exact,FP,,causes,Myocarditis,immune checkpoint inhibitor,Myocarditis was excluded despite immune checkpoint inhibitor exposure.
+TST_NEG_15,TST,exact,FP,,causes,immune checkpoint inhibitor,Myocarditis,Myocarditis was excluded despite immune checkpoint inhibitor exposure.
+TST_NEG_16,TST,exact,FP,,causes,radiotherapy,Valvular disease,Valvular disease preceded thoracic radiotherapy by several years.
+TST_NEG_19,TST,exact,FP,,causes,Cardiac,oedema,Cardiac MRI was scheduled because myocardial oedema was suspected.
+TST_NEG_24,TST,exact,FP,,causes,Magnesium replacement,ectopy,Magnesium replacement had no effect on ventricular ectopy.
+TST_NEG_24,TST,exact,FP,,causes,ectopy,Magnesium replacement,Magnesium replacement had no effect on ventricular ectopy.
+TST_NEG_26,TST,exact,FP,,increases risk of,risk,myocarditis,No increased risk of myocarditis was attributed to immune checkpoint inhibition.
+TST_NEG_26,TST,exact,FP,,increases risk of,increased,myocarditis,No increased risk of myocarditis was attributed to immune checkpoint inhibition.
+TST_NEG_26,TST,exact,FP,,increases risk of,myocarditis,risk,No increased risk of myocarditis was attributed to immune checkpoint inhibition.
+TST_NEG_29,TST,exact,FP,,causes,Carfilzomib,hypertension,Carfilzomib and hypertension were both listed in the history without a stated link.
+TST_NEG_29,TST,exact,FP,,causes,hypertension,Carfilzomib,Carfilzomib and hypertension were both listed in the history without a stated link.
+TST_NEG_30,TST,exact,FP,,associated with,visit,Echocardiography,Echocardiography and troponin were obtained during the same visit.
+TST_NEG_30,TST,exact,FP,,causes,Echocardiography,troponin,Echocardiography and troponin were obtained during the same visit.
+TST_NEG_30,TST,exact,FP,,associated with,Echocardiography,visit,Echocardiography and troponin were obtained during the same visit.
+TST_CAU_01,TST,overlap,FN,causes,,Epirubicin,a new reduction in ventricular contractility,Epirubicin produced a new reduction in ventricular contractility.
+TST_CAU_02,TST,overlap,FN,causes,,Carfilzomib,acute decompensated heart failure,Carfilzomib caused acute decompensated heart failure.
+TST_CAU_03,TST,overlap,FN,causes,,Fluoropyrimidine treatment,coronary vasospasm,Fluoropyrimidine treatment induced coronary vasospasm during infusion.
+TST_CAU_04,TST,overlap,FN,causes,,Radiation injury,restrictive cardiomyopathy,Radiation injury led to restrictive cardiomyopathy.
+TST_CAU_05,TST,overlap,FN,causes,,High-dose interleukin therapy,atrial fibrillation,High-dose interleukin therapy precipitated atrial fibrillation.
+TST_CAU_06,TST,overlap,FN,causes,,Abiraterone-associated mineralocorticoid excess,severe hypertension,Abiraterone-associated mineralocorticoid excess caused severe hypertension.
+TST_CAU_07,TST,overlap,FP,,causes,Cisplatin,ectopy,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,Cisplatin,Cisplatin-induced,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,Cisplatin,induced,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,Cisplatin,electrolyte loss,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,ectopy,Cisplatin,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,Cisplatin-induced,ectopy,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,Cisplatin-induced,Cisplatin,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,ectopy,Cisplatin-induced,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,electrolyte loss,Cisplatin,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,induced,Cisplatin,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,ectopy,induced,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,induced,ectopy,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_07,TST,overlap,FP,,causes,ectopy,electrolyte loss,Cisplatin-induced electrolyte loss caused ventricular ectopy.
+TST_CAU_08,TST,overlap,FN,causes,,Cytokine release syndrome,persistent sinus tachycardia,Cytokine release syndrome caused persistent sinus tachycardia.
+TST_TRE_01,TST,overlap,FN,treats,,Metoprolol,symptomatic tachycardia,Metoprolol was initiated for symptomatic tachycardia.
+TST_TRE_02,TST,overlap,FP,,treats,Furosemide,pulmonary,Furosemide was given to treat pulmonary congestion.
+TST_TRE_02,TST,overlap,FP,,treats,congestion,Furosemide,Furosemide was given to treat pulmonary congestion.
+TST_TRE_02,TST,overlap,FP,,treats,pulmonary,Furosemide,Furosemide was given to treat pulmonary congestion.
+TST_TRE_03,TST,overlap,FN,treats,,Spironolactone,chronic heart failure,Spironolactone was prescribed for chronic heart failure.
+TST_TRE_04,TST,overlap,FN,treats,,Pertuzumab,HER2-positive breast cancer,Pertuzumab was administered for HER2-positive breast cancer.
+TST_TRE_05,TST,overlap,FN,treats,,Pembrolizumab,metastatic melanoma,Pembrolizumab was used to treat metastatic melanoma.
+TST_TRE_06,TST,overlap,FN,treats,,Radiotherapy,mediastinal lymphoma,Radiotherapy was delivered for mediastinal lymphoma.
+TST_TRE_07,TST,overlap,FN,treats,,Potassium replacement,hypokalaemia,Potassium replacement was started for hypokalaemia.
+TST_TRE_08,TST,overlap,FN,treats,,Diuretic therapy,volume overload,Diuretic therapy was given for volume overload.
+TST_IND_01,TST,overlap,FN,indicates,,A marked troponin rise,acute myocardial injury,A marked troponin rise indicated acute myocardial injury.
+TST_IND_02,TST,overlap,FN,indicates,,Progressive BNP elevation,worsening heart failure,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,overlap,FP,,causes,BNP,heart failure,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,overlap,FP,,causes,BNP,worsening,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,overlap,FP,,causes,BNP,Progressive,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,overlap,FP,,causes,heart failure,BNP,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_02,TST,overlap,FP,,causes,BNP,elevation,Progressive BNP elevation suggested worsening heart failure.
+TST_IND_03,TST,overlap,FN,indicates,,Diffuse ST elevation,acute pericarditis,Diffuse ST elevation was consistent with acute pericarditis.
+TST_IND_04,TST,overlap,FN,indicates,,Reduced global longitudinal strain,early cardiotoxicity,Reduced global longitudinal strain suggested early cardiotoxicity.
+TST_IND_04,TST,overlap,FP,,reduces,cardiotoxicity,global longitudinal strain,Reduced global longitudinal strain suggested early cardiotoxicity.
+TST_IND_04,TST,overlap,FP,,reduces,global longitudinal strain,cardiotoxicity,Reduced global longitudinal strain suggested early cardiotoxicity.
+TST_IND_05,TST,overlap,FN,indicates,,A new ventricular arrhythmia,cardiac involvement,A new ventricular arrhythmia indicated cardiac involvement.
+TST_IND_06,TST,overlap,FN,indicates,,Persistent tachycardia,cytokine release syndrome,Persistent tachycardia suggested cytokine release syndrome.
+TST_IND_07,TST,overlap,FN,indicates,,Elevated filling pressures,diastolic dysfunction,Elevated filling pressures indicated diastolic dysfunction.
+TST_IND_08,TST,overlap,FN,indicates,,A prolonged QTc interval,drug-related electrical instability,A prolonged QTc interval suggested drug-related electrical instability.
+TST_CON_01,TST,overlap,FN,contraindicated for,,Doxorubicin,advanced systolic heart failure,Doxorubicin was contraindicated in advanced systolic heart failure.
+TST_CON_02,TST,overlap,FN,contraindicated for,,Further anthracycline therapy,severe cardiotoxicity,Further anthracycline therapy was contraindicated because of severe cardiotoxicity.
+TST_CON_03,TST,overlap,FN,contraindicated for,,Ponatinib,uncontrolled arterial hypertension,Ponatinib was contraindicated in uncontrolled arterial hypertension.
+TST_CON_04,TST,overlap,FN,contraindicated for,,Trastuzumab,persistent severe ventricular dysfunction,Trastuzumab was contraindicated for persistent severe ventricular dysfunction.
+TST_CON_05,TST,overlap,FN,contraindicated for,,QT-prolonging therapy,congenital long-QT syndrome,QT-prolonging therapy was contraindicated in congenital long-QT syndrome.
+TST_CON_06,TST,overlap,FN,contraindicated for,,Bevacizumab,uncontrolled hypertension,Bevacizumab was contraindicated because of uncontrolled hypertension.
+TST_CON_07,TST,overlap,FN,contraindicated for,,High-dose cyclophosphamide,severe ventricular failure,High-dose cyclophosphamide was contraindicated in severe ventricular failure.
+TST_CON_08,TST,overlap,FN,contraindicated for,,Additional cisplatin,advanced renal dysfunction,Additional cisplatin was contraindicated for advanced renal dysfunction.
+TST_CON_08,TST,overlap,FP,,contraindicated for,renal,cisplatin,Additional cisplatin was contraindicated for advanced renal dysfunction.
+TST_ASS_01,TST,overlap,FN,associated with,,Anthracycline exposure,reduced global longitudinal strain,Anthracycline exposure was associated with reduced global longitudinal strain.
+TST_ASS_01,TST,overlap,FP,,reduces,Anthracycline,reduced,Anthracycline exposure was associated with reduced global longitudinal strain.
+TST_ASS_01,TST,overlap,FP,,reduces,reduced,Anthracycline,Anthracycline exposure was associated with reduced global longitudinal strain.
+TST_ASS_02,TST,overlap,FN,associated with,,Immune checkpoint inhibitor therapy,myocarditis,Immune checkpoint inhibitor therapy was associated with myocarditis.
+TST_ASS_03,TST,overlap,FN,associated with,,Carfilzomib treatment,worsening hypertension,Carfilzomib treatment was associated with worsening hypertension.
+TST_ASS_04,TST,overlap,FN,associated with,,Thoracic radiotherapy,late valvular disease,Thoracic radiotherapy was associated with late valvular disease.
+TST_ASS_05,TST,overlap,FN,associated with,,Fluoropyrimidine exposure,recurrent chest discomfort,Fluoropyrimidine exposure was associated with recurrent chest discomfort.
+TST_ASS_06,TST,overlap,FN,associated with,,Cytokine release syndrome,transient hypotension,Cytokine release syndrome was associated with transient hypotension.
+TST_ASS_06,TST,overlap,FP,,associated with,hypotension,Cytokine release syndrome,Cytokine release syndrome was associated with transient hypotension.
+TST_ASS_06,TST,overlap,FP,,associated with,Cytokine release syndrome,hypotension,Cytokine release syndrome was associated with transient hypotension.
+TST_ASS_07,TST,overlap,FN,associated with,,Abiraterone therapy,hypokalaemia,Abiraterone therapy was associated with hypokalaemia.
+TST_ASS_07,TST,overlap,FP,,associated with,hypokalaemia,Abiraterone,Abiraterone therapy was associated with hypokalaemia.
+TST_ASS_07,TST,overlap,FP,,associated with,Abiraterone,hypokalaemia,Abiraterone therapy was associated with hypokalaemia.
+TST_ASS_08,TST,overlap,FN,associated with,,Mediastinal irradiation,coronary artery disease,Mediastinal irradiation was associated with coronary artery disease.
+TST_REV_01,TST,overlap,FN,reveals,,Surveillance echocardiography,an LVEF of 45%,Surveillance echocardiography showed an LVEF of 45%.
+TST_REV_01,TST,overlap,FP,,causes,Surveillance,45%,Surveillance echocardiography showed an LVEF of 45%.
+TST_REV_01,TST,overlap,FP,,indicates,45%,Surveillance,Surveillance echocardiography showed an LVEF of 45%.
+TST_REV_02,TST,overlap,FN,reveals,,The electrocardiogram,new atrial fibrillation,The electrocardiogram revealed new atrial fibrillation.
+TST_REV_03,TST,overlap,FN,reveals,,Cardiac MRI,late gadolinium enhancement,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,overlap,FP,,causes,Cardiac,gadolinium,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,overlap,FP,,causes,MRI,gadolinium,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,overlap,FP,,causes,gadolinium,Cardiac,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,overlap,FP,,indicates,Cardiac,MRI,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_03,TST,overlap,FP,,indicates,MRI,Cardiac,Cardiac MRI demonstrated late gadolinium enhancement.
+TST_REV_04,TST,overlap,FN,reveals,,Coronary angiography,severe left anterior descending stenosis,Coronary angiography detected severe left anterior descending stenosis.
+TST_REV_05,TST,overlap,FN,reveals,,Repeat echocardiography,impaired relaxation,Repeat echocardiography demonstrated impaired relaxation.
+TST_REV_06,TST,overlap,FN,reveals,,Holter monitoring,frequent ventricular ectopy,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_06,TST,overlap,FP,,causes,Holter monitoring,ectopy,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_06,TST,overlap,FP,,causes,ectopy,frequent,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_06,TST,overlap,FP,,causes,Holter monitoring,frequent,Holter monitoring identified frequent ventricular ectopy.
+TST_REV_07,TST,overlap,FN,reveals,,Laboratory testing,marked hypokalaemia,Laboratory testing showed marked hypokalaemia.
+TST_REV_08,TST,overlap,FN,reveals,,CT imaging,a moderate pericardial effusion,CT imaging revealed a moderate pericardial effusion.
+TST_RED_01,TST,overlap,FN,reduces,,Bisoprolol,the resting heart rate,Bisoprolol reduced the resting heart rate.
+TST_RED_02,TST,overlap,FN,reduces,,Ramipril,systolic blood pressure,Ramipril lowered systolic blood pressure.
+TST_RED_03,TST,overlap,FN,reduces,,Loop diuretic therapy,ankle oedema,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,Loop,oedema,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,Loop,ankle,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,ankle,Loop,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,oedema,Loop,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,Loop,reduced,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,reduced,Loop,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,diuretic therapy,oedema,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,Loop,diuretic therapy,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,oedema,diuretic therapy,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,ankle,diuretic therapy,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,diuretic therapy,ankle,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,diuretic therapy,Loop,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,ankle,oedema,Loop diuretic therapy reduced ankle oedema.
+TST_RED_03,TST,overlap,FP,,reduces,oedema,ankle,Loop diuretic therapy reduced ankle oedema.
+TST_RED_04,TST,overlap,FN,reduces,,Magnesium replacement,ventricular ectopy,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,overlap,FP,,reduces,Magnesium replacement,ectopy,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,overlap,FP,,reduces,ectopy,Magnesium replacement,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,overlap,FP,,reduces,reduced,ectopy,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,overlap,FP,,reduces,ectopy,reduced,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,overlap,FP,,reduces,reduced,Magnesium replacement,Magnesium replacement reduced ventricular ectopy.
+TST_RED_04,TST,overlap,FP,,reduces,Magnesium replacement,reduced,Magnesium replacement reduced ventricular ectopy.
+TST_RED_05,TST,overlap,FN,reduces,,Dose interruption,the QTc interval,Dose interruption reduced the QTc interval.
+TST_RED_06,TST,overlap,FN,reduces,,Antihypertensive treatment,ambulatory blood pressure,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_06,TST,overlap,FP,,reduces,Antihypertensive,blood pressure,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_06,TST,overlap,FP,,reduces,Antihypertensive,lowered,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_06,TST,overlap,FP,,treats,lowered,Antihypertensive,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_06,TST,overlap,FP,,treats,blood pressure,Antihypertensive,Antihypertensive treatment lowered ambulatory blood pressure.
+TST_RED_07,TST,overlap,FN,reduces,,Cardioprotective therapy,the decline in ejection fraction,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_07,TST,overlap,FP,,reduces,Cardioprotective therapy,ejection fraction,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_07,TST,overlap,FP,,reduces,Cardioprotective therapy,decline,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_07,TST,overlap,FP,,reduces,ejection fraction,Cardioprotective therapy,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_07,TST,overlap,FP,,reduces,decline,Cardioprotective therapy,Cardioprotective therapy reduced the decline in ejection fraction.
+TST_RED_08,TST,overlap,FN,reduces,,Diuresis,pulmonary congestion,Diuresis reduced pulmonary congestion.
+TST_RSK_01,TST,overlap,FN,increases risk of,,Cumulative doxorubicin exposure,cardiomyopathy,Cumulative doxorubicin exposure increases the risk of cardiomyopathy.
+TST_RSK_02,TST,overlap,FN,increases risk of,,Trastuzumab therapy,ventricular dysfunction,Trastuzumab therapy increases the risk of ventricular dysfunction.
+TST_RSK_03,TST,overlap,FN,increases risk of,,Immune checkpoint inhibition,myocarditis,Immune checkpoint inhibition increases the risk of myocarditis.
+TST_RSK_04,TST,overlap,FN,increases risk of,,Thoracic irradiation,valvular heart disease,Thoracic irradiation increases the risk of valvular heart disease.
+TST_RSK_05,TST,overlap,FN,increases risk of,,Androgen-deprivation therapy,metabolic complications,Androgen-deprivation therapy increases the risk of metabolic complications.
+TST_RSK_06,TST,overlap,FN,increases risk of,,VEGF-pathway inhibition,arterial hypertension,VEGF-pathway inhibition increases the risk of arterial hypertension.
+TST_RSK_06,TST,overlap,FP,,increases risk of,VEGF-pathway inhibition,hypertension,VEGF-pathway inhibition increases the risk of arterial hypertension.
+TST_RSK_06,TST,overlap,FP,,increases risk of,hypertension,VEGF-pathway inhibition,VEGF-pathway inhibition increases the risk of arterial hypertension.
+TST_RSK_07,TST,overlap,FN,increases risk of,,Ponatinib exposure,arterial occlusive events,Ponatinib exposure increases the risk of arterial occlusive events.
+TST_RSK_08,TST,overlap,FN,increases risk of,,Mediastinal radiotherapy,coronary atherosclerosis,Mediastinal radiotherapy increases the risk of coronary atherosclerosis.
+TST_NEG_05,TST,overlap,FP,,causes,Troponin,within the reference range,Troponin was within the reference range despite suspected myocarditis.
+TST_NEG_06,TST,overlap,FP,,causes,BNP,heart failure,A normal BNP value did not support heart failure.
+TST_NEG_12,TST,overlap,FP,,causes,Cisplatin,normal,Cisplatin was continued because renal function remained normal.
+TST_NEG_12,TST,overlap,FP,,causes,Cisplatin,renal function,Cisplatin was continued because renal function remained normal.
+TST_NEG_14,TST,overlap,FP,,causes,Chest,pain,Chest pain was unrelated to fluoropyrimidine treatment.
+TST_NEG_14,TST,overlap,FP,,causes,pain,Chest,Chest pain was unrelated to fluoropyrimidine treatment.
+TST_NEG_15,TST,overlap,FP,,causes,Myocarditis,immune checkpoint inhibitor,Myocarditis was excluded despite immune checkpoint inhibitor exposure.
+TST_NEG_15,TST,overlap,FP,,causes,immune checkpoint inhibitor,Myocarditis,Myocarditis was excluded despite immune checkpoint inhibitor exposure.
+TST_NEG_16,TST,overlap,FP,,causes,radiotherapy,Valvular disease,Valvular disease preceded thoracic radiotherapy by several years.
+TST_NEG_19,TST,overlap,FP,,causes,Cardiac,oedema,Cardiac MRI was scheduled because myocardial oedema was suspected.
+TST_NEG_24,TST,overlap,FP,,causes,Magnesium replacement,ectopy,Magnesium replacement had no effect on ventricular ectopy.
+TST_NEG_24,TST,overlap,FP,,causes,ectopy,Magnesium replacement,Magnesium replacement had no effect on ventricular ectopy.
+TST_NEG_26,TST,overlap,FP,,increases risk of,risk,myocarditis,No increased risk of myocarditis was attributed to immune checkpoint inhibition.
+TST_NEG_26,TST,overlap,FP,,increases risk of,increased,myocarditis,No increased risk of myocarditis was attributed to immune checkpoint inhibition.
+TST_NEG_26,TST,overlap,FP,,increases risk of,myocarditis,risk,No increased risk of myocarditis was attributed to immune checkpoint inhibition.
+TST_NEG_29,TST,overlap,FP,,causes,Carfilzomib,hypertension,Carfilzomib and hypertension were both listed in the history without a stated link.
+TST_NEG_29,TST,overlap,FP,,causes,hypertension,Carfilzomib,Carfilzomib and hypertension were both listed in the history without a stated link.
+TST_NEG_30,TST,overlap,FP,,associated with,visit,Echocardiography,Echocardiography and troponin were obtained during the same visit.
+TST_NEG_30,TST,overlap,FP,,causes,Echocardiography,troponin,Echocardiography and troponin were obtained during the same visit.
+TST_NEG_30,TST,overlap,FP,,associated with,Echocardiography,visit,Echocardiography and troponin were obtained during the same visit.

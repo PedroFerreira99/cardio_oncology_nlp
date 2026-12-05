@@ -1,0 +1,20 @@
+Cardio-Oncology Follow-Up Report
+
+Patient: John Smith
+Age: 67 years
+Hospital: Porto Central Hospital
+Date: 15/08/2026
+
+The patient has a history of hypertension, type 2 diabetes mellitus, dyslipidaemia, and smoking. He was diagnosed with diffuse large B-cell lymphoma and started chemotherapy with doxorubicin, cyclophosphamide, vincristine, and prednisone.
+
+Before chemotherapy, transthoracic echocardiography showed a left ventricular ejection fraction of 62%. Baseline high-sensitivity troponin I and NT-proBNP were within normal limits.
+
+After the fourth chemotherapy cycle, the patient reported progressive fatigue and exertional dyspnoea. A repeat echocardiogram showed a reduction in left ventricular ejection fraction to 45%, with mild left ventricular systolic dysfunction. Troponin I was elevated and NT-proBNP had increased compared with baseline.
+
+The findings were considered compatible with cancer therapy-related cardiac dysfunction. Doxorubicin treatment was temporarily interrupted, and cardioprotective therapy with carvedilol and enalapril was initiated.
+
+The patient was referred for cardiology follow-up. A cardiac magnetic resonance examination was requested to further assess myocardial function and exclude other causes of ventricular dysfunction.
+
+At the following assessment, blood pressure was 128/76 mmHg and heart rate was 72 beats per minute. The patient reported improvement in dyspnoea and no chest pain, palpitations, or syncope.
+
+Continued monitoring of left ventricular function, cardiac biomarkers, cardiovascular symptoms, and cancer treatment is recommended.

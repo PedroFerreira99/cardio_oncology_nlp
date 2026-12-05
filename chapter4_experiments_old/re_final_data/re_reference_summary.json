@@ -1,0 +1,43 @@
+{
+  "development_challenge": {
+    "cases": 48,
+    "directed_pairs": 96,
+    "label_distribution": {
+      "causes": 4,
+      "NONE": 64,
+      "treats": 4,
+      "indicates": 4,
+      "contraindicated for": 4,
+      "associated with": 4,
+      "reveals": 4,
+      "reduces": 4,
+      "increases risk of": 4
+    }
+  },
+  "final_challenge": {
+    "cases": 96,
+    "directed_pairs": 192,
+    "label_distribution": {
+      "causes": 8,
+      "NONE": 128,
+      "treats": 8,
+      "indicates": 8,
+      "contraindicated for": 8,
+      "associated with": 8,
+      "reveals": 8,
+      "reduces": 8,
+      "increases risk of": 8
+    }
+  },
+  "final_cardio_oncology_reports": {
+    "reports": 19,
+    "cases": 33,
+    "directed_pairs": 94,
+    "label_distribution": {
+      "NONE": 62,
+      "treats": 17,
+      "reveals": 13,
+      "associated with": 2
+    }
+  }
+}

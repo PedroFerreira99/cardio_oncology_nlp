@@ -1,0 +1,15 @@
+Mode: hybrid
+Reports: 20
+Reference PHI expressions: 260
+
+EXACT MATCHING
+TP=229  FP=52  FN=31
+Precision=0.815
+Recall=0.881
+F1=0.847
+
+OVERLAP MATCHING
+TP=259  FP=22  FN=1
+Precision=0.922
+Recall=0.996
+F1=0.957

@@ -1,0 +1,51 @@
+id,input_text,category,test_group,expected_normalized_term,expected_umls_cui,expected_snomed_id,expected_code,notes
+HN001,adjuvant doxorubicin regimen,Medication,supported_variant,Doxorubicin,C0013089,387172005,L01DB01,New phrase containing a supported ontology term
+HN002,epirubicin-based chemotherapy,Medication,supported_variant,Epirubicin,C0014582,387303005,L01DB03,New phrase containing a supported ontology term
+HN003,combined cyclophosphamide regimen,Medication,supported_variant,Cyclophosphamide,C0010583,387420009,L01AA01,New phrase containing a supported ontology term
+HN004,continuation of trastuzumab,Medication,supported_variant,Trastuzumab,C0728747,387003005,L01FD01,New phrase containing a supported ontology term
+HN005,bevacizumab exposure,Medication,supported_variant,Bevacizumab,C0796392,395926009,L01FG01,New phrase containing a supported ontology term
+HN006,docetaxel-containing therapy,Medication,supported_variant,Docetaxel,C0246415,387364007,L01CD02,New phrase containing a supported ontology term
+HN007,secondary prevention with carvedilol,Medication,supported_variant,Carvedilol,C0054836,386870007,C07AG02,New phrase containing a supported ontology term
+HN008,suspected treatment-related cardiotoxicity,Diagnosis/Cardiotoxicity,supported_variant,Cardiotoxicity,C0876994,111975006,I51.8,New phrase containing a supported ontology term
+HN009,new-onset heart failure,Diagnosis/Cardiotoxicity,supported_variant,Heart failure,C0018801,84114007,I50.9,New phrase containing a supported ontology term
+HN010,mild left ventricular dysfunction,Diagnosis/Cardiotoxicity,supported_variant,LV dysfunction,C0242698,703272007,I50.9,New phrase containing a supported ontology term
+HN011,persistent systolic dysfunction,Diagnosis/Cardiotoxicity,supported_variant,Systolic dysfunction,C1277187,703272007,I50.2,New phrase containing a supported ontology term
+HN012,small pericardial effusion,Diagnosis/Cardiotoxicity,supported_variant,Pericardial effusion,C0031039,373945007,I31.3,New phrase containing a supported ontology term
+HN013,long-standing hypertension,Diagnosis/Cardiotoxicity,supported_variant,Hypertension,C0020538,38341003,I10,New phrase containing a supported ontology term
+HN014,paroxysmal atrial fibrillation,Diagnosis/Cardiotoxicity,supported_variant,Atrial fibrillation,C0004238,49436004,I48.9,New phrase containing a supported ontology term
+HN015,locally advanced breast cancer,Cancer type,supported_variant,Breast cancer,C0006142,254837009,C50.9,New phrase containing a supported ontology term
+HN016,refractory lymphoma,Cancer type,supported_variant,Lymphoma,C0024299,118600007,C85.9,New phrase containing a supported ontology term
+HN017,newly diagnosed diffuse large b-cell lymphoma,Cancer type,supported_variant,DLBCL,C0079744,109979007,C83.3,New phrase containing a supported ontology term
+HN018,recurrent sarcoma,Cancer type,supported_variant,Sarcoma,C0036220,395728006,C49.9,New phrase containing a supported ontology term
+HN019,resting echocardiogram,Examination/Biomarker,supported_variant,Echocardiography,C0013516,40701008,,New phrase containing a supported ontology term
+HN020,repeat transthoracic echocardiogram,Examination/Biomarker,supported_variant,Transthoracic echocardiography,C0430462,433236007,,New phrase containing a supported ontology term
+HN021,pre-treatment ecg,Examination/Biomarker,supported_variant,Electrocardiography,C0013798,29303009,,New phrase containing a supported ontology term
+HN022,serial lvef assessment,Examination/Biomarker,supported_variant,LV ejection fraction,C0428772,250908004,,New phrase containing a supported ontology term
+HN023,reduced global longitudinal strain,Examination/Biomarker,supported_variant,Global longitudinal strain,C4086340,789825006,,New phrase containing a supported ontology term
+HN024,repeat troponin t measurement,Examination/Biomarker,supported_variant,Troponin T,C0299942,105717006,,New phrase containing a supported ontology term
+HN025,raised bnp level,Examination/Biomarker,supported_variant,BNP,C0754710,444869000,,New phrase containing a supported ontology term
+HN026,cardiac insufficiency,Diagnosis/Cardiotoxicity,unseen_alias,Heart failure,C0018801,84114007,I50.9,Clinically equivalent lexical form absent from the curated dictionary
+HN027,AF,Diagnosis/Cardiotoxicity,unseen_alias,Atrial fibrillation,C0004238,49436004,I48.9,Clinically equivalent lexical form absent from the curated dictionary
+HN028,cardiac toxicity,Diagnosis/Cardiotoxicity,unseen_alias,Cardiotoxicity,C0876994,111975006,I51.8,Clinically equivalent lexical form absent from the curated dictionary
+HN029,breast carcinoma,Cancer type,unseen_alias,Breast cancer,C0006142,254837009,C50.9,Clinically equivalent lexical form absent from the curated dictionary
+HN030,Hodgkin lymphoma,Cancer type,unseen_alias,Hodgkin lymphoma,C0019829,118599009,C81.9,Clinically equivalent lexical form absent from the curated dictionary
+HN031,HER2 positive,Cancer type,unseen_alias,HER2-positive,C1960398,427685005,,Clinically equivalent lexical form absent from the curated dictionary
+HN032,TTE,Examination/Biomarker,unseen_alias,Transthoracic echocardiography,C0430462,433236007,,Clinically equivalent lexical form absent from the curated dictionary
+HN033,electrocardiography,Examination/Biomarker,unseen_alias,Electrocardiography,C0013798,29303009,,Clinically equivalent lexical form absent from the curated dictionary
+HN034,NT proBNP,Examination/Biomarker,unseen_alias,NT-proBNP,C1449903,444869000,,Clinically equivalent lexical form absent from the curated dictionary
+HN035,5 fluorouracil,Medication,unseen_alias,Fluorouracil,C0016360,387172005,L01BC02,Clinically equivalent lexical form absent from the curated dictionary
+HN036,aortic stenosis,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN037,mitral regurgitation,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN038,stroke,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN039,deep vein thrombosis,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN040,chronic obstructive pulmonary disease,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN041,hypothyroidism,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN042,potassium,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN043,C-reactive protein,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN044,cardiac catheterisation,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN045,coronary angiography,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN046,radiation therapy,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN047,oxaliplatin,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN048,letrozole,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN049,endometrial cancer,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
+HN050,multiple myeloma,Negative/Out-of-scope,negative,,,,,Expected to remain unmapped by the current curated ontology
